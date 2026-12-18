@@ -1,75 +1,87 @@
 # Tiếng Nga {#ru}
 
-Vietify lấy phiên âm IPA của eSpeak NG cho tiếng Nga rồi viết lại bằng chữ quốc ngữ. Hai chế độ: **Sát âm** (giữ thêm âm gốc, được dùng chữ tiếng Việt không có) và **Thuần Việt** (ép về âm tiếng Việt, chèn `ơ` khi cần). Xem [Cách Vietify hoạt động](chung.html).
+Vietify lấy phiên âm IPA của tiếng Nga từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và **Thuần Việt** (đổi hết sang âm Việt gần nhất, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
-Tiếng Nga là ngôn ngữ duy nhất mà Vietify **viết hoa âm tiết nhấn** (*ma-la-CÔ*); không có thanh điệu, không có độ dài nguyên âm. Dòng IPA hiện cả dấu nhấn.
+Tiếng Nga là ngôn ngữ duy nhất mà Vietify **viết hoa tiếng được nhấn** (*ma-la-CÔ*). Tiếng Nga không có thanh điệu, cũng không phân biệt nguyên âm dài ngắn. Dòng IPA có hiện dấu nhấn.
 
 ## Bảng tra nhanh {#ru-table}
 
-Cách viết cơ bản của từng âm (có thể đổi theo ngữ cảnh, xem từng mục).
+Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị trí, xem từng mục bên dưới).
 
 <!-- table -->
 
-## RU-001 · Phụ âm đầu có sẵn trong tiếng Việt {#ru-001}
+## RU-001 · Phụ âm đầu tiếng Việt có sẵn {#ru-001}
 
-**Tóm tắt:** б в г д з к л м н п с т ф х й viết `b v g đ z c/k l m n p x t ph kh y`. `х` = `kh` (`kh` Việt là [x], giống *ch* tiếng Đức).
+**Tóm tắt:** б в г д з к л м н п с т ф х й viết là `b v g đ z c/k l m n p x t ph kh y`. `х` là `kh` (`kh` tiếng Việt chính là âm [x], giống *ch* trong *Bach* tiếng Đức).
 
-`п т к` không bật hơi như tiếng Việt. `л` cứng là [ɫ], viết `l`.
+`п т к` tiếng Nga không bật hơi, giống tiếng Việt. `л` cứng là âm [ɫ] đọc trầm, Vietify vẫn viết là `l`.
 
-## RU-002 · Nguyên âm có sẵn {#ru-002}
+## RU-002 · Nguyên âm tiếng Việt có sẵn {#ru-002}
 
-**Tóm tắt:** a ɑ → `a`; o → `ô`; ɛ → `e`; i → `i`; u → `u`; ɨ (ы) → `ư`. `ư` tiếng Việt đúng là [ɨ].
+**Tóm tắt:** a ɑ viết là `a`; o là `ô`; ɛ là `e`; i là `i`; u là `u`; ɨ (ы) là `ư`. `ư` tiếng Việt chính là âm [ɨ].
 
-## RU-003 · Phụ âm cuối có sẵn {#ru-003}
+## RU-003 · Âm cuối tiếng Việt có sẵn {#ru-003}
 
-**Tóm tắt:** p t k m n cuối âm tiết viết `p t c m n`. eSpeak đã vô thanh hóa phụ âm cuối (*дуб* đọc *dup*).
+**Tóm tắt:** p t k m n ở cuối tiếng viết là `p t c m n`. Phụ âm cuối từ tiếng Nga vốn đọc không rung cổ (*дуб* đọc là *dup*), eSpeak đã tự xử lý việc này.
 
-## RU-101 · Âm xát ш щ ж {#ru-101}
+## RU-101 · Âm ш щ ж {#ru-101}
 
-**Tóm tắt:** ba âm xát ʃ ʂ ɕ (ш, щ) và ʒ ʐ ʑ (ж) tiếng Việt không phân biệt (`s` miền Nam [ʂ]). Thuần Việt viết hết `s` (vô thanh) hoặc `gi` (hữu thanh); Sát âm giữ chữ IPA.
+**Tóm tắt:** ш, щ (ʃ ʂ ɕ) và ж (ʒ ʐ ʑ) là các âm "s", "gi" mà tiếng Việt không phân biệt (`s` miền Nam gần với [ʂ]). Thuần Việt viết hết là `s` (không rung cổ) hoặc `gi` (có rung cổ); Sát âm giữ ký tự IPA.
 
-Cách đọc thật: ш (ʂ) cuốn lưỡi, như `s` miền Nam; щ (ɕ) lưỡi gần vòm cứng, dài hơn; ж là âm hữu thanh tương ứng, như `gi`/`z` miền Nam.
+**Cách đọc:** ш: cong lưỡi lên như `s` miền Nam, môi hơi tròn. щ: giữa lưỡi nâng lên sát vòm miệng, kéo dài hơn, nghe "mềm" như *sh* có chút `i`. ж: như ш nhưng cổ rung, gần `gi` miền Nam.
 
-## RU-102 · Nguyên âm rút gọn {#ru-102}
+**Người Việt hay đọc sai:** ш và щ đọc như nhau, hoặc thành `x`. **Sửa:** ш thì lưỡi cong về sau, щ thì lưỡi đẩy lên trước và kéo dài.
 
-**Tóm tắt:** nguyên âm không nhấn viết theo âm thật: ɐ (a, o rút gọn trước âm nhấn) → `a`; ɪ → `i`; ə → `ơ`. *молоко* → `ma-la-CÔ`, không phải `mo-lo-CÔ`.
+## RU-102 · Nguyên âm đọc nhẹ đi {#ru-102}
+
+**Tóm tắt:** nguyên âm không được nhấn viết theo cách đọc thực tế: ɐ (a, o không nhấn, đứng trước tiếng được nhấn) viết là `a`; ɪ là `i`; ə là `ơ`. *молоко* viết là `ma-la-CÔ`, không phải `mo-lo-CÔ`.
+
+**Người Việt hay đọc sai:** đọc chữ `о` không nhấn thành `ô` theo mặt chữ. **Sửa:** chỉ tiếng được nhấn mới đọc `ô`; các chữ `о` khác đọc nhẹ thành `a`.
 
 ## RU-103 · Phụ âm mềm {#ru-103}
 
-**Tóm tắt:** eSpeak đánh dấu phụ âm mềm bằng `ʲ`. Trước nguyên âm khác `i` thành `i` ngay sau phụ âm (*лес* → `liê`); `n` mềm thành `nh`; ở nơi khác dấu mềm bị bỏ.
+**Tóm tắt:** eSpeak đánh dấu phụ âm mềm bằng `ʲ`. Trước nguyên âm khác `i`, dấu mềm thành `i` ngay sau phụ âm (*лес* viết là `liê`); `n` mềm thành `nh`; ở các chỗ khác thì bỏ.
 
-Cách đọc thật: phần giữa lưỡi nâng lên vòm cứng, như thêm âm `i` rất ngắn ngay sau phụ âm. Tiếng Việt có `nh` và `i` đệm gần với điều này.
+**Cách đọc:** khi đọc phụ âm, nâng giữa lưỡi lên sát vòm miệng, như có một chút `i` rất ngắn chen ngay sau. `nh` tiếng Việt là một phụ âm mềm như vậy.
+
+**Người Việt hay đọc sai:** bỏ qua dấu mềm, nên *мат* và *мать* nghe giống nhau. **Sửa:** cuối *мать*, giữ lưỡi ở vị trí của `i` như khi kết thúc chữ "ít".
 
 ## RU-104 · ц х ч {#ru-104}
 
-**Tóm tắt:** `ц` [ts] viết `ts` (cuối từ Thuần Việt `t`); `х` viết `kh`; `ч` [tɕ] viết `ch` (mềm nên `chi` + nguyên âm: `chia`, `chiu`).
+**Tóm tắt:** `ц` [ts] viết là `ts` (cuối từ Thuần Việt viết là `t`); `х` viết là `kh`; `ч` [tɕ] viết là `ch` (vì là âm mềm nên `chi` + nguyên âm: `chia`, `chiu`).
 
-## RU-105 · Phụ âm cuối tiếng Việt không có {#ru-105}
+## RU-105 · Âm cuối tiếng Việt không có {#ru-105}
 
-**Tóm tắt:** Sát âm giữ phụ âm; Thuần Việt đổi `b d g`→`p t c`, `v f`→`p`, `s z`→`t`, `ʃ ɕ ʂ`→ âm tiết `sơ`, `l`→ âm tiết `lơ`. Phụ âm mềm ở cuối thành phụ âm + `j` trước.
+**Tóm tắt:** Sát âm giữ nguyên phụ âm cuối; Thuần Việt đổi `b d g` thành `p t c`, `v f` thành `p`, `s z` thành `t`, `ʃ ɕ ʂ` thành tiếng `sơ`, `l` thành tiếng `lơ`. Phụ âm mềm ở cuối thì thêm âm cuối `i` phía trước.
 
-## RU-106 · Cụm phụ âm {#ru-106}
+## RU-106 · Nhiều phụ âm đi liền nhau {#ru-106}
 
-**Tóm tắt:** một âm tiết chỉ có một phụ âm đầu và một phụ âm cuối. Phụ âm thừa thành âm tiết riêng: Sát âm để trần, Thuần Việt thêm `ơ`.
+**Tóm tắt:** tiếng Việt chỉ có một phụ âm đầu và một phụ âm cuối. Phụ âm thừa thành tiếng riêng: Sát âm để đứng một mình, Thuần Việt thêm `ơ`.
+
+**Người Việt hay đọc sai:** chen `ơ` vào giữa (*здравствуйте* thành một chuỗi "zơ-đơ-ra..."). **Sửa:** đọc liền các phụ âm trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
 
 ## RU-107 · Nguyên âm + й {#ru-107}
 
-**Tóm tắt:** nguyên âm + `й` là âm cuối `i`: `oj`→`ôi`, `aj`→`ai`, `ɨj`→`ưi`, `ej`→`ây`, `ɔj`→`oi`, `uj`→`ui`, `ij`→`i`. Nếu còn phụ âm theo sau thì tách âm tiết.
+**Tóm tắt:** nguyên âm + `й` là âm cuối `i`: `oj` viết là `ôi`, `aj` là `ai`, `ɨj` là `ưi`, `ej` là `ây`, `ɔj` là `oi`, `uj` là `ui`, `ij` là `i`. Nếu còn phụ âm theo sau thì tách thành tiếng riêng.
 
 ## RU-108 · Trọng âm {#ru-108}
 
-**Tóm tắt:** từ có từ hai nguyên âm trở lên viết HOA âm tiết nhấn (*ma-la-CÔ*); IPA hiện dấu nhấn. Trọng âm không bao giờ thành thanh điệu.
+**Tóm tắt:** từ có từ hai nguyên âm trở lên thì tiếng được nhấn viết HOA (*ma-la-CÔ*); dòng IPA hiện dấu nhấn. Trọng âm không bao giờ thành thanh điệu.
 
-## RU-109 · r rung {#ru-109}
+**Người Việt hay đọc sai:** đọc mọi tiếng đều nhau. **Sửa:** đọc tiếng viết HOA to hơn, dài hơn; các tiếng còn lại đọc lướt.
 
-**Tóm tắt:** `р` luôn viết `r` ở cả hai chế độ và mọi vị trí. r Nga là âm rung đầu lưỡi, luôn nghe rõ nên không bị bỏ như r tiếng Anh.
+## RU-109 · Âm r rung {#ru-109}
 
-Cách đọc thật: đầu lưỡi chạm lợi trên rung nhiều lần, như `r` rung miền Bắc khi nhấn mạnh hoặc tiếng "rrr" của trẻ nhỏ.
+**Tóm tắt:** `р` luôn viết là `r`, ở cả hai chế độ và mọi vị trí. r tiếng Nga là âm rung đầu lưỡi, lúc nào cũng nghe rõ nên không bị bỏ như r tiếng Anh.
+
+**Cách đọc:** thả lỏng đầu lưỡi đặt sau răng trên rồi thổi mạnh cho lưỡi rung nhiều lần, như tiếng "rrr" trẻ con giả tiếng xe máy.
+
+**Người Việt hay đọc sai:** đọc thành `z` kiểu miền Bắc hoặc `r` không rung. **Sửa:** tập rung lưỡi với "đờ-rrr" trước, rồi bỏ dần "đờ".
 
 ## RU-110 · Phụ âm đôi {#ru-110}
 
-**Tóm tắt:** phụ âm đôi viết một lần (độ dài phụ âm bị bỏ).
+**Tóm tắt:** phụ âm đôi chỉ viết một lần (Vietify bỏ độ dài phụ âm).
 
-## RU-112 · Giới từ một phụ âm: в, к, с {#ru-112}
+## RU-112 · Giới từ chỉ có một phụ âm: в, к, с {#ru-112}
 
-**Tóm tắt:** từ chỉ có một phụ âm (в, с, к...) đọc liền với từ sau và theo độ hữu thanh của âm sau: *в доме* → `vơ-đô-mi`. Phụ âm đó vẫn là âm tiết riêng (Sát âm `v`, Thuần Việt `vơ`).
+**Tóm tắt:** từ chỉ có một phụ âm (в, с, к...) đọc liền với từ sau và rung cổ hay không theo âm đứng sau: *в доме* viết là `vơ-đô-mi`. Phụ âm đó vẫn là một tiếng riêng (Sát âm `v`, Thuần Việt `vơ`).

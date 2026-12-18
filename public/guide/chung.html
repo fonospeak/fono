@@ -15,8 +15,10 @@
     --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
   }
 }
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
 nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
 nav.pages a { color: var(--muted); text-decoration: none; }
 nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
@@ -26,7 +28,7 @@ h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top
 h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
 h2:target, h3:target { background: var(--soft); }
 p { margin: 0.5em 0; }
-code { background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
 a { color: var(--accent); }
 .toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
 .toc li { break-inside: avoid; padding: 1px 0; }
@@ -42,62 +44,67 @@ th { color: var(--muted); font-weight: 600; }
 .embed nav.pages, .embed .toc { display: none; }
 .embed main { padding-top: 0; }
 @media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
 </style>
+<script type="module" src="../js/guide/speak.js"></script>
 <script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
 </head>
 <body>
 <nav class="pages"><a href="chung.html" aria-current="page">Cách Vietify hoạt động</a> <a href="fr.html">Tiếng Pháp</a> <a href="en.html">Tiếng Anh</a> <a href="de.html">Tiếng Đức</a> <a href="es.html">Tiếng Tây Ban Nha</a> <a href="ru.html">Tiếng Nga</a> <a href="zh.html">Tiếng Trung (chữ Hán, pinyin)</a> <a href="ja.html">Tiếng Nhật (kanji, kana, romaji)</a> <a href="ko.html">Tiếng Hàn (Hangul)</a> <a href="tieng-viet.html">Chữ và âm tiếng Việt</a></nav>
 <main>
-<ul class="toc"><li><a href="#gen-001">GEN-001 · Hai chế độ: Sát âm và Thuần Việt</a></li><li><a href="#gen-010">GEN-010 · Âm khớp và âm thích nghi</a></li><li><a href="#gen-004">GEN-004 · Hình dạng một âm tiết</a></li><li><a href="#gen-006">GEN-006 · Chữa âm tiết không hợp luật</a></li><li><a href="#gen-008">GEN-008 · Âm không nhận diện</a></li><li><a href="#vi-004">VI-004 · Nguyên âm chêm `ơ`</a></li><li><a href="#vi-005">VI-005 · Chữ ngoài quốc ngữ</a></li><li><a href="#vi-003">VI-003 · Thanh điệu</a></li><li><a href="#gen-009">GEN-009 · Quy ước chung</a></li><li><a href="#vi-007">VI-007 · Chữ cho z, r và j đầu âm tiết</a></li><li><a href="#vi-009">VI-009 · dʒ ở cuối từ</a></li><li><a href="#vi-013">VI-013 · Bật hơi: `th` cho [tʰ]</a></li><li><a href="#vi-019">VI-019 · ts viết là `ts`</a></li></ul>
+<ul class="toc"><li><a href="#gen-001">GEN-001 · Hai chế độ: Sát âm và Thuần Việt</a></li><li><a href="#gen-010">GEN-010 · Âm khớp và âm thích nghi</a></li><li><a href="#gen-004">GEN-004 · Một âm tiết gồm những gì</a></li><li><a href="#gen-006">GEN-006 · Sửa âm tiết tiếng Việt không có</a></li><li><a href="#gen-008">GEN-008 · Ký hiệu Vietify chưa biết</a></li><li><a href="#vi-004">VI-004 · Chữ `ơ` thêm vào</a></li><li><a href="#vi-005">VI-005 · Chữ ngoài bảng chữ cái tiếng Việt</a></li><li><a href="#vi-003">VI-003 · Thanh điệu</a></li><li><a href="#gen-009">GEN-009 · Quy ước chung</a></li><li><a href="#vi-007">VI-007 · Viết z, r và j ở đầu tiếng</a></li><li><a href="#vi-009">VI-009 · dʒ ở cuối từ</a></li><li><a href="#vi-013">VI-013 · Âm bật hơi: `th` là [tʰ]</a></li><li><a href="#vi-019">VI-019 · Âm ts viết là `ts`</a></li></ul>
 <h1>Cách Vietify hoạt động</h1>
-<p>Vietify đọc một văn bản (hoặc phiên âm IPA) và viết lại <strong>cách phát âm</strong> bằng chữ quốc ngữ để người Việt đọc ra gần giống. Đây không phải bản dịch, cũng không phải phiên âm chính thức của tên riêng.</p>
-<p>Mỗi ngôn ngữ có một trang riêng liệt kê âm nào được viết ra sao và vì sao. Khi rê chuột lên một âm IPA trong kết quả, trang này và các trang đó là nơi giải thích.</p>
+<p>Bạn đưa vào một đoạn văn (hoặc phiên âm IPA), Vietify viết lại <strong>cách đọc</strong> của nó bằng kiểu đánh vần của tiếng Việt để bạn dễ hình dung. Không có chức năng dịch.</p>
+<p>Mỗi ngoại ngữ có một guide riêng, giải thích các âm đặc trưng của nó được vietify ra sao và vì sao. Rê chuột lên một âm trong kết quả để hiện ra giải thích link tới các guide này.</p>
 <h2 id="gen-001">GEN-001 · Hai chế độ: Sát âm và Thuần Việt</h2>
-<p><strong>Tóm tắt:</strong> <strong>Sát âm</strong> giữ thêm âm gốc, được dùng cả chữ tiếng Việt không có. <strong>Thuần Việt</strong> ép về âm tiếng Việt và chèn <code>ơ</code> khi cần.</p>
-<ul><li><strong>Sát âm</strong> (<em>close</em>): cố giữ nhiều âm của ngôn ngữ gốc. Âm tiếng Việt không có được viết bằng ký hiệu IPA hoặc dấu phụ (<code>ʁ</code>, <code>ü</code>, <code>k'</code>).</li><li><strong>Thuần Việt</strong> (<em>native</em>): thay âm tiếng Việt không có bằng âm gần nhất, chèn nguyên âm <code>ơ</code> vào chỗ âm tiết thiếu nguyên âm, bỏ bớt những gì tiếng Việt không có.</li></ul>
+<p><strong>Tóm tắt:</strong> <strong>Sát âm</strong> giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có. <strong>Thuần Việt</strong> đổi hết sang âm Việt gần nhất.</p>
+<ul><li><strong>Sát âm</strong> (<em>close</em>): cố giữ nguyên nhiều âm gốc. Âm nào tiếng Việt không có thì viết bằng ký hiệu IPA hoặc ký tự có dấu phụ (<code>ʁ</code>, <code>ü</code>, <code>k'</code>).</li><li><strong>Thuần Việt</strong> (<em>native</em>): âm nào tiếng Việt không có thì thay bằng âm gần nhất/ bỏ; phụ âm nào đứng một mình thì thêm <code>ơ</code> cho thành tiếng</li></ul>
 
 <h2 id="gen-010">GEN-010 · Âm khớp và âm thích nghi</h2>
-<p><strong>Tóm tắt:</strong> <strong>Khớp</strong>: tiếng Việt có âm đó, hai chế độ viết giống nhau. <strong>Thích nghi</strong>: không có âm tương đương, hai chế độ có thể khác nhau.</p>
-<p>Một âm có thể khớp ở vị trí này nhưng thích nghi ở vị trí khác: <code>n</code> đầu từ khớp, còn <code>l</code> cuối từ thì thích nghi, vì từ tiếng Việt chỉ kết thúc bằng <code>p t c ch m n ng nh</code>.</p>
+<p><strong>Tóm tắt:</strong> <strong>Khớp</strong>: tiếng Việt sở hữu sẵn âm này, hai chế độ viết giống nhau. <strong>Thích nghi</strong>: tiếng Việt không có, phải ước chừng, nên hai chế độ có thể viết khác nhau.</p>
+<p>Cùng một âm có thể khớp ở chỗ này mà phải đổi ở chỗ khác. Ví dụ <code>l</code> đứng đầu thì khớp, còn <code>l</code> đứng cuối thì phải đổi sang <code>lơ</code> hoặc <code>n</code>, bởi tiếng Việt không cho phép kết thúc một tiếng bằng <code>l</code>.</p>
 
-<h2 id="gen-004">GEN-004 · Hình dạng một âm tiết</h2>
-<p><strong>Tóm tắt:</strong> mỗi âm tiết có dạng (phụ âm đầu)(âm đệm)nguyên âm(âm cuối): một phụ âm đầu, một phụ âm cuối, không hơn.</p>
-<p>Vietify cắt phiên âm thành các âm tiết có dạng này rồi mới viết. Mỗi phần (đầu, âm đệm + nguyên âm, cuối) là một <strong>đơn vị</strong> khi bạn rê chuột.</p>
+<h2 id="gen-004">GEN-004 · Một âm tiết gồm những gì</h2>
+<p><strong>Tóm tắt:</strong> một âm tiết tiếng Việt gồm: (âm đầu) (<code>o/u</code> âm lót) nguyên âm (âm cuối). Nhiều nhất một phụ âm ở đầu và một phụ âm ở cuối.</p>
+<p>Vietify cắt phiên âm thành từng âm tiết như vậy rồi mới viết. Khi bạn rê chuột, mỗi phần (âm đầu, phần nguyên âm, âm cuối) sáng lên riêng.</p>
 
-<h2 id="gen-006">GEN-006 · Chữa âm tiết không hợp luật</h2>
-<p><strong>Tóm tắt:</strong> nếu một âm tiết phạm luật tiếng Việt (vần kép + âm cuối, âm cuối lạ), Vietify tách hoặc bỏ phần thừa. Phần bị bỏ chỉ hiện ở dòng IPA.</p>
-<p>Ví dụ: vần có bán nguyên âm cuối thì không đi cùng phụ âm cuối nên phụ âm tách thành âm tiết riêng; âm câm cuối như <code>r</code> trong <em>car</em> (Thuần Việt) không được viết.</p>
+<h2 id="gen-006">GEN-006 · Sửa âm tiết tiếng Việt không có</h2>
+<p><strong>Tóm tắt:</strong> gặp âm tiết tiếng Việt không có (vần đã có <code>i/u</code> ở cuối lại thêm phụ âm cuối, hoặc âm cuối lạ), Vietify tách phần thừa ra hoặc bỏ đi. Phần bị bỏ chỉ còn thấy ở dòng IPA.</p>
+<p>Ví dụ: tiếng Việt có <em>ai</em>, <em>ao</em> nhưng không có <em>ait</em>, nên phụ âm cuối được tách thành tiếng riêng. Chữ <code>r</code> cuối không đọc, như trong <em>car</em>, thì Thuần Việt không viết.</p>
 
-<h2 id="gen-008">GEN-008 · Âm không nhận diện</h2>
-<p><strong>Tóm tắt:</strong> ký hiệu IPA Vietify chưa biết bị bỏ qua (kèm cảnh báo), không làm hỏng cả câu.</p>
+<h2 id="gen-008">GEN-008 · Ký hiệu Vietify chưa biết</h2>
+<p><strong>Tóm tắt:</strong> gặp ký tự IPA chưa biết, Vietify bỏ qua nó và thông báo cho bạn; phần còn lại của câu vẫn được viết bình thường.</p>
 
-<h2 id="vi-004">VI-004 · Nguyên âm chêm <code>ơ</code></h2>
-<p><strong>Tóm tắt:</strong> ở Thuần Việt, phụ âm không bám được vào nguyên âm thành một âm tiết riêng với <code>ơ</code> chèn vào. Sát âm để phụ âm trần.</p>
-<p>Ví dụ: <em>stop</em> → Thuần Việt <code>xơ-top</code>, Sát âm <code>x-top</code>. Chữ <code>ơ</code> chèn này không có âm IPA tương ứng.</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>stɹɔŋ</em> <small>(ipa)</small> → Sát âm <code>x-troong</code> · Thuần Việt <code>xơ-troong</code></li></ul></div>
-<h2 id="vi-005">VI-005 · Chữ ngoài quốc ngữ</h2>
-<p><strong>Tóm tắt:</strong> được dùng <code>z w f j</code> và các chữ ghép <code>sh zh ts</code> vì người Việt quen và chúng giữ âm khỏi lẫn. Sát âm còn dùng thêm ký hiệu IPA và dấu phụ.</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>zi</em> <small>(ipa)</small> → Sát âm <code>zi</code> · Thuần Việt <code>zi</code></li></ul></div>
+<h2 id="vi-004">VI-004 · Chữ <code>ơ</code> thêm vào</h2>
+<p><strong>Tóm tắt:</strong> ở Thuần Việt, phụ âm nào không đi kèm nguyên âm thì được thêm <code>ơ</code> cho thành một tiếng riêng. Sát âm để phụ âm đứng một mình.</p>
+<p>Ví dụ: <em>stop</em> → Thuần Việt <code>xơ-top</code>, Sát âm <code>x-top</code>. Chữ <code>ơ</code> này do Vietify thêm vào cho dễ đọc, nên ở dòng IPA không có âm nào tương ứng.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="ipa"><em class="ex-word">stɹɔŋ</em> <small>(ipa)</small> → Sát âm <code>x-troong</code> · Thuần Việt <code>xơ-troong</code></li></ul></div>
+<h2 id="vi-005">VI-005 · Chữ ngoài bảng chữ cái tiếng Việt</h2>
+<p><strong>Tóm tắt:</strong> Vietify dùng thêm <code>z w f j</code> và <code>sh zh ts</code>, vì người Việt đã quen các chữ này và để phân biệt vài âm tiết không có ở tiếng Việt. Sát âm dùng thêm ký hiệu IPA và chữ có dấu phụ.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="ipa"><em class="ex-word">zi</em> <small>(ipa)</small> → Sát âm <code>zi</code> · Thuần Việt <code>zi</code></li></ul></div>
 <h2 id="vi-003">VI-003 · Thanh điệu</h2>
-<p><strong>Tóm tắt:</strong> ngôn ngữ không có thanh điệu thì không đánh dấu thanh. Chỉ tiếng Trung giữ thanh, bằng dấu thanh tiếng Việt.</p>
-<p>Trọng âm không bao giờ thành thanh. Riêng tiếng Nga viết hoa âm tiết được nhấn.</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>bɪt</em> <small>(ipa)</small> → Sát âm <code>bit</code> · Thuần Việt <code>bit</code></li></ul></div>
+<p><strong>Tóm tắt:</strong> ngôn ngữ không có thanh điệu thì Vietify không đánh dấu thanh. Chỉ tiếng Trung giữ thanh, ghi bằng dấu thanh tiếng Việt.</p>
+<p>Trọng âm (tiếng được nhấn mạnh) không bao giờ thành dấu thanh. Riêng tiếng Nga, tiếng được nhấn viết bằng chữ in hoa.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="ipa"><em class="ex-word">bɪt</em> <small>(ipa)</small> → Sát âm <code>bit</code> · Thuần Việt <code>bit</code></li></ul></div>
 <h2 id="gen-009">GEN-009 · Quy ước chung</h2>
-<p><strong>Tóm tắt:</strong> âm tiết nối bằng <code>-</code>, từ cách nhau bằng khoảng trắng; dấu câu và số giữ nguyên.</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>thin</em> <small>(en-us)</small> → Sát âm <code>θin</code> · Thuần Việt <code>thin</code></li><li><em>su</em> <small>(fr)</small> → Sát âm <code>xü</code> · Thuần Việt <code>xuy</code></li><li><em>deux</em> <small>(fr)</small> → Sát âm <code>đø</code> · Thuần Việt <code>đơ</code></li></ul></div>
-<h2 id="vi-007">VI-007 · Chữ cho z, r và j đầu âm tiết</h2>
-<p><strong>Tóm tắt:</strong> <code>z</code> viết <code>z</code>; mọi âm r (ɹ, ɾ, r) viết <code>r</code>; <code>j</code> đầu âm tiết viết <code>y</code>. Không có chữ nào khác đúng hơn cho các âm này.</p>
-<p><code>d</code> tiếng Việt đọc là [z] ở Hà Nội nhưng không ở mọi nơi, nên <code>z</code> giữ cho rõ. <code>r</code> tiếng Việt là [z] (Bắc) hoặc [ɹ]/[ʐ] (Nam); chưa có chữ cho r thật nên dùng <code>r</code>.</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>zi</em> <small>(ipa)</small> → Sát âm <code>zi</code> · Thuần Việt <code>zi</code></li><li><em>ɹi</em> <small>(ipa)</small> → Sát âm <code>ri</code> · Thuần Việt <code>ri</code></li><li><em>ja</em> <small>(ipa)</small> → Sát âm <code>ya</code> · Thuần Việt <code>ya</code></li><li><em>jo</em> <small>(ipa)</small> → Sát âm <code>yô</code> · Thuần Việt <code>yô</code></li><li><em>jɛs</em> <small>(ipa)</small> → Sát âm <code>yês</code> · Thuần Việt <code>yêt</code></li></ul></div>
+<p><strong>Tóm tắt:</strong> các tiếng trong một từ nối với nhau bằng <code>-</code>, các từ cách nhau bằng dấu cách; dấu câu và số giữ nguyên.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="en-us"><em class="ex-word">thin</em> <small>(en-us)</small> → Sát âm <code>θin</code> · Thuần Việt <code>thin</code></li><li data-lang="fr"><em class="ex-word">su</em> <small>(fr)</small> → Sát âm <code>xü</code> · Thuần Việt <code>xuy</code></li><li data-lang="fr"><em class="ex-word">deux</em> <small>(fr)</small> → Sát âm <code>đø</code> · Thuần Việt <code>đơ</code></li></ul></div>
+<h2 id="vi-007">VI-007 · Viết z, r và j ở đầu tiếng</h2>
+<p><strong>Tóm tắt:</strong> âm <code>z</code> viết <code>z</code>; mọi kiểu r (ɹ, ɾ, r) đều viết <code>r</code>; âm <code>j</code> ở đầu tiếng viết <code>y</code>. Không có chữ nào hợp hơn cho các âm này.</p>
+<p>Chữ <code>d</code> người Bắc đọc là [z], tuy nhiên Vietify lựa chọn <code>z</code> để phiên âm. Chữ <code>r</code> thì miền Bắc đọc như [z], miền Nam đọc gần [ɹ] hoặc [ʐ]; Vietify quyết định phiên âm bằng <code>r</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="ipa"><em class="ex-word">zi</em> <small>(ipa)</small> → Sát âm <code>zi</code> · Thuần Việt <code>zi</code></li><li data-lang="ipa"><em class="ex-word">ɹi</em> <small>(ipa)</small> → Sát âm <code>ri</code> · Thuần Việt <code>ri</code></li><li data-lang="ipa"><em class="ex-word">ja</em> <small>(ipa)</small> → Sát âm <code>ya</code> · Thuần Việt <code>ya</code></li><li data-lang="ipa"><em class="ex-word">jo</em> <small>(ipa)</small> → Sát âm <code>yô</code> · Thuần Việt <code>yô</code></li><li data-lang="ipa"><em class="ex-word">jɛs</em> <small>(ipa)</small> → Sát âm <code>yês</code> · Thuần Việt <code>yêt</code></li></ul></div>
 <h2 id="vi-009">VI-009 · dʒ ở cuối từ</h2>
-<p><strong>Tóm tắt:</strong> <code>gi</code> không đứng cuối âm tiết được nên dʒ cuối từ viết <code>ch</code> ở Thuần Việt (<em>judge</em> → <code>giâch</code>). Sát âm giữ IPA <code>dʒ</code>.</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>adʒ</em> <small>(ipa)</small> → Sát âm <code>adʒ</code> · Thuần Việt <code>ach</code></li><li><em>judge</em> <small>(en-us)</small> → Sát âm <code>dʒâdʒ</code> · Thuần Việt <code>giâch</code></li></ul></div>
-<h2 id="vi-013">VI-013 · Bật hơi: <code>th</code> cho [tʰ]</h2>
-<p><strong>Tóm tắt:</strong> tiếng Việt có đúng một âm bật hơi là <code>th</code> [tʰ], nên mọi t bật hơi viết <code>th</code>. Âm bật hơi khác (k, p, ch) được Sát âm đánh dấu bằng dấu nháy <code>'</code>.</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>ta1</em> <small>(ch)</small> → Sát âm <code>thā</code> · Thuần Việt <code>thā</code></li><li><em>qi1</em> <small>(ch)</small> → Sát âm <code>ch&#x27;ī</code> · Thuần Việt <code>chī</code></li><li><em>ca1</em> <small>(ch)</small> → Sát âm <code>ts&#x27;ā</code> · Thuần Việt <code>tsā</code></li><li><em>ka1</em> <small>(ch)</small> → Sát âm <code>k&#x27;ā</code> · Thuần Việt <code>cā</code></li><li><em>pa1</em> <small>(ch)</small> → Sát âm <code>p&#x27;ā</code> · Thuần Việt <code>pā</code></li><li><em>tin</em> <small>(en-us)</small> → Sát âm <code>thin</code> · Thuần Việt <code>thin</code></li><li><em>key</em> <small>(en-us)</small> → Sát âm <code>k&#x27;i</code> · Thuần Việt <code>ki</code></li><li><em>Kind</em> <small>(de)</small> → Sát âm <code>k&#x27;in-t</code> · Thuần Việt <code>kin-tơ</code></li></ul></div>
-<h2 id="vi-019">VI-019 · ts viết là <code>ts</code></h2>
-<p><strong>Tóm tắt:</strong> âm [ts] viết <code>ts</code> ở mọi ngôn ngữ và cả hai chế độ. <code>ts</code> cuối từ thành <code>t</code> ở Thuần Việt (tiếng Việt không có <code>ts</code> cuối).</p>
-<div class="examples"><strong>Ví dụ</strong><ul><li><em>Zug</em> <small>(de)</small> → Sát âm <code>tsu:c</code> · Thuần Việt <code>tsuc</code></li><li><em>za1</em> <small>(ch)</small> → Sát âm <code>tsā</code> · Thuần Việt <code>tsā</code></li></ul></div>
+<p><strong>Tóm tắt:</strong> <code>gi</code> không đứng cuối tiếng được, nên ở Thuần Việt dʒ cuối từ viết <code>ch</code> (<em>judge</em> → <code>giâch</code>). Sát âm giữ nguyên ký hiệu <code>dʒ</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="ipa"><em class="ex-word">adʒ</em> <small>(ipa)</small> → Sát âm <code>adʒ</code> · Thuần Việt <code>ach</code></li><li data-lang="en-us"><em class="ex-word">judge</em> <small>(en-us)</small> → Sát âm <code>dʒâdʒ</code> · Thuần Việt <code>giâch</code></li></ul></div>
+<h2 id="vi-013">VI-013 · Âm bật hơi: <code>th</code> là [tʰ]</h2>
+<p><strong>Tóm tắt:</strong> tiếng Việt chỉ có một âm bật hơi (phả hơi mạnh ra) là <code>th</code> [tʰ], nên mọi <code>t</code> bật hơi đều viết <code>th</code>. Các âm bật hơi khác (xuất hiện trong tiếng Trung/Hàn chẳng hạn như k, p, ch) Sát âm đánh dấu bằng dấu nháy <code>'</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="ch"><em class="ex-word">ta1</em> <small>(ch)</small> → Sát âm <code>thā</code> · Thuần Việt <code>thā</code></li><li data-lang="ch"><em class="ex-word">qi1</em> <small>(ch)</small> → Sát âm <code>ch&#x27;ī</code> · Thuần Việt <code>chī</code></li><li data-lang="ch"><em class="ex-word">ca1</em> <small>(ch)</small> → Sát âm <code>ts&#x27;ā</code> · Thuần Việt <code>tsā</code></li><li data-lang="ch"><em class="ex-word">ka1</em> <small>(ch)</small> → Sát âm <code>k&#x27;ā</code> · Thuần Việt <code>cā</code></li><li data-lang="ch"><em class="ex-word">pa1</em> <small>(ch)</small> → Sát âm <code>p&#x27;ā</code> · Thuần Việt <code>pā</code></li><li data-lang="en-us"><em class="ex-word">tin</em> <small>(en-us)</small> → Sát âm <code>thin</code> · Thuần Việt <code>thin</code></li><li data-lang="en-us"><em class="ex-word">key</em> <small>(en-us)</small> → Sát âm <code>k&#x27;i</code> · Thuần Việt <code>ki</code></li><li data-lang="de"><em class="ex-word">Kind</em> <small>(de)</small> → Sát âm <code>k&#x27;in-t</code> · Thuần Việt <code>kin-tơ</code></li></ul></div>
+<h2 id="vi-019">VI-019 · Âm ts viết là <code>ts</code></h2>
+<p><strong>Tóm tắt:</strong> âm [ts] viết <code>ts</code> ở mọi ngôn ngữ, cả hai chế độ. Ở cuối từ, Thuần Việt viết <code>t</code>, vì tiếng Việt không có tiếng nào kết thúc bằng <code>ts</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="de"><em class="ex-word">Zug</em> <small>(de)</small> → Sát âm <code>tsu:c</code> · Thuần Việt <code>tsuc</code></li><li data-lang="ch"><em class="ex-word">za1</em> <small>(ch)</small> → Sát âm <code>tsā</code> · Thuần Việt <code>tsā</code></li></ul></div>
 </main>
 </body>
 </html>

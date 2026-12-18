@@ -1,79 +1,97 @@
 # Tiếng Đức {#de}
 
-Vietify lấy phiên âm IPA của eSpeak NG cho tiếng Đức rồi viết lại bằng chữ quốc ngữ. Hai chế độ: **Sát âm** (giữ thêm âm gốc, được dùng chữ tiếng Việt không có) và **Thuần Việt** (ép về âm tiếng Việt, chèn `ơ` khi cần). Xem [Cách Vietify hoạt động](chung.html).
+Vietify lấy phiên âm IPA của tiếng Đức từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và **Thuần Việt** (đổi hết sang âm Việt gần nhất, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
-Độ dài nguyên âm không được viết (*Staat* và *Stadt* viết giống nhau). Trọng âm không được viết.
+Vietify không ghi trọng âm. Độ dài nguyên âm thì chỉ Sát âm ghi, bằng dấu `:` (*Staat* là `sh-ta:t`, *Stadt* là `sh-tat`); Thuần Việt viết hai từ này giống nhau.
 
 ## Bảng tra nhanh {#de-table}
 
-Cách viết cơ bản của từng âm (có thể đổi theo ngữ cảnh, xem từng mục).
+Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị trí, xem từng mục bên dưới).
 
 <!-- table -->
 
-## DE-001 · Phụ âm đầu có sẵn trong tiếng Việt {#de-001}
+## DE-001 · Phụ âm đầu tiếng Việt có sẵn {#de-001}
 
-**Tóm tắt:** b d g p t k m n l f v h z s j ŋ viết `b đ g p t c/k m n l ph v h z x y ng`. r Đức viết `g` ở cả hai chế độ.
+**Tóm tắt:** Âm b d g p t k m n l f v h z s j ŋ viết là `b đ g p t c/k m n l ph v h z x y ng`. r tiếng Đức viết là `g` ở cả hai chế độ.
 
-r Đức thường là âm cuống lưỡi [ʁ], gần `g` tiếng Việt [ɣ] hơn `r`. Đây là ngoại lệ so với các ngôn ngữ khác (xem [VI-007](chung.html#vi-007)).
+r tiếng Đức thường phát ra ở cuống lưỡi [ʁ], nghe gần `g` tiếng Việt hơn là `r`. Đây là ngoại lệ: các ngôn ngữ khác đều viết r là `r` (xem [VI-007](chung.html#vi-007)).
 
-## DE-002 · Nguyên âm có sẵn {#de-002}
+**Người Việt hay đọc sai:** đọc r tiếng Đức như `r` tiếng Việt. **Sửa:** để đầu lưỡi nằm yên sau răng dưới, đẩy hơi ở cổ họng như đang súc miệng.
 
-**Tóm tắt:** i ɪ u ʊ e ɛ o ɔ a ə → `i i u u ê e ô o a ơ`. Dài hay ngắn viết như nhau.
+## DE-002 · Nguyên âm tiếng Việt có sẵn {#de-002}
+
+**Tóm tắt:** i ɪ u ʊ e ɛ o ɔ a ə viết là `i i u u ê e ô o a ơ`. Hai chế độ viết giống nhau; độ dài xem DE-107.
 
 ## DE-003 · Nguyên âm đôi {#de-003}
 
-**Tóm tắt:** `aɪ`→`ai`, `aʊ`→`ao`, `ɔʏ`→`oi`.
+**Tóm tắt:** `aɪ` viết là `ai`, `aʊ` là `ao`, `ɔʏ` là `oi`.
 
-## DE-004 · Phụ âm cuối có sẵn {#de-004}
+## DE-004 · Âm cuối tiếng Việt có sẵn {#de-004}
 
-**Tóm tắt:** p t k m n ŋ cuối âm tiết viết `p t c m n ng`. eSpeak đã làm vô thanh hóa cuối từ (*Tag* đọc như *Tak*).
+**Tóm tắt:** p t k m n ŋ ở cuối tiếng viết là `p t c m n ng`. Phụ âm cuối từ tiếng Đức vốn đọc không rung cổ (*Tag* đọc như *Tak*), eSpeak đã tự xử lý việc này.
 
 ## DE-101 · Nguyên âm tròn môi: y ʏ ø œ {#de-101}
 
-**Tóm tắt:** y ʏ = `i` với môi tròn như `u`; ø œ = `ê`/`e` tròn môi. Gần `uy`/`ơ`. Sát âm `ü ö ö`, Thuần Việt `uy ơ ơ`.
+**Tóm tắt:** y ʏ là `i` đọc với môi tròn như `u`; ø œ là `ê`/`e` tròn môi. Nghe gần `uy` hoặc `ơ`. Sát âm viết theo chữ Đức `ü ö ö`, Thuần Việt viết là `uy ơ ơ`.
 
-Cách đọc thật: đặt lưỡi như khi nói `i` (hoặc `ê`, `e`) rồi tròn môi như khi nói `u`. Gần nhất: y nghe như `uy` nói nhanh; ø và œ nghe như `ơ`, `ê` hoặc `âu` tùy người nghe.
+**Cách đọc:** đọc `i` (hoặc `ê`, `e`), giữ nguyên lưỡi ở đó rồi chu tròn môi như khi đọc `u`.
+
+**Người Việt hay đọc sai:** ü thành `uy`, ö thành `uê` hoặc `ơ`. **Sửa:** lưỡi vẫn ở chỗ của `i`/`ê`, chỉ có môi thay đổi; môi phải tròn suốt cả âm nhé.
 
 ## DE-102 · Âm ich và ach: ç x {#de-102}
 
-**Tóm tắt:** ç (*ich*, xì nhẹ ở ngạc cứng) và x (*Bach*, xát ở cuống lưỡi) đều gần `kh`, ç còn gần `h`/`x`. Viết `kh` ở đầu âm tiết; cuối âm tiết Sát âm `kh`, Thuần Việt `c` (`ich` sau `i`/`e`).
+**Tóm tắt:** ç (*ich*, tiếng xì nhẹ ở giữa lưỡi) và x (*Bach*, tiếng khò ở cuống lưỡi) đều gần `kh`; ç còn gần `h` hoặc `x`. Đầu tiếng viết là `kh`; cuối tiếng Sát âm viết là `kh`, Thuần Việt `c` (sau `i`/`e` thành `ich`).
 
-Cách đọc thật: ç đặt lưỡi như `i` rồi thổi hơi xát; x đặt lưỡi sát cuống họng như `kh` tiếng Việt nhưng mạnh hơn.
+**Cách đọc:** ç: đặt lưỡi như khi đọc `i` rồi thổi hơi qua, nghe như tiếng mèo "khè" nhẹ. x: giống `kh` tiếng Việt nhưng mạnh và sâu hơn.
 
-## DE-103 · Âm bật xát: ts pf tʃ {#de-103}
+**Người Việt hay đọc sai:** đọc *ich* thành "ích" (âm `c` tắc hẳn), hoặc ç thành `s`. **Sửa:** đừng chặn hơi; cuối âm hơi vẫn phải chạy ra.
 
-**Tóm tắt:** `ts` (*Zeit*) viết `ts`; `pf` (*Pferd*) hai âm dính liền, gần `ph`/`p`: Sát âm `pf`, Thuần Việt `ph` (cuối từ `p`); `tʃ` viết `ch`.
+## DE-103 · Âm ts, pf, tʃ {#de-103}
 
-## DE-104 · sch và các cụm sch- {#de-104}
+**Tóm tắt:** `ts` (*Zeit*) viết là `ts`; `pf` (*Pferd*) là hai âm dính liền, gần `ph`/`p`: Sát âm giữ `pf`, Thuần Việt viết là `ph` (cuối từ là `p`); `tʃ` viết là `ch`.
 
-**Tóm tắt:** ʃ (*schön*) viết `sh`. `ʃt`, `ʃp` đầu từ: ʃ thành âm tiết riêng (Sát âm `sh` trần, Thuần Việt `shơ`). ʃ cuối từ: Sát âm giữ `sh`, Thuần Việt tách `shơ`.
+**Người Việt hay đọc sai:** *Zeit* thành "dai" hoặc "xai", `pf` chỉ còn `ph`. **Sửa:** `z` tiếng Đức là `t` + `s` đọc thật nhanh; `pf` là mím môi bật `p` rồi chuyển ngay sang `f`.
+
+## DE-104 · Âm sch và sp, st ở đầu từ {#de-104}
+
+**Tóm tắt:** ʃ (*schön*) viết là `sh`. Khi `ʃt`, `ʃp` đứng đầu từ, ʃ thành tiếng riêng (Sát âm để `sh` đứng một mình, Thuần Việt viết là `shơ`). ʃ cuối từ: Sát âm giữ `sh`, Thuần Việt tách thành `shơ`.
+
+**Người Việt hay đọc sai:** đọc *st*, *sp* đầu từ theo kiểu tiếng Anh (*Stadt* thành "xtát"). **Sửa:** chữ `s` ở đây đọc là ʃ, chu môi như `sh`.
 
 ## DE-105 · r sau nguyên âm {#de-105}
 
-**Tóm tắt:** r cuối âm tiết đọc như nguyên âm nhẹ (*Uhr*, *Haar*), không viết thành phụ âm: nguyên âm + r tra theo bảng (`i`+r → `ia`/`iê`, `a`+r → `a`/`a-ơ`...).
+**Tóm tắt:** r ở cuối tiếng đọc như một nguyên âm nhẹ (*Uhr*, *Haar*), nên Vietify không viết thành phụ âm: nguyên âm + r tra theo bảng (`i`+r viết là `ia`/`iê`, `a`+r là `a`/`a-ơ`...).
 
-Giống cách tiếng Việt bỏ r cuối từ vay mượn. Bảng đầy đủ nằm ở trang kỹ thuật của dự án.
+Giống cách tiếng Việt bỏ r cuối khi vay từ nước ngoài. Bảng đầy đủ nằm trong tài liệu kỹ thuật của dự án.
 
 ## DE-106 · Đuôi -er {#de-106}
 
-**Tóm tắt:** -er không nhấn (*Lehrer*) đọc là ɐ, viết `a` ở cả hai chế độ.
+**Tóm tắt:** -er không nhấn (*Lehrer*) đọc là ɐ, viết là `a` ở cả hai chế độ.
 
 ## DE-107 · Độ dài nguyên âm {#de-107}
 
-**Tóm tắt:** nguyên âm dài và ngắn viết giống nhau (*Staat* = *Stadt*).
+**Tóm tắt:** tiếng Đức phân biệt nguyên âm dài và ngắn (*Staat* và *Stadt*). Sát âm thêm dấu `:` sau nguyên âm dài (`sh-ta:t`), Thuần Việt bỏ độ dài. Nguyên âm trước r viết theo DE-105, không có `:`.
 
-## DE-108 · Phụ âm cuối tiếng Việt không có {#de-108}
+**Người Việt hay đọc sai:** đọc mọi nguyên âm dài như nhau, nên *Miete* (tiền thuê nhà) và *Mitte* (ở giữa) nghe giống nhau. **Sửa:** chỗ có `:` thì kéo dài nguyên âm ra gấp đôi.
 
-**Tóm tắt:** Sát âm giữ phụ âm; Thuần Việt đổi `s z`→`t`, `f v`→`p`, `ts`→`t`, `pf`→`p`, `ç x`→`c`. `l` cuối tách `lơ`. `ts` sau nguyên âm là một âm cuối: Sát âm `ts`, Thuần Việt `t`.
+## DE-108 · Âm cuối tiếng Việt không có {#de-108}
 
-## DE-109 · Cụm phụ âm {#de-109}
+**Tóm tắt:** Sát âm giữ nguyên phụ âm cuối; Thuần Việt đổi: `s z` thành `t`, `f v` thành `p`, `ts` thành `t`, `pf` thành `p`, `ç x` thành `c`. `l` cuối tách thành `lơ`. `ts` sau nguyên âm là một âm cuối: Sát âm viết là `ts`, Thuần Việt `t`.
 
-**Tóm tắt:** một âm tiết chỉ có một phụ âm đầu và một phụ âm cuối. Phụ âm thừa thành âm tiết riêng: Sát âm để trần, Thuần Việt thêm `ơ`.
+**Người Việt hay đọc sai:** bỏ luôn âm cuối (*Haus* thành "hao"). **Sửa:** đọc nhẹ âm cuối ra, nhất là `s` và `ts`.
 
-## DE-110 · Bật hơi, âm tắc thanh hầu, trọng âm {#de-110}
+## DE-109 · Nhiều phụ âm đi liền nhau {#de-109}
 
-**Tóm tắt:** t bật hơi ở đầu âm tiết nhấn, không sau `s`/`ʃ`, viết `th`. Âm tắc thanh hầu bị bỏ, trọng âm không được viết.
+**Tóm tắt:** tiếng Việt chỉ có một phụ âm đầu và một phụ âm cuối. Phụ âm thừa thành tiếng riêng: Sát âm để đứng một mình, Thuần Việt thêm `ơ`.
 
-## DE-111 · Âm UR của eSpeak {#de-111}
+**Người Việt hay đọc sai:** chen `ơ` vào giữa (*Brot* thành "bơ-rốt"). **Sửa:** đọc liền các phụ âm trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
 
-**Tóm tắt:** eSpeak có một âm riêng cho *ur* (*Burg*, *durch*) mà IPA không có ký hiệu; Vietify đọc là `ʊ` + r, viết `ươ`.
+## DE-110 · Bật hơi, âm ngắt ở họng, trọng âm {#de-110}
+
+**Tóm tắt:** `t` bật hơi ở đầu tiếng được nhấn (không đứng sau `s`/`ʃ`) phiên âm là `th`; `p`, `k` bật hơi thì Sát âm viết là `p'`, `k'`. Âm ngắt ở họng trước nguyên âm bị bỏ; trọng âm không được ghi.
+
+**Người Việt hay đọc sai:** đọc `p t k` không bật hơi như tiếng Việt. **Sửa:** đặt tay trước miệng, đọc *Tag*, *Paar*, *kalt* phải thấy hơi phả vào tay.
+
+## DE-111 · Âm ur của eSpeak {#de-111}
+
+**Tóm tắt:** eSpeak có một âm riêng cho *ur* (*Burg*, *durch*) mà IPA không có ký hiệu; Vietify đọc là `ʊ` + r, viết là `ươ`.

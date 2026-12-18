@@ -1,72 +1,72 @@
 # Cách Vietify hoạt động {#chung}
 
-Vietify đọc một văn bản (hoặc phiên âm IPA) và viết lại **cách phát âm** bằng chữ quốc ngữ để người Việt đọc ra gần giống. Đây không phải bản dịch, cũng không phải phiên âm chính thức của tên riêng.
+Bạn đưa vào một đoạn văn (hoặc phiên âm IPA), Vietify viết lại **cách đọc** của nó bằng kiểu đánh vần của tiếng Việt để bạn dễ hình dung. Không có chức năng dịch.
 
-Mỗi ngôn ngữ có một trang riêng liệt kê âm nào được viết ra sao và vì sao. Khi rê chuột lên một âm IPA trong kết quả, trang này và các trang đó là nơi giải thích.
+Mỗi ngoại ngữ có một guide riêng, giải thích các âm đặc trưng của nó được vietify ra sao và vì sao. Rê chuột lên một âm trong kết quả để hiện ra giải thích link tới các guide này.
 
 ## GEN-001 · Hai chế độ: Sát âm và Thuần Việt {#gen-001}
 
-**Tóm tắt:** **Sát âm** giữ thêm âm gốc, được dùng cả chữ tiếng Việt không có. **Thuần Việt** ép về âm tiếng Việt và chèn `ơ` khi cần.
+**Tóm tắt:** **Sát âm** giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có. **Thuần Việt** đổi hết sang âm Việt gần nhất.
 
-- **Sát âm** (*close*): cố giữ nhiều âm của ngôn ngữ gốc. Âm tiếng Việt không có được viết bằng ký hiệu IPA hoặc dấu phụ (`ʁ`, `ü`, `k'`).
-- **Thuần Việt** (*native*): thay âm tiếng Việt không có bằng âm gần nhất, chèn nguyên âm `ơ` vào chỗ âm tiết thiếu nguyên âm, bỏ bớt những gì tiếng Việt không có.
+- **Sát âm** (*close*): cố giữ nguyên nhiều âm gốc. Âm nào tiếng Việt không có thì viết bằng ký hiệu IPA hoặc ký tự có dấu phụ (`ʁ`, `ü`, `k'`).
+- **Thuần Việt** (*native*): âm nào tiếng Việt không có thì thay bằng âm gần nhất/ bỏ; phụ âm nào đứng một mình thì thêm `ơ` cho thành tiếng
 
 ## GEN-010 · Âm khớp và âm thích nghi {#gen-010}
 
-**Tóm tắt:** **Khớp**: tiếng Việt có âm đó, hai chế độ viết giống nhau. **Thích nghi**: không có âm tương đương, hai chế độ có thể khác nhau.
+**Tóm tắt:** **Khớp**: tiếng Việt sở hữu sẵn âm này, hai chế độ viết giống nhau. **Thích nghi**: tiếng Việt không có, phải ước chừng, nên hai chế độ có thể viết khác nhau.
 
-Một âm có thể khớp ở vị trí này nhưng thích nghi ở vị trí khác: `n` đầu từ khớp, còn `l` cuối từ thì thích nghi, vì từ tiếng Việt chỉ kết thúc bằng `p t c ch m n ng nh`.
+Cùng một âm có thể khớp ở chỗ này mà phải đổi ở chỗ khác. Ví dụ `l` đứng đầu thì khớp, còn `l` đứng cuối thì phải đổi sang `lơ` hoặc `n`, bởi tiếng Việt không cho phép kết thúc một tiếng bằng `l`.
 
-## GEN-004 · Hình dạng một âm tiết {#gen-004}
+## GEN-004 · Một âm tiết gồm những gì {#gen-004}
 
-**Tóm tắt:** mỗi âm tiết có dạng (phụ âm đầu)(âm đệm)nguyên âm(âm cuối): một phụ âm đầu, một phụ âm cuối, không hơn.
+**Tóm tắt:** một âm tiết tiếng Việt gồm: (âm đầu) (`o/u` âm lót) nguyên âm (âm cuối). Nhiều nhất một phụ âm ở đầu và một phụ âm ở cuối.
 
-Vietify cắt phiên âm thành các âm tiết có dạng này rồi mới viết. Mỗi phần (đầu, âm đệm + nguyên âm, cuối) là một **đơn vị** khi bạn rê chuột.
+Vietify cắt phiên âm thành từng âm tiết như vậy rồi mới viết. Khi bạn rê chuột, mỗi phần (âm đầu, phần nguyên âm, âm cuối) sáng lên riêng.
 
-## GEN-006 · Chữa âm tiết không hợp luật {#gen-006}
+## GEN-006 · Sửa âm tiết tiếng Việt không có {#gen-006}
 
-**Tóm tắt:** nếu một âm tiết phạm luật tiếng Việt (vần kép + âm cuối, âm cuối lạ), Vietify tách hoặc bỏ phần thừa. Phần bị bỏ chỉ hiện ở dòng IPA.
+**Tóm tắt:** gặp âm tiết tiếng Việt không có (vần đã có `i/u` ở cuối lại thêm phụ âm cuối, hoặc âm cuối lạ), Vietify tách phần thừa ra hoặc bỏ đi. Phần bị bỏ chỉ còn thấy ở dòng IPA.
 
-Ví dụ: vần có bán nguyên âm cuối thì không đi cùng phụ âm cuối nên phụ âm tách thành âm tiết riêng; âm câm cuối như `r` trong *car* (Thuần Việt) không được viết.
+Ví dụ: tiếng Việt có *ai*, *ao* nhưng không có *ait*, nên phụ âm cuối được tách thành tiếng riêng. Chữ `r` cuối không đọc, như trong *car*, thì Thuần Việt không viết.
 
-## GEN-008 · Âm không nhận diện {#gen-008}
+## GEN-008 · Ký hiệu Vietify chưa biết {#gen-008}
 
-**Tóm tắt:** ký hiệu IPA Vietify chưa biết bị bỏ qua (kèm cảnh báo), không làm hỏng cả câu.
+**Tóm tắt:** gặp ký tự IPA chưa biết, Vietify bỏ qua nó và thông báo cho bạn; phần còn lại của câu vẫn được viết bình thường.
 
-## VI-004 · Nguyên âm chêm `ơ` {#vi-004}
+## VI-004 · Chữ `ơ` thêm vào {#vi-004}
 
-**Tóm tắt:** ở Thuần Việt, phụ âm không bám được vào nguyên âm thành một âm tiết riêng với `ơ` chèn vào. Sát âm để phụ âm trần.
+**Tóm tắt:** ở Thuần Việt, phụ âm nào không đi kèm nguyên âm thì được thêm `ơ` cho thành một tiếng riêng. Sát âm để phụ âm đứng một mình.
 
-Ví dụ: *stop* → Thuần Việt `xơ-top`, Sát âm `x-top`. Chữ `ơ` chèn này không có âm IPA tương ứng.
+Ví dụ: *stop* → Thuần Việt `xơ-top`, Sát âm `x-top`. Chữ `ơ` này do Vietify thêm vào cho dễ đọc, nên ở dòng IPA không có âm nào tương ứng.
 
-## VI-005 · Chữ ngoài quốc ngữ {#vi-005}
+## VI-005 · Chữ ngoài bảng chữ cái tiếng Việt {#vi-005}
 
-**Tóm tắt:** được dùng `z w f j` và các chữ ghép `sh zh ts` vì người Việt quen và chúng giữ âm khỏi lẫn. Sát âm còn dùng thêm ký hiệu IPA và dấu phụ.
+**Tóm tắt:** Vietify dùng thêm `z w f j` và `sh zh ts`, vì người Việt đã quen các chữ này và để phân biệt vài âm tiết không có ở tiếng Việt. Sát âm dùng thêm ký hiệu IPA và chữ có dấu phụ.
 
 ## VI-003 · Thanh điệu {#vi-003}
 
-**Tóm tắt:** ngôn ngữ không có thanh điệu thì không đánh dấu thanh. Chỉ tiếng Trung giữ thanh, bằng dấu thanh tiếng Việt.
+**Tóm tắt:** ngôn ngữ không có thanh điệu thì Vietify không đánh dấu thanh. Chỉ tiếng Trung giữ thanh, ghi bằng dấu thanh tiếng Việt.
 
-Trọng âm không bao giờ thành thanh. Riêng tiếng Nga viết hoa âm tiết được nhấn.
+Trọng âm (tiếng được nhấn mạnh) không bao giờ thành dấu thanh. Riêng tiếng Nga, tiếng được nhấn viết bằng chữ in hoa.
 
 ## GEN-009 · Quy ước chung {#gen-009}
 
-**Tóm tắt:** âm tiết nối bằng `-`, từ cách nhau bằng khoảng trắng; dấu câu và số giữ nguyên.
+**Tóm tắt:** các tiếng trong một từ nối với nhau bằng `-`, các từ cách nhau bằng dấu cách; dấu câu và số giữ nguyên.
 
-## VI-007 · Chữ cho z, r và j đầu âm tiết {#vi-007}
+## VI-007 · Viết z, r và j ở đầu tiếng {#vi-007}
 
-**Tóm tắt:** `z` viết `z`; mọi âm r (ɹ, ɾ, r) viết `r`; `j` đầu âm tiết viết `y`. Không có chữ nào khác đúng hơn cho các âm này.
+**Tóm tắt:** âm `z` viết `z`; mọi kiểu r (ɹ, ɾ, r) đều viết `r`; âm `j` ở đầu tiếng viết `y`. Không có chữ nào hợp hơn cho các âm này.
 
-`d` tiếng Việt đọc là [z] ở Hà Nội nhưng không ở mọi nơi, nên `z` giữ cho rõ. `r` tiếng Việt là [z] (Bắc) hoặc [ɹ]/[ʐ] (Nam); chưa có chữ cho r thật nên dùng `r`.
+Chữ `d` người Bắc đọc là [z], tuy nhiên Vietify lựa chọn `z` để phiên âm. Chữ `r` thì miền Bắc đọc như [z], miền Nam đọc gần [ɹ] hoặc [ʐ]; Vietify quyết định phiên âm bằng `r`.
 
 ## VI-009 · dʒ ở cuối từ {#vi-009}
 
-**Tóm tắt:** `gi` không đứng cuối âm tiết được nên dʒ cuối từ viết `ch` ở Thuần Việt (*judge* → `giâch`). Sát âm giữ IPA `dʒ`.
+**Tóm tắt:** `gi` không đứng cuối tiếng được, nên ở Thuần Việt dʒ cuối từ viết `ch` (*judge* → `giâch`). Sát âm giữ nguyên ký hiệu `dʒ`.
 
-## VI-013 · Bật hơi: `th` cho [tʰ] {#vi-013}
+## VI-013 · Âm bật hơi: `th` là [tʰ] {#vi-013}
 
-**Tóm tắt:** tiếng Việt có đúng một âm bật hơi là `th` [tʰ], nên mọi t bật hơi viết `th`. Âm bật hơi khác (k, p, ch) được Sát âm đánh dấu bằng dấu nháy `'`.
+**Tóm tắt:** tiếng Việt chỉ có một âm bật hơi (phả hơi mạnh ra) là `th` [tʰ], nên mọi `t` bật hơi đều viết `th`. Các âm bật hơi khác (xuất hiện trong tiếng Trung/Hàn chẳng hạn như k, p, ch) Sát âm đánh dấu bằng dấu nháy `'`.
 
-## VI-019 · ts viết là `ts` {#vi-019}
+## VI-019 · Âm ts viết là `ts` {#vi-019}
 
-**Tóm tắt:** âm [ts] viết `ts` ở mọi ngôn ngữ và cả hai chế độ. `ts` cuối từ thành `t` ở Thuần Việt (tiếng Việt không có `ts` cuối).
+**Tóm tắt:** âm [ts] viết `ts` ở mọi ngôn ngữ, cả hai chế độ. Ở cuối từ, Thuần Việt viết `t`, vì tiếng Việt không có tiếng nào kết thúc bằng `ts`.

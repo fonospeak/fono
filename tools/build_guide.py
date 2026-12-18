@@ -211,7 +211,11 @@ def class_of(rid):
     return "adapted" if number >= 100 else "matched"
 
 
-def examples_html(record):
+# page -> the language of its untagged examples, as the browser voices know it (public/js/speech/webspeech.js)
+SPEECH_LANG = {"fr": "fr", "en": "en-us", "de": "de", "es": "es-es", "ru": "ru", "zh": "ch", "ja": "ja", "ko": "ko"}
+
+
+def examples_html(record, page):
     items = []
     for lang, source, close, native in record["examples"]:
         parts = []
@@ -220,7 +224,9 @@ def examples_html(record):
         if native is not None:
             parts.append(f"{LABELS['native']} <code>{html.escape(native)}</code>")
         tag = f" <small>({lang})</small>" if lang else ""
-        items.append(f"<li><em>{html.escape(source)}</em>{tag} → " + " · ".join(parts) + "</li>")
+        speech = lang or SPEECH_LANG.get(page)
+        data = f' data-lang="{speech}"' if speech else ""
+        items.append(f'<li{data}><em class="ex-word">{html.escape(source)}</em>{tag} → ' + " · ".join(parts) + "</li>")
     return '<div class="examples"><strong>Ví dụ</strong><ul>' + "".join(items) + "</ul></div>" if items else ""
 
 
@@ -240,6 +246,7 @@ def page_html(code, title, body, toc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <style>{CSS}</style>
+<script type="module" src="../js/guide/speak.js"></script>
 <script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
 </head>
 <body>
@@ -300,7 +307,7 @@ def build_page(code, index):
             rendered = rendered.replace("<!-- table -->", summary_table(code, records, language))
         body.append(blocks(rendered.splitlines()))
         if rid and rid in records:
-            body.append(examples_html(records[rid]))
+            body.append(examples_html(records[rid], code))
 
     # the Covers lines of the decisions -> index
     for rid, record in records.items():

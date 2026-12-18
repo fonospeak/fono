@@ -1,61 +1,69 @@
 # Tiếng Tây Ban Nha {#es}
 
-Vietify lấy phiên âm IPA của eSpeak NG cho tiếng Tây Ban Nha rồi viết lại bằng chữ quốc ngữ. Hai giọng: Tây Ban Nha (`es-es`, có θ và phân biệt ll/y) và Mỹ Latinh (`es-419`, không có θ, ll đọc như y). Hai chế độ: **Sát âm** (giữ thêm âm gốc) và **Thuần Việt** (ép về âm tiếng Việt, chèn `ơ` khi cần). Xem [Cách Vietify hoạt động](chung.html).
+Vietify lấy phiên âm IPA của tiếng Tây Ban Nha từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai giọng: Tây Ban Nha (`es-es`, có âm θ và phân biệt ll với y) và Mỹ Latinh (`es-419`, không có θ, ll đọc như y). Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn) và **Thuần Việt** (đổi hết sang âm Việt gần nhất, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
-Tiếng Tây Ban Nha chỉ có năm nguyên âm và không rút gọn nguyên âm không nhấn, nên nguyên âm dễ viết. Trọng âm không được viết.
+Tiếng Tây Ban Nha chỉ có năm nguyên âm, và nguyên âm không nhấn vẫn đọc rõ, nên phần nguyên âm rất dễ viết. Vietify không ghi trọng âm.
 
 ## Bảng tra nhanh {#es-table}
 
-Cách viết cơ bản của từng âm (có thể đổi theo ngữ cảnh, xem từng mục).
+Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị trí, xem từng mục bên dưới).
 
 <!-- table -->
 
-## ES-001 · Phụ âm đầu có sẵn trong tiếng Việt {#es-001}
+## ES-001 · Phụ âm đầu tiếng Việt có sẵn {#es-001}
 
-**Tóm tắt:** p t k b d g m n ɲ f s tʃ x l viết `p t c/k/qu b đ g m n nh ph x ch kh l`. `ñ` = `nh` đúng âm; jota `x` = `kh`.
+**Tóm tắt:** Âm p t k b d g m n ɲ f s tʃ x l viết là `p t c/k/qu b đ g m n nh ph x ch kh l`. `ñ` chính là `nh`; `j` (âm x) là `kh`.
 
-`p t k` không bật hơi như tiếng Việt, nên không viết `th`. `g` thành `gh` trước `e ê i`.
+`p t k` tiếng Tây Ban Nha không bật hơi, giống tiếng Việt, nên không viết là `th`. `g` trước `e ê i` thì viết là `gh`.
 
 ## ES-002 · Năm nguyên âm {#es-002}
 
-**Tóm tắt:** a e i o u → `a ê i ô u`, cả khi nhấn lẫn không nhấn. Hai chế độ giống nhau.
+**Tóm tắt:** a e i o u viết là `a ê i ô u`, dù có nhấn hay không. Hai chế độ viết giống nhau.
 
-## ES-003 · Phụ âm cuối có sẵn {#es-003}
+## ES-003 · Âm cuối tiếng Việt có sẵn {#es-003}
 
-**Tóm tắt:** n m p t k cuối âm tiết viết `n m p t c` (`c` thành `ch` sau `i`, `ê`).
+**Tóm tắt:** n m p t k ở cuối tiếng viết là `n m p t c` (`c` thành `ch` sau `i`, `ê`).
 
 ## ES-004 · Nguyên âm đôi {#es-004}
 
-**Tóm tắt:** hai nguyên âm kề nhau thành một vần: `ai`→`ai`, `au`→`ao`, `ei`→`ây`, `eu`→`êu`, `oi`→`ôi`, `ui`→`ui`; `ia ie io`→`ia iê iô`, `ua ue ui uo`→`oa uê uy uô`.
+**Tóm tắt:** hai nguyên âm đứng cạnh nhau đọc thành một vần: `ai` viết là `ai`, `au` là `ao`, `ei` là `ây`, `eu` là `êu`, `oi` là `ôi`, `ui` là `ui`; `ia ie io` là `ia iê iô`, `ua ue ui uo` là `oa uê uy uô`.
 
 ## ES-101 · b d g giữa hai nguyên âm: β ð ɣ {#es-101}
 
-**Tóm tắt:** giữa hai nguyên âm b d g mềm thành xát. β viết `v`; ɣ viết `g` (`g` Việt đúng là [ɣ]); ð như `th` tiếng Anh *this*: Sát âm `ð`, Thuần Việt `đ`.
+**Tóm tắt:** đứng giữa hai nguyên âm, b d g đọc mềm đi, hơi lướt qua chứ không bật. β viết là `v`; ɣ viết là `g` (`g` tiếng Việt chính là âm [ɣ]); ð như *th* trong *this* tiếng Anh: Sát âm giữ `ð`, Thuần Việt viết là `đ`.
 
-Cách đọc thật: β là `b` nhưng hai môi không khép hẳn; ð đặt đầu lưỡi giữa răng. Gần nhất: ð nghe như `đ`, `d` hoặc `z`.
+**Cách đọc:** β là `b` nhưng hai môi không khép hẳn, hơi vẫn lọt qua. ð: đầu lưỡi chạm nhẹ mép răng trên. Nghe gần nhất thì ð giống `đ`, `d` hoặc `z`.
 
 ## ES-102 · Hai âm r: ɾ và r rung {#es-102}
 
-**Tóm tắt:** `ɾ` (*pero*, đầu lưỡi vỗ một lần) viết `r`. `r` rung (*perro*, *rey*) giữa hai nguyên âm: Sát âm `rr`, Thuần Việt `r`; đầu từ hoặc sau phụ âm luôn `r`.
+**Tóm tắt:** `ɾ` (*pero*, đầu lưỡi đánh một cái) viết là `r`. `r` rung (*perro*, *rey*) giữa hai nguyên âm: Sát âm viết là `rr`, Thuần Việt `r`; ở đầu từ hoặc sau phụ âm thì luôn là `r`.
 
-Cách đọc thật: `ɾ` như `r` tiếng Việt miền Nam nói nhanh; r rung là đầu lưỡi rung nhiều lần, như tiếng "rrr" của trẻ em giả tiếng xe.
+**Cách đọc:** `ɾ` là đầu lưỡi đánh nhẹ một lần vào chân răng trên, giống `r` miền Nam nói nhanh. r rung là để đầu lưỡi rung liên tục nhiều lần, như tiếng "rrr" trẻ con giả tiếng xe máy.
 
-## ES-103 · Phụ âm cuối tiếng Việt không có {#es-103}
+**Người Việt hay đọc sai:** không rung được, nên *perro* (con chó) nghe thành *pero* (nhưng). **Sửa:** thả lỏng đầu lưỡi đặt sau răng trên, thổi mạnh cho lưỡi tự rung; tập với "đờ-rrr" cho quen.
 
-**Tóm tắt:** Sát âm giữ phụ âm cuối; Thuần Việt đổi `s z θ d`→`t`, `x`→`c`; `l` cuối tách `lơ`; `r` cuối giữ `r` ở cả hai chế độ.
+## ES-103 · Âm cuối tiếng Việt không có {#es-103}
 
-## ES-104 · n đổi theo phụ âm sau {#es-104}
+**Tóm tắt:** Sát âm giữ nguyên phụ âm cuối; Thuần Việt đổi `s z θ d` thành `t`, `x` thành `c`; `l` cuối tách thành `lơ`; `r` cuối thì giữ `r` ở cả hai chế độ.
 
-**Tóm tắt:** `n` cuối âm tiết đọc theo phụ âm đứng sau: `ng` trước `k g x` (*banco*), `m` trước `p b m f`.
+**Người Việt hay đọc sai:** bỏ `s` cuối (*gracias* thành "gra-xi-a"). **Sửa:** đọc rõ `s` cuối, nhất là `s` của số nhiều.
 
-## ES-105 · θ (z, ce, ci ở Tây Ban Nha) {#es-105}
+## ES-104 · n đổi theo phụ âm đứng sau {#es-104}
 
-**Tóm tắt:** θ giống `th` tiếng Anh *think*: đầu lưỡi giữa răng, hơi xát. Đầu âm tiết Sát âm `θ`, Thuần Việt `th`; cuối âm tiết Thuần Việt `t`. Giọng Mỹ Latinh không có θ (đọc `s`, viết `x`).
+**Tóm tắt:** `n` ở cuối tiếng đọc theo phụ âm đứng sau nó: thành `ng` trước `k g x` (*banco*), thành `m` trước `p b m f`.
 
-## ES-106 · y, ll: ʝ ʎ {#es-106}
+## ES-105 · Âm θ (z, ce, ci ở Tây Ban Nha) {#es-105}
 
-**Tóm tắt:** ʝ và ʎ (*yo*, *calle*, *llave*) đều viết `y`: `yô`, `ca-yê`, `ya-vê`. Không giữ âm ʎ riêng của Castilian.
+**Tóm tắt:** θ giống *th* trong *think* tiếng Anh: thè đầu lưỡi giữa hai hàm răng rồi thổi hơi. Đầu tiếng Sát âm giữ `θ`, Thuần Việt viết là `th`; cuối tiếng Thuần Việt viết là `t`. Giọng Mỹ Latinh không có θ (đọc là `s`, viết là `x`).
 
-## ES-107 · Cụm phụ âm đầu {#es-107}
+**Người Việt hay đọc sai:** θ thành `th` hoặc `x`. **Sửa:** soi gương, phải thấy đầu lưỡi thò ra giữa hai hàm răng.
 
-**Tóm tắt:** pr, tr, bl, fl... không đứng đầu một âm tiết tiếng Việt: phụ âm đầu thành âm tiết riêng, Sát âm để trần, Thuần Việt thêm `ơ` (*tres* → `t-rês` / `tơ-rêt`).
+## ES-106 · y và ll: ʝ ʎ {#es-106}
+
+**Tóm tắt:** ʝ và ʎ (*yo*, *calle*, *llave*) đều viết là `y`: `yô`, `ca-yê`, `ya-vê`. Vietify không giữ âm ʎ riêng của giọng Tây Ban Nha.
+
+## ES-107 · Nhiều phụ âm đứng đầu {#es-107}
+
+**Tóm tắt:** pr, tr, bl, fl... không đứng đầu một tiếng Việt được: phụ âm đầu tách thành tiếng riêng, Sát âm để đứng một mình, Thuần Việt thêm `ơ` (*tres* thành `t-rês` / `tơ-rêt`).
+
+**Người Việt hay đọc sai:** chen `ơ` rõ vào giữa (*tres* thành "tơ-rét"). **Sửa:** đọc liền `t` với `r` trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
