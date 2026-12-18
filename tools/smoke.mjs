@@ -19,8 +19,9 @@ const server = createServer(async (request, response) => {
   const path = normalize(decodeURIComponent(new URL(request.url, "http://x").pathname)).replace(/^(\.\.[/\\])+/, "");
   try {
     const file = join(ROOT, path.endsWith("/") ? `${path}index.html` : path);
+    const data = await readFile(file); // read first: a missing file (favicon.ico on a guide page) must still answer 404
     response.writeHead(200, { "Content-Type": TYPES[extname(file)] ?? "application/octet-stream" });
-    response.end(await readFile(file));
+    response.end(data);
   } catch { response.writeHead(404).end("not found"); }
 });
 await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
@@ -41,7 +42,7 @@ async function scenario(name, run, url = base, { before = null } = {}) {
   page.on("pageerror", (error) => errors.push(error.message));
   try {
     await page.goto(url);
-    await page.waitForFunction(() => document.getElementById("status").textContent);
+    if (!url.includes("/guide/")) await page.waitForFunction(() => { const status = document.getElementById("status"); return !status || status.textContent; }); // guide pages have none
     await run(page);
     assert.deepEqual(errors, [], "uncaught errors in the page");
     results.push(`ok   ${name}`);
@@ -144,6 +145,139 @@ await scenario("sentence view: pairs, order chips, speak selection, back to the 
   await page.click('#view-switch [data-view="all"]');
   await rows(page);
 });
+
+// a voice that records what is spoken: window.spoken
+const fakeVoice = (page) => page.evaluateOnNewDocument(() => {
+  window.spoken = [];
+  const voice = { name: "Fake", lang: "fr-FR", localService: false, default: true, voiceURI: "fake" };
+  const english = { name: "Fake", lang: "en-US", localService: false, default: false, voiceURI: "fake-en" };
+  window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } }; // the real one rejects a voice that is not the browser's own
+  Object.defineProperty(window, "speechSynthesis", { value: {
+    getVoices: () => [voice, english], cancel() {}, addEventListener() {}, removeEventListener() {},
+    speak(utterance) { window.spoken.push(utterance.text); setTimeout(() => utterance.onend?.({}), 0); },
+  } });
+});
+const selectIn = (page, selector, from, to) => page.evaluate((selector, from, to) => {
+  const words = document.querySelectorAll(selector);
+  const range = document.createRange();
+  range.setStartBefore(words[from]);
+  range.setEndAfter(words[to]);
+  getSelection().removeAllRanges();
+  getSelection().addRange(range);
+}, selector, from, to);
+
+await scenario("sentence view: the icon of a sentence reads the selected part of its source, the other icons the whole sentence", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, "Bonjour tout le monde. Ça va bien ?");
+  await rows(page);
+  await page.click('#view-switch [data-view="sentences"]');
+  await page.waitForFunction(() => document.querySelectorAll("#results .pair").length === 2);
+  await selectIn(page, "#results .pair:first-child .line.src .w", 1, 2);
+  await page.waitForFunction(() => document.querySelector("#results .pair:first-child .play").title === "Đọc phần chọn của câu");
+  assert.equal(await page.$eval("#results .pair:nth-child(2) .play", (el) => el.title), "Đọc câu này");
+  await page.click("#results .pair:first-child .play");
+  await page.waitForFunction(() => window.spoken.length === 1);
+  assert.equal(await page.evaluate(() => window.spoken[0]), "tout le");
+  await page.click("#results .pair:nth-child(2) .play");
+  await page.waitForFunction(() => window.spoken.length === 2);
+  assert.equal(await page.evaluate(() => window.spoken[1]), "Ça va bien ?");
+}, base, { before: fakeVoice });
+
+await scenario("sentence view: a word selected in a converted row is read from its source word", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, "Bonjour tout le monde. Ça va bien ?");
+  await rows(page);
+  await page.click('#view-switch [data-view="sentences"]');
+  await page.waitForFunction(() => document.querySelectorAll("#results .pair").length === 2);
+  await selectIn(page, "#results .pair:first-child .line.ipa .w", 0, 0);
+  await page.waitForFunction(() => document.querySelector("#results .pair:first-child .play").title === "Đọc phần chọn của câu");
+  await page.click("#results .pair:first-child .play");
+  await page.waitForFunction(() => window.spoken.length === 1);
+  assert.equal(await page.evaluate(() => window.spoken[0]), "Bonjour");
+}, base, { before: fakeVoice });
+
+const toSentences = async (page, count) => {
+  await page.click('#view-switch [data-view="sentences"]');
+  await page.waitForFunction((n) => document.querySelectorAll("#results .pair").length === n, {}, count);
+};
+const visible = (page, selector) => page.$eval(selector, (el) => !el.hidden && getComputedStyle(el).display !== "none");
+
+await scenario("sentence view: a pop-up speaker next to the selection reads it; gone when the selection goes; never in the whole-text view", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, "Bonjour tout le monde. Ça va bien ?");
+  await rows(page);
+  await selectIn(page, "#results .result > .line.ipa .w", 0, 1); // whole-text view: nothing
+  await new Promise((resolve) => setTimeout(resolve, 300));
+  assert.equal(await visible(page, "#sel-speak"), false);
+  await toSentences(page, 2);
+  await selectIn(page, "#results .pair:first-child .line.src .w", 1, 2);
+  await page.waitForFunction(() => !document.getElementById("sel-speak").hidden);
+  const box = await page.evaluate(() => {
+    const rects = [...getSelection().getRangeAt(0).getClientRects()];
+    const last = rects[rects.length - 1];
+    const b = document.getElementById("sel-speak").getBoundingClientRect();
+    return { top: b.top, bottom: b.bottom, left: b.left, selTop: last.top, selBottom: last.bottom, selRight: last.right };
+  });
+  assert.ok(box.top < box.selBottom + 2 && box.bottom > box.selTop - 2, `no vertical overlap with the selection: ${JSON.stringify(box)}`);
+  assert.ok(box.left >= box.selRight - 4, `button is left of the selection end: ${JSON.stringify(box)}`);
+  await page.click("#sel-speak");
+  await page.waitForFunction(() => window.spoken.length === 1);
+  assert.equal(await page.evaluate(() => window.spoken[0]), "tout le");
+  await page.evaluate(() => getSelection().removeAllRanges());
+  await page.waitForFunction(() => document.getElementById("sel-speak").hidden);
+}, base, { before: fakeVoice });
+
+await scenario("guide page: a speaker after an example word reads it, a second click stops it; IPA examples have none", async (page) => {
+  await page.waitForSelector(".ex-play");
+  await page.evaluate(() => [...document.querySelectorAll(".ex-word")].find((w) => w.textContent === "church").parentElement.querySelector(".ex-play").click());
+  await page.waitForFunction(() => window.spoken.length === 1);
+  assert.deepEqual(await page.evaluate(() => window.spoken), ["church"]);
+  assert.equal(await page.evaluate(() => document.querySelectorAll('li[data-lang="ipa"] .ex-play').length), 0);
+}, `${base}guide/en.html`, { before: fakeVoice });
+
+await scenario("sentence view: hovering a sound lights its source word in that sentence only; the whole-text view lights nothing", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, "Bonjour tout le monde. Ça va bien ?");
+  await rows(page);
+  await page.hover("#results .result > .line.native .u");
+  await new Promise((resolve) => setTimeout(resolve, 400));
+  assert.equal(await count(page, ".src-hl"), 0);
+  await page.mouse.move(0, 0);
+  await toSentences(page, 2);
+  await page.hover("#results .pair:first-child .line.native .u");
+  await page.waitForFunction(() => document.querySelectorAll("#results .pair:first-child .line.src .src-hl").length > 0);
+  assert.equal(await count(page, "#results .pair:nth-child(2) .src-hl"), 0);
+  assert.equal(await count(page, "#results .pair:first-child .line:not(.src) .src-hl"), 0);
+  await page.mouse.move(0, 0);
+  await page.waitForFunction(() => document.querySelectorAll(".src-hl").length === 0);
+  await page.hover("#results .pair:first-child .line.native .u");
+  await page.waitForFunction(() => document.querySelectorAll(".src-hl").length > 0);
+  await page.keyboard.press("Escape");
+  await page.waitForFunction(() => document.querySelectorAll(".src-hl").length === 0);
+});
+
+await scenario("Chinese sentence view: the icon reads the characters of the word selected in the pinyin row", async (page) => {
+  await setLanguage(page, "ch");
+  await typeText(page, "你好。我很好！");
+  await page.waitForFunction(() => document.querySelectorAll("#results .result > .line:not(.print-only)").length === 4);
+  await toSentences(page, 2);
+  await selectIn(page, "#results .pair:first-child .line.rom .w", 0, 0);
+  await page.waitForFunction(() => document.querySelector("#results .pair:first-child .play").title === "Đọc phần chọn của câu");
+  const word = await page.$eval("#results .pair:first-child .line.src .w", (el) => el.textContent);
+  await page.click("#results .pair:first-child .play");
+  await page.waitForFunction(() => window.spoken.length === 1);
+  const spoken = await page.evaluate(() => window.spoken[0]);
+  assert.equal(spoken, word);
+  assert.notEqual(spoken, "你好。");
+}, base, { before: (page) => page.evaluateOnNewDocument(() => {
+  window.spoken = [];
+  const voice = { name: "Fake", lang: "zh-CN", localService: false, default: true, voiceURI: "fake" };
+  window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+  Object.defineProperty(window, "speechSynthesis", { value: {
+    getVoices: () => [voice], cancel() {}, addEventListener() {}, removeEventListener() {},
+    speak(utterance) { window.spoken.push(utterance.text); setTimeout(() => utterance.onend?.({}), 0); },
+  } });
+}) });
 
 await scenario("a sentence: Tab to it and Enter reads it, lit while it is read; Escape stops", async (page) => {
   await setLanguage(page, "fr");
@@ -335,6 +469,55 @@ await scenario("eSpeak: a visitor who saves data gets the engine when a conversi
 }, base, { before: async (page) => {
   await page.evaluateOnNewDocument(() => { localStorage.setItem("vietify.lang", "fr"); Object.defineProperty(navigator, "connection", { value: { saveData: true, effectiveType: "4g" } }); });
 } });
+
+// Headless Chrome has no Ubuntu font, so the bad glyphs cannot be seen here. What is tested is the cause:
+// IPA characters must be drawn with the "Vietify IPA" stack, before system-ui, and Vietnamese must not.
+// A probe span holding only ʃ and ə is put inside the element, so it takes the element's font stack.
+async function ipaFonts(page, selector) {
+  const session = await page.createCDPSession();
+  await session.send("DOM.enable"); await session.send("CSS.enable");
+  const probe = async (content) => {
+    await page.evaluate((sel, text) => {
+      const host = document.querySelector(sel);
+      const span = document.createElement("span");
+      span.id = "font-probe"; span.textContent = text;
+      host.append(span);
+      return new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))); // let the page lay it out
+    }, selector, content);
+    const { root } = await session.send("DOM.getDocument", { depth: 0 });
+    const { nodeId } = await session.send("DOM.querySelector", { nodeId: root.nodeId, selector: "#font-probe" });
+    const { fonts } = await session.send("CSS.getPlatformFontsForNode", { nodeId });
+    const family = await page.$eval("#font-probe", (el) => getComputedStyle(el).fontFamily);
+    await page.$eval("#font-probe", (el) => el.remove());
+    return { family, fonts: fonts.map((font) => font.familyName) };
+  };
+  const ipa = await probe("ʃə");
+  const vietnamese = await probe("Tóm tắt");
+  await session.detach();
+  return { ipa, vietnamese };
+}
+function assertIpaFont({ ipa, vietnamese }, where) {
+  assert.ok(ipa.family.startsWith('"Vietify IPA"'), `${where}: font-family ${ipa.family}`);
+  assert.ok(ipa.fonts.length > 0 && ipa.fonts.every((name) => /Noto Sans|DejaVu Sans|Vietify IPA/.test(name)), `${where}: ʃ ə drawn with ${ipa.fonts}`);
+  assert.ok(vietnamese.fonts.length > 0 && !vietnamese.fonts.some((name) => /Vietify IPA/.test(name)), `${where}: Vietnamese drawn with ${vietnamese.fonts}`);
+}
+
+await scenario("IPA font: results line and hover card draw IPA letters with the Vietify IPA stack", async (page) => {
+  await typeText(page, "church shoe");
+  await rows(page);
+  assertIpaFont(await ipaFonts(page, "#results .line.ipa .w"), "ipa line");
+  await page.hover("#results .line.ipa .u");
+  await page.waitForFunction(() => document.querySelector(".tip") && !document.querySelector(".tip").hidden);
+  assertIpaFont(await ipaFonts(page, ".tip .c-ipa"), "hover card");
+}, base, { before: (page) => page.evaluateOnNewDocument(() => localStorage.setItem("vietify.lang", "en-us")) });
+
+await scenario("IPA font: guide body, code, italics, headings and tables draw IPA letters with the Vietify IPA stack", async (page) => {
+  for (const selector of ["main p", "main code", "main em", "main h2", "main td"]) {
+    assertIpaFont(await ipaFonts(page, selector), `guide ${selector}`);
+  }
+  const face = await page.evaluate(() => [...document.fonts].filter((f) => f.family.includes("Vietify IPA")).map((f) => f.style));
+  assert.deepEqual(face.sort(), ["italic", "normal"]);
+}, `${base}guide/en.html`);
 
 await scenario("the service worker registers", async (page) => {
   await page.waitForFunction(async () => Boolean(await navigator.serviceWorker.getRegistration()));
