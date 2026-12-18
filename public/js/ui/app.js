@@ -25,7 +25,7 @@ const els = {
   viewSwitch: $("view-switch"), copyLink: $("copy-link"), linkNote: $("link-note"), hoverHint: $("hover-hint"),
   guide: $("guide-drawer"), guideFrame: $("guide-frame"), guideClose: $("guide-close"), guideOpen: $("guide-open"), guideLink: $("guide-link"),
   langOptions: $("lang-options"), optionsBox: $("lang-options-box"), optionsSummary: $("lang-options-summary"),
-  drop: $("drop"), uiLanguage: $("ui-language"),
+  drop: $("drop"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
 };
 
 function readJson(key) {
@@ -62,7 +62,7 @@ const state = {
   noteData: { warnings: [], errors: [] }, // what the last conversion found
   errorDetail: null, // the technical detail of the status error, shown in the notes box
   ilPlaying: null, // position of the sentence being read with its own button
-  ilSelected: "", // the source text selected in the comparison (kept when a button click drops the selection)
+  ilSelected: new Map(), // sentence number → the part of its source selected in the comparison (kept when a button click drops the selection)
 };
 
 // Browser voices (Chrome Google, Edge Natural) are used where there is one; eSpeak is the fallback.
@@ -412,7 +412,7 @@ function renderSingle(single) {
   card.append(Object.assign(document.createElement("div"), { className: "card-foot" }));
   card.lastChild.append(copyButton(all, null, "copy_all"));
   els.results.replaceChildren(card);
-  state.ilSelected = "";
+  state.ilSelected = new Map();
   bindExplainer(trace);
   renderNotes({ warnings: single.warnings });
 }
@@ -657,7 +657,7 @@ let ilTraces = []; // the trace of each sentence, by its position (for the hover
 
 const SPEAKER = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
 
-/** The button after a source sentence: read that sentence (again: stop). */
+/** The button after a source sentence: read its selected part if any, else the sentence (again: stop). */
 function playButton(n) {
   const button = document.createElement("button");
   button.type = "button";
@@ -665,13 +665,14 @@ function playButton(n) {
   button.innerHTML = SPEAKER;
   button.title = button.ariaLabel = t("speak_sentence");
   button.disabled = !canSpeakIn(state.lastSource.language, state.ilCache.rows[n].original);
+  button.addEventListener("mousedown", (event) => event.preventDefault()); // a tap must not collapse the selection before the click
   button.addEventListener("click", () => {
     if (state.ilPlaying === n && (state.audio || state.speaking)) { stopSpeech(); return; }
     stopSpeech();
     state.ilPlaying = n;
     setReading(n);
     const row = state.ilCache.rows[n];
-    speakText(stripMarkers(row.original).trim(), state.lastSource.language);
+    speakText(stripMarkers(state.ilSelected.get(n) ?? row.original).trim(), state.lastSource.language);
   });
   return button;
 }
@@ -679,7 +680,7 @@ function playButton(n) {
 function renderSentences() {
   const rows = ilRows();
   ilTraces = rows.map((r) => r.trace ?? null);
-  state.ilSelected = "";
+  state.ilSelected = new Map();
   const lineEl = (cls, tokens, trace, playFor = null) => {
     const row = document.createElement("div");
     row.className = `line ${cls}`;
@@ -732,11 +733,22 @@ function renderSentences() {
   updateSpeakButton();
 }
 
-/** The source text of the highlighted sentences: the exact part where the source line is touched, else the sentence. */
-function selectedSource(range) {
-  if (!els.results.contains(range.commonAncestorContainer)) return "";
+/** The groups of the words of `scope` that the range overlaps (strictly: it ends after a word starts and starts before it ends). */
+function litGroups(scope, range) {
   const probe = document.createRange();
-  const pieces = [];
+  const groups = new Set();
+  for (const w of scope.querySelectorAll(".w[data-g]")) {
+    probe.selectNodeContents(w);
+    if (range.compareBoundaryPoints(Range.START_TO_END, probe) > 0 && range.compareBoundaryPoints(Range.END_TO_START, probe) < 0) groups.add(w.dataset.g);
+  }
+  return groups;
+}
+
+/** The selected part of each touched sentence's source (Map of sentence number → text): the exact cut where the source line is touched, else the source words of the lit groups, else the sentence. */
+function selectedSource(range) {
+  const pieces = new Map();
+  if (!els.results.contains(range.commonAncestorContainer)) return pieces;
+  const probe = document.createRange();
   for (const pair of els.results.querySelectorAll(".pair")) {
     if (!range.intersectsNode(pair)) continue;
     const source = pair.querySelector(".line.src .text");
@@ -748,10 +760,40 @@ function selectedSource(range) {
       if (range.compareBoundaryPoints(Range.END_TO_END, probe) > 0) cut.setEnd(probe.endContainer, probe.endOffset);
       piece = cut.toString().trim();
     }
-    pieces.push(piece || source.textContent);
+    if (!piece) {
+      const groups = litGroups(pair, range);
+      piece = [...source.querySelectorAll(".w[data-g]")].filter((w) => groups.has(w.dataset.g)).map((w) => w.textContent).join(" ");
+    }
+    pieces.set(Number(pair.dataset.i), piece || source.textContent);
   }
-  return pieces.join("\n");
+  return pieces;
 }
+
+/** The sentence icons say which part they read. */
+function updatePlayTitles() {
+  for (const button of els.results.querySelectorAll(".play")) {
+    button.title = button.ariaLabel = t(state.ilSelected.has(Number(button.closest(".pair").dataset.i)) ? "speak_sentence_part" : "speak_sentence");
+  }
+}
+
+// A speaker next to a selection in the sentence view, so reading a part does not need the button at the top.
+let selecting = false; // a pointer is down: the selection is still being made
+function placeSelSpeak() {
+  const sel = getSelection();
+  const show = !selecting && state.view === "sentences" && state.ilSelected.size > 0 && sel.rangeCount && !sel.isCollapsed && els.results.contains(sel.anchorNode);
+  els.selSpeak.hidden = !show;
+  if (!show) return;
+  const rects = sel.getRangeAt(0).getClientRects();
+  const end = rects[rects.length - 1];
+  if (!end) { els.selSpeak.hidden = true; return; }
+  els.selSpeak.title = els.selSpeak.ariaLabel = t("speak_selection");
+  els.selSpeak.style.left = `${end.right + scrollX + 4}px`;
+  els.selSpeak.style.top = `${end.top + scrollY + end.height / 2 - els.selSpeak.offsetHeight / 2}px`;
+}
+document.addEventListener("pointerdown", (event) => { if (event.target !== els.selSpeak && !els.selSpeak.contains(event.target)) selecting = true; });
+document.addEventListener("pointerup", () => { selecting = false; placeSelSpeak(); });
+els.selSpeak.addEventListener("mousedown", (event) => event.preventDefault()); // keep the selection
+els.selSpeak.addEventListener("click", () => { state.pickFrom = "results"; toggleSpeech(); });
 
 // Selecting words in any line lights up the corresponding words in the other lines (of that sentence, or of the text).
 function syncSelection() {
@@ -761,26 +803,19 @@ function syncSelection() {
     // a click on a button drops the selection from the page, not the one we keep for speaking
     if (sel.rangeCount && !sel.isCollapsed) {
       const picked = selectedSource(sel.getRangeAt(0));
-      if (picked) { state.ilSelected = picked; state.pickFrom = "results"; }
+      if (picked.size) { state.ilSelected = picked; state.pickFrom = "results"; }
     } else if (sel.rangeCount && els.results.contains(sel.anchorNode)) {
-      state.ilSelected = "";
+      state.ilSelected = new Map();
     }
+    updatePlayTitles();
     updateSpeakButton();
   }
+  placeSelSpeak();
   if (!sel.rangeCount || sel.isCollapsed) return;
   const range = sel.getRangeAt(0);
-  const probe = document.createRange();
   for (const scope of els.results.querySelectorAll("[data-scope]")) {
-    const words = [...scope.querySelectorAll(".w[data-g]")];
-    const groups = new Set();
-    for (const w of words) {
-      probe.selectNodeContents(w);
-      // strict overlap: selection ends after the word starts and starts before it ends
-      if (range.compareBoundaryPoints(Range.START_TO_END, probe) > 0 && range.compareBoundaryPoints(Range.END_TO_START, probe) < 0) {
-        groups.add(w.dataset.g);
-      }
-    }
-    if (groups.size) words.forEach((w) => w.classList.toggle("hl", groups.has(w.dataset.g)));
+    const groups = litGroups(scope, range);
+    if (groups.size) scope.querySelectorAll(".w[data-g]").forEach((w) => w.classList.toggle("hl", groups.has(w.dataset.g)));
   }
 }
 document.addEventListener("selectionchange", syncSelection);
@@ -825,7 +860,7 @@ const canSpeakIn = (language, text = "") => language in VOICES || (webSpeech.can
 
 /** The text to read instead of everything: the highlighted source text of the sentence view, else the highlight in the input. */
 function speechSelection() {
-  return state.view === "sentences" && state.pickFrom === "results" && state.ilSelected ? state.ilSelected : inputSelection();
+  return state.view === "sentences" && state.pickFrom === "results" && state.ilSelected.size ? [...state.ilSelected.values()].join("\n") : inputSelection();
 }
 
 function updateSpeakButton() {

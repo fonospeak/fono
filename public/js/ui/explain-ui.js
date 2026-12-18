@@ -81,6 +81,7 @@ function scheduleHide() {
 function hideTip() {
   if (tip) tip.hidden = true;
   document.querySelectorAll(".u.hl").forEach((n) => n.classList.remove("hl"));
+  document.querySelectorAll(".src-hl").forEach((n) => n.classList.remove("src-hl"));
 }
 
 /** What a mode wrote for a unit: the text of the parts that come from it ("" when it wrote nothing). */
@@ -163,16 +164,28 @@ export function createExplainer(roots, openGuide, traceFor = null, t = (key) => 
   const traceOf = (node) => (traceFor ? traceFor(node) : null) ?? current;
   const scopeOf = (node) => node.closest("[data-scope]") ?? node.closest("[data-explain-root]") ?? document;
 
+  /** Lights the source word(s) of the hovered unit's group, else the whole source text; the print-only line (whole-text view) never lights. */
+  const lightSource = (node, scope) => {
+    const group = node.closest(".w")?.dataset.g;
+    const line = scope.querySelector(".line.src:not(.print-only)");
+    if (!line) return;
+    const words = group === undefined ? [] : [...line.querySelectorAll(".w")].filter((w) => w.dataset.g === group);
+    if (words.length) words.forEach((w) => w.classList.add("src-hl"));
+    else line.querySelector(".text")?.classList.add("src-hl");
+  };
+
   const show = (node) => {
     const trace = traceOf(node);
     if (!trace) return;
     clearTimeout(hideTimer);
     document.querySelectorAll(".u.hl").forEach((n) => n.classList.remove("hl"));
     const keys = node.dataset.k.split(" ").filter(Boolean);
-    scopeOf(node).querySelectorAll(".u").forEach((other) => {
+    const scope = scopeOf(node);
+    scope.querySelectorAll(".u").forEach((other) => {
       const own = other.dataset.k.split(" ");
       if (keys.some((key) => own.includes(key))) other.classList.add("hl");
     });
+    lightSource(node, scope);
     const card = ensureTip();
     card.innerHTML = cardHtml(trace, index, keys, Boolean(node.dataset.epen), t);
     place(card, node);

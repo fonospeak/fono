@@ -38,13 +38,15 @@
   }
 }
 
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  font: 16px/1.5 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 }
 .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -141,7 +143,7 @@ kbd { font: inherit; font-size: 0.75rem; opacity: 0.8; margin-left: 4px; }
 .tag.src, .tag.rom { --tag: var(--c-src); } .tag.ipa { --tag: var(--c-ipa); } .tag.close { --tag: var(--c-close); } .tag.native { --tag: var(--c-native); }
 .pair .err { color: var(--err-ink); font-size: 0.9rem; padding-left: calc(4.5rem + 12px); }
 @media (max-width: 640px) { .line { grid-template-columns: 1fr; gap: 2px; } .pair .err { padding-left: 0; } }
-.w.hl { background: var(--hl); color: var(--hl-ink); border-radius: 4px; box-shadow: 0 0 0 2px var(--hl); }
+.w.hl, .src-hl { background: var(--hl); color: var(--hl-ink); border-radius: 4px; box-shadow: 0 0 0 2px var(--hl); }
 .tag { user-select: none; -webkit-user-select: none; }
 
 /* ---- explain on hover ------------------------------------------------------------------------ */
@@ -189,6 +191,9 @@ output.explained { cursor: default; }
 .w .u { cursor: help; }
 .play { padding: 2px 6px; margin-left: 8px; vertical-align: middle; line-height: 1; }
 .play svg { display: block; }
+.sel-speak { position: absolute; z-index: 5; padding: 4px 6px; line-height: 1; box-shadow: 0 1px 4px rgb(0 0 0 / 0.2); }
+.sel-speak svg { display: block; }
+.sel-speak[hidden] { display: none; }
 .il-chip.vertical .tag { margin: 0 6px; }
 .batch-head-tools { display: inline-flex; gap: 8px; align-items: center; margin-left: auto; margin-right: 8px; }
 
@@ -222,7 +227,7 @@ button.tag { border: 0; cursor: pointer; font-family: inherit; }
 .notes details { margin-top: 6px; }
 .notes pre { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.8rem; }
 kbd[hidden] { display: none; }
-.line.ipa .text, .result:not(.sentences) .line.ipa output, .tip .c-ipa, .line.ipa .w { font-family: "Noto Sans", "Charis SIL", "Doulos SIL", "DejaVu Sans", system-ui, sans-serif; }
+.line.ipa .text, .result:not(.sentences) .line.ipa output, .tip .c-ipa, .line.ipa .w { font-family: "Vietify IPA", "Noto Sans", "Charis SIL", "Doulos SIL", "DejaVu Sans", system-ui, sans-serif; }
 @media (max-width: 640px) { .btn.move, .play, .il-chip .btn { min-width: 32px; min-height: 32px; } }
 .sentences .line { grid-template-columns: 8.5rem 1fr; }
 @media (max-width: 640px) { .sentences .line { grid-template-columns: 1fr; } }
@@ -241,11 +246,12 @@ kbd[hidden] { display: none; }
 .pair.reading { background: var(--accent-soft); }
 .print-only { display: none; }
 @media print {
-  .top, .card, .notes, .foot, #hover-hint, .drawer, .tip, .seg, #copy-link, #link-note, .card-foot, .result .btn, .play { display: none !important; }
+  .top, .card, .notes, .foot, #hover-hint, .drawer, .tip, .seg, #copy-link, #link-note, .card-foot, .result .btn, .play, .sel-speak { display: none !important; }
   body { background: #fff; color: #000; }
   .wrap { max-width: none; padding: 0; }
   .result { border: 0; padding: 0; }
   .print-only { display: grid !important; }
+  .src-hl { background: none !important; box-shadow: none !important; color: inherit !important; }
   .tag { background: none !important; color: #000 !important; border: 1px solid #000; }
   .pair { break-inside: avoid; }
   .pair.reading { background: none; }
