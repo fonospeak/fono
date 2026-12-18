@@ -122,12 +122,14 @@ function withCoda(nucleusMatcher, text, i) {
   return { end: c, nucleus: text.slice(i, n), ending: text.slice(n, c) };
 }
 
-// DiphthongBeforeVowel = Glide? (non-j closing diphthong) Long?
+// DiphthongBeforeVowel = Glide? (non-j closing diphthong) Long? / Glide Vowel &Vowel
 function diphthongBeforeVowel(text, i) {
   const g = glide(text, i);
   const end = diphthongBeforeVowelCore(text, g >= 0 ? g : i);
-  if (end < 0) return -1;
-  return text.startsWith(LONG, end) ? end + LONG.length : end;
+  if (end >= 0) return text.startsWith(LONG, end) ? end + LONG.length : end;
+  if (g < 0) return -1;
+  const v = vowel(text, g);
+  return v >= 0 && vowel(text, v) >= 0 ? v : -1;
 }
 
 // SyllableEnding = DiphthongWithEnding / VowelWithEnding / BareDiphthong / BareVowel
