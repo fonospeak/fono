@@ -5,6 +5,7 @@
 import { INVENTORY, KEY, LANG, RULE_ALIAS, RULESETS } from "./generated.js";
 import { FAMILIES, getLanguage } from "../core/languages.js";
 import { LAYER_HOOKS } from "./langs.js";
+import { markStress } from "./stress.js";
 
 const toMap = (object) => new Map(Object.entries(object));
 
@@ -94,5 +95,6 @@ export function cleanIpa(ipa, language, { preserveNasalization = false } = {}) {
       text = text.replaceAll(from, to);
     }
   }
-  return keepVowelLength(text);
+  text = keepVowelLength(text);
+  return raw ? text : markStress(text); // GEN-022 (Russian already did it in prepareLate)
 }

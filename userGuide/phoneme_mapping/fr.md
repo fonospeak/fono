@@ -2,6 +2,8 @@
 
 Vietify lấy phiên âm IPA của tiếng Pháp từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và **Thuần Việt** (đổi hết sang âm Việt gần nhất, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
+Trọng âm tiếng Pháp rơi vào tiếng cuối của cả cụm từ, không phải của từng từ, nên Vietify không viết hoa tiếng nào (xem [FR-114](#fr-114)).
+
 Các âm chia làm hai nhóm: **Khớp** (tiếng Việt sở hữu sẵn âm này, hai chế độ viết giống nhau) và **Thích nghi** (tiếng Việt không có, phải ước chừng, nên hai chế độ có thể viết khác nhau).
 
 Tuỳ chọn: `fr.liaison` = `move` (mặc định) hoặc `arrow`; `fr.r` = `devoiced` (mặc định) hoặc `plain`; `fr.english` = `convert` (mặc định) hoặc `keep`.
@@ -113,7 +115,9 @@ Vietify tìm chỗ nối âm bằng cách so từ đọc riêng với từ đọ
 
 ## FR-114 · Trọng âm và độ dài {#fr-114}
 
-**Tóm tắt:** trọng âm tiếng Pháp (luôn ở tiếng cuối) không được đánh dấu, độ dài nguyên âm cũng bỏ qua.
+**Tóm tắt:** trọng âm tiếng Pháp rơi vào tiếng cuối của cả cụm từ, không phải của từng từ, nên Vietify không đánh dấu. Độ dài nguyên âm cũng bỏ qua.
+
+**Cách đọc:** tiếng Pháp đọc các tiếng đều nhau, như tiếng Việt. Chỉ tiếng cuối của một cụm (nhóm từ đọc liền một hơi) được kéo dài ra và giọng hơi lên: *je ne sais pas* nhấn ở "pa", *merci beaucoup* nhấn ở "cu". Một từ đứng trong cụm thì tiếng cuối của nó không còn được nhấn.
 
 **Người Việt hay đọc sai:** {âm} nhấn tiếng đầu như tiếng Anh, hoặc nhấn đều mọi tiếng như tiếng Việt. **Sửa:** tiếng Pháp nhấn nhẹ và kéo dài tiếng cuối của cả cụm: *merci beaucoup* nhấn ở "cu".
 

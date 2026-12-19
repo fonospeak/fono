@@ -1,7 +1,8 @@
 // The "explain on hover" view: the IPA line and the spelling lines are built from the trace
 // (pipeline.textToVietifyTrace), so hovering a sound shows what it became and why.
 
-import { loadGuide, recordsFor, sliceIpa, sliceParts, specialRecord } from "./explain.js";
+import { getLanguage } from "../core/languages.js";
+import { loadGuide, recordsFor, sliceIpa, sliceParts, specialRecord, stressRecord } from "./explain.js";
 
 const OUTPUT_MODES = ["close", "native"]; // the spelling lines a card compares (IPA is the sound itself)
 // sounds whose letters northern speakers read as [z]: r (guide VI-007) and gi for ʒ dʒ (VI-009)
@@ -107,8 +108,17 @@ function recordHtml(record, t) {
     + `<button type="button" class="tip-more" data-file="${record.file}" data-anchor="${record.anchor}">${record.id} ›</button></div>`;
 }
 
+/** The stressed unit among `keys`: its spelling is in capitals in a language that shows stress (GEN-022). */
+function stressedUnit(trace, keys) {
+  return trace.ipa.units.find((unit) => keys.includes(unit.key) && getLanguage(unit.lang).uppercaseStress
+    && OUTPUT_MODES.some((mode) => /\p{Lu}/u.test(writtenFor(trace, mode, unit.key))));
+}
+
 function cardHtml(trace, index, keys, epen, t) {
   const rows = [];
+  const stressed = stressedUnit(trace, keys);
+  const stress = stressed && stressRecord(index, stressed.lang);
+  if (stress) rows.push(`<div class="tip-unit"><strong>ABC</strong> <span class="muted">${t("u_stress")}</span></div>${recordHtml(stress, t)}`);
   if (epen) {
     const record = specialRecord(index, "epen");
     rows.push(`<div class="tip-unit"><strong>ơ</strong> <span class="muted">${t("u_epen")}</span></div>`

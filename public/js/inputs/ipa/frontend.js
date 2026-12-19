@@ -3,7 +3,7 @@
 //
 // IPA -> parser (syllables of IPA slots, GEN-012) -> stress handling -> spellWord.
 
-import { RU_STRESS_SIGN } from "../../rules/langs.js";
+import { STRESS_SIGN } from "../../rules/stress.js";
 import { parseWithDiagnostics } from "./parser.js";
 import { spellWord } from "../../core/pipeline.js";
 import { warn } from "../../core/context.js";
@@ -20,11 +20,11 @@ function normalizeStress(ast) {
   if (secondary) secondary.stress = null;
 }
 
-/** Which vowel carries the Russian stress sign (0 = the first), if any. */
+/** Which vowel carries the stress sign (0 = the first), if any. */
 function stressedNucleus(ipa) {
-  const position = ipa.indexOf(RU_STRESS_SIGN);
+  const position = ipa.indexOf(STRESS_SIGN);
   if (position < 0) return null;
-  const prefix = ipa.slice(0, position).replaceAll(RU_STRESS_SIGN, "");
+  const prefix = ipa.slice(0, position).replaceAll(STRESS_SIGN, "");
   const { syllables } = parseWithDiagnostics(prefix);
   return syllables.filter((s) => s.vowel).length - 1;
 }
@@ -82,7 +82,7 @@ export function convertIpaItem(item, ctx) {
   if (/^\p{Nd}+(?:[.,]\p{Nd}+)*$/u.test(cleaned)) return { source: item, vie: item, slots: [], violations: [], unknown: [] };
 
   const stressed = stressedNucleus(cleaned);
-  cleaned = cleaned.replaceAll(RU_STRESS_SIGN, "");
+  cleaned = cleaned.replaceAll(STRESS_SIGN, "");
 
   const { syllables: ast, unknown, text: parsedText } = parseWithDiagnostics(cleaned);
   if (unknown.length) warn(ctx, "unknown-symbol", `unknown IPA symbols dropped from "${item}": ${unknown.join(" ")}`, item);

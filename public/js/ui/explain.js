@@ -72,6 +72,14 @@ export function specialRecord(index, name) {
   return record ? { id, ...record, file: index.chung.file } : null;
 }
 
+/** The section on stress of a language that writes the stressed syllable in capitals (GEN-022), or null. */
+export function stressRecord(index, language) {
+  const guide = index?.[guideOf(language)];
+  const id = guide?.special?.stress;
+  const record = id && guide.records[id];
+  return record ? { id, ...record, file: guide.file } : null;
+}
+
 /** The parts of a column that fall in [a, b) of its text, each cut to that range. */
 export function sliceParts(parts, a, b) {
   const out = [];

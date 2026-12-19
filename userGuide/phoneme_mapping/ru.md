@@ -2,7 +2,7 @@
 
 Vietify lấy phiên âm IPA của tiếng Nga từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và **Thuần Việt** (đổi hết sang âm Việt gần nhất, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
-Tiếng Nga là ngôn ngữ duy nhất mà Vietify **viết hoa tiếng được nhấn** (*ma-la-CÔ*). Tiếng Nga không có thanh điệu, cũng không phân biệt nguyên âm dài ngắn. Dòng IPA có hiện dấu nhấn.
+Vietify **viết hoa tiếng được nhấn** (*ma-la-CÔ*), như với tiếng Anh, Đức và Tây Ban Nha. Tiếng Nga không có thanh điệu, cũng không phân biệt nguyên âm dài ngắn. Dòng IPA có hiện dấu nhấn.
 
 ## Bảng tra nhanh {#ru-table}
 
@@ -74,7 +74,9 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Tóm tắt:** từ có từ hai nguyên âm trở lên thì tiếng được nhấn viết HOA (*ma-la-CÔ*); dòng IPA hiện dấu nhấn. Trọng âm không bao giờ thành thanh điệu.
 
-**Người Việt hay đọc sai:** {âm} đọc mọi tiếng đều nhau. **Sửa:** đọc tiếng viết HOA to hơn, dài hơn; các tiếng còn lại đọc lướt.
+**Cách đọc:** tiếng được nhấn đọc to, dài và rõ; nguyên âm của các tiếng khác đọc nhẹ và đổi âm: `о` không nhấn đọc thành `a` hoặc `ơ` (*молоко* là `ma-la-CÔ`, RU-102). Chỗ nhấn không cố định: có thể rơi vào bất kỳ tiếng nào, và đổi khi từ đổi dạng (*рука́* "bàn tay", *ру́ку* "bàn tay" ở cách 4). Chữ Nga thường không đánh dấu chỗ nhấn, nên dòng IPA và chữ HOA là chỗ để tra.
+
+**Người Việt hay đọc sai:** {âm} đọc mọi tiếng đều nhau, hoặc đọc tiếng HOA bằng dấu sắc. **Sửa:** đọc tiếng viết HOA to hơn, dài hơn, giọng không vút lên; các tiếng còn lại đọc lướt.
 
 ## RU-109 · Âm r rung {#ru-109}
 

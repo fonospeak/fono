@@ -2,7 +2,7 @@
 
 Vietify lấy phiên âm IPA của tiếng Anh từ eSpeak NG (mặc định là giọng Mỹ `en-us`, có thêm giọng Anh `en-gb`) rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn, kể cả chữ tiếng Việt không có) và **Thuần Việt** (đổi hết sang âm Việt, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
-Vietify không ghi trọng âm và độ dài của nguyên âm. Nếu câu tiếng Anh có chen từ tiếng Pháp, bạn đặt từ đó trong `<fr>…</fr>` để Vietify đọc theo kiểu Pháp.
+Vietify viết HOA tiếng được nhấn (*banana* là `ba-NA-nơ`, xem [EN-122](#en-122)), dòng IPA có hiện dấu nhấn `ˈ`. Vietify không ghi độ dài của nguyên âm. Nếu câu tiếng Anh có chen từ tiếng Pháp, bạn đặt từ đó trong `<fr>…</fr>` để Vietify đọc theo kiểu Pháp.
 
 ## Bảng tra nhanh {#en-table}
 
@@ -106,7 +106,7 @@ Tiếng Việt cũng từng vay từ tiếng Pháp như vậy (*ga* từ *gare*)
 
 ## EN-114 · Bật hơi, trọng âm, độ dài {#en-114}
 
-**Tóm tắt:** `t` bật hơi ở đầu tiếng được nhấn và phiên âm là `th` (*tin* thành `thin`, còn *stop* vẫn là `t`). Vietify không ghi trọng âm và độ dài.
+**Tóm tắt:** `t` bật hơi ở đầu tiếng được nhấn và phiên âm là `th` (*tin* thành `thin`, còn *stop* vẫn là `t`). Tiếng được nhấn viết HOA (EN-122); độ dài nguyên âm không được ghi.
 
 Tiếng Việt có đúng âm [tʰ] này, nên `th` là chữ đúng nhất.
 
@@ -143,3 +143,11 @@ Tiếng Việt có đúng âm [tʰ] này, nên `th` là chữ đúng nhất.
 **Tóm tắt:** phụ âm + `j`/`w` + nguyên âm, nếu đứng ngay trước một nguyên âm khác, vẫn đi chung một tiếng (*continuation* thành `cân-thi-niu-ây-shân`); phụ âm không bị tách ra.
 
 **Người Việt hay đọc sai:** {âm} tách phụ âm khỏi `y`/`w` thành hai tiếng (*continuation* thành "con-ti-nu-ây-sân"). **Sửa:** đọc phụ âm dính liền với `y`/`w` trong một nhịp: *-nuation* gần "niu-ây-shân".
+
+## EN-122 · Trọng âm: tiếng viết HOA {#en-122}
+
+**Tóm tắt:** tiếng được nhấn viết HOA (*banana* là `ba-NA-nơ`); dòng IPA đánh dấu `ˈ` ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.
+
+**Cách đọc:** tiếng Anh dồn sức vào tiếng được nhấn: đọc tiếng đó to hơn, dài hơn, giọng hơi cao lên rồi hạ xuống. Các tiếng không nhấn đọc nhanh và nhẹ, nguyên âm co lại thành `ơ` thật ngắn (chữ `ơ` cuối trong `ba-NA-nơ`). Vì vậy câu tiếng Anh có nhịp mạnh, nhẹ xen nhau, không đều như tiếng Việt. Đổi chỗ nhấn có thể đổi nghĩa: *REcord* (danh từ, bản ghi) và *reCORD* (động từ, ghi lại). Từ dài có thể có thêm một chỗ nhấn phụ (*photograph*); Vietify chỉ viết hoa chỗ nhấn chính: `PHÂU-đơc-rap`. Các từ nhỏ như *the*, *to*, *a* thường không được nhấn.
+
+**Người Việt hay đọc sai:** {âm} đọc tiếng viết HOA bằng dấu sắc, hoặc đọc mọi tiếng to rõ như nhau (*banana* thành "ba-na-na"). **Sửa:** tiếng HOA không phải dấu thanh, chỉ đọc to và dài hơn; các tiếng còn lại đọc lướt, `ơ` thật ngắn.

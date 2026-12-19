@@ -2,7 +2,7 @@
 
 Vietify lấy phiên âm IPA của tiếng Tây Ban Nha từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai giọng: Tây Ban Nha (`es-es`, có âm θ và phân biệt ll với y) và Mỹ Latinh (`es-419`, không có θ, ll đọc như y). Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn) và **Thuần Việt** (đổi hết sang âm Việt gần nhất, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
-Tiếng Tây Ban Nha chỉ có năm nguyên âm, và nguyên âm không nhấn vẫn đọc rõ, nên phần nguyên âm rất dễ viết. Vietify không ghi trọng âm.
+Tiếng Tây Ban Nha chỉ có năm nguyên âm, và nguyên âm không nhấn vẫn đọc rõ, nên phần nguyên âm rất dễ viết. Vietify viết HOA tiếng được nhấn (*término* là `TÊR-mi-nô`, xem [ES-108](#es-108)), dòng IPA có hiện dấu nhấn `ˈ`.
 
 ## Bảng tra nhanh {#es-table}
 
@@ -73,3 +73,11 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 **Tóm tắt:** pr, tr, bl, fl... không đứng đầu một tiếng Việt được: phụ âm đầu tách thành tiếng riêng, Sát âm để đứng một mình, Thuần Việt thêm `ơ` (*tres* thành `t-rês` / `tơ-rêt`).
 
 **Người Việt hay đọc sai:** {âm} chen `ơ` rõ vào giữa (*tres* thành "tơ-rét"). **Sửa:** đọc liền `t` với `r` trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
+
+## ES-108 · Trọng âm: tiếng viết HOA {#es-108}
+
+**Tóm tắt:** tiếng được nhấn viết HOA (*término* là `TÊR-mi-nô`); dòng IPA đánh dấu `ˈ` ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.
+
+**Cách đọc:** tiếng Tây Ban Nha đọc các tiếng đều nhau như tiếng Việt; tiếng được nhấn chỉ to hơn và dài hơn một chút. Khác tiếng Anh và tiếng Nga, nguyên âm không nhấn vẫn đọc rõ và đủ: *banana* tiếng Tây Ban Nha là "ba-NA-na", không phải "ba-NA-nơ". Chỗ nhấn đổi nghĩa của từ: *término* (điểm cuối), *termino* (tôi kết thúc), *terminó* (anh ấy đã kết thúc); *papa* (khoai tây) và *papá* (bố). Cách đoán từ chữ viết: chữ có dấu (*á é í ó ú*) là tiếng được nhấn; không có dấu thì từ tận cùng bằng nguyên âm, `n` hoặc `s` nhấn ở tiếng áp chót, các từ khác nhấn ở tiếng cuối.
+
+**Người Việt hay đọc sai:** {chữ} đọc dấu trên chữ Tây Ban Nha (*papá*) thành dấu sắc tiếng Việt. **Sửa:** dấu đó chỉ cho biết tiếng nào được nhấn: *papá* đọc "pa-PA", tiếng sau to và dài hơn, giọng không vút lên.

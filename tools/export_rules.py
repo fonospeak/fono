@@ -138,7 +138,6 @@ REGISTRY_EXPORT = [
         "inputKind": language.input_kind,
         "espeakVoice": language.espeak_voice,
         "withStress": language.with_stress,
-        "ipaLineDropsStress": language.ipa_line_drops_stress,
         "uppercaseStress": language.uppercase_stress,
         "ttsVoice": language.tts_voice,
         "aliases": list(language.aliases),

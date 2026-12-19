@@ -2,7 +2,7 @@
 
 Vietify lấy phiên âm IPA của tiếng Đức từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: **Sát âm** (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và **Thuần Việt** (đổi hết sang âm Việt gần nhất, thêm `ơ` khi cần). Xem thêm [Cách Vietify hoạt động](chung.html).
 
-Vietify không ghi trọng âm. Độ dài nguyên âm thì chỉ Sát âm ghi, bằng dấu `:` (*Staat* là `sh-ta:t`, *Stadt* là `sh-tat`); Thuần Việt viết hai từ này giống nhau.
+Vietify viết HOA tiếng được nhấn (*Bahnhof* là `BAN-hôp`, xem [DE-112](#de-112)), dòng IPA có hiện dấu nhấn `ˈ`. Độ dài nguyên âm thì chỉ Sát âm ghi, bằng dấu `:` (*Staat* là `sh-ta:t`, *Stadt* là `sh-tat`); Thuần Việt viết hai từ này giống nhau.
 
 ## Bảng tra nhanh {#de-table}
 
@@ -92,7 +92,7 @@ Giống cách tiếng Việt bỏ r cuối khi vay từ nước ngoài. Bảng �
 
 ## DE-110 · Bật hơi, âm ngắt ở họng, trọng âm {#de-110}
 
-**Tóm tắt:** `t` bật hơi ở đầu tiếng được nhấn (không đứng sau `s`/`ʃ`) phiên âm là `th`; `p`, `k` bật hơi thì Sát âm viết là `p'`, `k'`. Âm ngắt ở họng trước nguyên âm bị bỏ; trọng âm không được ghi.
+**Tóm tắt:** `t` bật hơi ở đầu tiếng được nhấn (không đứng sau `s`/`ʃ`) phiên âm là `th`; `p`, `k` bật hơi thì Sát âm viết là `p'`, `k'`. Âm ngắt ở họng trước nguyên âm bị bỏ; tiếng được nhấn viết HOA (DE-112).
 
 **Người Việt hay đọc sai:** {âm} đọc `p t k` không bật hơi như tiếng Việt. **Sửa:** đặt tay trước miệng, đọc *Tag*, *Paar*, *kalt* phải thấy hơi phả vào tay.
 
@@ -101,3 +101,11 @@ Giống cách tiếng Việt bỏ r cuối khi vay từ nước ngoài. Bảng �
 **Tóm tắt:** eSpeak có một âm riêng cho *ur* (*Burg*, *durch*) mà IPA không có ký hiệu; Vietify đọc là `ʊ` + r, viết là `ươ`.
 
 **Người Việt hay đọc sai:** {chữ} đọc *ur* thành "ua" hoặc "u-rơ" (*durch* thành "đu-rơ-ch"). **Sửa:** tròn môi ở `u` rồi lướt nhẹ sang `ơ`, như `ươ` trong *người*.
+
+## DE-112 · Trọng âm: tiếng viết HOA {#de-112}
+
+**Tóm tắt:** tiếng được nhấn viết HOA (*Bahnhof* là `BAN-hôp`); dòng IPA đánh dấu `ˈ` ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.
+
+**Cách đọc:** như tiếng Anh, tiếng Đức đọc tiếng được nhấn to hơn, rõ hơn; các tiếng khác nhẹ đi. Trọng âm thường rơi vào tiếng đầu của gốc từ (*BAHN-hof*). Các tiền tố *be-*, *ge-*, *ver-*, *er-*, *ent-*, *zer-* không bao giờ được nhấn, nên chỗ nhấn là tiếng ngay sau (*be-KOM-men*, *ver-STE-hen*). Đuôi không nhấn *-e*, *-en*, *-er* đọc rất nhẹ (`ơ`, `a`). Từ mượn thường nhấn ở cuối (*Universität* là `u-ni-ve-zi-THET`). Khi `r` đọc thành `ơ` (*Garten*), `ơ` thuộc cùng tiếng được nhấn nên cũng viết hoa: `GA-Ơ-tân`.
+
+**Người Việt hay đọc sai:** {âm} nhấn vào tiền tố (*verstehen* nhấn ở "phe"), hoặc đọc tiếng HOA bằng dấu sắc. **Sửa:** đọc lướt tiền tố, nhấn tiếng sau nó: *ver-STE-hen*; tiếng HOA chỉ đọc to và dài hơn, giọng không vút lên như dấu sắc.

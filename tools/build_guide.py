@@ -48,6 +48,8 @@ PAGES = {
     "tieng-viet": ([], None, "Chữ và âm tiếng Việt"),
 }
 NAV = ["chung", "fr", "en", "de", "es", "ru", "zh", "ja", "ko", "tieng-viet"]
+# the section a capital (stressed) syllable links to, per page that writes stress in capitals (GEN-022)
+STRESS = {"en": "EN-122", "de": "DE-112", "es": "ES-108", "ru": "RU-108"}
 KINDS = {"onset": "đầu", "medial": "giữa", "nucleus": "vần", "coda": "cuối"}
 RECORD_ID = re.compile(r"^[A-Z]{2,3}-\d{3}$")
 
@@ -347,10 +349,12 @@ def build_page(code, index):
                 guide["covers"].setdefault(f"{kind} {symbol}", []).append(rid)
 
     if code == "chung":
-        guide["special"] = {"epen": "VI-004", "unknown": "GEN-008", "silent": "GEN-006"}
-        for name, rid in guide["special"].items():
-            if rid not in guide["records"]:
-                fail(f"chung: special case {name} needs section {rid}")
+        guide["special"] = {"epen": "VI-004", "unknown": "GEN-008", "silent": "GEN-006", "stress": "GEN-022"}
+    if code in STRESS:
+        guide.setdefault("special", {})["stress"] = STRESS[code]
+    for name, rid in guide.get("special", {}).items():
+        if rid not in guide["records"]:
+            fail(f"{code}: special case {name} needs section {rid}")
     index[code] = guide
     (OUT / f"{code}.html").write_text(page_html(code, title, "\n".join(body), toc), encoding="utf-8")
 

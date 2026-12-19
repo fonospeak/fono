@@ -2,7 +2,7 @@ import { groupsFor, loadEspeak, VOICES } from "../espeak/engine.js";
 import { createWebSpeech, stripMarkers } from "../speech/webspeech.js";
 import { LANGUAGES, PHONEMIZED_LANGUAGES, formatBatch, processLines, textToVietifyTrace } from "../api.js";
 import { columnContent, columnSlice, createExplainer, ipaContent, ipaSlice } from "./explain-ui.js";
-import { wordSpans } from "./explain.js";
+import { loadGuide, stressRecord, wordSpans } from "./explain.js";
 import { EXAMPLES, HINTED } from "./examples.js";
 import { scriptProblem } from "./scripts.js";
 import { dictionarySize, hasOriginalScript, stripMarks, isLoaded as scriptLoaded, needsDictionary, needsRomanization, romanize } from "../script/index.js";
@@ -23,7 +23,7 @@ const els = {
   text: $("text"), language: $("language"), modes: $("modes"), convert: $("convert"), convertHint: $("convert-hint"),
   status: $("status"), results: $("results"), notes: $("notes"), speak: $("speak"), speakLabel: $("speak-label"),
   file: $("file"), browse: $("browse"), textClear: $("text-clear"), fileLabel: $("file-label"), hint: $("hint"), examples: $("examples"),
-  viewSwitch: $("view-switch"), copyLink: $("copy-link"), linkNote: $("link-note"), hoverHint: $("hover-hint"),
+  viewSwitch: $("view-switch"), copyLink: $("copy-link"), linkNote: $("link-note"), hoverHint: $("hover-hint"), stressHint: $("stress-hint"), stressHow: $("stress-how"),
   guide: $("guide-drawer"), guideFrame: $("guide-frame"), guideClose: $("guide-close"), guideOpen: $("guide-open"), guideLink: $("guide-link"),
   langOptions: $("lang-options"), optionsBox: $("lang-options-box"), optionsSummary: $("lang-options-summary"),
   drop: $("drop"), flags: $("flags"), intro: $("intro"), introTry: $("intro-try"), introClose: $("intro-close"),
@@ -400,6 +400,8 @@ function updateViewSwitch() {
   els.linkNote.hidden = els.copyLink.hidden;
   // "hover a sound" until the user has done it once; a file list has no sounds to hover
   els.hoverHint.hidden = !has || (state.lastSource.file && state.view === "all") || store.get("vietify.hoverSeen") === "1";
+  // capitals mark the stressed syllable (GEN-022): say so, with a link to how that language's stress sounds
+  els.stressHint.hidden = !has || !getLanguage(state.lastSource.language).uppercaseStress;
 }
 
 /** The lines of a trace as words, so a selected word lights up its counterparts, or null when the word counts differ. */
@@ -1038,6 +1040,10 @@ function openGuide(file = "chung.html", anchor = "") {
 }
 function closeGuide() { els.guide.hidden = true; els.guideFrame.removeAttribute("src"); }
 els.guideOpen.addEventListener("click", () => openGuide());
+els.stressHow.addEventListener("click", async () => {
+  const record = stressRecord(await loadGuide(), state.lastSource.language);
+  if (record) openGuide(record.file, record.anchor);
+});
 els.guideClose.addEventListener("click", closeGuide);
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape") return;

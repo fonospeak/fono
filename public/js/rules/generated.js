@@ -4683,8 +4683,7 @@ export const REGISTRY = [
   "inputKind": "text",
   "espeakVoice": "en-gb",
   "withStress": true,
-  "ipaLineDropsStress": true,
-  "uppercaseStress": false,
+  "uppercaseStress": true,
   "ttsVoice": "en-gb",
   "aliases": []
  },
@@ -4694,8 +4693,7 @@ export const REGISTRY = [
   "inputKind": "text",
   "espeakVoice": "en-us",
   "withStress": true,
-  "ipaLineDropsStress": true,
-  "uppercaseStress": false,
+  "uppercaseStress": true,
   "ttsVoice": "en-us",
   "aliases": []
  },
@@ -4705,7 +4703,6 @@ export const REGISTRY = [
   "inputKind": "text",
   "espeakVoice": "fr-fr",
   "withStress": false,
-  "ipaLineDropsStress": false,
   "uppercaseStress": false,
   "ttsVoice": "fr-fr",
   "aliases": []
@@ -4716,8 +4713,7 @@ export const REGISTRY = [
   "inputKind": "text",
   "espeakVoice": "de",
   "withStress": true,
-  "ipaLineDropsStress": true,
-  "uppercaseStress": false,
+  "uppercaseStress": true,
   "ttsVoice": "de",
   "aliases": []
  },
@@ -4727,8 +4723,7 @@ export const REGISTRY = [
   "inputKind": "text",
   "espeakVoice": "es",
   "withStress": true,
-  "ipaLineDropsStress": true,
-  "uppercaseStress": false,
+  "uppercaseStress": true,
   "ttsVoice": "es",
   "aliases": []
  },
@@ -4738,8 +4733,7 @@ export const REGISTRY = [
   "inputKind": "text",
   "espeakVoice": "es-419",
   "withStress": true,
-  "ipaLineDropsStress": true,
-  "uppercaseStress": false,
+  "uppercaseStress": true,
   "ttsVoice": "es-419",
   "aliases": []
  },
@@ -4749,7 +4743,6 @@ export const REGISTRY = [
   "inputKind": "text",
   "espeakVoice": "ru",
   "withStress": true,
-  "ipaLineDropsStress": false,
   "uppercaseStress": true,
   "ttsVoice": "ru",
   "aliases": []
@@ -4760,7 +4753,6 @@ export const REGISTRY = [
   "inputKind": "pinyin",
   "espeakVoice": null,
   "withStress": false,
-  "ipaLineDropsStress": false,
   "uppercaseStress": false,
   "ttsVoice": "cmn",
   "aliases": [
@@ -4773,7 +4765,6 @@ export const REGISTRY = [
   "inputKind": "hepburn",
   "espeakVoice": null,
   "withStress": false,
-  "ipaLineDropsStress": false,
   "uppercaseStress": false,
   "ttsVoice": "ja",
   "aliases": []
@@ -4784,7 +4775,6 @@ export const REGISTRY = [
   "inputKind": "hangul",
   "espeakVoice": null,
   "withStress": false,
-  "ipaLineDropsStress": false,
   "uppercaseStress": false,
   "ttsVoice": "ko",
   "aliases": []
@@ -4795,7 +4785,6 @@ export const REGISTRY = [
   "inputKind": "ipa",
   "espeakVoice": null,
   "withStress": false,
-  "ipaLineDropsStress": false,
   "uppercaseStress": false,
   "ttsVoice": null,
   "aliases": []

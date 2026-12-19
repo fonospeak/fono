@@ -58,6 +58,8 @@ Type or paste text, or drop / browse a UTF-8 `.txt` file. Mandarin takes **Chine
 
 Some languages have **options** (shown under the language): French liaison and `r`, English words inside French text, Mandarin tone sandhi, Japanese long vowels and spelling, Korean sound rules across a space. They are the CLI's `-o name=value`.
 
+For English, German, Spanish and Russian the **stressed syllable is in capitals** (*computer* → `câm-PIU-đơ`, *término* → `TÊR-mi-nô`), and the IPA line shows the stress marks. The guide explains how each language's stress sounds (the link under the result, or hover a capital syllable).
+
 A loaded **file** is converted line by line (IPA, native and close for every line) and can be downloaded as a `.txt`.
 
 ### 3. Convert, listen, compare

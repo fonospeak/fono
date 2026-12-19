@@ -45,8 +45,9 @@ function markLongVowel(vie) {
   return vie + ":";
 }
 
-/** Upper case the Latin letters only; an IPA letter that close keeps (U+0250-02AF) stays (RU-108). */
-const upperLatin = (text) => [...text].map((c) => (c >= "ɐ" && c <= "ʯ" ? c : c.toUpperCase())).join("");
+/** Upper case the Latin letters only (a-z with any accent, đ); an IPA letter that close keeps (θ ð ʃ) stays (GEN-022). */
+const isLatin = (c) => /[a-zA-ZđĐ]/u.test(c.normalize("NFD")[0]);
+const upperLatin = (text) => [...text].map((c) => (isLatin(c) ? c.toUpperCase() : c)).join("");
 
 /** Letters of a spelled syllable with the pieces (slot ids, `syllable.pc`) each came from. */
 function tagSegments(vie, segs, pc) {

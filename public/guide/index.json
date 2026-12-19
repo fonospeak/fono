@@ -110,7 +110,7 @@
    "FR-114": {
     "title": "FR-114 · Trọng âm và độ dài",
     "cls": "adapted",
-    "summary": "trọng âm tiếng Pháp (luôn ở tiếng cuối) không được đánh dấu, độ dài nguyên âm cũng bỏ qua.",
+    "summary": "trọng âm tiếng Pháp rơi vào tiếng cuối của cả cụm từ, không phải của từng từ, nên Vietify không đánh dấu. Độ dài nguyên âm cũng bỏ qua.",
     "anchor": "fr-114",
     "pitfall_kind": "sound",
     "pitfall": "nhấn tiếng đầu như tiếng Anh, hoặc nhấn đều mọi tiếng như tiếng Việt."
@@ -452,7 +452,7 @@
    "EN-114": {
     "title": "EN-114 · Bật hơi, trọng âm, độ dài",
     "cls": "adapted",
-    "summary": "<code>t</code> bật hơi ở đầu tiếng được nhấn và phiên âm là <code>th</code> (<em>tin</em> thành <code>thin</code>, còn <em>stop</em> vẫn là <code>t</code>). Vietify không ghi trọng âm và độ dài.",
+    "summary": "<code>t</code> bật hơi ở đầu tiếng được nhấn và phiên âm là <code>th</code> (<em>tin</em> thành <code>thin</code>, còn <em>stop</em> vẫn là <code>t</code>). Tiếng được nhấn viết HOA (EN-122); độ dài nguyên âm không được ghi.",
     "anchor": "en-114",
     "pitfall_kind": "sound",
     "pitfall": "đọc <code>p t k</code> đầu tiếng được nhấn không bật hơi, nên <em>pin</em> nghe như <em>bin</em>."
@@ -496,6 +496,14 @@
     "anchor": "en-121",
     "pitfall_kind": "sound",
     "pitfall": "tách phụ âm khỏi <code>y</code>/<code>w</code> thành hai tiếng (<em>continuation</em> thành \"con-ti-nu-ây-sân\")."
+   },
+   "EN-122": {
+    "title": "EN-122 · Trọng âm: tiếng viết HOA",
+    "cls": "adapted",
+    "summary": "tiếng được nhấn viết HOA (<em>banana</em> là <code>ba-NA-nơ</code>); dòng IPA đánh dấu <code>ˈ</code> ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.",
+    "anchor": "en-122",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc tiếng viết HOA bằng dấu sắc, hoặc đọc mọi tiếng to rõ như nhau (<em>banana</em> thành \"ba-na-na\")."
    }
   },
   "covers": {
@@ -726,6 +734,9 @@
    "coda l": [
     "EN-116"
    ]
+  },
+  "special": {
+   "stress": "EN-122"
   }
  },
  "de": {
@@ -833,7 +844,7 @@
    "DE-110": {
     "title": "DE-110 · Bật hơi, âm ngắt ở họng, trọng âm",
     "cls": "adapted",
-    "summary": "<code>t</code> bật hơi ở đầu tiếng được nhấn (không đứng sau <code>s</code>/<code>ʃ</code>) phiên âm là <code>th</code>; <code>p</code>, <code>k</code> bật hơi thì Sát âm viết là <code>p'</code>, <code>k'</code>. Âm ngắt ở họng trước nguyên âm bị bỏ; trọng âm không được ghi.",
+    "summary": "<code>t</code> bật hơi ở đầu tiếng được nhấn (không đứng sau <code>s</code>/<code>ʃ</code>) phiên âm là <code>th</code>; <code>p</code>, <code>k</code> bật hơi thì Sát âm viết là <code>p'</code>, <code>k'</code>. Âm ngắt ở họng trước nguyên âm bị bỏ; tiếng được nhấn viết HOA (DE-112).",
     "anchor": "de-110",
     "pitfall_kind": "sound",
     "pitfall": "đọc <code>p t k</code> không bật hơi như tiếng Việt."
@@ -845,6 +856,14 @@
     "anchor": "de-111",
     "pitfall_kind": "letter",
     "pitfall": "đọc <em>ur</em> thành \"ua\" hoặc \"u-rơ\" (<em>durch</em> thành \"đu-rơ-ch\")."
+   },
+   "DE-112": {
+    "title": "DE-112 · Trọng âm: tiếng viết HOA",
+    "cls": "adapted",
+    "summary": "tiếng được nhấn viết HOA (<em>Bahnhof</em> là <code>BAN-hôp</code>); dòng IPA đánh dấu <code>ˈ</code> ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.",
+    "anchor": "de-112",
+    "pitfall_kind": "sound",
+    "pitfall": "nhấn vào tiền tố (<em>verstehen</em> nhấn ở \"phe\"), hoặc đọc tiếng HOA bằng dấu sắc."
    }
   },
   "covers": {
@@ -1055,6 +1074,9 @@
    "onset kʰ": [
     "DE-110"
    ]
+  },
+  "special": {
+   "stress": "DE-112"
   }
  },
  "es": {
@@ -1140,6 +1162,14 @@
     "anchor": "es-107",
     "pitfall_kind": "sound",
     "pitfall": "chen <code>ơ</code> rõ vào giữa (<em>tres</em> thành \"tơ-rét\")."
+   },
+   "ES-108": {
+    "title": "ES-108 · Trọng âm: tiếng viết HOA",
+    "cls": "adapted",
+    "summary": "tiếng được nhấn viết HOA (<em>término</em> là <code>TÊR-mi-nô</code>); dòng IPA đánh dấu <code>ˈ</code> ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.",
+    "anchor": "es-108",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc dấu trên chữ Tây Ban Nha (<em>papá</em>) thành dấu sắc tiếng Việt."
    }
   },
   "covers": {
@@ -1298,6 +1328,9 @@
    "onset ʝ": [
     "ES-106"
    ]
+  },
+  "special": {
+   "stress": "ES-108"
   }
  },
  "ru": {
@@ -1384,7 +1417,7 @@
     "summary": "từ có từ hai nguyên âm trở lên thì tiếng được nhấn viết HOA (<em>ma-la-CÔ</em>); dòng IPA hiện dấu nhấn. Trọng âm không bao giờ thành thanh điệu.",
     "anchor": "ru-108",
     "pitfall_kind": "sound",
-    "pitfall": "đọc mọi tiếng đều nhau."
+    "pitfall": "đọc mọi tiếng đều nhau, hoặc đọc tiếng HOA bằng dấu sắc."
    },
    "RU-109": {
     "title": "RU-109 · Âm r rung",
@@ -1625,6 +1658,9 @@
    "coda r": [
     "RU-109"
    ]
+  },
+  "special": {
+   "stress": "RU-108"
   }
  },
  "zh": {
@@ -2473,6 +2509,14 @@
     "summary": "ngôn ngữ không có thanh điệu thì Vietify không đánh dấu thanh. Chỉ tiếng Trung giữ thanh, ghi bằng dấu thanh tiếng Việt.",
     "anchor": "vi-003"
    },
+   "GEN-022": {
+    "title": "GEN-022 · Trọng âm: tiếng viết HOA",
+    "cls": "general",
+    "summary": "với tiếng Anh, Đức, Tây Ban Nha và Nga, tiếng được nhấn viết HOA (<em>computer</em> là <code>câm-PIU-đơ</code>), dòng IPA có dấu <code>ˈ</code>. Từ chỉ có một nguyên âm thì không viết hoa.",
+    "anchor": "gen-022",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc tiếng viết HOA bằng dấu sắc."
+   },
    "GEN-009": {
     "title": "GEN-009 · Quy ước chung",
     "cls": "general",
@@ -2536,7 +2580,8 @@
   "special": {
    "epen": "VI-004",
    "unknown": "GEN-008",
-   "silent": "GEN-006"
+   "silent": "GEN-006",
+   "stress": "GEN-022"
   }
  },
  "tieng-viet": {

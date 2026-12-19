@@ -47,7 +47,26 @@ Ví dụ: *stop* → Thuần Việt `xơ-top`, Sát âm `x-top`. Chữ `ơ` này
 
 **Tóm tắt:** ngôn ngữ không có thanh điệu thì Vietify không đánh dấu thanh. Chỉ tiếng Trung giữ thanh, ghi bằng dấu thanh tiếng Việt.
 
-Trọng âm (tiếng được nhấn mạnh) không bao giờ thành dấu thanh. Riêng tiếng Nga, tiếng được nhấn viết bằng chữ in hoa.
+Trọng âm (tiếng được nhấn mạnh) không bao giờ thành dấu thanh. Với tiếng Anh, Đức, Tây Ban Nha và Nga, tiếng được nhấn viết bằng chữ in hoa (GEN-022).
+
+## GEN-022 · Trọng âm: tiếng viết HOA {#gen-022}
+
+**Tóm tắt:** với tiếng Anh, Đức, Tây Ban Nha và Nga, tiếng được nhấn viết HOA (*computer* là `câm-PIU-đơ`), dòng IPA có dấu `ˈ`. Từ chỉ có một nguyên âm thì không viết hoa.
+
+Tiếng HOA không phải dấu thanh: bạn đọc tiếng đó to hơn và dài hơn, giọng không vút lên như dấu sắc. Mỗi ngôn ngữ nhấn theo một kiểu riêng:
+
+| Ngôn ngữ | Trọng âm nghe thế nào | Vietify ghi |
+|---|---|---|
+| Anh | nhịp mạnh, nhẹ xen nhau; tiếng không nhấn co lại thành `ơ`; đổi chỗ nhấn có thể đổi nghĩa ([EN-122](en.html#en-122)) | viết HOA |
+| Đức | thường ở tiếng đầu của gốc từ; tiền tố *be-*, *ver-* không bao giờ được nhấn ([DE-112](de.html#de-112)) | viết HOA |
+| Tây Ban Nha | các tiếng đều nhau, nguyên âm vẫn rõ; tiếng nhấn chỉ to hơn; dấu trên chữ (*á*) chỉ chỗ nhấn ([ES-108](es.html#es-108)) | viết HOA |
+| Nga | rơi vào bất kỳ tiếng nào; nguyên âm không nhấn đổi âm (`о` thành `a`) ([RU-108](ru.html#ru-108)) | viết HOA |
+| Pháp | nhẹ, ở tiếng cuối của cả cụm từ ([FR-114](fr.html#fr-114)) | không ghi |
+| Nhật | không nhấn mạnh mà đổi cao độ: *hashi* giọng cao rồi thấp là "đũa", thấp rồi cao là "cầu" | không ghi |
+| Hàn | giọng Seoul không có trọng âm từ; cả cụm có ngữ điệu chung | không ghi |
+| Trung | không có trọng âm từ; mỗi tiếng có thanh điệu riêng | ghi thanh bằng dấu thanh tiếng Việt (VI-003) |
+
+**Người Việt hay đọc sai:** {âm} đọc tiếng viết HOA bằng dấu sắc. **Sửa:** giữ giọng ngang, chỉ đọc tiếng đó to hơn và dài hơn.
 
 ## GEN-009 · Quy ước chung {#gen-009}
 

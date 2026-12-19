@@ -153,6 +153,26 @@ await scenario("hover card: the mistake Vietnamese speakers make, with its kind;
   assert.ok(j.includes("đọc gi thành z"), j);
 });
 
+await scenario("stress: capitals get a hint and a card that open the language's stress section; French has none", async (page) => {
+  await setLanguage(page, "en-us");
+  await typeText(page, "computer");
+  await rows(page);
+  assert.equal(await page.$eval("#stress-hint", (el) => el.hidden), false);
+  await page.evaluate(() => [...document.querySelectorAll("#results .line.native .u")].find((n) => n.textContent === "IU")
+    .dispatchEvent(new MouseEvent("mouseover", { bubbles: true })));
+  await page.waitForFunction(() => document.querySelector(".tip") && !document.querySelector(".tip").hidden);
+  const card = await text(page, ".tip");
+  assert.ok(card.includes("tiếng được nhấn") && card.includes("EN-122"), card);
+  await page.click("#stress-how");
+  await page.waitForFunction(() => !document.getElementById("guide-drawer").hidden);
+  const src = await page.$eval("#guide-frame", (el) => el.getAttribute("src"));
+  assert.ok(src.includes("en.html") && src.endsWith("#en-122"), src);
+  await page.keyboard.press("Escape");
+  await setLanguage(page, "fr");
+  await typeText(page, "Bonjour");
+  await page.waitForFunction(() => document.getElementById("stress-hint").hidden);
+});
+
 await scenario("feedback: the card link fills an issue with the text; the footer links the issues", async (page) => {
   await setLanguage(page, "fr");
   await typeText(page, "Bonjour");

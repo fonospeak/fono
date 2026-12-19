@@ -23,7 +23,7 @@ EXTRA = {
         "I have 3 apples and 19,99 dollars", "It costs 1.5 million.", "(wow) really?!",
         "Yes — no… maybe; \"quoted\" text", "water\nbutter\n\nmarket", "A", "x", "!!!", "  spaces   around  ",
         "Worcestershire", "squirrel", "rhythm", "thought through", "knowledge", "cat's", "e-mail", "don't",
-        "tin stop attack", "Say <fr>bon ami</fr> now", "I like <fr>le café</fr>.",
+        "tin stop attack", "computer photography", "authentic thinking", "banana university", "Say <fr>bon ami</fr> now", "I like <fr>le café</fr>.",
     ],
     "en-gb": ["Hello world", "Schedule a laboratory", "Birmingham, England.", "water"],
     "fr": [
@@ -38,8 +38,8 @@ EXTRA = {
         ("deux amis il est arrivé", {"fr.liaison": "arrow"}),
     ],
     "de": ["Jörg ist hier", "Hamburg Kopf Platz", "Guten Tag", "Ich habe einen Hund", "Schönes Mädchen", "Straße und Bücher", "Wir fahren nach Hause.",
-           "Katze und Zeit", "Tisch, Stadt, Staat"],
-    "es-es": ["pingüino caldo", "Hola amigo", "ciudad", "Hola mundo", "zapato y cielo", "La calle y el llavero", "Europa, ñandú", "tengo un perro"],
+           "Katze und Zeit", "Tisch, Stadt, Staat", "Bahnhof Universität", "Horizont Garten"],
+    "es-es": ["pingüino caldo", "Hola amigo", "ciudad", "Hola mundo", "zapato y cielo", "La calle y el llavero", "Europa, ñandú", "tengo un perro", "término termino terminó", "Perú Roma cerveza"],
     "es-419": ["Hola mundo", "zapato y cielo", "La calle y el llavero", "Europa, ñandú"],
     "ru": ["из дома", "от бабушки, под столом", "я иду в магазин", "над городом", "Привет, мир", "Спасибо", "Я люблю тебя!", "Щи да каша", "Объявление", "в школе", "к дому", "молоко"],
     "ch": [

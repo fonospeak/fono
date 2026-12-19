@@ -101,10 +101,4 @@ export class EspeakEngine extends IpaEngine {
     }
     return pronunciation;
   }
-
-  /** The IPA shown to the user: eSpeak is asked for stress marks (EN-114 uses them) but the IPA line never shows them. */
-  displayIpa(pronunciation, ctx) {
-    if (languageOf(ctx).ipaLineDropsStress) return pronunciation.replaceAll("ˈ", "").replaceAll("ˌ", "");
-    return pronunciation;
-  }
 }
