@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng Hindi</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="chung.html">Cách Vietify hoạt động</a> <a href="fr.html">Tiếng Pháp</a> <a href="en.html">Tiếng Anh</a> <a href="de.html">Tiếng Đức</a> <a href="es.html">Tiếng Tây Ban Nha</a> <a href="ru.html">Tiếng Nga</a> <a href="it.html">Tiếng Ý</a> <a href="pt.html">Tiếng Bồ Đào Nha</a> <a href="hi.html" aria-current="page">Tiếng Hindi</a> <a href="zh.html">Tiếng Trung (chữ Hán, pinyin)</a> <a href="ja.html">Tiếng Nhật (kanji, kana, romaji)</a> <a href="ko.html">Tiếng Hàn (Hangul)</a> <a href="tieng-viet.html">Chữ và âm tiếng Việt</a></nav>
+<main>
+<ul class="toc"><li><a href="#hi-table">Bảng tra nhanh</a></li><li><a href="#hi-001">HI-001 · त द là t đ</a></li><li><a href="#hi-002">HI-002 · व là v</a></li><li><a href="#hi-003">HI-003 · ट: âm uốn lưỡi viết tr</a></li><li><a href="#hi-004">HI-004 · ण viết là n</a></li><li><a href="#hi-005">HI-005 · ख़ ग़: kh và g</a></li><li><a href="#hi-006">HI-006 · Âm tiếng Việt có sẵn</a></li><li><a href="#hi-101">HI-101 · Âm bật hơi: थ ख फ छ ठ</a></li><li><a href="#hi-102">HI-102 · Âm thở: भ ध घ झ ढ</a></li><li><a href="#hi-103">HI-103 · ड và ड़</a></li><li><a href="#hi-104">HI-104 · च ज và र</a></li><li><a href="#hi-105">HI-105 · Nguyên âm a ngắn, ऐ औ</a></li><li><a href="#hi-106">HI-106 · Nguyên âm mũi và dấu chấm trên đầu chữ</a></li><li><a href="#hi-107">HI-107 · Phụ âm đôi</a></li><li><a href="#hi-108">HI-108 · Không viết HOA, không dấu dài</a></li><li><a href="#hi-109">HI-109 · क़</a></li><li><a href="#hi-110">HI-110 · Âm bật hơi ở cuối tiếng</a></li><li><a href="#hi-111">HI-111 · ह cuối từ không đọc</a></li><li><a href="#hi-112">HI-112 · Âm uốn lưỡi ở cuối tiếng</a></li><li><a href="#hi-113">HI-113 · र, व cuối và vần với य</a></li><li><a href="#hi-114">HI-114 · ष là sh</a></li><li><a href="#hi-115">HI-115 · Các âm cuối khác</a></li></ul>
+<h1>Tiếng Hindi</h1>
+<p>Vietify lấy phiên âm IPA của tiếng Hindi (chữ Devanagari) từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: <strong>Sát âm</strong> (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và <strong>Thuần Việt</strong> (đổi hết sang âm Việt gần nhất, thêm <code>ơ</code> khi cần). Xem thêm <a href="chung.html">Cách Vietify hoạt động</a>. Chữ Urdu chưa được hỗ trợ.</p>
+<p>Tiếng Hindi có nhiều phụ âm hơn tiếng Việt: mỗi âm tắc có bốn dạng (<em>k</em>, <em>kh</em> bật hơi, <em>g</em>, <em>gh</em> thở), và có một dãy âm uốn lưỡi (ट ड ण ड़). Sát âm đánh dấu âm bật hơi và âm thở bằng dấu <code>'</code> (<em>भाई</em> <code>b'a-i</code>); Thuần Việt bỏ dấu đó. Vietify không viết HOA tiếng được nhấn và không đánh dấu nguyên âm dài (HI-108).</p>
+<h2 id="hi-table">Bảng tra nhanh</h2>
+<p>Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị trí, xem từng mục bên dưới).</p>
+<table><thead><tr><th>IPA</th><th>vị trí</th><th>Sát âm</th><th>Thuần Việt</th><th>mục</th></tr></thead><tbody>
+<tr><td>t</td><td>đầu</td><td><code>t</code></td><td><code>t</code></td><td><a href="#hi-001">HI-001</a></td></tr>
+<tr><td>d</td><td>đầu</td><td><code>đ</code></td><td><code>đ</code></td><td><a href="#hi-001">HI-001</a></td></tr>
+<tr><td>ʋ</td><td>đầu</td><td><code>v</code></td><td><code>v</code></td><td><a href="#hi-002">HI-002</a></td></tr>
+<tr><td>ʈ</td><td>đầu</td><td><code>tr</code></td><td><code>tr</code></td><td><a href="#hi-003">HI-003</a></td></tr>
+<tr><td>ɳ</td><td>đầu</td><td><code>n</code></td><td><code>n</code></td><td><a href="#hi-004">HI-004</a></td></tr>
+<tr><td>x</td><td>đầu</td><td><code>kh</code></td><td><code>kh</code></td><td><a href="#hi-005">HI-005</a></td></tr>
+<tr><td>ɣ</td><td>đầu</td><td><code>g</code></td><td><code>g</code></td><td><a href="#hi-005">HI-005</a></td></tr>
+<tr><td>h</td><td>đầu</td><td><code>h</code></td><td><code>h</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>l</td><td>đầu</td><td><code>l</code></td><td><code>l</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>k</td><td>đầu</td><td><code>k</code></td><td><code>k</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>p</td><td>đầu</td><td><code>p</code></td><td><code>p</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>b</td><td>đầu</td><td><code>b</code></td><td><code>b</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>ɡ</td><td>đầu</td><td><code>g</code></td><td><code>g</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>s</td><td>đầu</td><td><code>x</code></td><td><code>x</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>m</td><td>đầu</td><td><code>m</code></td><td><code>m</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>f</td><td>đầu</td><td><code>ph</code></td><td><code>ph</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>n</td><td>đầu</td><td><code>n</code></td><td><code>n</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>a</td><td>vần</td><td><code>a</code></td><td><code>a</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>i</td><td>vần</td><td><code>i</code></td><td><code>i</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>ɪ</td><td>vần</td><td><code>i</code></td><td><code>i</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>u</td><td>vần</td><td><code>u</code></td><td><code>u</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>ʊ</td><td>vần</td><td><code>u</code></td><td><code>u</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>e</td><td>vần</td><td><code>ê</code></td><td><code>ê</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>o</td><td>vần</td><td><code>ô</code></td><td><code>ô</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>m</td><td>cuối</td><td><code>m</code></td><td><code>m</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>n</td><td>cuối</td><td><code>n</code></td><td><code>n</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>ŋ</td><td>cuối</td><td><code>ng</code></td><td><code>ng</code></td><td><a href="#hi-006">HI-006</a></td></tr>
+<tr><td>tʰ</td><td>đầu</td><td><code>th</code></td><td><code>th</code></td><td><a href="#hi-101">HI-101</a></td></tr>
+<tr><td>kʰ</td><td>đầu</td><td><code>k'</code></td><td><code>c</code></td><td><a href="#hi-101">HI-101</a></td></tr>
+<tr><td>pʰ</td><td>đầu</td><td><code>p'</code></td><td><code>p</code></td><td><a href="#hi-101">HI-101</a></td></tr>
+<tr><td>tʃʰ</td><td>đầu</td><td><code>ch'</code></td><td><code>ch</code></td><td><a href="#hi-101">HI-101</a></td></tr>
+<tr><td>ʈʰ</td><td>đầu</td><td><code>tr'</code></td><td><code>tr</code></td><td><a href="#hi-101">HI-101</a></td></tr>
+<tr><td>bʱ</td><td>đầu</td><td><code>b'</code></td><td><code>b</code></td><td><a href="#hi-102">HI-102</a></td></tr>
+<tr><td>dʱ</td><td>đầu</td><td><code>đ'</code></td><td><code>đ</code></td><td><a href="#hi-102">HI-102</a></td></tr>
+<tr><td>ɡʱ</td><td>đầu</td><td><code>g'</code></td><td><code>g</code></td><td><a href="#hi-102">HI-102</a></td></tr>
+<tr><td>dʒʱ</td><td>đầu</td><td><code>dʒ'</code></td><td><code>gi</code></td><td><a href="#hi-102">HI-102</a></td></tr>
+<tr><td>ɖʱ</td><td>đầu</td><td><code>ɖ'</code></td><td><code>đ</code></td><td><a href="#hi-102">HI-102</a></td></tr>
+<tr><td>ɽʱ</td><td>đầu</td><td><code>ɽ'</code></td><td><code>r</code></td><td><a href="#hi-102">HI-102</a></td></tr>
+<tr><td>ɖ</td><td>đầu</td><td><code>ɖ</code></td><td><code>đ</code></td><td><a href="#hi-103">HI-103</a></td></tr>
+<tr><td>ɽ</td><td>đầu</td><td><code>ɽ</code></td><td><code>r</code></td><td><a href="#hi-103">HI-103</a></td></tr>
+<tr><td>ɾ</td><td>đầu</td><td><code>r</code></td><td><code>r</code></td><td><a href="#hi-104">HI-104</a></td></tr>
+<tr><td>dʒ</td><td>đầu</td><td><code>dʒ</code></td><td><code>gi</code></td><td><a href="#hi-104">HI-104</a></td></tr>
+<tr><td>tʃ</td><td>đầu</td><td><code>ch</code></td><td><code>ch</code></td><td><a href="#hi-104">HI-104</a></td></tr>
+<tr><td>ə</td><td>vần</td><td><code>ơ</code></td><td><code>ơ</code></td><td><a href="#hi-105">HI-105</a></td></tr>
+<tr><td>ɛ</td><td>vần</td><td><code>e</code></td><td><code>e</code></td><td><a href="#hi-105">HI-105</a></td></tr>
+<tr><td>ɔ</td><td>vần</td><td><code>o</code></td><td><code>o</code></td><td><a href="#hi-105">HI-105</a></td></tr>
+<tr><td>ã</td><td>vần</td><td><code>ang</code></td><td><code>ang</code></td><td><a href="#hi-106">HI-106</a></td></tr>
+<tr><td>ĩ</td><td>vần</td><td><code>ing</code></td><td><code>ing</code></td><td><a href="#hi-106">HI-106</a></td></tr>
+<tr><td>ũ</td><td>vần</td><td><code>ung</code></td><td><code>ung</code></td><td><a href="#hi-106">HI-106</a></td></tr>
+<tr><td>ẽ</td><td>vần</td><td><code>êng</code></td><td><code>êng</code></td><td><a href="#hi-106">HI-106</a></td></tr>
+<tr><td>õ</td><td>vần</td><td><code>ông</code></td><td><code>ông</code></td><td><a href="#hi-106">HI-106</a></td></tr>
+<tr><td>ɛ̃</td><td>vần</td><td><code>ăng</code></td><td><code>ăng</code></td><td><a href="#hi-106">HI-106</a></td></tr>
+<tr><td>ɔ̃</td><td>vần</td><td><code>ông</code></td><td><code>ông</code></td><td><a href="#hi-106">HI-106</a></td></tr>
+<tr><td>p</td><td>cuối</td><td><code>p</code></td><td><code>p</code></td><td><a href="#hi-107">HI-107</a></td></tr>
+<tr><td>t</td><td>cuối</td><td><code>t</code></td><td><code>t</code></td><td><a href="#hi-107">HI-107</a></td></tr>
+<tr><td>k</td><td>cuối</td><td><code>c</code></td><td><code>c</code></td><td><a href="#hi-107">HI-107</a></td></tr>
+<tr><td>ɖ</td><td>cuối</td><td><code>ɖ</code></td><td><code>t</code></td><td><a href="#hi-107">HI-107</a></td></tr>
+<tr><td>q</td><td>đầu</td><td><code>q</code></td><td><code>c</code></td><td><a href="#hi-109">HI-109</a></td></tr>
+<tr><td>ʈ</td><td>cuối</td><td><code>t</code></td><td><code>t</code></td><td><a href="#hi-112">HI-112</a></td></tr>
+<tr><td>ɽ</td><td>cuối</td><td><code>ɽ</code></td><td><code>r</code></td><td><a href="#hi-112">HI-112</a></td></tr>
+<tr><td>r</td><td>cuối</td><td><code>r</code></td><td><code>r</code></td><td><a href="#hi-113">HI-113</a></td></tr>
+<tr><td>v</td><td>cuối</td><td><code>v</code></td><td><code>p</code></td><td><a href="#hi-113">HI-113</a></td></tr>
+<tr><td>ʃ</td><td>đầu</td><td><code>sh</code></td><td><code>sh</code></td><td><a href="#hi-114">HI-114</a></td></tr>
+<tr><td>ʂ</td><td>đầu</td><td><code>sh</code></td><td><code>s</code></td><td><a href="#hi-114">HI-114</a></td></tr>
+<tr><td>d</td><td>cuối</td><td><code>d</code></td><td><code>t</code></td><td><a href="#hi-115">HI-115</a></td></tr>
+<tr><td>s</td><td>cuối</td><td><code>s</code></td><td><code>t</code></td><td><a href="#hi-115">HI-115</a></td></tr>
+<tr><td>ʃ</td><td>cuối</td><td><code>sh</code></td><td><code>sh</code></td><td><a href="#hi-115">HI-115</a></td></tr>
+<tr><td>l</td><td>cuối</td><td><code>l</code></td><td>—</td><td><a href="#hi-115">HI-115</a></td></tr>
+</tbody></table>
+<h2 id="hi-001">HI-001 · त द là t đ <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> त द (đầu lưỡi chạm răng) viết là <code>t</code> và <code>đ</code>, đúng như tiếng Việt.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">ताला</em> <small>(hi)</small> → Sát âm <code>ta-la</code> · Thuần Việt <code>ta-la</code></li><li data-lang="hi"><em class="ex-word">दादा</em> <small>(hi)</small> → Sát âm <code>đa-đa</code> · Thuần Việt <code>đa-đa</code></li></ul></div>
+<h2 id="hi-002">HI-002 · व là v <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> व viết là <code>v</code> ở cả hai chế độ (<em>वह</em> <code>vơ</code>). Âm này nằm giữa <code>v</code> và <code>w</code>: môi chỉ khép hờ.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">वादा</em> <small>(hi)</small> → Sát âm <code>va-đa</code> · Thuần Việt <code>va-đa</code></li></ul></div>
+<h2 id="hi-003">HI-003 · ट: âm uốn lưỡi viết tr <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> ट (âm t uốn lưỡi) viết là <code>tr</code> (<em>टमाटर</em> <code>trơ-ma-trơr</code>), như cách Vietify viết mọi âm uốn lưỡi.</p>
+<p><strong>Cách đọc:</strong> cong đầu lưỡi lên chạm vào phần cứng phía sau chân răng trên rồi bật ra, giống <code>tr</code> miền Nam đọc thật nặng.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind sound">Âm tiếng Việt không có · tập dần</span> đọc ट như त, nên hai từ khác nghĩa nghe giống nhau. <strong>Sửa:</strong> त thì đầu lưỡi chạm răng, ट thì đầu lưỡi cong lùi về sau.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">टीका</em> <small>(hi)</small> → Sát âm <code>tri-ca</code> · Thuần Việt <code>tri-ca</code></li></ul></div>
+<h2 id="hi-004">HI-004 · ण viết là n <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> ण (âm n uốn lưỡi) viết là <code>n</code>, chung với न: <em>बाण</em> <code>ban</code>. Vietify gộp hai âm này vì tiếng Việt chỉ có một <code>n</code>, và chữ viết nào cho âm uốn lưỡi cũng sẽ khó đọc.</p>
+<p><strong>Cách đọc:</strong> ण đọc như <code>n</code> nhưng đầu lưỡi cong lên chạm phía sau chân răng trên, như khi đọc ट. Nếu khó, đọc như <code>n</code> thường vẫn hiểu được.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">पाणि</em> <small>(hi)</small> → Sát âm <code>pa-ni</code> · Thuần Việt <code>pa-ni</code></li></ul></div>
+<h2 id="hi-005">HI-005 · ख़ ग़: kh và g <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> ख़ và ग़ (âm mượn từ tiếng Ba Tư, Ả Rập) là đúng <code>kh</code> và <code>g</code> tiếng Việt: <em>ख़ान</em> <code>khan</code>, <em>ग़ज़ल</em> <code>gơ-zơl</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">ख़ुशी</em> <small>(hi)</small> → Sát âm <code>khu-shi</code> · Thuần Việt <code>khu-shi</code></li><li data-lang="hi"><em class="ex-word">ग़लत</em> <small>(hi)</small> → Sát âm <code>gơ-lơt</code> · Thuần Việt <code>gơ-lơt</code></li></ul></div>
+<h2 id="hi-006">HI-006 · Âm tiếng Việt có sẵn <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> các phụ âm h l k p b g s m f n và nguyên âm a i u e o viết như chữ Việt, giống nhau ở hai chế độ (<em>चाय</em> <code>chai</code>, <em>कमरा</em> <code>câm-ra</code>). Nguyên âm dài ngắn không đánh dấu.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">चाय</em> <small>(hi)</small> → Sát âm <code>chai</code> · Thuần Việt <code>chai</code></li><li data-lang="hi"><em class="ex-word">कमरा</em> <small>(hi)</small> → Sát âm <code>câm-ra</code> · Thuần Việt <code>câm-ra</code></li></ul></div>
+<h2 id="hi-101">HI-101 · Âm bật hơi: थ ख फ छ ठ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> थ viết là <code>th</code>, như tiếng Việt. ख फ छ ठ: Sát âm viết <code>k' p' ch' tr'</code> (dấu <code>'</code> là bật hơi), Thuần Việt viết <code>c p ch tr</code>.</p>
+<p><strong>Cách đọc:</strong> đọc phụ âm rồi thổi mạnh một luồng hơi trước khi vào nguyên âm, như <code>th</code> tiếng Việt so với <code>t</code>. Để tay trước miệng: âm bật hơi thì thấy hơi phả ra.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind sound">Âm tiếng Việt không có · tập dần</span> đọc ख thành <code>kh</code> tiếng Việt (cọ hơi ở cuống lưỡi), फ thành <code>ph</code>. <strong>Sửa:</strong> ख là <code>k</code> + hơi, không cọ; फ là <code>p</code> + hơi, môi khép rồi bật ra.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">थाली</em> <small>(hi)</small> → Sát âm <code>tha-li</code> · Thuần Việt <code>tha-li</code></li><li data-lang="hi"><em class="ex-word">खेती</em> <small>(hi)</small> → Sát âm <code>k&#x27;ê-ti</code> · Thuần Việt <code>kê-ti</code></li><li data-lang="hi"><em class="ex-word">फिर</em> <small>(hi)</small> → Sát âm <code>p&#x27;ir</code> · Thuần Việt <code>pir</code></li><li data-lang="hi"><em class="ex-word">छाता</em> <small>(hi)</small> → Sát âm <code>ch&#x27;a-ta</code> · Thuần Việt <code>cha-ta</code></li><li data-lang="hi"><em class="ex-word">ठीक</em> <small>(hi)</small> → Sát âm <code>tr&#x27;ich</code> · Thuần Việt <code>trich</code></li></ul></div>
+<h2 id="hi-102">HI-102 · Âm thở: भ ध घ झ ढ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> भ ध घ झ ढ là <code>b đ g gi đ</code> đọc kèm hơi thở. Sát âm thêm dấu <code>'</code> (<em>भाई</em> <code>b'a-i</code>, <em>घर</em> <code>g'ơr</code>), Thuần Việt viết chữ thường (<code>ba-i</code>, <code>gơr</code>).</p>
+<p><strong>Cách đọc:</strong> đọc phụ âm có rung cổ như <code>b</code>, rồi để một hơi thở như <code>h</code> thoát ra trước nguyên âm: <em>भाई</em> gần "b-ha-i" đọc liền.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind sound">Âm tiếng Việt không có · tập dần</span> bỏ mất hơi thở, nên भाई (anh em) nghe như बाई. <strong>Sửa:</strong> sau <code>b</code> thêm một hơi <code>h</code> nhẹ nhưng vẫn rung cổ.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">भाई</em> <small>(hi)</small> → Sát âm <code>b&#x27;a-i</code> · Thuần Việt <code>ba-i</code></li><li data-lang="hi"><em class="ex-word">धोबी</em> <small>(hi)</small> → Sát âm <code>đ&#x27;ô-bi</code> · Thuần Việt <code>đô-bi</code></li><li data-lang="hi"><em class="ex-word">कंघी</em> <small>(hi)</small> → Sát âm <code>câng-g&#x27;i</code> · Thuần Việt <code>câng-ghi</code></li><li data-lang="hi"><em class="ex-word">झंडा</em> <small>(hi)</small> → Sát âm <code>dʒ&#x27;ân-ɖa</code> · Thuần Việt <code>giân-đa</code></li><li data-lang="hi"><em class="ex-word">पढ़ना</em> <small>(hi)</small> → Sát âm <code>pơ-ɽ&#x27;ơ-na</code> · Thuần Việt <code>pơ-rơ-na</code></li></ul></div>
+<h2 id="hi-103">HI-103 · ड và ड़ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> ड (âm d uốn lưỡi): Sát âm <code>ɖ</code>, Thuần Việt <code>đ</code> (<em>डाल</em> <code>ɖal</code> / <code>đa-lơ</code>). ड़ (lưỡi cong rồi bật ra phía trước, như một cái vẫy): Sát âm <code>ɽ</code>, Thuần Việt <code>r</code> (<em>लड़का</em> <code>lơɽ-ca</code> / <code>lơr-ca</code>).</p>
+<p><strong>Cách đọc:</strong> ड như <code>đ</code> nhưng đầu lưỡi cong về sau. ड़: cong đầu lưỡi về sau rồi hất nhanh ra phía trước, chạm nhẹ một cái.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">डोरी</em> <small>(hi)</small> → Sát âm <code>ɖô-ri</code> · Thuần Việt <code>đô-ri</code></li><li data-lang="hi"><em class="ex-word">घोड़ा</em> <small>(hi)</small> → Sát âm <code>g&#x27;ô-ɽa</code> · Thuần Việt <code>gô-ra</code></li></ul></div>
+<h2 id="hi-104">HI-104 · च ज và र <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> च là <code>ch</code>; ज là <em>dj</em>: Sát âm <code>dʒ</code>, Thuần Việt <code>gi</code>. र là <code>r</code> đánh một cái.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">जगह</em> <small>(hi)</small> → Sát âm <code>dʒơ-gơ</code> · Thuần Việt <code>giơ-gơ</code></li><li data-lang="hi"><em class="ex-word">चाय</em> <small>(hi)</small> → Sát âm <code>chai</code> · Thuần Việt <code>chai</code></li><li data-lang="hi"><em class="ex-word">भारत</em> <small>(hi)</small> → Sát âm <code>b&#x27;a-rơt</code> · Thuần Việt <code>ba-rơt</code></li></ul></div>
+<h2 id="hi-105">HI-105 · Nguyên âm a ngắn, ऐ औ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> nguyên âm a ngắn (chữ không dấu, như क) là âm <code>ơ</code>, viết <code>ơ</code> hoặc <code>â</code> trước âm cuối (<em>कमरा</em> <code>câm-ra</code>). ऐ và औ là <code>e</code> và <code>o</code> (<em>है</em> <code>he</code>, <em>औरत</em> <code>o-rơt</code>).</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc a ngắn thành <code>a</code> theo cách phiên âm La-tinh (<em>kamra</em> thành "cam-ra"). <strong>Sửa:</strong> a ngắn đọc như <code>ơ</code>/<code>â</code> tiếng Việt; chỉ chữ có dấu <code>ा</code> mới là <code>a</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">कमरा</em> <small>(hi)</small> → Sát âm <code>câm-ra</code> · Thuần Việt <code>câm-ra</code></li><li data-lang="hi"><em class="ex-word">ऐसा</em> <small>(hi)</small> → Sát âm <code>e-xa</code> · Thuần Việt <code>e-xa</code></li><li data-lang="hi"><em class="ex-word">औरत</em> <small>(hi)</small> → Sát âm <code>o-rơt</code> · Thuần Việt <code>o-rơt</code></li></ul></div>
+<h2 id="hi-106">HI-106 · Nguyên âm mũi và dấu chấm trên đầu chữ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> trước một phụ âm, dấu chấm (ं) và dấu trăng (ँ) đọc thành <code>n</code>, <code>m</code> hoặc <code>ng</code> theo phụ âm đó (<em>हिंदी</em> <code>hin-đi</code>, <em>पंखा</em> <code>pâng-k'a</code>). Ở cuối từ là nguyên âm mũi, viết nguyên âm + <code>ng</code> (<em>माँ</em> <code>mang</code>, <em>मैं</em> <code>măng</code>).</p>
+<p><strong>Cách đọc:</strong> nguyên âm mũi cuối từ đọc với hơi ra cả mũi, lưỡi không chạm vào đâu; chữ <code>ng</code> chỉ nhắc rằng có âm mũi, đọc thật nhẹ.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">हिंदी</em> <small>(hi)</small> → Sát âm <code>hin-đi</code> · Thuần Việt <code>hin-đi</code></li><li data-lang="hi"><em class="ex-word">पंखा</em> <small>(hi)</small> → Sát âm <code>pâng-k&#x27;a</code> · Thuần Việt <code>pâng-ca</code></li><li data-lang="hi"><em class="ex-word">माँ</em> <small>(hi)</small> → Sát âm <code>mang</code> · Thuần Việt <code>mang</code></li><li data-lang="hi"><em class="ex-word">मैं</em> <small>(hi)</small> → Sát âm <code>măng</code> · Thuần Việt <code>măng</code></li></ul></div>
+<h2 id="hi-107">HI-107 · Phụ âm đôi <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> phụ âm đôi (<em>पक्का</em>, <em>बच्चा</em>) viết hai lần, nửa đầu làm âm cuối của tiếng trước: <code>pơc-ca</code>, <code>bơt-cha</code>.</p>
+<p><strong>Cách đọc:</strong> giữ phụ âm lâu hơn một chút rồi đọc luôn tiếng sau: पक्का (chắc chắn) khác पका (chín).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">पत्ता</em> <small>(hi)</small> → Sát âm <code>pơt-ta</code> · Thuần Việt <code>pơt-ta</code></li><li data-lang="hi"><em class="ex-word">पक्का</em> <small>(hi)</small> → Sát âm <code>pơc-ca</code> · Thuần Việt <code>pơc-ca</code></li><li data-lang="hi"><em class="ex-word">अच्छा</em> <small>(hi)</small> → Sát âm <code>ơt-ch&#x27;a</code> · Thuần Việt <code>ơt-cha</code></li><li data-lang="hi"><em class="ex-word">लड्डू</em> <small>(hi)</small> → Sát âm <code>lơɖ-ɖu</code> · Thuần Việt <code>lơt-đu</code></li></ul></div>
+<h2 id="hi-108">HI-108 · Không viết HOA, không dấu dài <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> trọng âm tiếng Hindi nhẹ và gần như đoán được, nên Vietify không viết HOA tiếng nào. Nguyên âm dài (ा ी ू) cũng không được đánh dấu.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">दादा</em> <small>(hi)</small> → Sát âm <code>đa-đa</code> · Thuần Việt <code>đa-đa</code></li><li data-lang="hi"><em class="ex-word">भारत</em> <small>(hi)</small> → Sát âm <code>b&#x27;a-rơt</code> · Thuần Việt <code>ba-rơt</code></li></ul></div>
+<h2 id="hi-109">HI-109 · क़ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> क़ (âm mượn, k đọc sâu trong cổ): Sát âm <code>q</code>, Thuần Việt <code>c</code>/<code>k</code> (<em>क़िला</em> <code>qi-la</code> / <code>ki-la</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">क़िला</em> <small>(hi)</small> → Sát âm <code>qi-la</code> · Thuần Việt <code>ki-la</code></li></ul></div>
+<h2 id="hi-110">HI-110 · Âm bật hơi ở cuối tiếng <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> âm bật hơi hay âm thở ở cuối tiếng mất hơi (<em>दूध</em> Sát âm <code>đud</code>, Thuần Việt <code>đut</code>), vì phụ âm cuối tiếng Hindi không bật ra.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">दूध</em> <small>(hi)</small> → Sát âm <code>đud</code> · Thuần Việt <code>đut</code></li></ul></div>
+<h2 id="hi-111">HI-111 · ह cuối từ không đọc <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> ह ở cuối từ gần như không đọc, nên Vietify bỏ: <em>वह</em> <code>vơ</code>, <em>छह</em> <code>ch'ơ</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">वह</em> <small>(hi)</small> → Sát âm <code>vơ</code> · Thuần Việt <code>vơ</code></li></ul></div>
+<h2 id="hi-112">HI-112 · Âm uốn lưỡi ở cuối tiếng <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> ट cuối viết <code>t</code>; ड cuối: Sát âm <code>ɖ</code>, Thuần Việt <code>t</code>; ड़ cuối: Sát âm <code>ɽ</code>, Thuần Việt <code>r</code> (<em>लड़का</em> <code>lơɽ-ca</code> / <code>lơr-ca</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">बाढ़</em> <small>(hi)</small> → Sát âm <code>baɽ</code> · Thuần Việt <code>bar</code></li><li data-lang="hi"><em class="ex-word">लड़का</em> <small>(hi)</small> → Sát âm <code>lơɽ-ca</code> · Thuần Việt <code>lơr-ca</code></li></ul></div>
+<h2 id="hi-113">HI-113 · र, व cuối và vần với य <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> र cuối viết <code>r</code> (<em>घर</em> <code>g'ơr</code>); व cuối Sát âm <code>v</code>, Thuần Việt <code>p</code> (<em>नाव</em> <code>nav</code> / <code>nap</code>); nguyên âm dài + य cuối viết như vần Việt (<em>गाय</em> <code>gai</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">घर</em> <small>(hi)</small> → Sát âm <code>g&#x27;ơr</code> · Thuần Việt <code>gơr</code></li><li data-lang="hi"><em class="ex-word">नाव</em> <small>(hi)</small> → Sát âm <code>nav</code> · Thuần Việt <code>nap</code></li><li data-lang="hi"><em class="ex-word">गाय</em> <small>(hi)</small> → Sát âm <code>gai</code> · Thuần Việt <code>gai</code></li></ul></div>
+<h2 id="hi-114">HI-114 · ष là sh <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> ष ngày nay đọc giống श, viết là <code>sh</code> ở cả hai chế độ (<em>भाषा</em> <code>b'a-sha</code> / <code>ba-sha</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">भाषा</em> <small>(hi)</small> → Sát âm <code>b&#x27;a-sha</code> · Thuần Việt <code>ba-sha</code></li></ul></div>
+<h2 id="hi-115">HI-115 · Các âm cuối khác <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>d s ʃ l</code> ở cuối tiếng theo cách viết chung: Sát âm giữ chữ (<em>नमस्ते</em> <code>nơ-mơs-tê</code>, <em>देश</em> <code>đêsh</code>), Thuần Việt đổi <code>d s</code> thành <code>t</code>, còn <code>sh</code>, <code>l</code> tách thành <code>shơ</code>, <code>lơ</code> (<em>देश</em> <code>đê-shơ</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="hi"><em class="ex-word">नमस्ते</em> <small>(hi)</small> → Sát âm <code>nơ-mơs-tê</code> · Thuần Việt <code>nơ-mơt-tê</code></li><li data-lang="hi"><em class="ex-word">देश</em> <small>(hi)</small> → Sát âm <code>đêsh</code> · Thuần Việt <code>đê-shơ</code></li><li data-lang="hi"><em class="ex-word">फ़िल्म</em> <small>(hi)</small> → Sát âm <code>phil-mơ</code> · Thuần Việt <code>phi-lơ-mơ</code></li></ul></div>
+</main>
+</body>
+</html>

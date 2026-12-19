@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng Ý</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="chung.html">Cách Vietify hoạt động</a> <a href="fr.html">Tiếng Pháp</a> <a href="en.html">Tiếng Anh</a> <a href="de.html">Tiếng Đức</a> <a href="es.html">Tiếng Tây Ban Nha</a> <a href="ru.html">Tiếng Nga</a> <a href="it.html" aria-current="page">Tiếng Ý</a> <a href="pt.html">Tiếng Bồ Đào Nha</a> <a href="hi.html">Tiếng Hindi</a> <a href="zh.html">Tiếng Trung (chữ Hán, pinyin)</a> <a href="ja.html">Tiếng Nhật (kanji, kana, romaji)</a> <a href="ko.html">Tiếng Hàn (Hangul)</a> <a href="tieng-viet.html">Chữ và âm tiếng Việt</a></nav>
+<main>
+<ul class="toc"><li><a href="#it-table">Bảng tra nhanh</a></li><li><a href="#it-001">IT-001 · Phụ âm đầu tiếng Việt có sẵn</a></li><li><a href="#it-002">IT-002 · Bảy nguyên âm</a></li><li><a href="#it-003">IT-003 · z đọc là ts</a></li><li><a href="#it-004">IT-004 · Nguyên âm đôi</a></li><li><a href="#it-005">IT-005 · n đổi theo phụ âm đứng sau</a></li><li><a href="#it-101">IT-101 · Phụ âm đôi</a></li><li><a href="#it-102">IT-102 · Âm r</a></li><li><a href="#it-103">IT-103 · z đọc là dz</a></li><li><a href="#it-104">IT-104 · Trọng âm: tiếng viết HOA</a></li><li><a href="#it-105">IT-105 · gn</a></li><li><a href="#it-106">IT-106 · gli: âm ʎ</a></li><li><a href="#it-107">IT-107 · Âm cuối của từ mượn</a></li><li><a href="#it-108">IT-108 · sc và gli giữa hai nguyên âm luôn dài</a></li><li><a href="#it-110">IT-110 · gi, ge và sci, sce</a></li></ul>
+<h1>Tiếng Ý</h1>
+<p>Vietify lấy phiên âm IPA của tiếng Ý từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai chế độ: <strong>Sát âm</strong> (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và <strong>Thuần Việt</strong> (đổi hết sang âm Việt gần nhất, thêm <code>ơ</code> khi cần). Xem thêm <a href="chung.html">Cách Vietify hoạt động</a>.</p>
+<p>Tiếng Ý là một trong những thứ tiếng châu Âu dễ viết bằng chữ Việt nhất: bảy nguyên âm của nó tiếng Việt đều có, và nguyên âm không nhấn vẫn đọc rõ. Hai điều cần để ý là <strong>phụ âm đôi</strong> (<em>fatto</em> khác <em>fato</em>, xem <a href="#it-101">IT-101</a>) và <strong>tiếng được nhấn</strong>, Vietify viết HOA (<em>gelato</em> là <code>giê-LA-tô</code>, xem <a href="#it-104">IT-104</a>).</p>
+<h2 id="it-table">Bảng tra nhanh</h2>
+<p>Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị trí, xem từng mục bên dưới).</p>
+<table><thead><tr><th>IPA</th><th>vị trí</th><th>Sát âm</th><th>Thuần Việt</th><th>mục</th></tr></thead><tbody>
+<tr><td>p</td><td>đầu</td><td><code>p</code></td><td><code>p</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>t</td><td>đầu</td><td><code>t</code></td><td><code>t</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>k</td><td>đầu</td><td><code>k</code></td><td><code>k</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>b</td><td>đầu</td><td><code>b</code></td><td><code>b</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>d</td><td>đầu</td><td><code>đ</code></td><td><code>đ</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>ɡ</td><td>đầu</td><td><code>g</code></td><td><code>g</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>m</td><td>đầu</td><td><code>m</code></td><td><code>m</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>n</td><td>đầu</td><td><code>n</code></td><td><code>n</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>ɲ</td><td>đầu</td><td><code>nh</code></td><td><code>nh</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>f</td><td>đầu</td><td><code>ph</code></td><td><code>ph</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>s</td><td>đầu</td><td><code>x</code></td><td><code>x</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>l</td><td>đầu</td><td><code>l</code></td><td><code>l</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>v</td><td>đầu</td><td><code>v</code></td><td><code>v</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>z</td><td>đầu</td><td><code>z</code></td><td><code>z</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>tʃ</td><td>đầu</td><td><code>ch</code></td><td><code>ch</code></td><td><a href="#it-001">IT-001</a></td></tr>
+<tr><td>a</td><td>vần</td><td><code>a</code></td><td><code>a</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>e</td><td>vần</td><td><code>ê</code></td><td><code>ê</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>ɛ</td><td>vần</td><td><code>e</code></td><td><code>e</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>i</td><td>vần</td><td><code>i</code></td><td><code>i</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>o</td><td>vần</td><td><code>ô</code></td><td><code>ô</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>ɔ</td><td>vần</td><td><code>o</code></td><td><code>o</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>u</td><td>vần</td><td><code>u</code></td><td><code>u</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>ɪ</td><td>vần</td><td><code>i</code></td><td><code>i</code></td><td><a href="#it-002">IT-002</a></td></tr>
+<tr><td>ts</td><td>đầu</td><td><code>ts</code></td><td><code>ts</code></td><td><a href="#it-003">IT-003</a></td></tr>
+<tr><td>j</td><td>giữa</td><td><code>i</code></td><td><code>i</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>w</td><td>giữa</td><td><code>u</code></td><td><code>u</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>ɛj</td><td>vần</td><td><code>ây</code></td><td><code>ây</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>ɔj</td><td>vần</td><td><code>oi</code></td><td><code>oi</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>oj</td><td>vần</td><td><code>ôi</code></td><td><code>ôi</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>uj</td><td>vần</td><td><code>ui</code></td><td><code>ui</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>aʊ</td><td>vần</td><td><code>ao</code></td><td><code>ao</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>ew</td><td>vần</td><td><code>êu</code></td><td><code>êu</code></td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>wo</td><td>vần</td><td>—</td><td>—</td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>je</td><td>vần</td><td>—</td><td>—</td><td><a href="#it-004">IT-004</a></td></tr>
+<tr><td>n</td><td>cuối</td><td><code>n</code></td><td><code>n</code></td><td><a href="#it-005">IT-005</a></td></tr>
+<tr><td>ŋ</td><td>cuối</td><td><code>ng</code></td><td><code>ng</code></td><td><a href="#it-005">IT-005</a></td></tr>
+<tr><td>m</td><td>cuối</td><td><code>m</code></td><td><code>m</code></td><td><a href="#it-005">IT-005</a></td></tr>
+<tr><td>p</td><td>cuối</td><td><code>p</code></td><td><code>p</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>t</td><td>cuối</td><td><code>t</code></td><td><code>t</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>k</td><td>cuối</td><td><code>c</code></td><td><code>c</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>b</td><td>cuối</td><td><code>b</code></td><td><code>p</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>d</td><td>cuối</td><td><code>d</code></td><td><code>t</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>ɡ</td><td>cuối</td><td><code>g</code></td><td><code>c</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>f</td><td>cuối</td><td><code>f</code></td><td><code>p</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>v</td><td>cuối</td><td><code>v</code></td><td><code>p</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>s</td><td>cuối</td><td><code>s</code></td><td><code>t</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>l</td><td>cuối</td><td><code>l</code></td><td>—</td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>r</td><td>cuối</td><td><code>r</code></td><td><code>r</code></td><td><a href="#it-101">IT-101</a></td></tr>
+<tr><td>r</td><td>đầu</td><td><code>r</code></td><td><code>r</code></td><td><a href="#it-102">IT-102</a></td></tr>
+<tr><td>ɾ</td><td>đầu</td><td>—</td><td>—</td><td><a href="#it-102">IT-102</a></td></tr>
+<tr><td>ʣ</td><td>đầu</td><td><code>dz</code></td><td><code>z</code></td><td><a href="#it-103">IT-103</a></td></tr>
+<tr><td>ʎ</td><td>đầu</td><td><code>ʎ</code></td><td><code>li</code></td><td><a href="#it-106">IT-106</a></td></tr>
+<tr><td>ʃ</td><td>cuối</td><td><code>sh</code></td><td><code>sh</code></td><td><a href="#it-108">IT-108</a></td></tr>
+<tr><td>ʎʎ</td><td>đầu</td><td><code>ʎ:</code></td><td><code>li</code></td><td><a href="#it-108">IT-108</a></td></tr>
+<tr><td>dʒ</td><td>đầu</td><td><code>dʒ</code></td><td><code>gi</code></td><td><a href="#it-110">IT-110</a></td></tr>
+<tr><td>ʃ</td><td>đầu</td><td><code>sh</code></td><td><code>sh</code></td><td><a href="#it-110">IT-110</a></td></tr>
+</tbody></table>
+<h2 id="it-001">IT-001 · Phụ âm đầu tiếng Việt có sẵn <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> p t k b d g m n ɲ f s l v z tʃ viết là <code>p t c/k/qu b đ g m n nh ph x l v z ch</code>. <code>gn</code> (<em>gnocchi</em>) chính là <code>nh</code>; <code>c</code> trước <code>e i</code> (<em>ciao</em>) là <code>ch</code>.</p>
+<p><code>p t k</code> tiếng Ý không bật hơi, giống tiếng Việt, nên không viết là <code>th</code>. <code>g</code> trước <code>e ê i</code> thì viết là <code>gh</code>.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc <code>ch</code> tiếng Ý thành <code>ch</code> tiếng Việt (<em>chiesa</em> thành "chi-ê-za"), và <code>c</code> trước <code>i e</code> thành <code>k</code>. <strong>Sửa:</strong> trong tiếng Ý thì ngược lại: <code>ch</code> là <code>k</code> (<em>chiesa</em> gần "kiê-za"), còn <code>ci ce</code> là <code>ch</code> (<em>ciao</em> gần "chao").</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">fato</em> → Sát âm <code>PHA-tô</code> · Thuần Việt <code>PHA-tô</code></li><li data-lang="it"><em class="ex-word">cena</em> → Sát âm <code>CHÊ-na</code> · Thuần Việt <code>CHÊ-na</code></li><li data-lang="it"><em class="ex-word">gnocchi</em> → Sát âm <code>NHÔC-ki</code> · Thuần Việt <code>NHÔC-ki</code></li><li data-lang="it"><em class="ex-word">pane</em> → Sát âm <code>PA-nê</code> · Thuần Việt <code>PA-nê</code></li><li data-lang="it"><em class="ex-word">casa</em> → Sát âm <code>CA-za</code> · Thuần Việt <code>CA-za</code></li><li data-lang="it"><em class="ex-word">bambino</em> → Sát âm <code>bam-BI-nô</code> · Thuần Việt <code>bam-BI-nô</code></li></ul></div>
+<h2 id="it-002">IT-002 · Bảy nguyên âm <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> a e ɛ i o ɔ u viết là <code>a ê e i ô o u</code>, giống nhau ở hai chế độ. Tiếng Ý phân biệt <code>ê</code> với <code>e</code> và <code>ô</code> với <code>o</code> như tiếng Việt.</p>
+<p>Chữ viết thường không cho biết là âm nào (<em>pesca</em> "câu cá" có <code>ê</code>, <em>pesca</em> "quả đào" có <code>e</code>); dòng IPA và cách viết của Vietify cho biết.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">sera</em> → Sát âm <code>XÊ-ra</code> · Thuần Việt <code>XÊ-ra</code></li><li data-lang="it"><em class="ex-word">Venezia</em> → Sát âm <code>vê-NE-tsia</code> · Thuần Việt <code>vê-NE-tsia</code></li><li data-lang="it"><em class="ex-word">sono</em> → Sát âm <code>XÔ-nô</code> · Thuần Việt <code>XÔ-nô</code></li><li data-lang="it"><em class="ex-word">rosa</em> → Sát âm <code>RO-za</code> · Thuần Việt <code>RO-za</code></li></ul></div>
+<h2 id="it-003">IT-003 · z đọc là ts <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> chữ <code>z</code> thường đọc là [ts] (<em>pizza</em>, <em>grazie</em>) và viết là <code>ts</code> ở cả hai chế độ: <em>grazie</em> <code>gơ-RA-tsiê</code>.</p>
+<p><strong>Cách đọc:</strong> <code>t</code> và <code>x</code> đọc liền thành một âm, như cuối chữ <em>cats</em> tiếng Anh.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">azione</em> → Sát âm <code>a-TSIÔ-nê</code> · Thuần Việt <code>a-TSIÔ-nê</code></li><li data-lang="it"><em class="ex-word">pizza</em> → Sát âm <code>PIT-tsa</code> · Thuần Việt <code>PIT-tsa</code></li><li data-lang="it"><em class="ex-word">ragazza</em> → Sát âm <code>ra-GAT-tsa</code> · Thuần Việt <code>ra-GAT-tsa</code></li></ul></div>
+<h2 id="it-004">IT-004 · Nguyên âm đôi <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> hai nguyên âm đứng cạnh nhau đọc thành một vần: <em>sei</em> <code>xây</code>, <em>noi</em> <code>nôi</code>, <em>lui</em> <code>lui</code>, <em>causa</em> <code>CAO-za</code>, <em>euro</em> <code>ÊU-rô</code>; <code>ie</code> là <code>iê</code> (<em>dieci</em> <code>ĐIÊ-chi</code>), <code>uo</code> là <code>uô</code> (<em>buono</em> <code>BUÔ-nô</code>), ở cả hai chế độ.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> tách mỗi nguyên âm thành một tiếng (<em>sei</em> thành "xê-i"). <strong>Sửa:</strong> đọc lướt liền như vần tiếng Việt: <em>sei</em> như "xây", <em>noi</em> như "nôi".</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">sei</em> → Sát âm <code>xây</code> · Thuần Việt <code>xây</code></li><li data-lang="it"><em class="ex-word">noi</em> → Sát âm <code>nôi</code> · Thuần Việt <code>nôi</code></li><li data-lang="it"><em class="ex-word">lui</em> → Sát âm <code>lui</code> · Thuần Việt <code>lui</code></li><li data-lang="it"><em class="ex-word">causa</em> → Sát âm <code>CAO-za</code> · Thuần Việt <code>CAO-za</code></li><li data-lang="it"><em class="ex-word">euro</em> → Sát âm <code>ÊU-rô</code> · Thuần Việt <code>ÊU-rô</code></li><li data-lang="it"><em class="ex-word">buono</em> → Sát âm <code>BUÔ-nô</code> · Thuần Việt <code>BUÔ-nô</code></li><li data-lang="it"><em class="ex-word">dieci</em> → Sát âm <code>ĐIÊ-chi</code> · Thuần Việt <code>ĐIÊ-chi</code></li></ul></div>
+<h2 id="it-005">IT-005 · n đổi theo phụ âm đứng sau <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> <code>n</code> trước <code>k g</code> đọc thành <code>ng</code> (<em>anche</em> <code>ANG-kê</code>), trước <code>p b m f</code> thành <code>m</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">anche</em> → Sát âm <code>ANG-kê</code> · Thuần Việt <code>ANG-kê</code></li><li data-lang="it"><em class="ex-word">banco</em> → Sát âm <code>BANG-cô</code> · Thuần Việt <code>BANG-cô</code></li></ul></div>
+<h2 id="it-101">IT-101 · Phụ âm đôi <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> phụ âm viết đôi được giữ lâu hơn, và đổi nghĩa của từ (<em>fato</em> "số phận", <em>fatto</em> "đã làm"). Vietify viết nó hai lần, nửa đầu làm âm cuối của tiếng trước (<em>fatto</em> <code>PHAT-tô</code>).</p>
+<p>Thuần Việt bỏ nửa đầu khi nó không làm âm cuối tiếng Việt được (<em>bello</em> Sát âm <code>BEL-lô</code>, Thuần Việt <code>BE-lô</code>).</p>
+<p><strong>Cách đọc:</strong> dừng lại ở phụ âm lâu hơn một chút rồi đọc luôn tiếng sau, không ngắt hơi: <em>fatto</em> như "phát" nối liền "tô".</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind sound">Âm tiếng Việt không có · tập dần</span> đọc phụ âm đôi như phụ âm đơn, nên <em>fatto</em> nghe thành <em>fato</em>, <em>anno</em> (năm) thành <em>ano</em> (hậu môn). <strong>Sửa:</strong> giữ phụ âm lâu gấp đôi; âm cuối Vietify viết (<code>PHAT-</code>) chính là chỗ để giữ.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">fato</em> → Sát âm <code>PHA-tô</code> · Thuần Việt <code>PHA-tô</code></li><li data-lang="it"><em class="ex-word">fatto</em> → Sát âm <code>PHAT-tô</code> · Thuần Việt <code>PHAT-tô</code></li><li data-lang="it"><em class="ex-word">pala</em> → Sát âm <code>PA-la</code> · Thuần Việt <code>PA-la</code></li><li data-lang="it"><em class="ex-word">palla</em> → Sát âm <code>PAL-la</code> · Thuần Việt <code>PA-la</code></li><li data-lang="it"><em class="ex-word">bello</em> → Sát âm <code>BEL-lô</code> · Thuần Việt <code>BE-lô</code></li><li data-lang="it"><em class="ex-word">sonno</em> → Sát âm <code>XÔN-nô</code> · Thuần Việt <code>XÔN-nô</code></li><li data-lang="it"><em class="ex-word">babbo</em> → Sát âm <code>BAB-bô</code> · Thuần Việt <code>BAP-bô</code></li><li data-lang="it"><em class="ex-word">freddo</em> → Sát âm <code>ph-RÊD-đô</code> · Thuần Việt <code>phơ-RÊT-đô</code></li><li data-lang="it"><em class="ex-word">ossa</em> → Sát âm <code>ÔS-xa</code> · Thuần Việt <code>ÔT-xa</code></li><li data-lang="it"><em class="ex-word">avvio</em> → Sát âm <code>av-VI-ô</code> · Thuần Việt <code>ap-VI-ô</code></li><li data-lang="it"><em class="ex-word">cappuccio</em> → Sát âm <code>cap-PUT-chô</code> · Thuần Việt <code>cap-PUT-chô</code></li><li data-lang="it"><em class="ex-word">mezzo</em> → Sát âm <code>MED-dzô</code> · Thuần Việt <code>MET-zô</code></li><li data-lang="it"><em class="ex-word">oggi</em> → Sát âm <code>OD-dʒi</code> · Thuần Việt <code>OT-gi</code></li></ul></div>
+<h2 id="it-102">IT-102 · Âm r <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>r</code> tiếng Ý (rung hay đánh một cái) đều viết là <code>r</code>. <code>rr</code> giữa hai nguyên âm giữ <code>r</code> cuối ở cả hai chế độ (<em>terra</em> <code>TER-ra</code>, <em>carro</em> <code>CAR-rô</code>).</p>
+<p><strong>Cách đọc:</strong> đầu lưỡi đánh nhẹ vào chân răng trên, như <code>r</code> miền Nam nói nhanh; <code>rr</code> thì để lưỡi rung nhiều lần.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind sound">Âm tiếng Việt không có · tập dần</span> đọc <code>r</code> thành <code>z</code> kiểu miền Bắc. <strong>Sửa:</strong> đầu lưỡi phải chạm vào chân răng trên; tập với "đờ-rrr" cho quen.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">caro</em> → Sát âm <code>CA-rô</code> · Thuần Việt <code>CA-rô</code></li><li data-lang="it"><em class="ex-word">carro</em> → Sát âm <code>CAR-rô</code> · Thuần Việt <code>CAR-rô</code></li><li data-lang="it"><em class="ex-word">terra</em> → Sát âm <code>TER-ra</code> · Thuần Việt <code>TER-ra</code></li><li data-lang="it"><em class="ex-word">Roma</em> → Sát âm <code>RÔ-ma</code> · Thuần Việt <code>RÔ-ma</code></li></ul></div>
+<h2 id="it-103">IT-103 · z đọc là dz <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> ở một số từ chữ <code>z</code> đọc là [dz] (<em>zero</em>, <em>mezzo</em>): Sát âm viết <code>dz</code>, Thuần Việt viết <code>z</code> (<em>zero</em> <code>DZE-rô</code> / <code>ZE-rô</code>).</p>
+<p><strong>Cách đọc:</strong> <code>đ</code> và <code>z</code> đọc liền thành một âm.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">zero</em> → Sát âm <code>DZE-rô</code> · Thuần Việt <code>ZE-rô</code></li><li data-lang="it"><em class="ex-word">zucchero</em> → Sát âm <code>DZUC-kê-rô</code> · Thuần Việt <code>ZUC-kê-rô</code></li></ul></div>
+<h2 id="it-104">IT-104 · Trọng âm: tiếng viết HOA <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> tiếng được nhấn viết HOA (<em>àncora</em> <code>ANG-cô-ra</code>, <em>ancora</em> <code>ang-CÔ-ra</code>). Nguyên âm được nhấn dài hơn một chút, nhưng Vietify không đánh dấu độ dài.</p>
+<p><strong>Cách đọc:</strong> tiếng được nhấn to hơn và dài hơn; các tiếng khác vẫn đọc rõ, không đọc nhẹ đi như tiếng Anh. Chỗ nhấn có thể đổi nghĩa: <em>àncora</em> (cái mỏ neo), <em>ancóra</em> (vẫn còn). Chữ có dấu (<em>à è ì ò ù</em>) ở cuối từ là tiếng được nhấn (<em>caffè</em> Sát âm <code>caf-PHE</code>, Thuần Việt <code>cap-PHE</code>).</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc dấu trên chữ Ý (<em>caffè</em>) thành dấu huyền tiếng Việt. <strong>Sửa:</strong> dấu đó chỉ cho biết tiếng nào được nhấn: <em>caffè</em> đọc "cap-PHE", tiếng sau to và dài hơn, không trầm giọng xuống.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">àncora</em> → Sát âm <code>ANG-cô-ra</code> · Thuần Việt <code>ANG-cô-ra</code></li><li data-lang="it"><em class="ex-word">ancora</em> → Sát âm <code>ang-CÔ-ra</code> · Thuần Việt <code>ang-CÔ-ra</code></li><li data-lang="it"><em class="ex-word">sì</em> → Sát âm <code>xi</code> · Thuần Việt <code>xi</code></li></ul></div>
+<h2 id="it-105">IT-105 · gn <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>gn</code> giữa hai nguyên âm (<em>sogno</em>, <em>ragno</em>) viết là một <code>nh</code> đầu tiếng: <code>XÔ-nhô</code>, <code>RA-nhô</code>, ở cả hai chế độ.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">sogno</em> → Sát âm <code>XÔ-nhô</code> · Thuần Việt <code>XÔ-nhô</code></li><li data-lang="it"><em class="ex-word">ragno</em> → Sát âm <code>RA-nhô</code> · Thuần Việt <code>RA-nhô</code></li></ul></div>
+<h2 id="it-106">IT-106 · gli: âm ʎ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>gli</code> (<em>figlio</em>, <em>famiglia</em>) là âm ʎ: Sát âm giữ chữ <code>ʎ</code>, Thuần Việt viết <code>l</code> + <code>i</code> (<em>figlio</em> <code>PHI-liô</code>). Chữ <em>gli</em> đứng riêng viết là <code>li</code>.</p>
+<p><strong>Cách đọc:</strong> ʎ là <code>l</code> đọc với giữa lưỡi áp lên vòm miệng, như <code>l</code> và <code>i</code> đọc dính làm một (giống <code>nh</code> so với <code>n</code>).</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc đủ ba chữ <code>g-l-i</code> (<em>figlio</em> thành "phích-li-ô"). <strong>Sửa:</strong> chữ <code>g</code> không đọc; <code>gli</code> là một âm: <em>figlio</em> gần "phi-li-ô" đọc liền, <code>li</code> thật nhanh.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">figlio</em> → Sát âm <code>PHI-ʎ:ô</code> · Thuần Việt <code>PHI-liô</code></li><li data-lang="it"><em class="ex-word">famiglia</em> → Sát âm <code>pha-MI-ʎ:a</code> · Thuần Việt <code>pha-MI-lia</code></li><li data-lang="it"><em class="ex-word">gli</em> → Sát âm <code>ʎi</code> · Thuần Việt <code>li</code></li><li data-lang="it"><em class="ex-word">glielo</em> → Sát âm <code>ʎE-lô</code> · Thuần Việt <code>LIE-lô</code></li></ul></div>
+<h2 id="it-107">IT-107 · Âm cuối của từ mượn <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> từ tiếng Ý ít khi có phụ âm cuối; từ mượn thì theo cách viết chung: <em>bar</em> <code>bar</code>, <em>sport</em> Sát âm <code>x-por-t</code>, Thuần Việt <code>xơ-por-tơ</code>; <code>l</code> cuối Thuần Việt tách thành <code>lơ</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">bar</em> → Sát âm <code>bar</code> · Thuần Việt <code>bar</code></li><li data-lang="it"><em class="ex-word">sport</em> → Sát âm <code>x-por-t</code> · Thuần Việt <code>xơ-por-tơ</code></li></ul></div>
+<h2 id="it-108">IT-108 · sc và gli giữa hai nguyên âm luôn dài <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> ʃ (<em>sc</em>, <em>pesce</em>) và ʎ (<em>gli</em>) giữa hai nguyên âm luôn đọc dài. Sát âm: ʃ viết hai lần (<em>pesce</em> <code>PÊSH-shê</code>), ʎ viết <code>ʎ:</code> (<em>figlio</em> <code>PHI-ʎ:ô</code>). Thuần Việt viết một lần (<code>PÊ-shê</code>, <code>PHI-liô</code>).</p>
+<p>Vì sao hai cách: <code>sh</code> làm âm cuối đọc được (<code>PÊSH</code>), nên nửa đầu của ʃ đứng cuối tiếng trước như mọi phụ âm đôi (<a href="#it-101">IT-101</a>). ʎ thì không có âm cuối nào gần trong tiếng Việt, nên Sát âm thêm dấu hai chấm sau nó, giống dấu <code>:</code> của nguyên âm dài trong tiếng Nhật: <code>ʎ:</code> nghĩa là giữ âm này lâu hơn.</p>
+<p><strong>Cách đọc:</strong> giữ âm <em>sh</em> lâu hơn một chút: <em>pesce</em> như "pêsh" nối liền "shê". Với <code>ʎ:</code>, giữ lưỡi ở vị trí <code>li</code> lâu hơn rồi mới sang nguyên âm: <em>figlio</em> như "phi-lli-ô" đọc liền.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">pesce</em> → Sát âm <code>PÊSH-shê</code> · Thuần Việt <code>PÊ-shê</code></li><li data-lang="it"><em class="ex-word">lasciare</em> → Sát âm <code>lash-SHA-rê</code> · Thuần Việt <code>la-SHA-rê</code></li><li data-lang="it"><em class="ex-word">figlio</em> → Sát âm <code>PHI-ʎ:ô</code> · Thuần Việt <code>PHI-liô</code></li><li data-lang="it"><em class="ex-word">famiglia</em> → Sát âm <code>pha-MI-ʎ:a</code> · Thuần Việt <code>pha-MI-lia</code></li><li data-lang="it"><em class="ex-word">figli</em> → Sát âm <code>PHI-ʎ:i</code> · Thuần Việt <code>PHI-li</code></li></ul></div>
+<h2 id="it-110">IT-110 · gi, ge và sci, sce <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>g</code> trước <code>e i</code> (<em>gelato</em>) là âm <em>dj</em>: Sát âm <code>dʒ</code>, Thuần Việt <code>gi</code> (<code>giê-LA-tô</code>). <code>sc</code> trước <code>e i</code> (<em>scena</em>) là <em>sh</em>, viết <code>sh</code> ở cả hai chế độ (<code>SHE-na</code>).</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc <code>gi</code> tiếng Ý thành <code>gi</code> miền Bắc (âm z). <strong>Sửa:</strong> <code>gi</code> tiếng Ý bật ra như <em>j</em> trong <em>jeans</em> tiếng Anh: đầu lưỡi chạm rồi mới xì hơi.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="it"><em class="ex-word">gelato</em> → Sát âm <code>dʒê-LA-tô</code> · Thuần Việt <code>giê-LA-tô</code></li><li data-lang="it"><em class="ex-word">scena</em> → Sát âm <code>SHE-na</code> · Thuần Việt <code>SHE-na</code></li></ul></div>
+</main>
+</body>
+</html>

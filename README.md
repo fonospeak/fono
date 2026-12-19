@@ -20,7 +20,7 @@
 >
 > Type or paste text (or drop a `.txt` file), pick a language, and get the Vietnamese-style spelling. Works on phone and desktop. Nothing is uploaded: everything runs locally in your browser.
 
-Supports 🇬🇧🇺🇸 **English (UK/US)**, 🇫🇷 **French**, 🇩🇪 **German**, 🇪🇸🇲🇽 **Spanish (Spain/Latin America)**, 🇷🇺 **Russian**, 🇨🇳 **Mandarin** (Chinese characters or pinyin), 🇯🇵 **Japanese** (kanji, kana or Hepburn), 🇰🇷 **Korean** (Hangul) and raw **IPA** input. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
+Supports 🇬🇧🇺🇸 **English (UK/US)**, 🇫🇷 **French**, 🇩🇪 **German**, 🇪🇸🇲🇽 **Spanish (Spain/Latin America)**, 🇷🇺 **Russian**, 🇮🇹 **Italian**, 🇵🇹🇧🇷 **Portuguese (Portugal/Brazil)**, 🇮🇳 **Hindi** (Devanagari), 🇨🇳 **Mandarin** (Chinese characters or pinyin), 🇯🇵 **Japanese** (kanji, kana or Hepburn), 🇰🇷 **Korean** (Hangul) and raw **IPA** input. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
 
 Found a wrong spelling? [Open an issue](https://github.com/vietify-spelling/vietify-web/issues/new) (the web app's "Báo cách đọc sai" link fills one in for you).
 
@@ -58,7 +58,7 @@ Type or paste text, or drop / browse a UTF-8 `.txt` file. Mandarin takes **Chine
 
 Some languages have **options** (shown under the language): French liaison and `r`, English words inside French text, Mandarin tone sandhi, Japanese long vowels and spelling, Korean sound rules across a space. They are the CLI's `-o name=value`.
 
-For English, German, Spanish and Russian the **stressed syllable is in capitals** (*computer* → `câm-PIU-đơ`, *término* → `TÊR-mi-nô`), and the IPA line shows the stress marks. The guide explains how each language's stress sounds (the link under the result, or hover a capital syllable).
+For English, German, Spanish, Russian, Italian and Portuguese the **stressed syllable is in capitals** (*computer* → `câm-PIU-đơ`, *término* → `TÊR-mi-nô`), and the IPA line shows the stress marks. The guide explains how each language's stress sounds (the link under the result, or hover a capital syllable).
 
 A loaded **file** is converted line by line (IPA, native and close for every line) and can be downloaded as a `.txt`.
 
@@ -108,7 +108,7 @@ Everything is plain static files: no server, no build step, no framework. The Py
 | `public/js/ui/` | The page: `app.js`, the hover card (`explain.js`, `explain-ui.js`), the comparison view (`align`, `interleave`, `sentences`), `i18n.js`. |
 | `userGuide/phoneme_mapping/` | The guide sources (Vietnamese Markdown, one page per language). |
 | `public/guide/` | The guide built from them (`*.html`, `index.json`; generated, see below). |
-| `public/espeak/` | eSpeak NG 1.51 as WebAssembly (≈ 370 KB) and, in `data/`, the base tables and the dictionaries of English, French, German, Spanish and Russian, one group per language (`wasm/data-groups.json`); a visit loads the engine, the base tables, English and the language in use (≈ 0.6 MB gzipped, with Russian ≈ 1.8 MB), and nothing for Mandarin, Japanese or Korean. |
+| `public/espeak/` | eSpeak NG 1.51 as WebAssembly (≈ 370 KB) and, in `data/`, the base tables and the dictionaries of English, French, German, Spanish, Russian, Italian, Portuguese and Hindi, one group per language (`wasm/data-groups.json`); a visit loads the engine, the base tables, English and the language in use (≈ 0.6 MB gzipped, with Russian ≈ 1.8 MB), and nothing for Mandarin, Japanese or Korean. |
 | `wasm/` | Build script and C glue for the WebAssembly engine. |
 | `tools/` | Generate rule tables and the Python reference corpus. |
 | `test/` | Parity with the Python results, the language registry, conversions and errors, alignment, the guide and the trace. |

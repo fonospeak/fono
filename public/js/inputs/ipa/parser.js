@@ -27,7 +27,6 @@ const withLong = (matcher) => (text, i) => {
 
 const stress = literals(INV.STRESS);
 const initialConsonant = literals(INV.ONSETS);
-const apprxEnding = literals(INV.FOREIGN_CODAS);
 const glide = literals(INV.GLIDES);
 const nasalVowel = withLong(literals(INV.NASAL_VOWELS));
 const vowel = withLong(literals(INV.VOWELS));
@@ -46,8 +45,8 @@ const optStress = (text, i) => {
 // EndingConsonant: the native finals, each with the guard Python writes in the
 // grammar. The guards are matched by hand here; fail loudly if they change.
 const EXPECTED_GUARDS = {
-  "tʃ": "",
-  t: '!"ʃ" !"ʰ" !("s" Vowel)',
+  "tʃ": '!"ʰ"',
+  t: '!"ʃ" !"ʰ" !("s" (Vowel / Glide))',
   k: '!(Stress? "w") !"ʰ"',
   p: '!"ʰ"',
   m: "",
@@ -64,8 +63,9 @@ const nativeCodas = byLength(INV.NATIVE_CODAS.map(([symbol]) => symbol));
 function guardHolds(symbol, text, after) {
   if (symbol === "t") {
     return !text.startsWith("ʃ", after) && !text.startsWith("ʰ", after)
-      && !(text.startsWith("s", after) && vowel(text, after + 1) >= 0);
+      && !(text.startsWith("s", after) && (vowel(text, after + 1) >= 0 || glide(text, after + 1) >= 0));
   }
+  if (symbol === "tʃ") return !text.startsWith("ʰ", after);
   if (symbol === "k") {
     return !text.startsWith("w", optStress(text, after)) && !text.startsWith("ʰ", after);
   }
@@ -78,6 +78,22 @@ function endingConsonant(text, i) {
     if (text.startsWith(symbol, i) && guardHolds(symbol, text, i + symbol.length)) {
       return i + symbol.length;
     }
+  }
+  return -1;
+}
+
+// ApprxEndingConsonant: a foreign final must not take the start of a Hindi breathy onset
+// (`dʒʱ`, `bʱ`): not before `ʱ`, nor `d` before the `ʒʱ` of `dʒʱ`; nor the first half of a long
+// onset written twice (`ʎʎ`, IT-108) (parser._coda_guard).
+const foreignCodas = byLength(INV.FOREIGN_CODAS).map((coda) => [
+  coda,
+  ["ʱ", ...INV.ONSETS.filter((o) => o.startsWith(coda) && o !== coda && (o.endsWith("ʱ") || o === coda + coda)).map((o) => o.slice(coda.length))],
+]);
+
+function apprxEnding(text, i) {
+  for (const [coda, rests] of foreignCodas) {
+    const after = i + coda.length;
+    if (text.startsWith(coda, i) && !rests.some((rest) => text.startsWith(rest, after))) return after;
   }
   return -1;
 }
@@ -136,8 +152,11 @@ function diphthongBeforeVowel(text, i) {
 function syllableEnding(text, i) {
   let r = withCoda(diphthong, text, i) ?? withCoda(nasalVowelNucleus, text, i);
   if (r) return r;
+  // a bare nasal vowel, unless a final glide follows: then it is a nasal diphthong
   const nasal = nasalVowelNucleus(text, i);
-  if (nasal >= 0) return { end: nasal, nucleus: text.slice(i, nasal), ending: null };
+  if (nasal >= 0 && !((text.startsWith("w", nasal) || text.startsWith("j", nasal)) && vowel(text, nasal + 1) < 0)) {
+    return { end: nasal, nucleus: text.slice(i, nasal), ending: null };
+  }
 
   r = withCoda(vowel, text, i);
   if (r) return r;

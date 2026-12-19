@@ -103,7 +103,7 @@ export const hasFollowingConsonant = (slots, index) =>
 export function spellWord(slots, ctx, { decorate = null, source = "", unknown = [] } = {}) {
   const rules = getRules(ctx.mode, ctx.language);
   const policy = { ...rules.REPAIR_POLICY, ...ctx.repair };
-  const { syllables, violations } = repair(slots, policy, rules.SPLIT_CODAS, rules.SILENT_CODAS);
+  const { syllables, violations } = repair(slots, policy, rules.SPLIT_CODAS, rules.SILENT_CODAS, rules.GEMINATES);
 
   const parts = [];
   syllables.forEach((syllable, index) => {

@@ -49,8 +49,12 @@ function splitCoda(syl) {
   ];
 }
 
-/** Returns { syllables, violations }. `policy` maps rule id -> policy name. */
-export function repair(ast, policy = {}, splitCodas = new Set(), silentCodas = new Set()) {
+/**
+ * Returns { syllables, violations }. `policy` maps rule id -> policy name. `geminates`: a
+ * final of `splitCodas` that the next syllable starts with again is dropped, not split
+ * (GEN-023: native bello `be-lô`, not `be-lơ-lô`).
+ */
+export function repair(ast, policy = {}, splitCodas = new Set(), silentCodas = new Set(), geminates = false) {
   if (silentCodas.size) {
     ast = ast.map((syl) => (silentCodas.has(syl.coda) ? { ...syl, coda: null } : syl));
   }
@@ -71,6 +75,9 @@ export function repair(ast, policy = {}, splitCodas = new Set(), silentCodas = n
     let pieces = [{ ...syl }];
     if (rules.has("VN-001") && policy["VN-001"] === "drop_offglide") {
       pieces[0].offglide = null;
+    } else if (geminates && splitCodas.has(syl.coda) && index + 1 < ast.length && ast[index + 1].onset === syl.coda) {
+      pieces[0].coda = null;
+      if (pieces[0].pc) pieces[0].pc = { ...pieces[0].pc, coda: null };
     } else if (
       (rules.has("VN-001") && policy["VN-001"] === "split_coda")
       || (rules.has("VN-002") && policy["VN-002"] === "split_coda")

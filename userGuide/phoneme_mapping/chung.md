@@ -61,6 +61,9 @@ Tiếng HOA không phải dấu thanh: bạn đọc tiếng đó to hơn và dà
 | Đức | thường ở tiếng đầu của gốc từ; tiền tố *be-*, *ver-* không bao giờ được nhấn ([DE-112](de.html#de-112)) | viết HOA |
 | Tây Ban Nha | các tiếng đều nhau, nguyên âm vẫn rõ; tiếng nhấn chỉ to hơn; dấu trên chữ (*á*) chỉ chỗ nhấn ([ES-108](es.html#es-108)) | viết HOA |
 | Nga | rơi vào bất kỳ tiếng nào; nguyên âm không nhấn đổi âm (`о` thành `a`) ([RU-108](ru.html#ru-108)) | viết HOA |
+| Ý | nguyên âm vẫn rõ; tiếng nhấn to và dài hơn; dấu ở cuối từ (*caffè*) chỉ chỗ nhấn ([IT-104](it.html#it-104)) | viết HOA |
+| Bồ Đào Nha | tiếng nhấn to, dài; giọng Bồ Đào Nha đọc rất nhẹ các tiếng khác ([PT-003](pt.html#pt-003)) | viết HOA |
+| Hindi | nhẹ và gần như đoán được ([HI-108](hi.html#hi-108)) | không ghi |
 | Pháp | nhẹ, ở tiếng cuối của cả cụm từ ([FR-114](fr.html#fr-114)) | không ghi |
 | Nhật | không nhấn mạnh mà đổi cao độ: *hashi* giọng cao rồi thấp là "đũa", thấp rồi cao là "cầu" | không ghi |
 | Hàn | giọng Seoul không có trọng âm từ; cả cụm có ngữ điệu chung | không ghi |

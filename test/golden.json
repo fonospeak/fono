@@ -2709,6 +2709,587 @@
 "close": "kel bel ʒuʁ-nê puʁ xơ p-khôm-nê ô boʁ đơ la me ʁa-vach đê za-mi !"
 },
 {
+"lang": "hi",
+"text": "नमस्ते",
+"ipa": "nəmʌsteː",
+"native": "nơ-mơt-tê",
+"close": "nơ-mơs-tê"
+},
+{
+"lang": "hi",
+"text": "धन्यवाद",
+"ipa": "dʰənjəʋaːd",
+"native": "đơ-nia-vat",
+"close": "đ'ơ-nia-vad"
+},
+{
+"lang": "hi",
+"text": "भारत",
+"ipa": "bʰaːɾət",
+"native": "ba-rơt",
+"close": "b'a-rơt"
+},
+{
+"lang": "hi",
+"text": "खाना",
+"ipa": "kʰaːnaː",
+"native": "ca-na",
+"close": "k'a-na"
+},
+{
+"lang": "hi",
+"text": "घर",
+"ipa": "ɡʰʌɾ",
+"native": "gơr",
+"close": "g'ơr"
+},
+{
+"lang": "hi",
+"text": "ठीक",
+"ipa": "ʈʰiːk",
+"native": "trich",
+"close": "tr'ich"
+},
+{
+"lang": "hi",
+"text": "पढ़ना",
+"ipa": "pʌr.hənaː",
+"native": "pơ-rơ-na",
+"close": "pơ-ɽ'ơ-na"
+},
+{
+"lang": "hi",
+"text": "ज़रूरी",
+"ipa": "zəɾuːɾi",
+"native": "zơ-ru-ri",
+"close": "zơ-ru-ri"
+},
+{
+"lang": "hi",
+"text": "फ़िल्म",
+"ipa": "fɪlmə",
+"native": "phi-lơ-mơ",
+"close": "phil-mơ"
+},
+{
+"lang": "hi",
+"text": "बहुत",
+"ipa": "bʌhʊt",
+"native": "bơ-hut",
+"close": "bơ-hut"
+},
+{
+"lang": "hi",
+"text": "अच्छा",
+"ipa": "ʌcʰcʰaː",
+"native": "ơt-cha",
+"close": "ơt-ch'a"
+},
+{
+"lang": "hi",
+"text": "दूध",
+"ipa": "duːdʰ",
+"native": "đut",
+"close": "đud"
+},
+{
+"lang": "hi",
+"text": "हाँ",
+"ipa": "hã",
+"native": "hang",
+"close": "hang"
+},
+{
+"lang": "hi",
+"text": "मैं",
+"ipa": "mɛ̃",
+"native": "măng",
+"close": "măng"
+},
+{
+"lang": "hi",
+"text": "है",
+"ipa": "hɛː",
+"native": "he",
+"close": "he"
+},
+{
+"lang": "hi",
+"text": "कल",
+"ipa": "kʌl",
+"native": "cơ-lơ",
+"close": "cơl"
+},
+{
+"lang": "hi",
+"text": "खल",
+"ipa": "kʰʌl",
+"native": "cơ-lơ",
+"close": "k'ơl"
+},
+{
+"lang": "hi",
+"text": "गल",
+"ipa": "ɡʌl",
+"native": "gơ-lơ",
+"close": "gơl"
+},
+{
+"lang": "hi",
+"text": "घल",
+"ipa": "ɡʰʌl",
+"native": "gơ-lơ",
+"close": "g'ơl"
+},
+{
+"lang": "hi",
+"text": "ताल",
+"ipa": "taːl",
+"native": "ta-lơ",
+"close": "tal"
+},
+{
+"lang": "hi",
+"text": "टाल",
+"ipa": "ʈaːl",
+"native": "tra-lơ",
+"close": "tral"
+},
+{
+"lang": "hi",
+"text": "डाल",
+"ipa": "ɖaːl",
+"native": "đa-lơ",
+"close": "ɖal"
+},
+{
+"lang": "hi",
+"text": "दाल",
+"ipa": "daːl",
+"native": "đa-lơ",
+"close": "đal"
+},
+{
+"lang": "hi",
+"text": "पता",
+"ipa": "pʌtaː",
+"native": "pơ-ta",
+"close": "pơ-ta"
+},
+{
+"lang": "hi",
+"text": "पत्ता",
+"ipa": "pʌtːaː",
+"native": "pơt-ta",
+"close": "pơt-ta"
+},
+{
+"lang": "hi",
+"text": "हिंदी",
+"ipa": "hĩdi",
+"native": "hin-đi",
+"close": "hin-đi"
+},
+{
+"lang": "hi",
+"text": "माँ",
+"ipa": "mã",
+"native": "mang",
+"close": "mang"
+},
+{
+"lang": "hi",
+"text": "प्यार",
+"ipa": "pːjaːɾ",
+"native": "piar",
+"close": "piar"
+},
+{
+"lang": "hi",
+"text": "लड़का",
+"ipa": "lʌr.kaː",
+"native": "lơr-ca",
+"close": "lơɽ-ca"
+},
+{
+"lang": "hi",
+"text": "आप कैसे हैं",
+"ipa": "aːp kɛːseː hɛ̃",
+"native": "ap ke-xê hăng",
+"close": "ap ke-xê hăng"
+},
+{
+"lang": "hi",
+"text": "मेरा नाम राम है",
+"ipa": "meːɾaː naːm ɾaːm hɛː",
+"native": "mê-ra nam ram he",
+"close": "mê-ra nam ram he"
+},
+{
+"lang": "hi",
+"text": "मैं हिंदी बोलता हूँ",
+"ipa": "mɛ̃ hĩdi boːltaː hũ",
+"native": "măng hin-đi bô-lơ-ta hung",
+"close": "măng hin-đi bôl-ta hung"
+},
+{
+"lang": "hi",
+"text": "यह मेरा घर है",
+"ipa": "jəh meːɾaː ɡʰʌɾ hɛː",
+"native": "ya mê-ra gơr he",
+"close": "ya mê-ra g'ơr he"
+},
+{
+"lang": "hi",
+"text": "वह बहुत अच्छा लड़का है",
+"ipa": "ʋəh bʌhʊt ʌcʰcʰaː lʌr.kaː hɛː",
+"native": "vơ bơ-hut ơt-cha lơr-ca he",
+"close": "vơ bơ-hut ơt-ch'a lơɽ-ca he"
+},
+{
+"lang": "hi",
+"text": "आज मौसम बहुत अच्छा है",
+"ipa": "aːɟ mɔːsəm bʌhʊt ʌcʰcʰaː hɛː",
+"native": "ach mo-xâm bơ-hut ơt-cha he",
+"close": "adʒ mo-xâm bơ-hut ơt-ch'a he"
+},
+{
+"lang": "hi",
+"text": "क्या आप चाय पीएँगे",
+"ipa": "kːjaː aːp caːj piẽːɡeː",
+"native": "kia ap chai pi-ên-nơ-ghê",
+"close": "kia ap chai pi-ên-n-ghê"
+},
+{
+"lang": "hi",
+"text": "मुझे भूख लगी है",
+"ipa": "mʊɟʰeː bʰuːkʰ lʌɡi hɛː",
+"native": "mu-giê buc lơ-ghi he",
+"close": "mu-dʒ'ê b'uc lơ-ghi he"
+},
+{
+"lang": "hi",
+"text": "हम कल बाज़ार जाएँगे",
+"ipa": "həm kʌl baːzaːɾ ɟaːẽːɡeː",
+"native": "hâm cơ-lơ ba-zar gia-ên-nơ-ghê",
+"close": "hâm cơl ba-zar dʒa-ên-n-ghê"
+},
+{
+"lang": "hi",
+"text": "भारत एक बड़ा देश है",
+"ipa": "bʰaːɾət eːk bʌr.aː deːʃ hɛː",
+"native": "ba-rơt êch bơ-ra đê-shơ he",
+"close": "b'a-rơt êch bơ-ɽa đêsh he"
+},
+{
+"lang": "hi",
+"text": "धन्यवाद, फिर मिलेंगे",
+"ipa": "dʰənjəʋaːd, pʰɪɾ mɪlẽːɡeː",
+"native": "đơ-nia-vat, pir mi-lên-nơ-ghê",
+"close": "đ'ơ-nia-vad, p'ir mi-lên-n-ghê"
+},
+{
+"lang": "it",
+"text": "ciao",
+"ipa": "tʃˈao",
+"native": "CHA-ô",
+"close": "CHA-ô"
+},
+{
+"lang": "it",
+"text": "buongiorno",
+"ipa": "bʊondʒˈɔrno",
+"native": "buôn-GIOR-nô",
+"close": "buôn-DʒOR-nô"
+},
+{
+"lang": "it",
+"text": "buonasera",
+"ipa": "bwˌɔnasˈera",
+"native": "buô-na-XÊ-ra",
+"close": "buô-na-XÊ-ra"
+},
+{
+"lang": "it",
+"text": "grazie mille",
+"ipa": "ɡrˈatsje mˈille",
+"native": "gơ-RA-tsiê MI-lê",
+"close": "g-RA-tsiê MIL-lê"
+},
+{
+"lang": "it",
+"text": "per favore",
+"ipa": "per favˈore",
+"native": "pêr pha-VÔ-rê",
+"close": "pêr pha-VÔ-rê"
+},
+{
+"lang": "it",
+"text": "prego",
+"ipa": "prˈɛɡo",
+"native": "pơ-RE-gô",
+"close": "p-RE-gô"
+},
+{
+"lang": "it",
+"text": "scusi",
+"ipa": "skˈuzɪ",
+"native": "xơ-CU-zi",
+"close": "x-CU-zi"
+},
+{
+"lang": "it",
+"text": "come stai",
+"ipa": "kˌome stˈaj",
+"native": "cô-mê xơ-tai",
+"close": "cô-mê x-tai"
+},
+{
+"lang": "it",
+"text": "sto bene",
+"ipa": "stˈɔ bˈɛne",
+"native": "xơ-to BE-nê",
+"close": "x-to BE-nê"
+},
+{
+"lang": "it",
+"text": "mi chiamo Marco",
+"ipa": "mɪ kjˈamo mˈarko",
+"native": "mi KIA-mô MAR-cô",
+"close": "mi KIA-mô MAR-cô"
+},
+{
+"lang": "it",
+"text": "dove abiti",
+"ipa": "dˈove ˈabitɪ",
+"native": "ĐÔ-vê A-bi-ti",
+"close": "ĐÔ-vê A-bi-ti"
+},
+{
+"lang": "it",
+"text": "abito a Milano",
+"ipa": "ˈabito a milˈano",
+"native": "A-bi-tô a mi-LA-nô",
+"close": "A-bi-tô a mi-LA-nô"
+},
+{
+"lang": "it",
+"text": "io parlo italiano",
+"ipa": "ˈio pˈarlo italiˈano",
+"native": "I-ô PAR-lô i-ta-LIA-nô",
+"close": "I-ô PAR-lô i-ta-LIA-nô"
+},
+{
+"lang": "it",
+"text": "non capisco",
+"ipa": "non kapˈisko",
+"native": "nôn ca-PIT-cô",
+"close": "nôn ca-PIS-cô"
+},
+{
+"lang": "it",
+"text": "che bella giornata",
+"ipa": "ke bˈɛlla dʒornˈata",
+"native": "kê BE-la giôr-NA-ta",
+"close": "kê BEL-la dʒôr-NA-ta"
+},
+{
+"lang": "it",
+"text": "il gatto è sul tavolo",
+"ipa": "il ɡˈatːo e sʊl tˈavolo",
+"native": "i-lơ GAT-tô ê xu-lơ TA-vô-lô",
+"close": "il GAT-tô ê xul TA-vô-lô"
+},
+{
+"lang": "it",
+"text": "la pizza è molto buona",
+"ipa": "la pˈitsːa e mˈolto bʊˈɔna",
+"native": "la PIT-tsa ê MÔ-lơ-tô BUÔ-na",
+"close": "la PIT-tsa ê MÔL-tô BUÔ-na"
+},
+{
+"lang": "it",
+"text": "vorrei un caffè",
+"ipa": "vorɾˈɛi ʊn kaffˈɛ",
+"native": "vôr-RÂY un cap-PHE",
+"close": "vôr-RÂY un caf-PHE"
+},
+{
+"lang": "it",
+"text": "quanto costa",
+"ipa": "kwˈanto kˈɔsta",
+"native": "QUAN-tô COT-ta",
+"close": "QUAN-tô COS-ta"
+},
+{
+"lang": "it",
+"text": "arrivederci",
+"ipa": "arɾivedˈɛrtʃɪ",
+"native": "ar-ri-vê-ĐER-chi",
+"close": "ar-ri-vê-ĐER-chi"
+},
+{
+"lang": "it",
+"text": "fato",
+"ipa": "fˈato",
+"native": "PHA-tô",
+"close": "PHA-tô"
+},
+{
+"lang": "it",
+"text": "fatto",
+"ipa": "fˈatːo",
+"native": "PHAT-tô",
+"close": "PHAT-tô"
+},
+{
+"lang": "it",
+"text": "pala",
+"ipa": "pˈala",
+"native": "PA-la",
+"close": "PA-la"
+},
+{
+"lang": "it",
+"text": "palla",
+"ipa": "pˈalla",
+"native": "PA-la",
+"close": "PAL-la"
+},
+{
+"lang": "it",
+"text": "caro",
+"ipa": "kˈaro",
+"native": "CA-rô",
+"close": "CA-rô"
+},
+{
+"lang": "it",
+"text": "carro",
+"ipa": "kˈarɾo",
+"native": "CAR-rô",
+"close": "CAR-rô"
+},
+{
+"lang": "it",
+"text": "sono",
+"ipa": "sˈono",
+"native": "XÔ-nô",
+"close": "XÔ-nô"
+},
+{
+"lang": "it",
+"text": "sonno",
+"ipa": "sˈonno",
+"native": "XÔN-nô",
+"close": "XÔN-nô"
+},
+{
+"lang": "it",
+"text": "pesca",
+"ipa": "pˈɛska",
+"native": "PET-ca",
+"close": "PES-ca"
+},
+{
+"lang": "it",
+"text": "botte",
+"ipa": "bˈɔtːe",
+"native": "BOT-tê",
+"close": "BOT-tê"
+},
+{
+"lang": "it",
+"text": "àncora",
+"ipa": "ˈankora",
+"native": "ANG-cô-ra",
+"close": "ANG-cô-ra"
+},
+{
+"lang": "it",
+"text": "ancora",
+"ipa": "ankˈora",
+"native": "ang-CÔ-ra",
+"close": "ang-CÔ-ra"
+},
+{
+"lang": "it",
+"text": "casa",
+"ipa": "kˈaza",
+"native": "CA-za",
+"close": "CA-za"
+},
+{
+"lang": "it",
+"text": "bello",
+"ipa": "bˈɛllo",
+"native": "BE-lô",
+"close": "BEL-lô"
+},
+{
+"lang": "it",
+"text": "figlio",
+"ipa": "fˈiʎo",
+"native": "PHI-liô",
+"close": "PHI-ʎ:ô"
+},
+{
+"lang": "it",
+"text": "famiglia",
+"ipa": "famˈiʎa",
+"native": "pha-MI-lia",
+"close": "pha-MI-ʎ:a"
+},
+{
+"lang": "it",
+"text": "gnocchi",
+"ipa": "ɲˈokːɪ",
+"native": "NHÔC-ki",
+"close": "NHÔC-ki"
+},
+{
+"lang": "it",
+"text": "sogno",
+"ipa": "sˈoɲɲo",
+"native": "XÔ-nhô",
+"close": "XÔ-nhô"
+},
+{
+"lang": "it",
+"text": "ragazzo",
+"ipa": "raɡˈatsːo",
+"native": "ra-GAT-tsô",
+"close": "ra-GAT-tsô"
+},
+{
+"lang": "it",
+"text": "zucchero",
+"ipa": "dzˈukːeɾo",
+"native": "ZUC-kê-rô",
+"close": "DZUC-kê-rô"
+},
+{
+"lang": "it",
+"text": "università",
+"ipa": "ʊniversitˈa",
+"native": "u-ni-vêr-xi-TA",
+"close": "u-ni-vêr-xi-TA"
+},
+{
+"lang": "it",
+"text": "Venezia",
+"ipa": "venˈɛtsia",
+"native": "vê-NE-tsia",
+"close": "vê-NE-tsia"
+},
+{
+"lang": "it",
+"text": "sei lui noi",
+"ipa": "sˌɛi lˌʊi nˈoi",
+"native": "xây luy nôi",
+"close": "xây luy nôi"
+},
+{
 "lang": "ja",
 "text": "Konnichiwa, watashi wa gakusei desu.",
 "ipa": "konnitɕiwa, wataɕi wa ɡakɯseː desɯ.",
@@ -2854,6 +3435,615 @@
 "ipa": "onɯl nalɕ͈iɡa tɕoajo.",
 "native": "ô-nư-lơ na-lơ-si-ga chô-a-yô.",
 "close": "ô-nưl nal-shshi-ga chô-a-yô."
+},
+{
+"lang": "pt-br",
+"text": "obrigado",
+"ipa": "ˌobriɡˈadʊ",
+"native": "ôp-ri-GA-đu",
+"close": "ôb-ri-GA-đu"
+},
+{
+"lang": "pt-br",
+"text": "bom dia",
+"ipa": "bˈoŋ dʒˈiæ",
+"native": "bông GI-a",
+"close": "bông DʒI-a"
+},
+{
+"lang": "pt-br",
+"text": "boa tarde",
+"ipa": "bˈoæ tˈaɾədʒy",
+"native": "BÔ-a TAR-gi",
+"close": "BÔ-a TAR-dʒi"
+},
+{
+"lang": "pt-br",
+"text": "boa noite",
+"ipa": "bˈoæ nˈoɪtʃy",
+"native": "BÔ-a NÔI-chi",
+"close": "BÔ-a NÔI-chi"
+},
+{
+"lang": "pt-br",
+"text": "até logo",
+"ipa": "atˌɛ lˈɔɡʊ",
+"native": "a-te LO-gu",
+"close": "a-te LO-gu"
+},
+{
+"lang": "pt-br",
+"text": "como vai?",
+"ipa": "kˌomʊ vˈaɪ?",
+"native": "cô-mu vai?",
+"close": "cô-mu vai?"
+},
+{
+"lang": "pt-br",
+"text": "tudo bem",
+"ipa": "tˈudʊ bˈeɪŋ",
+"native": "TU-đu bây",
+"close": "TU-đu bâyⁿ"
+},
+{
+"lang": "pt-br",
+"text": "muito prazer",
+"ipa": "mwˈiŋtʊ prazˈer",
+"native": "MUI-tu pơ-ra-ZÊ",
+"close": "MUIⁿ-tu p-ra-ZÊR"
+},
+{
+"lang": "pt-br",
+"text": "por favor",
+"ipa": "por favˈor",
+"native": "pô pha-VÔ",
+"close": "pôr pha-VÔR"
+},
+{
+"lang": "pt-br",
+"text": "desculpe",
+"ipa": "dˌeskˈuwpy",
+"native": "đêt-CU-pi",
+"close": "đês-CU-pi"
+},
+{
+"lang": "pt-br",
+"text": "Brasil",
+"ipa": "brazˈiʊ",
+"native": "bơ-ra-ZIU",
+"close": "b-ra-ZIU"
+},
+{
+"lang": "pt-br",
+"text": "português",
+"ipa": "pˌoɾətuɡˈes",
+"native": "pôr-tu-GHÊT",
+"close": "pôr-tu-GHÊS"
+},
+{
+"lang": "pt-br",
+"text": "Rio de Janeiro",
+"ipa": "xˈiʊ dʒy ʒˌænˈeɪɾʊ",
+"native": "khiu gi gia-NÂY-ru",
+"close": "khiu dʒi ʒa-NÂY-ru"
+},
+{
+"lang": "pt-br",
+"text": "senhor",
+"ipa": "seɲˈor",
+"native": "xê-NHÔ",
+"close": "xê-NHÔR"
+},
+{
+"lang": "pt-br",
+"text": "cidade",
+"ipa": "sˌidˈadʒy",
+"native": "xi-ĐA-gi",
+"close": "xi-ĐA-dʒi"
+},
+{
+"lang": "pt-br",
+"text": "coração",
+"ipa": "kˌoɾasˈɐ̃ʊ̃",
+"native": "cô-ra-XAO",
+"close": "cô-ra-XAOⁿ"
+},
+{
+"lang": "pt-br",
+"text": "pão",
+"ipa": "pˈɐ̃ʊ̃",
+"native": "pao",
+"close": "paoⁿ"
+},
+{
+"lang": "pt-br",
+"text": "mãe",
+"ipa": "mˈɐ̃y",
+"native": "mai",
+"close": "maiⁿ"
+},
+{
+"lang": "pt-br",
+"text": "avô",
+"ipa": "avˈo",
+"native": "a-VÔ",
+"close": "a-VÔ"
+},
+{
+"lang": "pt-br",
+"text": "avó",
+"ipa": "avˈɔ",
+"native": "a-VO",
+"close": "a-VO"
+},
+{
+"lang": "pt-br",
+"text": "carro",
+"ipa": "kˈaxʊ",
+"native": "CA-khu",
+"close": "CA-khu"
+},
+{
+"lang": "pt-br",
+"text": "caro",
+"ipa": "kˈaɾʊ",
+"native": "CA-ru",
+"close": "CA-ru"
+},
+{
+"lang": "pt-br",
+"text": "sede",
+"ipa": "sˈedʒy",
+"native": "XÊ-gi",
+"close": "XÊ-dʒi"
+},
+{
+"lang": "pt-br",
+"text": "leite",
+"ipa": "lˈeɪtʃy",
+"native": "LÂY-chi",
+"close": "LÂY-chi"
+},
+{
+"lang": "pt-br",
+"text": "noite",
+"ipa": "nˈoɪtʃy",
+"native": "NÔI-chi",
+"close": "NÔI-chi"
+},
+{
+"lang": "pt-br",
+"text": "tarde",
+"ipa": "tˈaɾədʒy",
+"native": "TAR-gi",
+"close": "TAR-dʒi"
+},
+{
+"lang": "pt-br",
+"text": "filho",
+"ipa": "fˈiljʊ",
+"native": "PHI-liu",
+"close": "PHI-ʎu"
+},
+{
+"lang": "pt-br",
+"text": "filha",
+"ipa": "fˈiljæ",
+"native": "PHI-lia",
+"close": "PHI-ʎa"
+},
+{
+"lang": "pt-br",
+"text": "trabalho",
+"ipa": "trˌabˈaljʊ",
+"native": "tơ-ra-BA-liu",
+"close": "t-ra-BA-ʎu"
+},
+{
+"lang": "pt-br",
+"text": "casa",
+"ipa": "kˈazæ",
+"native": "CA-za",
+"close": "CA-za"
+},
+{
+"lang": "pt-br",
+"text": "gato",
+"ipa": "ɡˈatʊ",
+"native": "GA-tu",
+"close": "GA-tu"
+},
+{
+"lang": "pt-br",
+"text": "cantar",
+"ipa": "kɐ̃ŋtˈar",
+"native": "can-TA",
+"close": "can-TAR"
+},
+{
+"lang": "pt-br",
+"text": "falar",
+"ipa": "falˈar",
+"native": "pha-LA",
+"close": "pha-LAR"
+},
+{
+"lang": "pt-br",
+"text": "fazer",
+"ipa": "fazˈer",
+"native": "pha-ZÊ",
+"close": "pha-ZÊR"
+},
+{
+"lang": "pt-br",
+"text": "mulher",
+"ipa": "muljˈɛr",
+"native": "mu-LIE",
+"close": "mu-ʎER"
+},
+{
+"lang": "pt-br",
+"text": "homem",
+"ipa": "ˈomeɪŋ",
+"native": "Ô-mây",
+"close": "Ô-mâyⁿ"
+},
+{
+"lang": "pt-br",
+"text": "bem",
+"ipa": "bˈeɪŋ",
+"native": "bây",
+"close": "bâyⁿ"
+},
+{
+"lang": "pt-br",
+"text": "também",
+"ipa": "tɐ̃mbˈeɪŋ",
+"native": "tam-BÂY",
+"close": "tam-BÂYⁿ"
+},
+{
+"lang": "pt-br",
+"text": "onze",
+"ipa": "ˈoŋzy",
+"native": "ÔN-zi",
+"close": "ÔN-zi"
+},
+{
+"lang": "pt-br",
+"text": "sol",
+"ipa": "sˈɔl",
+"native": "xo-lơ",
+"close": "xol"
+},
+{
+"lang": "pt-br",
+"text": "Eu gosto de comer pão com queijo.",
+"ipa": "eʊ ɡˈɔstʊ dʒy komˈer pˈɐ̃ʊ̃ koŋ kˈeɪʒʊ.",
+"native": "êu GOT-tu gi cô-MÊ pao công CÂY-giu.",
+"close": "êu GOS-tu dʒi cô-MÊR paoⁿ công CÂY-ʒu."
+},
+{
+"lang": "pt-br",
+"text": "Minha mãe mora no Rio de Janeiro.",
+"ipa": "mˌiɲæ mˈɐ̃y mˈɔɾæ nʊ xˈiʊ dʒy ʒˌænˈeɪɾʊ.",
+"native": "mi-nha mai MO-ra nu khiu gi gia-NÂY-ru.",
+"close": "mi-nha maiⁿ MO-ra nu khiu dʒi ʒa-NÂY-ru."
+},
+{
+"lang": "pt-br",
+"text": "Meus filhos vão para a escola de manhã.",
+"ipa": "meʊs fˈiljʊz vɐ̃ʊ̃ pˌaɾæ a ˌeskˈɔlæ dʒy mɐ̃ɲˈɐ̃.",
+"native": "mêu-xơ PHI-liut vao pa-ra a êt-CO-la gi ma-NHÂNG.",
+"close": "mêu-x PHI-ʎuz vaoⁿ pa-ra a ês-CO-la dʒi ma-NHÂNG."
+},
+{
+"lang": "pt-br",
+"text": "Quanto custa a passagem para São Paulo?",
+"ipa": "kwˈɐ̃ŋtʊ kˈustæ a pˌasˈaʒeɪŋ pˌaɾæ sɐ̃ʊ̃ pˈaʊlʊ?",
+"native": "QUAN-tu CUT-ta a pa-XA-giây pa-ra xao PAO-lu?",
+"close": "QUAN-tu CUS-ta a pa-XA-ʒâyⁿ pa-ra xaoⁿ PAO-lu?"
+},
+{
+"lang": "pt-pt",
+"text": "obrigado",
+"ipa": "ˌɔbɹiɡˈadʊ",
+"native": "op-ri-GA-đu",
+"close": "ob-ri-GA-đu"
+},
+{
+"lang": "pt-pt",
+"text": "bom dia",
+"ipa": "bˈoŋ dˈiɐ",
+"native": "bông ĐI-a",
+"close": "bông ĐI-a"
+},
+{
+"lang": "pt-pt",
+"text": "boa tarde",
+"ipa": "bˈoɐ tˈaɾədɨ",
+"native": "BÔ-a TAR-đư",
+"close": "BÔ-a TAR-đư"
+},
+{
+"lang": "pt-pt",
+"text": "boa noite",
+"ipa": "bˈoɐ nˈoɪtɨ",
+"native": "BÔ-a NÔI-tư",
+"close": "BÔ-a NÔI-tư"
+},
+{
+"lang": "pt-pt",
+"text": "até logo",
+"ipa": "ɐtˈɛ lˈɔɡʊ",
+"native": "a-TE LO-gu",
+"close": "a-TE LO-gu"
+},
+{
+"lang": "pt-pt",
+"text": "como está?",
+"ipa": "kˈomw estˌa?",
+"native": "CÔ-mu êt-ta?",
+"close": "CÔ-mu ês-ta?"
+},
+{
+"lang": "pt-pt",
+"text": "tudo bem",
+"ipa": "tˈudʊ bˈeɪŋ",
+"native": "TU-đu bây",
+"close": "TU-đu bâyⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "muito prazer",
+"ipa": "mwˈiŋtʊ pɹɐzˈeɹ",
+"native": "MUI-tu pơ-ra-ZÊR",
+"close": "MUIⁿ-tu p-ra-ZÊR"
+},
+{
+"lang": "pt-pt",
+"text": "por favor",
+"ipa": "puɹ fɐvˈoɹ",
+"native": "pur pha-VÔR",
+"close": "pur pha-VÔR"
+},
+{
+"lang": "pt-pt",
+"text": "desculpe",
+"ipa": "dˌɨʃkˈuwpɨ",
+"native": "đư-shơ-CU-pư",
+"close": "đưsh-CU-pư"
+},
+{
+"lang": "pt-pt",
+"text": "Portugal",
+"ipa": "pˌuɾətuɡˈɑl",
+"native": "pur-tu-GA-lơ",
+"close": "pur-tu-GAL"
+},
+{
+"lang": "pt-pt",
+"text": "português",
+"ipa": "pˌuɾətuɡˈeʃ",
+"native": "pur-tu-GHÊ-shơ",
+"close": "pur-tu-GHÊSH"
+},
+{
+"lang": "pt-pt",
+"text": "Lisboa",
+"ipa": "lˌiʒbˈoɐ",
+"native": "li-giơ-BÔ-a",
+"close": "liʒ-BÔ-a"
+},
+{
+"lang": "pt-pt",
+"text": "senhor",
+"ipa": "sɨɲˈoɹ",
+"native": "xư-NHÔR",
+"close": "xư-NHÔR"
+},
+{
+"lang": "pt-pt",
+"text": "cidade",
+"ipa": "sˌidˈadɨ",
+"native": "xi-ĐA-đư",
+"close": "xi-ĐA-đư"
+},
+{
+"lang": "pt-pt",
+"text": "coração",
+"ipa": "kˌuɾɐsˈɐ̃ʊ̃",
+"native": "cu-ra-XAO",
+"close": "cu-ra-XAOⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "pão",
+"ipa": "pˈɐ̃ʊ̃",
+"native": "pao",
+"close": "paoⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "mãe",
+"ipa": "mˈɐ̃j",
+"native": "mai",
+"close": "maiⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "avô",
+"ipa": "ɐvˈo",
+"native": "a-VÔ",
+"close": "a-VÔ"
+},
+{
+"lang": "pt-pt",
+"text": "avó",
+"ipa": "ɐvˈɔ",
+"native": "a-VO",
+"close": "a-VO"
+},
+{
+"lang": "pt-pt",
+"text": "carro",
+"ipa": "kˈaʁʊ",
+"native": "CA-gu",
+"close": "CA-ʁu"
+},
+{
+"lang": "pt-pt",
+"text": "caro",
+"ipa": "kˈaɾʊ",
+"native": "CA-ru",
+"close": "CA-ru"
+},
+{
+"lang": "pt-pt",
+"text": "sede",
+"ipa": "sˈedɨ",
+"native": "XÊ-đư",
+"close": "XÊ-đư"
+},
+{
+"lang": "pt-pt",
+"text": "leite",
+"ipa": "lˈeɪtɨ",
+"native": "LÂY-tư",
+"close": "LÂY-tư"
+},
+{
+"lang": "pt-pt",
+"text": "noite",
+"ipa": "nˈoɪtɨ",
+"native": "NÔI-tư",
+"close": "NÔI-tư"
+},
+{
+"lang": "pt-pt",
+"text": "tarde",
+"ipa": "tˈaɾədɨ",
+"native": "TAR-đư",
+"close": "TAR-đư"
+},
+{
+"lang": "pt-pt",
+"text": "filho",
+"ipa": "fˈiʎʊ",
+"native": "PHI-liu",
+"close": "PHI-ʎu"
+},
+{
+"lang": "pt-pt",
+"text": "filha",
+"ipa": "fˈiʎɐ",
+"native": "PHI-lia",
+"close": "PHI-ʎa"
+},
+{
+"lang": "pt-pt",
+"text": "trabalho",
+"ipa": "tɹˌɐbˈaʎʊ",
+"native": "tơ-ra-BA-liu",
+"close": "t-ra-BA-ʎu"
+},
+{
+"lang": "pt-pt",
+"text": "casa",
+"ipa": "kˈazɐ",
+"native": "CA-za",
+"close": "CA-za"
+},
+{
+"lang": "pt-pt",
+"text": "gato",
+"ipa": "ɡˈatʊ",
+"native": "GA-tu",
+"close": "GA-tu"
+},
+{
+"lang": "pt-pt",
+"text": "cantar",
+"ipa": "kɐ̃ŋtˈaɹ",
+"native": "can-TAR",
+"close": "can-TAR"
+},
+{
+"lang": "pt-pt",
+"text": "falar",
+"ipa": "fɐlˈaɹ",
+"native": "pha-LAR",
+"close": "pha-LAR"
+},
+{
+"lang": "pt-pt",
+"text": "fazer",
+"ipa": "fɐzˈeɹ",
+"native": "pha-ZÊR",
+"close": "pha-ZÊR"
+},
+{
+"lang": "pt-pt",
+"text": "mulher",
+"ipa": "muʎˈɛɹ",
+"native": "mu-LIER",
+"close": "mu-ʎER"
+},
+{
+"lang": "pt-pt",
+"text": "homem",
+"ipa": "ˈomeɪŋ",
+"native": "Ô-mây",
+"close": "Ô-mâyⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "bem",
+"ipa": "bˈeɪŋ",
+"native": "bây",
+"close": "bâyⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "também",
+"ipa": "tɐ̃mbˈeɪŋ",
+"native": "tam-BÂY",
+"close": "tam-BÂYⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "onze",
+"ipa": "ˈoŋzɨ",
+"native": "ÔN-zư",
+"close": "ÔN-zư"
+},
+{
+"lang": "pt-pt",
+"text": "Eu gosto de comer pão com queijo.",
+"ipa": "eʊ ɡˈɔʃtʊ dɨ kumˈeɹ pˈɐ̃ʊ̃ kˈom kˈeɪʒʊ.",
+"native": "êu GO-shơ-tu đư cu-MÊR pao côm CÂY-giu.",
+"close": "êu GOSH-tu đư cu-MÊR paoⁿ côm CÂY-ʒu."
+},
+{
+"lang": "pt-pt",
+"text": "A minha mãe mora em Lisboa.",
+"ipa": "ɐ mˌiɲɐ mˈɐ̃j mˈɔɾɐ ˈeɪŋ lˌiʒbˈoɐ.",
+"native": "a mi-nha mai MO-ra ây li-giơ-BÔ-a.",
+"close": "a mi-nha maiⁿ MO-ra âyⁿ liʒ-BÔ-a."
+},
+{
+"lang": "pt-pt",
+"text": "Os meus filhos vão à escola de manhã.",
+"ipa": "uʒ meʊʃ fˈiʎʊʒ vɐ̃ʊ̃ ˌaː ʃkˈɔlɐ dɨ mɐ̃ɲˈɐ̃.",
+"native": "u-giơ mêu-shơ PHI-liu-giơ vao a shơ-CO-la đư ma-NHÂNG.",
+"close": "uʒ mêu-sh PHI-ʎuʒ vaoⁿ a sh-CO-la đư ma-NHÂNG."
+},
+{
+"lang": "pt-pt",
+"text": "Quanto custa o bilhete para o Porto?",
+"ipa": "kwˈɐ̃ŋtʊ kˈuʃtɐ ʊ bˌiʎˈetɨ pˌɐɾɐ ʊ pˈoɾətʊ?",
+"native": "QUAN-tu CU-shơ-ta u bi-LIÊ-tư pa-ra u PÔR-tu?",
+"close": "QUAN-tu CUSH-ta u bi-ʎÊ-tư pa-ra u PÔR-tu?"
 },
 {
 "lang": "ru",
@@ -3868,6 +5058,20 @@
 },
 {
 "lang": "ru",
+"text": "ванна касса группа",
+"ipa": "vˈɑnna kˈɑssa ɡrˈuppa",
+"native": "VAN-na CAT-xa gơ-RUP-pa",
+"close": "VAN-na CAS-xa g-RUP-pa"
+},
+{
+"lang": "ru",
+"text": "отдать вводить жжёт класс рассказ Россия",
+"ipa": "ʌddˈɑtʲ vvʌdʲˈitʲ ʒʒˈot kɭˈɑss rasskˈɑs rʌsʲsʲˈija",
+"native": "a-ĐAT va-ĐIT giôt cơ-lat rat-CAT ra-XI-ya",
+"close": "a-ĐAT va-ĐIT ʒôt k-las ras-CAS ra-XI-ya"
+},
+{
+"lang": "ru",
 "text": "из дома",
 "ipa": "ˈɪz dˈoma",
 "native": "it ĐÔ-ma",
@@ -4510,11 +5714,200 @@
 "close": "il-ccô tal ccap"
 },
 {
+"lang": "it",
+"text": "buono buon",
+"ipa": "bʊˈɔno bwˌɔn",
+"native": "BUÔ-nô buôn",
+"close": "BUÔ-nô buôn"
+},
+{
+"lang": "it",
+"text": "sogno ragno",
+"ipa": "sˈoɲɲo rˈaɲɲo",
+"native": "XÔ-nhô RA-nhô",
+"close": "XÔ-nhô RA-nhô"
+},
+{
+"lang": "it",
+"text": "pesce lasciare figlio famiglia figli moglie",
+"ipa": "pˈeʃe laʃˈare fˈiʎo famˈiʎa fˈiʎɪ mˈoʎe",
+"native": "PÊ-shê la-SHA-rê PHI-liô pha-MI-lia PHI-li MÔ-liê",
+"close": "PÊSH-shê lash-SHA-rê PHI-ʎ:ô pha-MI-ʎ:a PHI-ʎ:i MÔ-ʎ:ê"
+},
+{
+"lang": "it",
+"text": "terra carro zero",
+"ipa": "tˈɛrɾa kˈarɾo dzˈɛro",
+"native": "TER-ra CAR-rô ZE-rô",
+"close": "TER-ra CAR-rô DZE-rô"
+},
+{
+"lang": "it",
+"text": "anche fatto pizza",
+"ipa": "ˌanke fˈatːo pˈitsːa",
+"native": "ang-kê PHAT-tô PIT-tsa",
+"close": "ang-kê PHAT-tô PIT-tsa"
+},
+{
+"lang": "it",
+"text": "sei causa euro dieci",
+"ipa": "sˌɛi kˈaʊza ˈɛʊro djˈɛtʃɪ",
+"native": "xây CAO-za ÊU-rô ĐIÊ-chi",
+"close": "xây CAO-za ÊU-rô ĐIÊ-chi"
+},
+{
+"lang": "pt-pt",
+"text": "pão mãe põe limão",
+"ipa": "pˈɐ̃ʊ̃ mˈɐ̃j pˈõj limˈɐ̃ʊ̃",
+"native": "pao mai pôi li-MAO",
+"close": "paoⁿ maiⁿ pôiⁿ li-MAOⁿ"
+},
+{
+"lang": "pt-pt",
+"text": "corações pães",
+"ipa": "kˌuɾɐsˈõjʃ pˈɐ̃ɨʃ",
+"native": "cu-ra-XÔI-shơ pai-shơ",
+"close": "cu-ra-XÔIⁿ-sh paiⁿ-sh"
+},
+{
+"lang": "pt-pt",
+"text": "melhor mulher filho",
+"ipa": "mɨʎˈɔɹ muʎˈɛɹ fˈiʎʊ",
+"native": "mư-LIOR mu-LIER PHI-liu",
+"close": "mư-ʎOR mu-ʎER PHI-ʎu"
+},
+{
+"lang": "pt-pt",
+"text": "ouro céu leite",
+"ipa": "ˈowɾʊ sˈɛʊ lˈeɪtɨ",
+"native": "Ô-ru xeo LÂY-tư",
+"close": "Ô-ru xeo LÂY-tư"
+},
+{
+"lang": "pt-pt",
+"text": "cantar ponto bom",
+"ipa": "kɐ̃ŋtˈaɹ pˈoŋtʊ bˈoŋ",
+"native": "can-TAR PÔN-tu bông",
+"close": "can-TAR PÔN-tu bông"
+},
+{
+"lang": "pt-pt",
+"text": "muito",
+"ipa": "mwˈiŋtʊ",
+"native": "MUI-tu",
+"close": "MUIⁿ-tu"
+},
+{
+"lang": "pt-br",
+"text": "pão mãe bem limão",
+"ipa": "pˈɐ̃ʊ̃ mˈɐ̃y bˈeɪŋ limˈɐ̃ʊ̃",
+"native": "pao mai bây li-MAO",
+"close": "paoⁿ maiⁿ bâyⁿ li-MAOⁿ"
+},
+{
+"lang": "pt-br",
+"text": "corações pães",
+"ipa": "kˌoɾasˈõjs pˈɐ̃ys",
+"native": "cô-ra-XÔI-xơ pai-xơ",
+"close": "cô-ra-XÔIⁿ-x paiⁿ-x"
+},
+{
+"lang": "pt-br",
+"text": "melhor mulher filho",
+"ipa": "meljˈɔr muljˈɛr fˈiljʊ",
+"native": "mê-LIO mu-LIE PHI-liu",
+"close": "mê-ʎOR mu-ʎER PHI-ʎu"
+},
+{
+"lang": "pt-br",
+"text": "sol leite porta",
+"ipa": "sˈɔl lˈeɪtʃy pˈɔɾətæ",
+"native": "xo-lơ LÂY-chi POR-ta",
+"close": "xol LÂY-chi POR-ta"
+},
+{
+"lang": "pt-br",
+"text": "obrigado mar",
+"ipa": "ˌobriɡˈadʊ mˈar",
+"native": "ôp-ri-GA-đu ma",
+"close": "ôb-ri-GA-đu mar"
+},
+{
+"lang": "hi",
+"text": "दूध वह गाय",
+"ipa": "duːdʰ ʋəh ɡaːj",
+"native": "đut vơ gai",
+"close": "đud vơ gai"
+},
+{
+"lang": "hi",
+"text": "बाढ़ लड़का लड्डू",
+"ipa": "baːr.h lʌr.kaː lʌɖɖuː",
+"native": "bar lơr-ca lơt-đu",
+"close": "baɽ lơɽ-ca lơɖ-ɖu"
+},
+{
+"lang": "hi",
+"text": "घर नाव भाषा",
+"ipa": "ɡʰʌɾ naːʋ bʰaːʂaː",
+"native": "gơr nap ba-sha",
+"close": "g'ơr nav b'a-sha"
+},
+{
+"lang": "hi",
+"text": "मुझे हिंदी आँख",
+"ipa": "mʊɟʰeː hĩdi aːnkʰ",
+"native": "mu-giê hin-đi an-cơ",
+"close": "mu-dʒ'ê hin-đi an-k"
+},
+{
+"lang": "hi",
+"text": "क़िला अच्छा प्यार",
+"ipa": "qɪlaː ʌcʰcʰaː pːjaːɾ",
+"native": "ki-la ơt-cha piar",
+"close": "qi-la ơt-ch'a piar"
+},
+{
+"lang": "hi",
+"text": "मुँह",
+"ipa": "mũnh",
+"native": "mung",
+"close": "mung"
+},
+{
 "lang": "ipa",
 "text": "həlˈoʊ",
 "ipa": "həlˈoʊ",
 "native": "hơ-lơ-âu",
 "close": "hơl-âu"
+},
+{
+"lang": "ipa",
+"text": "fatːo",
+"ipa": "fatːo",
+"native": "phat-tô",
+"close": "phat-tô"
+},
+{
+"lang": "ipa",
+"text": "pitsːa",
+"ipa": "pitsːa",
+"native": "pit-tsa",
+"close": "pit-tsa"
+},
+{
+"lang": "ipa",
+"text": "ɕːi",
+"ipa": "ɕːi",
+"native": "sơ-si",
+"close": "sh-shi"
+},
+{
+"lang": "ipa",
+"text": "kasːa",
+"ipa": "kasːa",
+"native": "cat-xa",
+"close": "cas-xa"
 },
 {
 "lang": "ipa",
@@ -4633,7 +6026,7 @@
 "lang": "ipa",
 "text": "qqq",
 "ipa": "qqq",
-"native": "",
-"close": ""
+"native": "cơ-cơ-cơ",
+"close": "q-q-q"
 }
 ]

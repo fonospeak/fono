@@ -2,7 +2,7 @@
 // syllable after the sound-by-sound conversion.
 
 // The "gi" that comes from ʒ and dʒ is the letter gi, not g + i.
-const GI_ONSETS = new Set(["ʒ", "dʒ", "ʐ", "ʑ", "dʑ"]);
+const GI_ONSETS = new Set(["ʒ", "dʒ", "ʐ", "ʑ", "dʑ", "dʒʱ"]);
 const E_CIRCUMFLEX = new Set([..."êềếểễệ"]);
 
 // the letter without its diacritic (ê → e)
@@ -50,6 +50,7 @@ export function gh(vie, head) {
 
 export function gi(vie, head) {
   if (GI_ONSETS.has(head) && vie.startsWith("gii")) return "gi" + vie.slice(3);
+  if ((head === "ʎ" || head === "ʎʎ") && vie.startsWith("lii")) return "li" + vie.slice(3); // native ʎ is `li` (IT-106): Italian gli
   return vie;
 }
 

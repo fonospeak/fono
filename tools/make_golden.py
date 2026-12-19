@@ -41,7 +41,7 @@ EXTRA = {
            "Katze und Zeit", "Tisch, Stadt, Staat", "Bahnhof Universität", "Horizont Garten"],
     "es-es": ["pingüino caldo", "Hola amigo", "ciudad", "Hola mundo", "zapato y cielo", "La calle y el llavero", "Europa, ñandú", "tengo un perro", "término termino terminó", "Perú Roma cerveza"],
     "es-419": ["Hola mundo", "zapato y cielo", "La calle y el llavero", "Europa, ñandú"],
-    "ru": ["из дома", "от бабушки, под столом", "я иду в магазин", "над городом", "Привет, мир", "Спасибо", "Я люблю тебя!", "Щи да каша", "Объявление", "в школе", "к дому", "молоко"],
+    "ru": ["ванна касса группа", "отдать вводить жжёт класс рассказ Россия", "из дома", "от бабушки, под столом", "я иду в магазин", "над городом", "Привет, мир", "Спасибо", "Я люблю тебя!", "Щи да каша", "Объявление", "в школе", "к дому", "молоко"],
     "ch": [
         "ni3 hao3", "nǐ hǎo", "zhong1 guo2", "Zhōngguó", "xue2 xi2", "lüè", "nv3", "shi4", "ri4", "zi4 ji3",
         "yuan2", "jun1", "bo1 mo1", "ma", "xiong2 mao1", "Beijing", "hello", "a1 yi2!", "wo3 ai4 ni3.",
@@ -63,8 +63,12 @@ EXTRA = {
         ("한국 말", {"ko.phrase": "phrase"}), ("좋은 아침", {"ko.phrase": "phrase"}),
         "읽고 있어요", "값이 많이 닭", "국물 닫히다 놓는", ("읽고 닭 값", {"ko.phrase": "phrase"}),
     ],
+    "it": ["buono buon", "sogno ragno", "pesce lasciare figlio famiglia figli moglie", "terra carro zero", "anche fatto pizza", "sei causa euro dieci"],
+    "pt-pt": ["pão mãe põe limão", "corações pães", "melhor mulher filho", "ouro céu leite", "cantar ponto bom", "muito"],
+    "pt-br": ["pão mãe bem limão", "corações pães", "melhor mulher filho", "sol leite porta", "obrigado mar"],
+    "hi": ["दूध वह गाय", "बाढ़ लड़का लड्डू", "घर नाव भाषा", "मुझे हिंदी आँख", "क़िला अच्छा प्यार", "मुँह"],
     "ipa": [
-        "həlˈoʊ", "wˈɜːld", "ʃˈiː", "bɔ̃ʒˈuʁ", "ˈɛlɪfənt", "ˈdʒæk", "ˌɪntərˈnæʃənəl", "tʃˈɛk", "θɪŋk", "ˈhɔɪ",
+        "həlˈoʊ", "fatːo", "pitsːa", "ɕːi", "kasːa", "wˈɜːld", "ʃˈiː", "bɔ̃ʒˈuʁ", "ˈɛlɪfənt", "ˈdʒæk", "ˌɪntərˈnæʃənəl", "tʃˈɛk", "θɪŋk", "ˈhɔɪ",
         "/ˈkæt/", "ˈskɹæm", "pfˈɛrt", "ˈɕi", "straight, forward",
     ],
 }

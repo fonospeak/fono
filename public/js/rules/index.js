@@ -5,6 +5,8 @@
 import { INVENTORY, KEY, LANG, RULE_ALIAS, RULESETS } from "./generated.js";
 import { FAMILIES, getLanguage } from "../core/languages.js";
 import { LAYER_HOOKS } from "./langs.js";
+import { applyLength } from "./length.js";
+import { assimilate } from "./nasal.js";
 import { markStress } from "./stress.js";
 
 const toMap = (object) => new Map(Object.entries(object));
@@ -34,6 +36,7 @@ export function getRules(mode, language = "ipa") {
     SPLIT_CODAS: new Set(raw.SPLIT_CODAS),
     SILENT_CODAS: new Set(raw.SILENT_CODAS),
     MARK_LONG: raw.MARK_LONG,
+    GEMINATES: raw.GEMINATES,
     NULL_MAPPING: raw.NULL_MAPPING,
   };
   cache.set(key, rules);
@@ -46,29 +49,13 @@ export const comboKey = (nucleus, coda) => nucleus + KEY + coda;
 
 const COMMON_REPLACEMENTS = [["ɜ", "ə"], ["ᵻ", "ɪ"]];
 const LANGUAGES_OF = new Set(INVENTORY.LANGUAGES_OF);
-const VOWEL_LETTERS = new Set([...INVENTORY.VOWELS.join(""), ...INVENTORY.NASAL_VOWELS.join(""), "ɚ", "ɜ", "ᵻ"]);
-
-/** Keep a length mark only when it follows a vowel (GEN-007). */
-function keepVowelLength(text) {
-  const out = [];
-  for (const char of text) {
-    if (char === INVENTORY.LENGTH_MARK) {
-      let base = "";
-      for (let i = out.length - 1; i >= 0; i--) {
-        const code = out[i].codePointAt(0);
-        if (!(code >= 0x300 && code <= 0x36f)) { base = out[i]; break; }
-      }
-      if (!VOWEL_LETTERS.has(base)) continue;
-    }
-    out.push(char);
-  }
-  return out.join("");
-}
 
 /**
  * eSpeak IPA -> the canonical IPA the parser reads (rules.clean_ipa). The steps, for every
  * language: prepareEarly, syllabic consonants and nasal tilde, prepareLate, common
- * replacements, the layer's IPA_REPLACEMENTS, vowel length. A family takes part by having
+ * replacements, the layer's IPA_REPLACEMENTS, length (vowel length kept, a consonant + ː
+ * doubled, GEN-023). A layer with KEEPS_NASAL_VOWELS (Portuguese, Hindi) gets a nasal
+ * consonant for a nasal vowel before a consonant (GEN-024) and keeps the other tildes. A family takes part by having
  * the hooks it needs in LAYER_HOOKS (langs.js). Raw `ipa` input has no hooks but applies
  * the replacements of every layer.
  */
@@ -84,6 +71,10 @@ export function cleanIpa(ipa, language, { preserveNasalization = false } = {}) {
     // syllabic consonant (combining vertical line below) -> schwa + consonant
     text = text.replaceAll(consonant + "̩", "ə" + consonant);
   }
+  if (!raw && LANG[family]?.KEEPS_NASAL_VOWELS) {
+    text = assimilate(text);
+    preserveNasalization = true;
+  }
   if (!preserveNasalization) text = text.replaceAll("̃", "");
   if (hooks.prepareLate) text = hooks.prepareLate(text);
   for (const [from, to] of COMMON_REPLACEMENTS) text = text.replaceAll(from, to);
@@ -95,6 +86,6 @@ export function cleanIpa(ipa, language, { preserveNasalization = false } = {}) {
       text = text.replaceAll(from, to);
     }
   }
-  text = keepVowelLength(text);
+  text = applyLength(text);
   return raw ? text : markStress(text); // GEN-022 (Russian already did it in prepareLate)
 }

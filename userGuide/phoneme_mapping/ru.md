@@ -88,9 +88,15 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 ## RU-110 · Phụ âm đôi {#ru-110}
 
-**Tóm tắt:** phụ âm đôi chỉ viết một lần (Vietify bỏ độ dài phụ âm).
+**Tóm tắt:** phụ âm đôi ngay sau tiếng được nhấn thì viết hai lần, nửa đầu làm âm cuối của tiếng trước (*ванна* `VAN-na`, *касса* `CAS-xa`). Ở chỗ khác chỉ viết một lần.
 
-**Người Việt hay đọc sai:** {chữ} đọc phụ âm viết đôi thành hai tiếng (*касса* thành "cát-xa"). **Sửa:** chỉ đọc một phụ âm, giữ hơi lâu hơn một chút: *касса* gần "ca-xa".
+Thuần Việt viết *касса* là `CAT-xa`. Phụ âm đôi đứng trước tiếng được nhấn (*Россия* `ra-XI-ya`, *отдать* `a-ĐAT`), ở đầu từ, cuối từ hay sát một phụ âm khác (*класс* `k-las`, *вводить* `va-ĐIT`) chỉ viết một lần.
+
+Vì sao: người Nga chỉ giữ phụ âm đôi dài rõ ngay sau tiếng được nhấn. Ở các chỗ khác, kể cả chỗ tiền tố gặp gốc từ (*от-дать*) hay tên *Россия*, họ thường đọc như phụ âm đơn, dù chữ viết có hai chữ.
+
+**Cách đọc:** sau tiếng được nhấn, giữ phụ âm đôi lâu hơn phụ âm đơn một chút: *ванна* là "van" rồi "na" đọc liền, không ngắt. Ở các chỗ khác phụ âm đôi đọc như phụ âm đơn.
+
+**Người Việt hay đọc sai:** {chữ} đọc mọi phụ âm viết đôi thành hai tiếng (*Россия* thành "rát-xi-a", *касса* thành "cát... xa"). **Sửa:** chỉ giữ dài khi Vietify viết hai lần, và vẫn đọc luôn tiếng sau, không ngừng giữa chừng.
 
 ## RU-112 · Giới từ chỉ có một phụ âm: в, к, с {#ru-112}
 

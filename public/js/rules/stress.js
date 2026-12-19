@@ -8,5 +8,6 @@ export const STRESS_SIGN = "\u0301";
 export function markStress(ipa) {
   ipa = ipa.replaceAll("ˌ", "");
   // a mark before a glide (Russian ё/ю/я `ˈja`) belongs to the vowel after it
-  return ipa.replace(/ˈ(j?\S)/gu, `$1${STRESS_SIGN}`).replaceAll("ˈ", "");
+  // a tilde (nasal vowel, Portuguese) stays next to its vowel: the sign goes after it
+  return ipa.replace(/ˈ(j?\S)(\u0303?)/gu, `$1$2${STRESS_SIGN}`).replaceAll("ˈ", "");
 }

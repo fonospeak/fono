@@ -41,15 +41,18 @@ PAGES = {
     "de": (["german.md"], "de", "Tiếng Đức"),
     "es": (["spanish.md"], "es-es", "Tiếng Tây Ban Nha"),
     "ru": (["russian.md"], "ru", "Tiếng Nga"),
+    "it": (["italian.md"], "it", "Tiếng Ý"),
+    "pt": (["portuguese.md"], "pt-pt", "Tiếng Bồ Đào Nha"),
+    "hi": (["hindustani.md"], "hi", "Tiếng Hindi"),
     "zh": (["chinese.md"], "ch", "Tiếng Trung (chữ Hán, pinyin)"),
     "ja": (["japanese.md"], "ja", "Tiếng Nhật (kanji, kana, romaji)"),
     "ko": (["korean.md"], "ko", "Tiếng Hàn (Hangul)"),
     "chung": (["_general.md", "viet.md"], None, "Cách Vietify hoạt động"),
     "tieng-viet": ([], None, "Chữ và âm tiếng Việt"),
 }
-NAV = ["chung", "fr", "en", "de", "es", "ru", "zh", "ja", "ko", "tieng-viet"]
+NAV = ["chung", "fr", "en", "de", "es", "ru", "it", "pt", "hi", "zh", "ja", "ko", "tieng-viet"]
 # the section a capital (stressed) syllable links to, per page that writes stress in capitals (GEN-022)
-STRESS = {"en": "EN-122", "de": "DE-112", "es": "ES-108", "ru": "RU-108"}
+STRESS = {"en": "EN-122", "de": "DE-112", "es": "ES-108", "ru": "RU-108", "it": "IT-104", "pt": "PT-003"}
 KINDS = {"onset": "đầu", "medial": "giữa", "nucleus": "vần", "coda": "cuối"}
 RECORD_ID = re.compile(r"^[A-Z]{2,3}-\d{3}$")
 
@@ -239,7 +242,7 @@ def class_of(rid):
 
 
 # page -> the language of its untagged examples, as the browser voices know it (public/js/speech/webspeech.js)
-SPEECH_LANG = {"fr": "fr", "en": "en-us", "de": "de", "es": "es-es", "ru": "ru", "zh": "ch", "ja": "ja", "ko": "ko"}
+SPEECH_LANG = {"fr": "fr", "en": "en-us", "de": "de", "es": "es-es", "ru": "ru", "it": "it", "pt": "pt-pt", "hi": "hi", "zh": "ch", "ja": "ja", "ko": "ko"}
 
 
 def examples_html(record, page):

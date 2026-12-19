@@ -13,11 +13,15 @@ export const VOICES = {
   "es-es": "roa/es",
   "es-419": "roa/es-419",
   ru: "zle/ru",
+  it: "roa/it",
+  "pt-pt": "roa/pt",
+  "pt-br": "roa/pt-BR",
+  hi: "inc/hi",
 };
 
 // The data of a language is a group of files (public/espeak/data/groups.json, made by
 // wasm/build.sh from wasm/data-groups.json); the browser loads `base` and the groups it needs.
-export const GROUP_OF = { "en-gb": "en", "en-us": "en", fr: "fr", de: "de", "es-es": "es", "es-419": "es", ru: "ru" };
+export const GROUP_OF = { "en-gb": "en", "en-us": "en", fr: "fr", de: "de", "es-es": "es", "es-419": "es", ru: "ru", it: "it", "pt-pt": "pt", "pt-br": "pt", hi: "hi" };
 
 /**
  * The data groups a conversion of `text` in `language` needs. English is always loaded with it:

@@ -4,5 +4,8 @@
   "fr": ["fr_dict", "lang/roa/fr"],
   "de": ["de_dict", "lang/gmw/de"],
   "es": ["es_dict", "lang/roa/es", "lang/roa/es-419"],
-  "ru": ["ru_dict", "lang/zle/ru"]
+  "ru": ["ru_dict", "lang/zle/ru"],
+  "it": ["it_dict", "lang/roa/it"],
+  "pt": ["pt_dict", "lang/roa/pt", "lang/roa/pt-BR"],
+  "hi": ["hi_dict", "lang/inc/hi"]
 }

@@ -8,18 +8,20 @@ export const MODE_EMOJI = { ipa: "💯", native: "🤪", close: "🤓" };
 
 // the flag row in the header; IPA has none
 export const LANGUAGE_FLAGS = {
-  "en-gb": "🇬🇧", "en-us": "🇺🇸", fr: "🇫🇷", de: "🇩🇪", "es-es": "🇪🇸", "es-419": "🇲🇽", ru: "🇷🇺", ch: "🇨🇳", ja: "🇯🇵", ko: "🇰🇷",
+  "en-gb": "🇬🇧", "en-us": "🇺🇸", fr: "🇫🇷", de: "🇩🇪", "es-es": "🇪🇸", "es-419": "🇲🇽", ru: "🇷🇺", it: "🇮🇹", "pt-pt": "🇵🇹", "pt-br": "🇧🇷", hi: "🇮🇳", ch: "🇨🇳", ja: "🇯🇵", ko: "🇰🇷",
 };
 
 export const LANGUAGE_NAMES = {
   en: {
     "en-gb": "English (UK)", "en-us": "English (US)", fr: "French", de: "German",
     "es-es": "Spanish (Spain)", "es-419": "Spanish (Latin America)", ru: "Russian",
+    it: "Italian", "pt-pt": "Portuguese (Portugal)", "pt-br": "Portuguese (Brazil)", hi: "Hindi",
     ch: "Chinese (characters, pinyin)", ja: "Japanese (kanji, kana, romaji)", ko: "Korean (Hangul)", ipa: "Input is IPA",
   },
   vi: {
     "en-gb": "Tiếng Anh (Anh)", "en-us": "Tiếng Anh (Mỹ)", fr: "Tiếng Pháp", de: "Tiếng Đức",
     "es-es": "Tiếng Tây Ban Nha (Tây Ban Nha)", "es-419": "Tiếng Tây Ban Nha (Mỹ Latinh)", ru: "Tiếng Nga",
+    it: "Tiếng Ý", "pt-pt": "Tiếng Bồ Đào Nha (Bồ Đào Nha)", "pt-br": "Tiếng Bồ Đào Nha (Brazil)", hi: "Tiếng Hindi",
     ch: "Tiếng Trung (chữ Hán, pinyin)", ja: "Tiếng Nhật (kanji, kana, romaji)", ko: "Tiếng Hàn (Hangul)", ipa: "Đầu vào là IPA",
   },
 };

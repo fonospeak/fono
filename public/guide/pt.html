@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng Bồ Đào Nha</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="chung.html">Cách Vietify hoạt động</a> <a href="fr.html">Tiếng Pháp</a> <a href="en.html">Tiếng Anh</a> <a href="de.html">Tiếng Đức</a> <a href="es.html">Tiếng Tây Ban Nha</a> <a href="ru.html">Tiếng Nga</a> <a href="it.html">Tiếng Ý</a> <a href="pt.html" aria-current="page">Tiếng Bồ Đào Nha</a> <a href="hi.html">Tiếng Hindi</a> <a href="zh.html">Tiếng Trung (chữ Hán, pinyin)</a> <a href="ja.html">Tiếng Nhật (kanji, kana, romaji)</a> <a href="ko.html">Tiếng Hàn (Hangul)</a> <a href="tieng-viet.html">Chữ và âm tiếng Việt</a></nav>
+<main>
+<ul class="toc"><li><a href="#pt-table">Bảng tra nhanh</a></li><li><a href="#pt-001">PT-001 · Phụ âm đầu tiếng Việt có sẵn</a></li><li><a href="#pt-002">PT-002 · Nguyên âm</a></li><li><a href="#pt-003">PT-003 · Trọng âm: tiếng viết HOA</a></li><li><a href="#pt-101">PT-101 · Nguyên âm đọc nhẹ đi</a></li><li><a href="#pt-102">PT-102 · Nguyên âm mũi</a></li><li><a href="#pt-103">PT-103 · Nguyên âm đôi mũi: ão, ãe, õe, em</a></li><li><a href="#pt-104">PT-104 · Nguyên âm cuối giọng Brazil</a></li><li><a href="#pt-105">PT-105 · Các âm r</a></li><li><a href="#pt-106">PT-106 · lh: âm ʎ</a></li><li><a href="#pt-107">PT-107 · Cách eSpeak viết âm mũi</a></li><li><a href="#pt-108">PT-108 · Vần kết thúc bằng u</a></li><li><a href="#pt-109">PT-109 · Âm s cuối và ʃ ʒ</a></li><li><a href="#pt-110">PT-110 · t, d trước i (Brazil)</a></li><li><a href="#pt-111">PT-111 · ei</a></li><li><a href="#pt-112">PT-112 · ou</a></li><li><a href="#pt-113">PT-113 · éu</a></li><li><a href="#pt-114">PT-114 · l cuối của *sol* (Brazil)</a></li><li><a href="#pt-115">PT-115 · b d g ở cuối tiếng</a></li></ul>
+<h1>Tiếng Bồ Đào Nha</h1>
+<p>Vietify lấy phiên âm IPA của tiếng Bồ Đào Nha từ eSpeak NG rồi viết lại bằng chữ quốc ngữ. Có hai giọng: Bồ Đào Nha (<code>pt-pt</code>) và Brazil (<code>pt-br</code>); cùng một bộ quy tắc, chỉ khác ở những âm hai giọng đọc khác nhau (r, s cuối, t d trước i, nguyên âm không nhấn). Có hai chế độ: <strong>Sát âm</strong> (giữ lại nhiều âm gốc hơn, kể cả những âm tiếng Việt không có) và <strong>Thuần Việt</strong> (đổi hết sang âm Việt gần nhất, thêm <code>ơ</code> khi cần). Xem thêm <a href="chung.html">Cách Vietify hoạt động</a>.</p>
+<p>Cái khó nhất của tiếng Bồ Đào Nha với người Việt là <strong>nguyên âm mũi</strong> (<em>pão</em>, <em>bom</em>, <em>mãe</em>, xem <a href="#pt-102">PT-102</a> và <a href="#pt-103">PT-103</a>). Vietify viết HOA tiếng được nhấn (<em>obrigado</em> là <code>ob-ri-GA-đu</code>, xem <a href="#pt-003">PT-003</a>).</p>
+<h2 id="pt-table">Bảng tra nhanh</h2>
+<p>Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị trí, xem từng mục bên dưới).</p>
+<table><thead><tr><th>IPA</th><th>vị trí</th><th>Sát âm</th><th>Thuần Việt</th><th>mục</th></tr></thead><tbody>
+<tr><td>p</td><td>đầu</td><td><code>p</code></td><td><code>p</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>t</td><td>đầu</td><td><code>t</code></td><td><code>t</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>k</td><td>đầu</td><td><code>k</code></td><td><code>k</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>b</td><td>đầu</td><td><code>b</code></td><td><code>b</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>d</td><td>đầu</td><td><code>đ</code></td><td><code>đ</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>ɡ</td><td>đầu</td><td><code>g</code></td><td><code>g</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>m</td><td>đầu</td><td><code>m</code></td><td><code>m</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>n</td><td>đầu</td><td><code>n</code></td><td><code>n</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>ɲ</td><td>đầu</td><td><code>nh</code></td><td><code>nh</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>f</td><td>đầu</td><td><code>ph</code></td><td><code>ph</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>v</td><td>đầu</td><td><code>v</code></td><td><code>v</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>s</td><td>đầu</td><td><code>x</code></td><td><code>x</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>tʃ</td><td>đầu</td><td><code>ch</code></td><td><code>ch</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>l</td><td>đầu</td><td><code>l</code></td><td><code>l</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>x</td><td>đầu</td><td><code>kh</code></td><td><code>kh</code></td><td><a href="#pt-001">PT-001</a></td></tr>
+<tr><td>a</td><td>vần</td><td><code>a</code></td><td><code>a</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>e</td><td>vần</td><td><code>ê</code></td><td><code>ê</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>ɛ</td><td>vần</td><td><code>e</code></td><td><code>e</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>i</td><td>vần</td><td><code>i</code></td><td><code>i</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>o</td><td>vần</td><td><code>ô</code></td><td><code>ô</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>ɔ</td><td>vần</td><td><code>o</code></td><td><code>o</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>u</td><td>vần</td><td><code>u</code></td><td><code>u</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>ɑ</td><td>vần</td><td><code>a</code></td><td><code>a</code></td><td><a href="#pt-002">PT-002</a></td></tr>
+<tr><td>ɨ</td><td>vần</td><td><code>ư</code></td><td><code>ư</code></td><td><a href="#pt-101">PT-101</a></td></tr>
+<tr><td>ɐ</td><td>vần</td><td><code>a</code></td><td><code>a</code></td><td><a href="#pt-101">PT-101</a></td></tr>
+<tr><td>ʊ</td><td>vần</td><td><code>u</code></td><td><code>u</code></td><td><a href="#pt-101">PT-101</a></td></tr>
+<tr><td>ɐ̃</td><td>vần</td><td><code>âng</code></td><td><code>âng</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>ẽ</td><td>vần</td><td><code>êng</code></td><td><code>êng</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>ĩ</td><td>vần</td><td><code>ing</code></td><td><code>ing</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>õ</td><td>vần</td><td><code>ông</code></td><td><code>ông</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>ũ</td><td>vần</td><td><code>ung</code></td><td><code>ung</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>m</td><td>cuối</td><td><code>m</code></td><td><code>m</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>n</td><td>cuối</td><td><code>n</code></td><td><code>n</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>ŋ</td><td>cuối</td><td><code>ng</code></td><td><code>ng</code></td><td><a href="#pt-102">PT-102</a></td></tr>
+<tr><td>ɐ̃w</td><td>vần</td><td><code>aoⁿ</code></td><td><code>ao</code></td><td><a href="#pt-103">PT-103</a></td></tr>
+<tr><td>ɐ̃j</td><td>vần</td><td><code>aiⁿ</code></td><td><code>ai</code></td><td><a href="#pt-103">PT-103</a></td></tr>
+<tr><td>ẽj</td><td>vần</td><td><code>âyⁿ</code></td><td><code>ây</code></td><td><a href="#pt-103">PT-103</a></td></tr>
+<tr><td>õj</td><td>vần</td><td><code>ôiⁿ</code></td><td><code>ôi</code></td><td><a href="#pt-103">PT-103</a></td></tr>
+<tr><td>ũj</td><td>vần</td><td><code>uiⁿ</code></td><td><code>ui</code></td><td><a href="#pt-103">PT-103</a></td></tr>
+<tr><td>æ</td><td>vần</td><td>—</td><td>—</td><td><a href="#pt-104">PT-104</a></td></tr>
+<tr><td>y</td><td>vần</td><td>—</td><td>—</td><td><a href="#pt-104">PT-104</a></td></tr>
+<tr><td>ɾ</td><td>đầu</td><td><code>r</code></td><td><code>r</code></td><td><a href="#pt-105">PT-105</a></td></tr>
+<tr><td>r</td><td>đầu</td><td><code>r</code></td><td><code>r</code></td><td><a href="#pt-105">PT-105</a></td></tr>
+<tr><td>ʁ</td><td>đầu</td><td><code>ʁ</code></td><td><code>g</code></td><td><a href="#pt-105">PT-105</a></td></tr>
+<tr><td>r</td><td>cuối</td><td><code>r</code></td><td><code>r</code></td><td><a href="#pt-105">PT-105</a></td></tr>
+<tr><td>ɹ</td><td>cuối</td><td><code>r</code></td><td>—</td><td><a href="#pt-105">PT-105</a></td></tr>
+<tr><td>ʎ</td><td>đầu</td><td><code>ʎ</code></td><td><code>li</code></td><td><a href="#pt-106">PT-106</a></td></tr>
+<tr><td>ɔw</td><td>vần</td><td><code>ao</code></td><td><code>ao</code></td><td><a href="#pt-108">PT-108</a></td></tr>
+<tr><td>ew</td><td>vần</td><td><code>êu</code></td><td><code>êu</code></td><td><a href="#pt-108">PT-108</a></td></tr>
+<tr><td>aw</td><td>vần</td><td>—</td><td>—</td><td><a href="#pt-108">PT-108</a></td></tr>
+<tr><td>aʊ</td><td>vần</td><td><code>ao</code></td><td><code>ao</code></td><td><a href="#pt-108">PT-108</a></td></tr>
+<tr><td>iw</td><td>vần</td><td><code>iu</code></td><td><code>iu</code></td><td><a href="#pt-108">PT-108</a></td></tr>
+<tr><td>uw</td><td>vần</td><td>—</td><td>—</td><td><a href="#pt-108">PT-108</a></td></tr>
+<tr><td>oj</td><td>vần</td><td><code>ôi</code></td><td><code>ôi</code></td><td><a href="#pt-108">PT-108</a></td></tr>
+<tr><td>ʃ</td><td>đầu</td><td><code>sh</code></td><td><code>sh</code></td><td><a href="#pt-109">PT-109</a></td></tr>
+<tr><td>ʒ</td><td>đầu</td><td><code>ʒ</code></td><td><code>gi</code></td><td><a href="#pt-109">PT-109</a></td></tr>
+<tr><td>z</td><td>đầu</td><td><code>z</code></td><td><code>z</code></td><td><a href="#pt-109">PT-109</a></td></tr>
+<tr><td>ʃ</td><td>cuối</td><td><code>sh</code></td><td><code>sh</code></td><td><a href="#pt-109">PT-109</a></td></tr>
+<tr><td>ʒ</td><td>cuối</td><td><code>ʒ</code></td><td><code>gi</code></td><td><a href="#pt-109">PT-109</a></td></tr>
+<tr><td>z</td><td>cuối</td><td><code>z</code></td><td><code>t</code></td><td><a href="#pt-109">PT-109</a></td></tr>
+<tr><td>s</td><td>cuối</td><td><code>s</code></td><td><code>t</code></td><td><a href="#pt-109">PT-109</a></td></tr>
+<tr><td>dʒ</td><td>đầu</td><td><code>dʒ</code></td><td><code>gi</code></td><td><a href="#pt-110">PT-110</a></td></tr>
+<tr><td>eɪ</td><td>vần</td><td><code>ây</code></td><td><code>ây</code></td><td><a href="#pt-111">PT-111</a></td></tr>
+<tr><td>ow</td><td>vần</td><td>—</td><td>—</td><td><a href="#pt-112">PT-112</a></td></tr>
+<tr><td>ɛw</td><td>vần</td><td><code>eo</code></td><td><code>eo</code></td><td><a href="#pt-113">PT-113</a></td></tr>
+<tr><td>l</td><td>cuối</td><td><code>l</code></td><td>—</td><td><a href="#pt-114">PT-114</a></td></tr>
+<tr><td>b</td><td>cuối</td><td><code>b</code></td><td><code>p</code></td><td><a href="#pt-115">PT-115</a></td></tr>
+<tr><td>d</td><td>cuối</td><td><code>d</code></td><td><code>t</code></td><td><a href="#pt-115">PT-115</a></td></tr>
+<tr><td>ɡ</td><td>cuối</td><td><code>g</code></td><td><code>c</code></td><td><a href="#pt-115">PT-115</a></td></tr>
+</tbody></table>
+<h2 id="pt-001">PT-001 · Phụ âm đầu tiếng Việt có sẵn <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> p t k b d g m n ɲ f v s l viết là <code>p t c/k/qu b đ g m n nh ph v x l</code>. <code>nh</code> tiếng Bồ Đào Nha chính là <code>nh</code> tiếng Việt. Giọng Brazil: <code>r</code> mạnh (<em>Rio</em>) là <code>kh</code>, <code>t</code> trước <code>i</code> (<em>tio</em>) là <code>ch</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">casa</em> → Sát âm <code>CA-za</code> · Thuần Việt <code>CA-za</code></li><li data-lang="pt-pt"><em class="ex-word">pato</em> → Sát âm <code>PA-tu</code> · Thuần Việt <code>PA-tu</code></li><li data-lang="pt-pt"><em class="ex-word">tudo</em> → Sát âm <code>TU-đu</code> · Thuần Việt <code>TU-đu</code></li><li data-lang="pt-pt"><em class="ex-word">fogo</em> → Sát âm <code>PHÔ-gu</code> · Thuần Việt <code>PHÔ-gu</code></li><li data-lang="pt-pt"><em class="ex-word">vida</em> → Sát âm <code>VI-đa</code> · Thuần Việt <code>VI-đa</code></li><li data-lang="pt-pt"><em class="ex-word">senhor</em> → Sát âm <code>xư-NHÔR</code> · Thuần Việt <code>xư-NHÔR</code></li><li data-lang="pt-br"><em class="ex-word">rato</em> <small>(pt-br)</small> → Sát âm <code>KHA-tu</code> · Thuần Việt <code>KHA-tu</code></li><li data-lang="pt-br"><em class="ex-word">tio</em> <small>(pt-br)</small> → Sát âm <code>chiu</code> · Thuần Việt <code>chiu</code></li></ul></div>
+<h2 id="pt-002">PT-002 · Nguyên âm <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> a e ɛ i o ɔ u viết là <code>a ê e i ô o u</code>, giống nhau ở hai chế độ. Dấu trên chữ cho biết âm nào: <em>avô</em> (ông) <code>a-VÔ</code>, <em>avó</em> (bà) <code>a-VO</code>.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc <em>ô</em> và <em>ó</em> như nhau. <strong>Sửa:</strong> <code>ô</code> khép miệng hơn (như <code>ô</code> tiếng Việt), <code>ó</code> mở miệng hơn (như <code>o</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">sede</em> → Sát âm <code>XÊ-đư</code> · Thuần Việt <code>XÊ-đư</code></li><li data-lang="pt-pt"><em class="ex-word">avô</em> → Sát âm <code>a-VÔ</code> · Thuần Việt <code>a-VÔ</code></li><li data-lang="pt-pt"><em class="ex-word">avó</em> → Sát âm <code>a-VO</code> · Thuần Việt <code>a-VO</code></li><li data-lang="pt-pt"><em class="ex-word">pé</em> → Sát âm <code>pe</code> · Thuần Việt <code>pe</code></li><li data-lang="pt-pt"><em class="ex-word">vi</em> → Sát âm <code>vi</code> · Thuần Việt <code>vi</code></li><li data-lang="pt-pt"><em class="ex-word">luva</em> → Sát âm <code>LU-va</code> · Thuần Việt <code>LU-va</code></li></ul></div>
+<h2 id="pt-003">PT-003 · Trọng âm: tiếng viết HOA <span class="badge matched">Khớp</span></h2>
+<p><strong>Tóm tắt:</strong> tiếng được nhấn viết HOA (<em>obrigado</em> <code>ob-ri-GA-đu</code>); dòng IPA đánh dấu <code>ˈ</code> ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.</p>
+<p><strong>Cách đọc:</strong> tiếng được nhấn to hơn và dài hơn; ở giọng Bồ Đào Nha, các nguyên âm không nhấn đọc rất nhẹ, có khi gần như mất hẳn (PT-101).</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc dấu trên chữ (<em>café</em>, <em>avô</em>) thành dấu sắc tiếng Việt. <strong>Sửa:</strong> các dấu đó chỉ cho biết tiếng nào được nhấn và nguyên âm mở hay khép; giọng không vút lên.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">cidade</em> → Sát âm <code>xi-ĐA-đư</code> · Thuần Việt <code>xi-ĐA-đư</code></li><li data-lang="pt-br"><em class="ex-word">casa</em> <small>(pt-br)</small> → Sát âm <code>CA-za</code> · Thuần Việt <code>CA-za</code></li></ul></div>
+<h2 id="pt-101">PT-101 · Nguyên âm đọc nhẹ đi <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> nguyên âm không nhấn đọc nhẹ đi và đổi âm: <code>e</code> cuối giọng Bồ Đào Nha là <code>ư</code> (<em>leite</em> <code>LÂY-tư</code>), giọng Brazil là <code>i</code> (<em>leite</em> <code>LÂY-chi</code>); <code>o</code> cuối là <code>u</code> (<em>obrigado</em> <code>-đu</code>); <code>a</code> không nhấn là <code>a</code>.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc <code>o</code>, <code>e</code> cuối từ theo mặt chữ (<em>obrigado</em> thành "ô-bri-ga-đô"). <strong>Sửa:</strong> <code>o</code> cuối đọc nhẹ thành <code>u</code>; <code>e</code> cuối đọc thành <code>ư</code> rất nhẹ (Bồ Đào Nha) hoặc <code>i</code> (Brazil).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">cidade</em> → Sát âm <code>xi-ĐA-đư</code> · Thuần Việt <code>xi-ĐA-đư</code></li><li data-lang="pt-pt"><em class="ex-word">leite</em> → Sát âm <code>LÂY-tư</code> · Thuần Việt <code>LÂY-tư</code></li><li data-lang="pt-pt"><em class="ex-word">casa</em> → Sát âm <code>CA-za</code> · Thuần Việt <code>CA-za</code></li><li data-lang="pt-pt"><em class="ex-word">gato</em> → Sát âm <code>GA-tu</code> · Thuần Việt <code>GA-tu</code></li></ul></div>
+<h2 id="pt-102">PT-102 · Nguyên âm mũi <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> nguyên âm mũi (<em>ã</em>, <em>om</em>, <em>im</em>, <em>um</em>, <em>em</em>...) ở cuối từ viết là nguyên âm + <code>ng</code> (<em>bom</em> <code>bông</code>), như tiếng Pháp.</p>
+<p>Trước một phụ âm thì viết là nguyên âm + <code>n</code>, <code>m</code> hoặc <code>ng</code> theo phụ âm đó (<em>cantar</em> <code>can-TAR</code>, <em>campo</em> <code>CAM-pu</code>), vì ở đó người nói có đọc một âm mũi thật.</p>
+<p><strong>Cách đọc:</strong> nguyên âm mũi là nguyên âm đọc với hơi đi ra cả đường mũi lẫn đường miệng. Bắt đầu đọc nguyên âm, rồi hạ mạ mềm (phần mềm ở cuối vòm miệng) cho hơi lọt lên mũi; lưỡi và môi <strong>không</strong> chạm vào đâu để thành <code>n</code> hay <code>ng</code>. Thử bịt mũi khi đọc: nếu tiếng nghe đổi đi là bạn đã đọc đúng. Chữ <code>ng</code> của Vietify chỉ nhắc rằng có âm mũi; đọc nó thật nhẹ, đừng đóng hẳn cuống lưỡi như <code>ng</code> tiếng Việt.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind sound">Âm tiếng Việt không có · tập dần</span> đọc thành nguyên âm + <code>ng</code> đóng hẳn (<em>bom</em> thành "bông" tiếng Việt), hoặc bỏ mất âm mũi (<em>bom</em> thành "bô"). <strong>Sửa:</strong> đọc <code>ô</code> cho hơi thoát ra mũi, không chạm cuống lưỡi vào vòm miệng.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">cantar</em> → Sát âm <code>can-TAR</code> · Thuần Việt <code>can-TAR</code></li><li data-lang="pt-pt"><em class="ex-word">campo</em> → Sát âm <code>CAM-pu</code> · Thuần Việt <code>CAM-pu</code></li><li data-lang="pt-pt"><em class="ex-word">ponto</em> → Sát âm <code>PÔN-tu</code> · Thuần Việt <code>PÔN-tu</code></li><li data-lang="pt-pt"><em class="ex-word">lindo</em> → Sát âm <code>LIN-đu</code> · Thuần Việt <code>LIN-đu</code></li><li data-lang="pt-pt"><em class="ex-word">bom</em> → Sát âm <code>bông</code> · Thuần Việt <code>bông</code></li><li data-lang="pt-pt"><em class="ex-word">sim</em> → Sát âm <code>xinh</code> · Thuần Việt <code>xinh</code></li><li data-lang="pt-pt"><em class="ex-word">um</em> → Sát âm <code>ung</code> · Thuần Việt <code>ung</code></li><li data-lang="pt-pt"><em class="ex-word">manhã</em> → Sát âm <code>ma-NHÂNG</code> · Thuần Việt <code>ma-NHÂNG</code></li><li data-lang="pt-pt"><em class="ex-word">anel</em> → Sát âm <code>a-NEL</code> · Thuần Việt <code>a-NE-lơ</code></li></ul></div>
+<h2 id="pt-103">PT-103 · Nguyên âm đôi mũi: ão, ãe, õe, em <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <em>pão</em>, <em>mãe</em>, <em>põe</em>, <em>bem</em> có một vần đôi đọc giọng mũi từ đầu đến cuối. Thuần Việt bỏ âm mũi: <em>pão</em> <code>pao</code>, <em>mãe</em> <code>mai</code>. Sát âm thêm một chữ <code>ⁿ</code> nhỏ ở trên cuối vần để nhắc rằng cả vần đọc giọng mũi: <code>paoⁿ</code>, <code>maiⁿ</code>.</p>
+<p>Các ví dụ khác: <em>põe</em> <code>pôi</code> / <code>pôiⁿ</code>, <em>bem</em> <code>bây</code> / <code>bâyⁿ</code>, <em>limão</em> <code>li-MAO</code> / <code>li-MAOⁿ</code>.</p>
+<p>Vì sao là <code>ⁿ</code>: không dùng dấu ngã vì trong chữ Việt nó là thanh ngã; không thêm <code>ng</code> hay <code>nh</code> vì tiếng Việt không có vần như <em>aong</em>, và người đọc sẽ đóng hẳn cuống lưỡi như một âm cuối thật. Chữ <code>ⁿ</code> nhỏ (lấy từ cách viết tiếng Mân Nam) chỉ nói: đọc vần này qua mũi, không thêm phụ âm nào.</p>
+<p><strong>Cách đọc:</strong> đọc vần <code>ao</code> (hay <code>ai</code>, <code>ôi</code>, <code>ây</code>) như tiếng Việt, nhưng hạ mạ mềm cho hơi đi ra cả mũi ngay từ đầu, và giữ mũi mở đến hết phần lướt <code>o</code>/<code>i</code> ở cuối. Lưỡi và môi không chạm vào đâu ở cuối vần. <em>pão</em> nghe như "pao" nói qua mũi, không phải "pao-ng".</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind sound">Âm tiếng Việt không có · tập dần</span> đọc <em>pão</em> thành "pao" bình thường hoặc "paong", <em>-ção</em> thành "xao". <strong>Sửa:</strong> giữ cả vần trong giọng mũi, cuối vần không đóng lưỡi; tập bằng cách bịt mũi: <em>pão</em> đúng thì bịt mũi sẽ nghe khác hẳn.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">pão</em> → Sát âm <code>paoⁿ</code> · Thuần Việt <code>pao</code></li><li data-lang="pt-pt"><em class="ex-word">mãe</em> → Sát âm <code>maiⁿ</code> · Thuần Việt <code>mai</code></li><li data-lang="pt-pt"><em class="ex-word">põe</em> → Sát âm <code>pôiⁿ</code> · Thuần Việt <code>pôi</code></li><li data-lang="pt-pt"><em class="ex-word">bem</em> → Sát âm <code>bâyⁿ</code> · Thuần Việt <code>bây</code></li><li data-lang="pt-pt"><em class="ex-word">limão</em> → Sát âm <code>li-MAOⁿ</code> · Thuần Việt <code>li-MAO</code></li><li data-lang="pt-br"><em class="ex-word">pão</em> <small>(pt-br)</small> → Sát âm <code>paoⁿ</code> · Thuần Việt <code>pao</code></li><li data-lang="pt-br"><em class="ex-word">bem</em> <small>(pt-br)</small> → Sát âm <code>bâyⁿ</code> · Thuần Việt <code>bây</code></li><li data-lang="pt-pt"><em class="ex-word">pães</em> → Sát âm <code>paiⁿ-sh</code> · Thuần Việt <code>pai-shơ</code></li></ul></div>
+<h2 id="pt-104">PT-104 · Nguyên âm cuối giọng Brazil <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> giọng Brazil đọc <code>a</code> cuối nhẹ đi (vẫn viết <code>a</code>) và <code>e</code> cuối thành <code>i</code> (<em>leite</em> <code>LÂY-chi</code>, <em>chave</em> <code>SHA-vi</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-br"><em class="ex-word">casa</em> <small>(pt-br)</small> → Sát âm <code>CA-za</code> · Thuần Việt <code>CA-za</code></li><li data-lang="pt-br"><em class="ex-word">cidade</em> <small>(pt-br)</small> → Sát âm <code>xi-ĐA-dʒi</code> · Thuần Việt <code>xi-ĐA-gi</code></li><li data-lang="pt-pt"><em class="ex-word">caro avô</em> → Sát âm <code>CA-ru a-VÔ</code> · Thuần Việt <code>CA-ru a-VÔ</code></li></ul></div>
+<h2 id="pt-105">PT-105 · Các âm r <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>r</code> giữa hai nguyên âm hay sau phụ âm (<em>caro</em>, <em>obrigado</em>) là <code>r</code> đánh một cái, viết <code>r</code>. <code>r</code> mạnh (đầu từ, <code>rr</code>) là <code>ʁ</code> (Bồ Đào Nha) hoặc <code>kh</code> (Brazil).</p>
+<p><code>r</code> mạnh giọng Bồ Đào Nha là <code>ʁ</code> như <code>r</code> tiếng Pháp (Sát âm <code>ʁ</code>, Thuần Việt <code>g</code>: <em>Rio</em> <code>ʁiu</code> / <code>ghiu</code>); giọng Brazil là <code>kh</code> (<em>Rio</em> <code>khiu</code>). <code>r</code> cuối: viết <code>r</code>; giọng Brazil cuối từ thường không đọc, nên Thuần Việt bỏ (<em>falar</em> <code>pha-LA</code>).</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc <code>r</code> đầu từ giọng Brazil như <code>r</code> tiếng Việt (<em>Rio</em> thành "ri-ô"). <strong>Sửa:</strong> <code>r</code> đầu từ giọng Brazil đọc như <code>h</code> hay <code>kh</code> tiếng Việt: <em>Rio</em> gần "khiu".</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">caro</em> → Sát âm <code>CA-ru</code> · Thuần Việt <code>CA-ru</code></li><li data-lang="pt-pt"><em class="ex-word">carro</em> → Sát âm <code>CA-ʁu</code> · Thuần Việt <code>CA-gu</code></li><li data-lang="pt-br"><em class="ex-word">carro</em> <small>(pt-br)</small> → Sát âm <code>CA-khu</code> · Thuần Việt <code>CA-khu</code></li><li data-lang="pt-pt"><em class="ex-word">tarde</em> → Sát âm <code>TAR-đư</code> · Thuần Việt <code>TAR-đư</code></li><li data-lang="pt-pt"><em class="ex-word">falar</em> → Sát âm <code>pha-LAR</code> · Thuần Việt <code>pha-LAR</code></li><li data-lang="pt-br"><em class="ex-word">falar</em> <small>(pt-br)</small> → Sát âm <code>pha-LAR</code> · Thuần Việt <code>pha-LA</code></li><li data-lang="pt-br"><em class="ex-word">mar</em> <small>(pt-br)</small> → Sát âm <code>mar</code> · Thuần Việt <code>ma</code></li><li data-lang="pt-pt"><em class="ex-word">obrigado</em> → Sát âm <code>ob-ri-GA-đu</code> · Thuần Việt <code>op-ri-GA-đu</code></li></ul></div>
+<h2 id="pt-106">PT-106 · lh: âm ʎ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>lh</code> (<em>filho</em>, <em>mulher</em>) là âm ʎ: Sát âm giữ chữ <code>ʎ</code>, Thuần Việt viết <code>l</code> + <code>i</code> (<em>filho</em> <code>PHI-liu</code>). Trước <code>e</code>, <code>o</code> vần Thuần Việt có thể không có trong tiếng Việt (<em>mulher</em> <code>mu-LIER</code>); cứ đọc <code>li</code> lướt nhanh rồi tới nguyên âm.</p>
+<p><strong>Cách đọc:</strong> ʎ là <code>l</code> đọc với giữa lưỡi áp lên vòm miệng, như <code>l</code> và <code>i</code> dính làm một (giống <code>nh</code> so với <code>n</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">filho</em> → Sát âm <code>PHI-ʎu</code> · Thuần Việt <code>PHI-liu</code></li><li data-lang="pt-br"><em class="ex-word">filho</em> <small>(pt-br)</small> → Sát âm <code>PHI-ʎu</code> · Thuần Việt <code>PHI-liu</code></li><li data-lang="pt-br"><em class="ex-word">filha</em> <small>(pt-br)</small> → Sát âm <code>PHI-ʎa</code> · Thuần Việt <code>PHI-lia</code></li></ul></div>
+<h2 id="pt-107">PT-107 · Cách eSpeak viết âm mũi <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> eSpeak viết âm mũi bằng nhiều kiểu khác nhau (<em>bem</em> <code>beɪŋ</code>, <em>bom</em> <code>boŋ</code>, <em>muito</em> <code>mwiŋtʊ</code>); Vietify đưa chúng về nguyên âm mũi (PT-102) hoặc nguyên âm đôi mũi (PT-103) trước khi viết.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">coração</em> → Sát âm <code>cu-ra-XAOⁿ</code> · Thuần Việt <code>cu-ra-XAO</code></li><li data-lang="pt-pt"><em class="ex-word">também</em> → Sát âm <code>tam-BÂYⁿ</code> · Thuần Việt <code>tam-BÂY</code></li><li data-lang="pt-pt"><em class="ex-word">homem</em> → Sát âm <code>Ô-mâyⁿ</code> · Thuần Việt <code>Ô-mây</code></li><li data-lang="pt-br"><em class="ex-word">pães</em> <small>(pt-br)</small> → Sát âm <code>paiⁿ-x</code> · Thuần Việt <code>pai-xơ</code></li><li data-lang="pt-pt"><em class="ex-word">muito</em> → Sát âm <code>MUIⁿ-tu</code> · Thuần Việt <code>MUI-tu</code></li></ul></div>
+<h2 id="pt-108">PT-108 · Vần kết thúc bằng u <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> nguyên âm + <code>u</code> lướt viết như vần Việt: <code>au</code> <code>ao</code>, <code>eu</code> <code>êu</code>, <code>iu</code> <code>iu</code>, <code>ói</code> <code>oi</code>; <code>l</code> cuối giọng Brazil đọc như <code>u</code> (<em>Brasil</em> Brazil <code>bra-ZIU</code>, Bồ Đào Nha <code>bơ-ra-ZI-lơ</code>). <code>oi</code> là <code>ôi</code> (<em>boi</em> <code>bôi</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-br"><em class="ex-word">Brasil</em> <small>(pt-br)</small> → Sát âm <code>b-ra-ZIU</code> · Thuần Việt <code>bơ-ra-ZIU</code></li><li data-lang="pt-br"><em class="ex-word">mau</em> <small>(pt-br)</small> → Sát âm <code>mao</code> · Thuần Việt <code>mao</code></li><li data-lang="pt-br"><em class="ex-word">meu</em> <small>(pt-br)</small> → Sát âm <code>mêu</code> · Thuần Việt <code>mêu</code></li><li data-lang="pt-pt"><em class="ex-word">sul</em> → Sát âm <code>xu</code> · Thuần Việt <code>xu</code></li><li data-lang="pt-pt"><em class="ex-word">boi</em> → Sát âm <code>bôi</code> · Thuần Việt <code>bôi</code></li></ul></div>
+<h2 id="pt-109">PT-109 · Âm s cuối và ʃ ʒ <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>ch</code>, <code>x</code> (<em>chave</em>) là ʃ, viết <code>sh</code>; <code>j</code>, <code>g</code> trước <code>e i</code> là ʒ, Sát âm <code>ʒ</code>, Thuần Việt <code>gi</code>. <code>s</code> cuối giọng Bồ Đào Nha đọc như <em>sh</em>: Sát âm viết <code>sh</code>, Thuần Việt tách thành <code>shơ</code>; giọng Brazil đọc là <code>s</code>.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc <code>ch</code> tiếng Bồ Đào Nha thành <code>ch</code> tiếng Việt (<em>chave</em> thành "cha-vê"). <strong>Sửa:</strong> <code>ch</code> đọc như <em>sh</em> tiếng Anh: <em>chave</em> gần "sha-vư" / "sha-vi".</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">português</em> → Sát âm <code>pur-tu-GHÊSH</code> · Thuần Việt <code>pur-tu-GHÊ-shơ</code></li><li data-lang="pt-pt"><em class="ex-word">chave</em> → Sát âm <code>SHA-vư</code> · Thuần Việt <code>SHA-vư</code></li><li data-lang="pt-pt"><em class="ex-word">jogo</em> → Sát âm <code>ʒÔ-gu</code> · Thuần Việt <code>GIÔ-gu</code></li><li data-lang="pt-pt"><em class="ex-word">pães</em> → Sát âm <code>paiⁿ-sh</code> · Thuần Việt <code>pai-shơ</code></li></ul></div>
+<h2 id="pt-110">PT-110 · t, d trước i (Brazil) <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> giọng Brazil đọc <code>t</code>, <code>d</code> trước <code>i</code> (và trước <code>e</code> cuối) thành <code>ch</code> và <em>dj</em>: <em>tio</em> <code>chiu</code>, <em>dia</em> Sát âm <code>DʒI-a</code>, Thuần Việt <code>GI-a</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-br"><em class="ex-word">leite</em> <small>(pt-br)</small> → Sát âm <code>LÂY-chi</code> · Thuần Việt <code>LÂY-chi</code></li><li data-lang="pt-br"><em class="ex-word">dia</em> <small>(pt-br)</small> → Sát âm <code>DʒI-a</code> · Thuần Việt <code>GI-a</code></li><li data-lang="pt-br"><em class="ex-word">cidade</em> <small>(pt-br)</small> → Sát âm <code>xi-ĐA-dʒi</code> · Thuần Việt <code>xi-ĐA-gi</code></li></ul></div>
+<h2 id="pt-111">PT-111 · ei <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>ei</code> (<em>leite</em>) viết là <code>ây</code> ở cả hai giọng. Giọng Bồ Đào Nha đọc đúng như <code>ây</code>; giọng Brazil đọc gần <code>ê</code> + <code>i</code>, nhưng tiếng Việt không có vần "êi" nên vẫn viết <code>ây</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">leite</em> → Sát âm <code>LÂY-tư</code> · Thuần Việt <code>LÂY-tư</code></li><li data-lang="pt-br"><em class="ex-word">leite</em> <small>(pt-br)</small> → Sát âm <code>LÂY-chi</code> · Thuần Việt <code>LÂY-chi</code></li></ul></div>
+<h2 id="pt-112">PT-112 · ou <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>ou</code> (<em>ouro</em>, <em>outro</em>) viết là <code>ô</code>, không phải <code>ôu</code>: <em>ouro</em> <code>Ô-ru</code>.</p>
+<p>Vì sao: ở hầu hết Bồ Đào Nha và Brazil, <code>ou</code> ngày nay chỉ đọc là một nguyên âm <code>ô</code>, không lướt sang <code>u</code>. eSpeak vẫn ghi nó là <code>ow</code> (kiểu phát âm cũ), nên Vietify đổi lại thành <code>ô</code>.</p>
+<p><strong>Người Việt hay đọc sai:</strong> <span class="pit-kind letter">Lỗi mặt chữ · khỏi lo</span> đọc <code>ou</code> thành "âu" hay "ô-u" theo mặt chữ. <strong>Sửa:</strong> chỉ đọc <code>ô</code>: <em>ouro</em> gần "ô-ru".</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">outro</em> → Sát âm <code>ÔT-ru</code> · Thuần Việt <code>ÔT-ru</code></li><li data-lang="pt-pt"><em class="ex-word">ouro</em> → Sát âm <code>Ô-ru</code> · Thuần Việt <code>Ô-ru</code></li><li data-lang="pt-br"><em class="ex-word">ouro</em> <small>(pt-br)</small> → Sát âm <code>Ô-ru</code> · Thuần Việt <code>Ô-ru</code></li></ul></div>
+<h2 id="pt-113">PT-113 · éu <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>éu</code> (<em>céu</em>) viết là <code>eo</code>, đúng như vần <code>eo</code> tiếng Việt: <em>céu</em> <code>xeo</code>.</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">céu</em> → Sát âm <code>xeo</code> · Thuần Việt <code>xeo</code></li><li data-lang="pt-br"><em class="ex-word">céu</em> <small>(pt-br)</small> → Sát âm <code>xeo</code> · Thuần Việt <code>xeo</code></li></ul></div>
+<h2 id="pt-114">PT-114 · l cuối của <em>sol</em> (Brazil) <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> giọng Brazil đọc <code>l</code> cuối như <code>u</code> (PT-108). Riêng <em>sol</em>, eSpeak ghi <code>l</code> ở cả hai giọng, nên Vietify viết <code>xol</code> cho cả hai; người Brazil đọc gần "xou".</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">sol</em> → Sát âm <code>xol</code> · Thuần Việt <code>xo-lơ</code></li><li data-lang="pt-br"><em class="ex-word">sol</em> <small>(pt-br)</small> → Sát âm <code>xol</code> · Thuần Việt <code>xo-lơ</code></li></ul></div>
+<h2 id="pt-115">PT-115 · b d g ở cuối tiếng <span class="badge adapted">Thích nghi</span></h2>
+<p class="note">Tiếng Việt không có âm hay cách ghép tương đương.</p>
+<p><strong>Tóm tắt:</strong> <code>b d g</code> đứng trước một phụ âm (<em>obrigado</em>) theo cách viết chung: Sát âm giữ chữ (<code>ob-ri-GA-đu</code>), Thuần Việt đổi thành âm cuối Việt <code>p t c</code> (<code>op-ri-GA-đu</code>).</p>
+<div class="examples"><strong>Ví dụ</strong><ul><li data-lang="pt-pt"><em class="ex-word">obrigado</em> → Sát âm <code>ob-ri-GA-đu</code> · Thuần Việt <code>op-ri-GA-đu</code></li></ul></div>
+</main>
+</body>
+</html>

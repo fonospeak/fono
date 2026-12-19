@@ -24,8 +24,8 @@ from vietify.inputs.hangul import slots as hangul_slots  # noqa: E402
 from vietify.inputs.hepburn import slots as hepburn_slots  # noqa: E402
 from vietify.inputs.pinyin import slots as pinyin_slots  # noqa: E402
 from vietify.rules import (  # noqa: E402
-    get_rules, inventory, lang_de, lang_en, lang_es, lang_fr, lang_ja, lang_ko,
-    lang_ru, lang_zh,
+    get_rules, inventory, lang_de, lang_en, lang_es, lang_fr, lang_hi, lang_it, lang_ja,
+    lang_ko, lang_pt, lang_ru, lang_zh,
 )
 
 KEY = "\t"  # joins the two parts of a (nucleus, final) key
@@ -50,7 +50,7 @@ RULE_FIELDS = [
     "ENDING_CONSONANT_MAPPING", "MEDIAL_MAPPING", "BARE_NUCLEUS_MAPPING",
     "NUCLEUS_FAMILIES", "NASAL_CODA_ABSORBED", "NASAL_CODA_ONSETS",
     "COMBINATION_OVERRIDES", "FINAL_COMBINATION_OVERRIDES", "REPAIR_POLICY",
-    "SPLIT_CODAS", "SILENT_CODAS", "MARK_LONG", "NULL_MAPPING",
+    "SPLIT_CODAS", "SILENT_CODAS", "MARK_LONG", "GEMINATES", "NULL_MAPPING",
 ]
 
 rulesets = {}
@@ -96,6 +96,10 @@ LANG = {
     "ko": {"IPA_REPLACEMENTS": plain(lang_ko.IPA_REPLACEMENTS)},
     "zh": {"IPA_REPLACEMENTS": plain(lang_zh.IPA_REPLACEMENTS), "RHOTIC_SUFFIX": lang_zh.RHOTIC_SUFFIX},
     "ja": {"IPA_REPLACEMENTS": plain(lang_ja.IPA_REPLACEMENTS)},
+    "it": {"IPA_REPLACEMENTS": plain(lang_it.IPA_REPLACEMENTS)},
+    # KEEPS_NASAL_VOWELS: rules/nasal.assimilate runs and the tildes stay (GEN-024)
+    "pt": {"IPA_REPLACEMENTS": plain(lang_pt.IPA_REPLACEMENTS), "KEEPS_NASAL_VOWELS": lang_pt.KEEPS_NASAL_VOWELS},
+    "hi": {"IPA_REPLACEMENTS": plain(lang_hi.IPA_REPLACEMENTS), "KEEPS_NASAL_VOWELS": lang_hi.KEEPS_NASAL_VOWELS},
 }
 
 PINYIN = {

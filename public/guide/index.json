@@ -1430,10 +1430,10 @@
    "RU-110": {
     "title": "RU-110 · Phụ âm đôi",
     "cls": "adapted",
-    "summary": "phụ âm đôi chỉ viết một lần (Vietify bỏ độ dài phụ âm).",
+    "summary": "phụ âm đôi ngay sau tiếng được nhấn thì viết hai lần, nửa đầu làm âm cuối của tiếng trước (<em>ванна</em> <code>VAN-na</code>, <em>касса</em> <code>CAS-xa</code>). Ở chỗ khác chỉ viết một lần.",
     "anchor": "ru-110",
     "pitfall_kind": "letter",
-    "pitfall": "đọc phụ âm viết đôi thành hai tiếng (<em>касса</em> thành \"cát-xa\")."
+    "pitfall": "đọc mọi phụ âm viết đôi thành hai tiếng (<em>Россия</em> thành \"rát-xi-a\", <em>касса</em> thành \"cát... xa\")."
    },
    "RU-112": {
     "title": "RU-112 · Giới từ chỉ có một phụ âm: в, к, с",
@@ -1661,6 +1661,996 @@
   },
   "special": {
    "stress": "RU-108"
+  }
+ },
+ "it": {
+  "title": "Tiếng Ý",
+  "file": "it.html",
+  "records": {
+   "IT-001": {
+    "title": "IT-001 · Phụ âm đầu tiếng Việt có sẵn",
+    "cls": "matched",
+    "summary": "p t k b d g m n ɲ f s l v z tʃ viết là <code>p t c/k/qu b đ g m n nh ph x l v z ch</code>. <code>gn</code> (<em>gnocchi</em>) chính là <code>nh</code>; <code>c</code> trước <code>e i</code> (<em>ciao</em>) là <code>ch</code>.",
+    "anchor": "it-001",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc <code>ch</code> tiếng Ý thành <code>ch</code> tiếng Việt (<em>chiesa</em> thành \"chi-ê-za\"), và <code>c</code> trước <code>i e</code> thành <code>k</code>."
+   },
+   "IT-002": {
+    "title": "IT-002 · Bảy nguyên âm",
+    "cls": "matched",
+    "summary": "a e ɛ i o ɔ u viết là <code>a ê e i ô o u</code>, giống nhau ở hai chế độ. Tiếng Ý phân biệt <code>ê</code> với <code>e</code> và <code>ô</code> với <code>o</code> như tiếng Việt.",
+    "anchor": "it-002"
+   },
+   "IT-003": {
+    "title": "IT-003 · z đọc là ts",
+    "cls": "matched",
+    "summary": "chữ <code>z</code> thường đọc là [ts] (<em>pizza</em>, <em>grazie</em>) và viết là <code>ts</code> ở cả hai chế độ: <em>grazie</em> <code>gơ-RA-tsiê</code>.",
+    "anchor": "it-003"
+   },
+   "IT-004": {
+    "title": "IT-004 · Nguyên âm đôi",
+    "cls": "matched",
+    "summary": "hai nguyên âm đứng cạnh nhau đọc thành một vần: <em>sei</em> <code>xây</code>, <em>noi</em> <code>nôi</code>, <em>lui</em> <code>lui</code>, <em>causa</em> <code>CAO-za</code>, <em>euro</em> <code>ÊU-rô</code>; <code>ie</code> là <code>iê</code> (<em>dieci</em> <code>ĐIÊ-chi</code>), <code>uo</code> là <code>uô</code> (<em>buono</em> <code>BUÔ-nô</code>), ở cả hai chế độ.",
+    "anchor": "it-004",
+    "pitfall_kind": "letter",
+    "pitfall": "tách mỗi nguyên âm thành một tiếng (<em>sei</em> thành \"xê-i\")."
+   },
+   "IT-005": {
+    "title": "IT-005 · n đổi theo phụ âm đứng sau",
+    "cls": "matched",
+    "summary": "<code>n</code> trước <code>k g</code> đọc thành <code>ng</code> (<em>anche</em> <code>ANG-kê</code>), trước <code>p b m f</code> thành <code>m</code>.",
+    "anchor": "it-005"
+   },
+   "IT-101": {
+    "title": "IT-101 · Phụ âm đôi",
+    "cls": "adapted",
+    "summary": "phụ âm viết đôi được giữ lâu hơn, và đổi nghĩa của từ (<em>fato</em> \"số phận\", <em>fatto</em> \"đã làm\"). Vietify viết nó hai lần, nửa đầu làm âm cuối của tiếng trước (<em>fatto</em> <code>PHAT-tô</code>).",
+    "anchor": "it-101",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc phụ âm đôi như phụ âm đơn, nên <em>fatto</em> nghe thành <em>fato</em>, <em>anno</em> (năm) thành <em>ano</em> (hậu môn)."
+   },
+   "IT-102": {
+    "title": "IT-102 · Âm r",
+    "cls": "adapted",
+    "summary": "<code>r</code> tiếng Ý (rung hay đánh một cái) đều viết là <code>r</code>. <code>rr</code> giữa hai nguyên âm giữ <code>r</code> cuối ở cả hai chế độ (<em>terra</em> <code>TER-ra</code>, <em>carro</em> <code>CAR-rô</code>).",
+    "anchor": "it-102",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc <code>r</code> thành <code>z</code> kiểu miền Bắc."
+   },
+   "IT-103": {
+    "title": "IT-103 · z đọc là dz",
+    "cls": "adapted",
+    "summary": "ở một số từ chữ <code>z</code> đọc là [dz] (<em>zero</em>, <em>mezzo</em>): Sát âm viết <code>dz</code>, Thuần Việt viết <code>z</code> (<em>zero</em> <code>DZE-rô</code> / <code>ZE-rô</code>).",
+    "anchor": "it-103"
+   },
+   "IT-104": {
+    "title": "IT-104 · Trọng âm: tiếng viết HOA",
+    "cls": "adapted",
+    "summary": "tiếng được nhấn viết HOA (<em>àncora</em> <code>ANG-cô-ra</code>, <em>ancora</em> <code>ang-CÔ-ra</code>). Nguyên âm được nhấn dài hơn một chút, nhưng Vietify không đánh dấu độ dài.",
+    "anchor": "it-104",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc dấu trên chữ Ý (<em>caffè</em>) thành dấu huyền tiếng Việt."
+   },
+   "IT-105": {
+    "title": "IT-105 · gn",
+    "cls": "adapted",
+    "summary": "<code>gn</code> giữa hai nguyên âm (<em>sogno</em>, <em>ragno</em>) viết là một <code>nh</code> đầu tiếng: <code>XÔ-nhô</code>, <code>RA-nhô</code>, ở cả hai chế độ.",
+    "anchor": "it-105"
+   },
+   "IT-106": {
+    "title": "IT-106 · gli: âm ʎ",
+    "cls": "adapted",
+    "summary": "<code>gli</code> (<em>figlio</em>, <em>famiglia</em>) là âm ʎ: Sát âm giữ chữ <code>ʎ</code>, Thuần Việt viết <code>l</code> + <code>i</code> (<em>figlio</em> <code>PHI-liô</code>). Chữ <em>gli</em> đứng riêng viết là <code>li</code>.",
+    "anchor": "it-106",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc đủ ba chữ <code>g-l-i</code> (<em>figlio</em> thành \"phích-li-ô\")."
+   },
+   "IT-107": {
+    "title": "IT-107 · Âm cuối của từ mượn",
+    "cls": "adapted",
+    "summary": "từ tiếng Ý ít khi có phụ âm cuối; từ mượn thì theo cách viết chung: <em>bar</em> <code>bar</code>, <em>sport</em> Sát âm <code>x-por-t</code>, Thuần Việt <code>xơ-por-tơ</code>; <code>l</code> cuối Thuần Việt tách thành <code>lơ</code>.",
+    "anchor": "it-107"
+   },
+   "IT-108": {
+    "title": "IT-108 · sc và gli giữa hai nguyên âm luôn dài",
+    "cls": "adapted",
+    "summary": "ʃ (<em>sc</em>, <em>pesce</em>) và ʎ (<em>gli</em>) giữa hai nguyên âm luôn đọc dài. Sát âm: ʃ viết hai lần (<em>pesce</em> <code>PÊSH-shê</code>), ʎ viết <code>ʎ:</code> (<em>figlio</em> <code>PHI-ʎ:ô</code>). Thuần Việt viết một lần (<code>PÊ-shê</code>, <code>PHI-liô</code>).",
+    "anchor": "it-108"
+   },
+   "IT-110": {
+    "title": "IT-110 · gi, ge và sci, sce",
+    "cls": "adapted",
+    "summary": "<code>g</code> trước <code>e i</code> (<em>gelato</em>) là âm <em>dj</em>: Sát âm <code>dʒ</code>, Thuần Việt <code>gi</code> (<code>giê-LA-tô</code>). <code>sc</code> trước <code>e i</code> (<em>scena</em>) là <em>sh</em>, viết <code>sh</code> ở cả hai chế độ (<code>SHE-na</code>).",
+    "anchor": "it-110",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc <code>gi</code> tiếng Ý thành <code>gi</code> miền Bắc (âm z)."
+   }
+  },
+  "covers": {
+   "onset p": [
+    "IT-001"
+   ],
+   "onset t": [
+    "IT-001"
+   ],
+   "onset k": [
+    "IT-001"
+   ],
+   "onset b": [
+    "IT-001"
+   ],
+   "onset d": [
+    "IT-001"
+   ],
+   "onset ɡ": [
+    "IT-001"
+   ],
+   "onset m": [
+    "IT-001"
+   ],
+   "onset n": [
+    "IT-001"
+   ],
+   "onset ɲ": [
+    "IT-001",
+    "IT-105"
+   ],
+   "onset f": [
+    "IT-001"
+   ],
+   "onset s": [
+    "IT-001"
+   ],
+   "onset l": [
+    "IT-001"
+   ],
+   "onset v": [
+    "IT-001"
+   ],
+   "onset z": [
+    "IT-001"
+   ],
+   "onset tʃ": [
+    "IT-001"
+   ],
+   "nucleus a": [
+    "IT-002",
+    "IT-104"
+   ],
+   "nucleus e": [
+    "IT-002",
+    "IT-104"
+   ],
+   "nucleus ɛ": [
+    "IT-002",
+    "IT-104"
+   ],
+   "nucleus i": [
+    "IT-002",
+    "IT-104"
+   ],
+   "nucleus o": [
+    "IT-002",
+    "IT-104"
+   ],
+   "nucleus ɔ": [
+    "IT-002",
+    "IT-104"
+   ],
+   "nucleus u": [
+    "IT-002",
+    "IT-104"
+   ],
+   "nucleus ɪ": [
+    "IT-002"
+   ],
+   "onset ts": [
+    "IT-003"
+   ],
+   "medial j": [
+    "IT-004"
+   ],
+   "medial w": [
+    "IT-004"
+   ],
+   "nucleus ɛj": [
+    "IT-004"
+   ],
+   "nucleus ɔj": [
+    "IT-004"
+   ],
+   "nucleus oj": [
+    "IT-004"
+   ],
+   "nucleus uj": [
+    "IT-004"
+   ],
+   "nucleus aʊ": [
+    "IT-004"
+   ],
+   "nucleus ew": [
+    "IT-004"
+   ],
+   "nucleus wo": [
+    "IT-004"
+   ],
+   "nucleus je": [
+    "IT-004"
+   ],
+   "coda n": [
+    "IT-005",
+    "IT-101"
+   ],
+   "coda ŋ": [
+    "IT-005"
+   ],
+   "coda m": [
+    "IT-005",
+    "IT-101"
+   ],
+   "coda p": [
+    "IT-101"
+   ],
+   "coda t": [
+    "IT-101"
+   ],
+   "coda k": [
+    "IT-101"
+   ],
+   "coda b": [
+    "IT-101"
+   ],
+   "coda d": [
+    "IT-101"
+   ],
+   "coda ɡ": [
+    "IT-101"
+   ],
+   "coda f": [
+    "IT-101"
+   ],
+   "coda v": [
+    "IT-101"
+   ],
+   "coda s": [
+    "IT-101"
+   ],
+   "coda l": [
+    "IT-101",
+    "IT-107"
+   ],
+   "coda r": [
+    "IT-101",
+    "IT-102",
+    "IT-107"
+   ],
+   "onset r": [
+    "IT-102"
+   ],
+   "onset ɾ": [
+    "IT-102"
+   ],
+   "onset ʣ": [
+    "IT-103"
+   ],
+   "onset ʎ": [
+    "IT-106"
+   ],
+   "coda ʃ": [
+    "IT-108"
+   ],
+   "onset ʎʎ": [
+    "IT-108"
+   ],
+   "onset dʒ": [
+    "IT-110"
+   ],
+   "onset ʃ": [
+    "IT-110"
+   ]
+  },
+  "special": {
+   "stress": "IT-104"
+  }
+ },
+ "pt": {
+  "title": "Tiếng Bồ Đào Nha",
+  "file": "pt.html",
+  "records": {
+   "PT-001": {
+    "title": "PT-001 · Phụ âm đầu tiếng Việt có sẵn",
+    "cls": "matched",
+    "summary": "p t k b d g m n ɲ f v s l viết là <code>p t c/k/qu b đ g m n nh ph v x l</code>. <code>nh</code> tiếng Bồ Đào Nha chính là <code>nh</code> tiếng Việt. Giọng Brazil: <code>r</code> mạnh (<em>Rio</em>) là <code>kh</code>, <code>t</code> trước <code>i</code> (<em>tio</em>) là <code>ch</code>.",
+    "anchor": "pt-001"
+   },
+   "PT-002": {
+    "title": "PT-002 · Nguyên âm",
+    "cls": "matched",
+    "summary": "a e ɛ i o ɔ u viết là <code>a ê e i ô o u</code>, giống nhau ở hai chế độ. Dấu trên chữ cho biết âm nào: <em>avô</em> (ông) <code>a-VÔ</code>, <em>avó</em> (bà) <code>a-VO</code>.",
+    "anchor": "pt-002",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc <em>ô</em> và <em>ó</em> như nhau."
+   },
+   "PT-003": {
+    "title": "PT-003 · Trọng âm: tiếng viết HOA",
+    "cls": "matched",
+    "summary": "tiếng được nhấn viết HOA (<em>obrigado</em> <code>ob-ri-GA-đu</code>); dòng IPA đánh dấu <code>ˈ</code> ngay trước nguyên âm của tiếng đó. Từ chỉ có một nguyên âm thì không viết hoa.",
+    "anchor": "pt-003",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc dấu trên chữ (<em>café</em>, <em>avô</em>) thành dấu sắc tiếng Việt."
+   },
+   "PT-101": {
+    "title": "PT-101 · Nguyên âm đọc nhẹ đi",
+    "cls": "adapted",
+    "summary": "nguyên âm không nhấn đọc nhẹ đi và đổi âm: <code>e</code> cuối giọng Bồ Đào Nha là <code>ư</code> (<em>leite</em> <code>LÂY-tư</code>), giọng Brazil là <code>i</code> (<em>leite</em> <code>LÂY-chi</code>); <code>o</code> cuối là <code>u</code> (<em>obrigado</em> <code>-đu</code>); <code>a</code> không nhấn là <code>a</code>.",
+    "anchor": "pt-101",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc <code>o</code>, <code>e</code> cuối từ theo mặt chữ (<em>obrigado</em> thành \"ô-bri-ga-đô\")."
+   },
+   "PT-102": {
+    "title": "PT-102 · Nguyên âm mũi",
+    "cls": "adapted",
+    "summary": "nguyên âm mũi (<em>ã</em>, <em>om</em>, <em>im</em>, <em>um</em>, <em>em</em>...) ở cuối từ viết là nguyên âm + <code>ng</code> (<em>bom</em> <code>bông</code>), như tiếng Pháp.",
+    "anchor": "pt-102",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc thành nguyên âm + <code>ng</code> đóng hẳn (<em>bom</em> thành \"bông\" tiếng Việt), hoặc bỏ mất âm mũi (<em>bom</em> thành \"bô\")."
+   },
+   "PT-103": {
+    "title": "PT-103 · Nguyên âm đôi mũi: ão, ãe, õe, em",
+    "cls": "adapted",
+    "summary": "<em>pão</em>, <em>mãe</em>, <em>põe</em>, <em>bem</em> có một vần đôi đọc giọng mũi từ đầu đến cuối. Thuần Việt bỏ âm mũi: <em>pão</em> <code>pao</code>, <em>mãe</em> <code>mai</code>. Sát âm thêm một chữ <code>ⁿ</code> nhỏ ở trên cuối vần để nhắc rằng cả vần đọc giọng mũi: <code>paoⁿ</code>, <code>maiⁿ</code>.",
+    "anchor": "pt-103",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc <em>pão</em> thành \"pao\" bình thường hoặc \"paong\", <em>-ção</em> thành \"xao\"."
+   },
+   "PT-104": {
+    "title": "PT-104 · Nguyên âm cuối giọng Brazil",
+    "cls": "adapted",
+    "summary": "giọng Brazil đọc <code>a</code> cuối nhẹ đi (vẫn viết <code>a</code>) và <code>e</code> cuối thành <code>i</code> (<em>leite</em> <code>LÂY-chi</code>, <em>chave</em> <code>SHA-vi</code>).",
+    "anchor": "pt-104"
+   },
+   "PT-105": {
+    "title": "PT-105 · Các âm r",
+    "cls": "adapted",
+    "summary": "<code>r</code> giữa hai nguyên âm hay sau phụ âm (<em>caro</em>, <em>obrigado</em>) là <code>r</code> đánh một cái, viết <code>r</code>. <code>r</code> mạnh (đầu từ, <code>rr</code>) là <code>ʁ</code> (Bồ Đào Nha) hoặc <code>kh</code> (Brazil).",
+    "anchor": "pt-105",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc <code>r</code> đầu từ giọng Brazil như <code>r</code> tiếng Việt (<em>Rio</em> thành \"ri-ô\")."
+   },
+   "PT-106": {
+    "title": "PT-106 · lh: âm ʎ",
+    "cls": "adapted",
+    "summary": "<code>lh</code> (<em>filho</em>, <em>mulher</em>) là âm ʎ: Sát âm giữ chữ <code>ʎ</code>, Thuần Việt viết <code>l</code> + <code>i</code> (<em>filho</em> <code>PHI-liu</code>). Trước <code>e</code>, <code>o</code> vần Thuần Việt có thể không có trong tiếng Việt (<em>mulher</em> <code>mu-LIER</code>); cứ đọc <code>li</code> lướt nhanh rồi tới nguyên âm.",
+    "anchor": "pt-106"
+   },
+   "PT-107": {
+    "title": "PT-107 · Cách eSpeak viết âm mũi",
+    "cls": "adapted",
+    "summary": "eSpeak viết âm mũi bằng nhiều kiểu khác nhau (<em>bem</em> <code>beɪŋ</code>, <em>bom</em> <code>boŋ</code>, <em>muito</em> <code>mwiŋtʊ</code>); Vietify đưa chúng về nguyên âm mũi (PT-102) hoặc nguyên âm đôi mũi (PT-103) trước khi viết.",
+    "anchor": "pt-107"
+   },
+   "PT-108": {
+    "title": "PT-108 · Vần kết thúc bằng u",
+    "cls": "adapted",
+    "summary": "nguyên âm + <code>u</code> lướt viết như vần Việt: <code>au</code> <code>ao</code>, <code>eu</code> <code>êu</code>, <code>iu</code> <code>iu</code>, <code>ói</code> <code>oi</code>; <code>l</code> cuối giọng Brazil đọc như <code>u</code> (<em>Brasil</em> Brazil <code>bra-ZIU</code>, Bồ Đào Nha <code>bơ-ra-ZI-lơ</code>). <code>oi</code> là <code>ôi</code> (<em>boi</em> <code>bôi</code>).",
+    "anchor": "pt-108"
+   },
+   "PT-109": {
+    "title": "PT-109 · Âm s cuối và ʃ ʒ",
+    "cls": "adapted",
+    "summary": "<code>ch</code>, <code>x</code> (<em>chave</em>) là ʃ, viết <code>sh</code>; <code>j</code>, <code>g</code> trước <code>e i</code> là ʒ, Sát âm <code>ʒ</code>, Thuần Việt <code>gi</code>. <code>s</code> cuối giọng Bồ Đào Nha đọc như <em>sh</em>: Sát âm viết <code>sh</code>, Thuần Việt tách thành <code>shơ</code>; giọng Brazil đọc là <code>s</code>.",
+    "anchor": "pt-109",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc <code>ch</code> tiếng Bồ Đào Nha thành <code>ch</code> tiếng Việt (<em>chave</em> thành \"cha-vê\")."
+   },
+   "PT-110": {
+    "title": "PT-110 · t, d trước i (Brazil)",
+    "cls": "adapted",
+    "summary": "giọng Brazil đọc <code>t</code>, <code>d</code> trước <code>i</code> (và trước <code>e</code> cuối) thành <code>ch</code> và <em>dj</em>: <em>tio</em> <code>chiu</code>, <em>dia</em> Sát âm <code>DʒI-a</code>, Thuần Việt <code>GI-a</code>.",
+    "anchor": "pt-110"
+   },
+   "PT-111": {
+    "title": "PT-111 · ei",
+    "cls": "adapted",
+    "summary": "<code>ei</code> (<em>leite</em>) viết là <code>ây</code> ở cả hai giọng. Giọng Bồ Đào Nha đọc đúng như <code>ây</code>; giọng Brazil đọc gần <code>ê</code> + <code>i</code>, nhưng tiếng Việt không có vần \"êi\" nên vẫn viết <code>ây</code>.",
+    "anchor": "pt-111"
+   },
+   "PT-112": {
+    "title": "PT-112 · ou",
+    "cls": "adapted",
+    "summary": "<code>ou</code> (<em>ouro</em>, <em>outro</em>) viết là <code>ô</code>, không phải <code>ôu</code>: <em>ouro</em> <code>Ô-ru</code>.",
+    "anchor": "pt-112",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc <code>ou</code> thành \"âu\" hay \"ô-u\" theo mặt chữ."
+   },
+   "PT-113": {
+    "title": "PT-113 · éu",
+    "cls": "adapted",
+    "summary": "<code>éu</code> (<em>céu</em>) viết là <code>eo</code>, đúng như vần <code>eo</code> tiếng Việt: <em>céu</em> <code>xeo</code>.",
+    "anchor": "pt-113"
+   },
+   "PT-114": {
+    "title": "PT-114 · l cuối của *sol* (Brazil)",
+    "cls": "adapted",
+    "summary": "giọng Brazil đọc <code>l</code> cuối như <code>u</code> (PT-108). Riêng <em>sol</em>, eSpeak ghi <code>l</code> ở cả hai giọng, nên Vietify viết <code>xol</code> cho cả hai; người Brazil đọc gần \"xou\".",
+    "anchor": "pt-114"
+   },
+   "PT-115": {
+    "title": "PT-115 · b d g ở cuối tiếng",
+    "cls": "adapted",
+    "summary": "<code>b d g</code> đứng trước một phụ âm (<em>obrigado</em>) theo cách viết chung: Sát âm giữ chữ (<code>ob-ri-GA-đu</code>), Thuần Việt đổi thành âm cuối Việt <code>p t c</code> (<code>op-ri-GA-đu</code>).",
+    "anchor": "pt-115"
+   }
+  },
+  "covers": {
+   "onset p": [
+    "PT-001"
+   ],
+   "onset t": [
+    "PT-001"
+   ],
+   "onset k": [
+    "PT-001"
+   ],
+   "onset b": [
+    "PT-001"
+   ],
+   "onset d": [
+    "PT-001"
+   ],
+   "onset ɡ": [
+    "PT-001"
+   ],
+   "onset m": [
+    "PT-001"
+   ],
+   "onset n": [
+    "PT-001"
+   ],
+   "onset ɲ": [
+    "PT-001"
+   ],
+   "onset f": [
+    "PT-001"
+   ],
+   "onset v": [
+    "PT-001"
+   ],
+   "onset s": [
+    "PT-001"
+   ],
+   "onset tʃ": [
+    "PT-001",
+    "PT-110"
+   ],
+   "onset l": [
+    "PT-001"
+   ],
+   "onset x": [
+    "PT-001"
+   ],
+   "nucleus a": [
+    "PT-002",
+    "PT-003"
+   ],
+   "nucleus e": [
+    "PT-002",
+    "PT-003"
+   ],
+   "nucleus ɛ": [
+    "PT-002"
+   ],
+   "nucleus i": [
+    "PT-002",
+    "PT-003"
+   ],
+   "nucleus o": [
+    "PT-002",
+    "PT-003"
+   ],
+   "nucleus ɔ": [
+    "PT-002"
+   ],
+   "nucleus u": [
+    "PT-002",
+    "PT-003"
+   ],
+   "nucleus ɑ": [
+    "PT-002"
+   ],
+   "nucleus ɨ": [
+    "PT-101"
+   ],
+   "nucleus ɐ": [
+    "PT-101"
+   ],
+   "nucleus ʊ": [
+    "PT-101"
+   ],
+   "nucleus ɐ̃": [
+    "PT-102"
+   ],
+   "nucleus ẽ": [
+    "PT-102"
+   ],
+   "nucleus ĩ": [
+    "PT-102"
+   ],
+   "nucleus õ": [
+    "PT-102"
+   ],
+   "nucleus ũ": [
+    "PT-102"
+   ],
+   "coda m": [
+    "PT-102"
+   ],
+   "coda n": [
+    "PT-102"
+   ],
+   "coda ŋ": [
+    "PT-102"
+   ],
+   "nucleus ɐ̃w": [
+    "PT-103",
+    "PT-107"
+   ],
+   "nucleus ɐ̃j": [
+    "PT-103",
+    "PT-107"
+   ],
+   "nucleus ẽj": [
+    "PT-103",
+    "PT-107"
+   ],
+   "nucleus õj": [
+    "PT-103",
+    "PT-107"
+   ],
+   "nucleus ũj": [
+    "PT-103",
+    "PT-107"
+   ],
+   "nucleus æ": [
+    "PT-104"
+   ],
+   "nucleus y": [
+    "PT-104"
+   ],
+   "onset ɾ": [
+    "PT-105"
+   ],
+   "onset r": [
+    "PT-105"
+   ],
+   "onset ʁ": [
+    "PT-105"
+   ],
+   "coda r": [
+    "PT-105"
+   ],
+   "coda ɹ": [
+    "PT-105"
+   ],
+   "onset ʎ": [
+    "PT-106"
+   ],
+   "nucleus ɔw": [
+    "PT-108"
+   ],
+   "nucleus ew": [
+    "PT-108"
+   ],
+   "nucleus aw": [
+    "PT-108"
+   ],
+   "nucleus aʊ": [
+    "PT-108"
+   ],
+   "nucleus iw": [
+    "PT-108"
+   ],
+   "nucleus uw": [
+    "PT-108"
+   ],
+   "nucleus oj": [
+    "PT-108"
+   ],
+   "onset ʃ": [
+    "PT-109"
+   ],
+   "onset ʒ": [
+    "PT-109"
+   ],
+   "onset z": [
+    "PT-109"
+   ],
+   "coda ʃ": [
+    "PT-109"
+   ],
+   "coda ʒ": [
+    "PT-109"
+   ],
+   "coda z": [
+    "PT-109"
+   ],
+   "coda s": [
+    "PT-109"
+   ],
+   "onset dʒ": [
+    "PT-110"
+   ],
+   "nucleus eɪ": [
+    "PT-111"
+   ],
+   "nucleus ow": [
+    "PT-112"
+   ],
+   "nucleus ɛw": [
+    "PT-113"
+   ],
+   "coda l": [
+    "PT-114"
+   ],
+   "coda b": [
+    "PT-115"
+   ],
+   "coda d": [
+    "PT-115"
+   ],
+   "coda ɡ": [
+    "PT-115"
+   ]
+  },
+  "special": {
+   "stress": "PT-003"
+  }
+ },
+ "hi": {
+  "title": "Tiếng Hindi",
+  "file": "hi.html",
+  "records": {
+   "HI-001": {
+    "title": "HI-001 · त द là t đ",
+    "cls": "matched",
+    "summary": "त द (đầu lưỡi chạm răng) viết là <code>t</code> và <code>đ</code>, đúng như tiếng Việt.",
+    "anchor": "hi-001"
+   },
+   "HI-002": {
+    "title": "HI-002 · व là v",
+    "cls": "matched",
+    "summary": "व viết là <code>v</code> ở cả hai chế độ (<em>वह</em> <code>vơ</code>). Âm này nằm giữa <code>v</code> và <code>w</code>: môi chỉ khép hờ.",
+    "anchor": "hi-002"
+   },
+   "HI-003": {
+    "title": "HI-003 · ट: âm uốn lưỡi viết tr",
+    "cls": "matched",
+    "summary": "ट (âm t uốn lưỡi) viết là <code>tr</code> (<em>टमाटर</em> <code>trơ-ma-trơr</code>), như cách Vietify viết mọi âm uốn lưỡi.",
+    "anchor": "hi-003",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc ट như त, nên hai từ khác nghĩa nghe giống nhau."
+   },
+   "HI-004": {
+    "title": "HI-004 · ण viết là n",
+    "cls": "matched",
+    "summary": "ण (âm n uốn lưỡi) viết là <code>n</code>, chung với न: <em>बाण</em> <code>ban</code>. Vietify gộp hai âm này vì tiếng Việt chỉ có một <code>n</code>, và chữ viết nào cho âm uốn lưỡi cũng sẽ khó đọc.",
+    "anchor": "hi-004"
+   },
+   "HI-005": {
+    "title": "HI-005 · ख़ ग़: kh và g",
+    "cls": "matched",
+    "summary": "ख़ và ग़ (âm mượn từ tiếng Ba Tư, Ả Rập) là đúng <code>kh</code> và <code>g</code> tiếng Việt: <em>ख़ान</em> <code>khan</code>, <em>ग़ज़ल</em> <code>gơ-zơl</code>.",
+    "anchor": "hi-005"
+   },
+   "HI-006": {
+    "title": "HI-006 · Âm tiếng Việt có sẵn",
+    "cls": "matched",
+    "summary": "các phụ âm h l k p b g s m f n và nguyên âm a i u e o viết như chữ Việt, giống nhau ở hai chế độ (<em>चाय</em> <code>chai</code>, <em>कमरा</em> <code>câm-ra</code>). Nguyên âm dài ngắn không đánh dấu.",
+    "anchor": "hi-006"
+   },
+   "HI-101": {
+    "title": "HI-101 · Âm bật hơi: थ ख फ छ ठ",
+    "cls": "adapted",
+    "summary": "थ viết là <code>th</code>, như tiếng Việt. ख फ छ ठ: Sát âm viết <code>k' p' ch' tr'</code> (dấu <code>'</code> là bật hơi), Thuần Việt viết <code>c p ch tr</code>.",
+    "anchor": "hi-101",
+    "pitfall_kind": "sound",
+    "pitfall": "đọc ख thành <code>kh</code> tiếng Việt (cọ hơi ở cuống lưỡi), फ thành <code>ph</code>."
+   },
+   "HI-102": {
+    "title": "HI-102 · Âm thở: भ ध घ झ ढ",
+    "cls": "adapted",
+    "summary": "भ ध घ झ ढ là <code>b đ g gi đ</code> đọc kèm hơi thở. Sát âm thêm dấu <code>'</code> (<em>भाई</em> <code>b'a-i</code>, <em>घर</em> <code>g'ơr</code>), Thuần Việt viết chữ thường (<code>ba-i</code>, <code>gơr</code>).",
+    "anchor": "hi-102",
+    "pitfall_kind": "sound",
+    "pitfall": "bỏ mất hơi thở, nên भाई (anh em) nghe như बाई."
+   },
+   "HI-103": {
+    "title": "HI-103 · ड và ड़",
+    "cls": "adapted",
+    "summary": "ड (âm d uốn lưỡi): Sát âm <code>ɖ</code>, Thuần Việt <code>đ</code> (<em>डाल</em> <code>ɖal</code> / <code>đa-lơ</code>). ड़ (lưỡi cong rồi bật ra phía trước, như một cái vẫy): Sát âm <code>ɽ</code>, Thuần Việt <code>r</code> (<em>लड़का</em> <code>lơɽ-ca</code> / <code>lơr-ca</code>).",
+    "anchor": "hi-103"
+   },
+   "HI-104": {
+    "title": "HI-104 · च ज và र",
+    "cls": "adapted",
+    "summary": "च là <code>ch</code>; ज là <em>dj</em>: Sát âm <code>dʒ</code>, Thuần Việt <code>gi</code>. र là <code>r</code> đánh một cái.",
+    "anchor": "hi-104"
+   },
+   "HI-105": {
+    "title": "HI-105 · Nguyên âm a ngắn, ऐ औ",
+    "cls": "adapted",
+    "summary": "nguyên âm a ngắn (chữ không dấu, như क) là âm <code>ơ</code>, viết <code>ơ</code> hoặc <code>â</code> trước âm cuối (<em>कमरा</em> <code>câm-ra</code>). ऐ và औ là <code>e</code> và <code>o</code> (<em>है</em> <code>he</code>, <em>औरत</em> <code>o-rơt</code>).",
+    "anchor": "hi-105",
+    "pitfall_kind": "letter",
+    "pitfall": "đọc a ngắn thành <code>a</code> theo cách phiên âm La-tinh (<em>kamra</em> thành \"cam-ra\")."
+   },
+   "HI-106": {
+    "title": "HI-106 · Nguyên âm mũi và dấu chấm trên đầu chữ",
+    "cls": "adapted",
+    "summary": "trước một phụ âm, dấu chấm (ं) và dấu trăng (ँ) đọc thành <code>n</code>, <code>m</code> hoặc <code>ng</code> theo phụ âm đó (<em>हिंदी</em> <code>hin-đi</code>, <em>पंखा</em> <code>pâng-k'a</code>). Ở cuối từ là nguyên âm mũi, viết nguyên âm + <code>ng</code> (<em>माँ</em> <code>mang</code>, <em>मैं</em> <code>măng</code>).",
+    "anchor": "hi-106"
+   },
+   "HI-107": {
+    "title": "HI-107 · Phụ âm đôi",
+    "cls": "adapted",
+    "summary": "phụ âm đôi (<em>पक्का</em>, <em>बच्चा</em>) viết hai lần, nửa đầu làm âm cuối của tiếng trước: <code>pơc-ca</code>, <code>bơt-cha</code>.",
+    "anchor": "hi-107"
+   },
+   "HI-108": {
+    "title": "HI-108 · Không viết HOA, không dấu dài",
+    "cls": "adapted",
+    "summary": "trọng âm tiếng Hindi nhẹ và gần như đoán được, nên Vietify không viết HOA tiếng nào. Nguyên âm dài (ा ी ू) cũng không được đánh dấu.",
+    "anchor": "hi-108"
+   },
+   "HI-109": {
+    "title": "HI-109 · क़",
+    "cls": "adapted",
+    "summary": "क़ (âm mượn, k đọc sâu trong cổ): Sát âm <code>q</code>, Thuần Việt <code>c</code>/<code>k</code> (<em>क़िला</em> <code>qi-la</code> / <code>ki-la</code>).",
+    "anchor": "hi-109"
+   },
+   "HI-110": {
+    "title": "HI-110 · Âm bật hơi ở cuối tiếng",
+    "cls": "adapted",
+    "summary": "âm bật hơi hay âm thở ở cuối tiếng mất hơi (<em>दूध</em> Sát âm <code>đud</code>, Thuần Việt <code>đut</code>), vì phụ âm cuối tiếng Hindi không bật ra.",
+    "anchor": "hi-110"
+   },
+   "HI-111": {
+    "title": "HI-111 · ह cuối từ không đọc",
+    "cls": "adapted",
+    "summary": "ह ở cuối từ gần như không đọc, nên Vietify bỏ: <em>वह</em> <code>vơ</code>, <em>छह</em> <code>ch'ơ</code>.",
+    "anchor": "hi-111"
+   },
+   "HI-112": {
+    "title": "HI-112 · Âm uốn lưỡi ở cuối tiếng",
+    "cls": "adapted",
+    "summary": "ट cuối viết <code>t</code>; ड cuối: Sát âm <code>ɖ</code>, Thuần Việt <code>t</code>; ड़ cuối: Sát âm <code>ɽ</code>, Thuần Việt <code>r</code> (<em>लड़का</em> <code>lơɽ-ca</code> / <code>lơr-ca</code>).",
+    "anchor": "hi-112"
+   },
+   "HI-113": {
+    "title": "HI-113 · र, व cuối và vần với य",
+    "cls": "adapted",
+    "summary": "र cuối viết <code>r</code> (<em>घर</em> <code>g'ơr</code>); व cuối Sát âm <code>v</code>, Thuần Việt <code>p</code> (<em>नाव</em> <code>nav</code> / <code>nap</code>); nguyên âm dài + य cuối viết như vần Việt (<em>गाय</em> <code>gai</code>).",
+    "anchor": "hi-113"
+   },
+   "HI-114": {
+    "title": "HI-114 · ष là sh",
+    "cls": "adapted",
+    "summary": "ष ngày nay đọc giống श, viết là <code>sh</code> ở cả hai chế độ (<em>भाषा</em> <code>b'a-sha</code> / <code>ba-sha</code>).",
+    "anchor": "hi-114"
+   },
+   "HI-115": {
+    "title": "HI-115 · Các âm cuối khác",
+    "cls": "adapted",
+    "summary": "<code>d s ʃ l</code> ở cuối tiếng theo cách viết chung: Sát âm giữ chữ (<em>नमस्ते</em> <code>nơ-mơs-tê</code>, <em>देश</em> <code>đêsh</code>), Thuần Việt đổi <code>d s</code> thành <code>t</code>, còn <code>sh</code>, <code>l</code> tách thành <code>shơ</code>, <code>lơ</code> (<em>देश</em> <code>đê-shơ</code>).",
+    "anchor": "hi-115"
+   }
+  },
+  "covers": {
+   "onset t": [
+    "HI-001"
+   ],
+   "onset d": [
+    "HI-001"
+   ],
+   "onset ʋ": [
+    "HI-002"
+   ],
+   "onset ʈ": [
+    "HI-003"
+   ],
+   "onset ɳ": [
+    "HI-004"
+   ],
+   "onset x": [
+    "HI-005"
+   ],
+   "onset ɣ": [
+    "HI-005"
+   ],
+   "onset h": [
+    "HI-006"
+   ],
+   "onset l": [
+    "HI-006"
+   ],
+   "onset k": [
+    "HI-006"
+   ],
+   "onset p": [
+    "HI-006"
+   ],
+   "onset b": [
+    "HI-006"
+   ],
+   "onset ɡ": [
+    "HI-006"
+   ],
+   "onset s": [
+    "HI-006"
+   ],
+   "onset m": [
+    "HI-006"
+   ],
+   "onset f": [
+    "HI-006"
+   ],
+   "onset n": [
+    "HI-006"
+   ],
+   "nucleus a": [
+    "HI-006"
+   ],
+   "nucleus i": [
+    "HI-006"
+   ],
+   "nucleus ɪ": [
+    "HI-006"
+   ],
+   "nucleus u": [
+    "HI-006"
+   ],
+   "nucleus ʊ": [
+    "HI-006"
+   ],
+   "nucleus e": [
+    "HI-006"
+   ],
+   "nucleus o": [
+    "HI-006"
+   ],
+   "coda m": [
+    "HI-006"
+   ],
+   "coda n": [
+    "HI-006"
+   ],
+   "coda ŋ": [
+    "HI-006"
+   ],
+   "onset tʰ": [
+    "HI-101"
+   ],
+   "onset kʰ": [
+    "HI-101"
+   ],
+   "onset pʰ": [
+    "HI-101"
+   ],
+   "onset tʃʰ": [
+    "HI-101"
+   ],
+   "onset ʈʰ": [
+    "HI-101"
+   ],
+   "onset bʱ": [
+    "HI-102"
+   ],
+   "onset dʱ": [
+    "HI-102"
+   ],
+   "onset ɡʱ": [
+    "HI-102"
+   ],
+   "onset dʒʱ": [
+    "HI-102"
+   ],
+   "onset ɖʱ": [
+    "HI-102"
+   ],
+   "onset ɽʱ": [
+    "HI-102"
+   ],
+   "onset ɖ": [
+    "HI-103"
+   ],
+   "onset ɽ": [
+    "HI-103"
+   ],
+   "onset ɾ": [
+    "HI-104"
+   ],
+   "onset dʒ": [
+    "HI-104"
+   ],
+   "onset tʃ": [
+    "HI-104"
+   ],
+   "nucleus ə": [
+    "HI-105"
+   ],
+   "nucleus ɛ": [
+    "HI-105"
+   ],
+   "nucleus ɔ": [
+    "HI-105"
+   ],
+   "nucleus ã": [
+    "HI-106"
+   ],
+   "nucleus ĩ": [
+    "HI-106"
+   ],
+   "nucleus ũ": [
+    "HI-106"
+   ],
+   "nucleus ẽ": [
+    "HI-106"
+   ],
+   "nucleus õ": [
+    "HI-106"
+   ],
+   "nucleus ɛ̃": [
+    "HI-106"
+   ],
+   "nucleus ɔ̃": [
+    "HI-106"
+   ],
+   "coda p": [
+    "HI-107"
+   ],
+   "coda t": [
+    "HI-107"
+   ],
+   "coda k": [
+    "HI-107"
+   ],
+   "coda ɖ": [
+    "HI-107",
+    "HI-112"
+   ],
+   "onset q": [
+    "HI-109"
+   ],
+   "coda ʈ": [
+    "HI-112"
+   ],
+   "coda ɽ": [
+    "HI-112"
+   ],
+   "coda r": [
+    "HI-113"
+   ],
+   "coda v": [
+    "HI-113"
+   ],
+   "onset ʃ": [
+    "HI-114"
+   ],
+   "onset ʂ": [
+    "HI-114"
+   ],
+   "coda d": [
+    "HI-115"
+   ],
+   "coda s": [
+    "HI-115"
+   ],
+   "coda ʃ": [
+    "HI-115"
+   ],
+   "coda l": [
+    "HI-115"
+   ]
   }
  },
  "zh": {

@@ -8,7 +8,7 @@
 
 const GUIDE_OF = {
   "en-us": "en", "en-gb": "en", fr: "fr", de: "de", "es-es": "es", "es-419": "es",
-  ru: "ru", ch: "zh", ja: "ja", ko: "ko",
+  ru: "ru", ch: "zh", ja: "ja", ko: "ko", it: "it", "pt-pt": "pt", "pt-br": "pt", hi: "hi",
 };
 
 /** The guide file (code) of a language, or null (raw IPA has none). */
