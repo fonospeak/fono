@@ -22,6 +22,8 @@
 
 Supports 🇬🇧🇺🇸 **English (UK/US)**, 🇫🇷 **French**, 🇩🇪 **German**, 🇪🇸🇲🇽 **Spanish (Spain/Latin America)**, 🇷🇺 **Russian**, 🇨🇳 **Mandarin** (Chinese characters or pinyin), 🇯🇵 **Japanese** (kanji, kana or Hepburn), 🇰🇷 **Korean** (Hangul) and raw **IPA** input. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
 
+Found a wrong spelling? [Open an issue](https://github.com/vietify-spelling/vietify-web/issues/new) (the web app's "Báo cách đọc sai" link fills one in for you).
+
 ---
 
 ## 💡 Why this exists

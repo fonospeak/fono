@@ -3,9 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vietify</title>
-  <meta name="description" content="Give foreign pronunciation a Vietnamese-style spelling — in your browser.">
+  <title>Vietify · Bản đồ âm cho người Việt học ngoại ngữ</title>
+  <meta name="description" content="Gõ tiếng Anh, Pháp, Đức, Nhật, Hàn, Trung… để thấy âm Việt nào gần nhất, chỗ nào khác và người Việt hay đọc sai ở đâu. Kèm IPA và giọng đọc. Miễn phí, chạy trên trình duyệt.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#b8332a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vietify">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:url" content="https://vietify-spelling.github.io/vietify-web/">
+  <meta property="og:title" content="Vietify · Bản đồ âm cho người Việt học ngoại ngữ">
+  <meta property="og:description" content="Gõ tiếng Anh, Pháp, Đức, Nhật, Hàn, Trung… để thấy âm Việt nào gần nhất, chỗ nào khác và người Việt hay đọc sai ở đâu. Kèm IPA và giọng đọc. Miễn phí, chạy trên trình duyệt.">
+  <meta property="og:image" content="https://vietify-spelling.github.io/vietify-web/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,6 +30,7 @@
         <p id="flags" class="flags"></p>
       </div>
       <div class="top-tools">
+        <button id="install" type="button" class="btn" hidden data-i18n="install"></button>
         <button id="guide-open" type="button" class="btn" data-i18n="guide"></button>
         <label class="ui-lang">
         <span class="sr-only" data-i18n="interface_language"></span>
@@ -25,8 +39,16 @@
       </div>
     </div>
   </header>
+  <p id="install-hint" class="wrap install-hint muted" hidden data-i18n="install_ios_hint"></p>
 
   <main class="wrap">
+    <section id="intro" class="intro" hidden>
+      <p data-i18n="intro_text"></p>
+      <p class="muted" data-i18n="intro_preempt"></p>
+      <p class="muted" data-i18n="intro_kinds"></p>
+      <button id="intro-try" type="button" class="btn primary" data-i18n="intro_try"></button>
+      <button id="intro-close" type="button" class="intro-close" aria-label="×">×</button>
+    </section>
     <section class="card" aria-labelledby="text-heading">
       <div class="row-head">
         <h2 id="text-heading" data-i18n="text_heading"></h2>
@@ -87,6 +109,7 @@
 
   <footer class="wrap foot">
     <p data-i18n="about"></p>
+    <p><a id="feedback-foot" href="#" target="_blank" rel="noopener" data-i18n="feedback_foot"></a></p>
     <p><span data-i18n="credits"></span> <a href="NOTICE.txt" data-i18n="source"></a></p>
   </footer>
 

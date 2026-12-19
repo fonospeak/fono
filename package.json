@@ -14,6 +14,7 @@
     "build:guide": "python3 tools/build_guide.py",
     "lint:guide": "node tools/guide_coverage.mjs",
     "test:browser": "node tools/smoke.mjs",
+    "og:image": "node tools/og-image.mjs",
     "vendor": "node tools/vendor.mjs",
     "vendor:dict": "node tools/dict-asset.mjs fetch",
     "pack:dict": "node tools/dict-asset.mjs pack"

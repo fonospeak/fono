@@ -30,13 +30,13 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Cách đọc:** ш: cong lưỡi lên như `s` miền Nam, môi hơi tròn. щ: giữa lưỡi nâng lên sát vòm miệng, kéo dài hơn, nghe "mềm" như *sh* có chút `i`. ж: như ш nhưng cổ rung, gần `gi` miền Nam.
 
-**Người Việt hay đọc sai:** ш và щ đọc như nhau, hoặc thành `x`. **Sửa:** ш thì lưỡi cong về sau, щ thì lưỡi đẩy lên trước và kéo dài.
+**Người Việt hay đọc sai:** {âm} ш và щ đọc như nhau, hoặc thành `x`. **Sửa:** ш thì lưỡi cong về sau, щ thì lưỡi đẩy lên trước và kéo dài.
 
 ## RU-102 · Nguyên âm đọc nhẹ đi {#ru-102}
 
 **Tóm tắt:** nguyên âm không được nhấn viết theo cách đọc thực tế: ɐ (a, o không nhấn, đứng trước tiếng được nhấn) viết là `a`; ɪ là `i`; ə là `ơ`. *молоко* viết là `ma-la-CÔ`, không phải `mo-lo-CÔ`.
 
-**Người Việt hay đọc sai:** đọc chữ `о` không nhấn thành `ô` theo mặt chữ. **Sửa:** chỉ tiếng được nhấn mới đọc `ô`; các chữ `о` khác đọc nhẹ thành `a`.
+**Người Việt hay đọc sai:** {chữ} đọc chữ `о` không nhấn thành `ô` theo mặt chữ. **Sửa:** chỉ tiếng được nhấn mới đọc `ô`; các chữ `о` khác đọc nhẹ thành `a`.
 
 ## RU-103 · Phụ âm mềm {#ru-103}
 
@@ -44,31 +44,37 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Cách đọc:** khi đọc phụ âm, nâng giữa lưỡi lên sát vòm miệng, như có một chút `i` rất ngắn chen ngay sau. `nh` tiếng Việt là một phụ âm mềm như vậy.
 
-**Người Việt hay đọc sai:** bỏ qua dấu mềm, nên *мат* và *мать* nghe giống nhau. **Sửa:** cuối *мать*, giữ lưỡi ở vị trí của `i` như khi kết thúc chữ "ít".
+**Người Việt hay đọc sai:** {âm} bỏ qua dấu mềm, nên *мат* và *мать* nghe giống nhau. **Sửa:** cuối *мать*, giữ lưỡi ở vị trí của `i` như khi kết thúc chữ "ít".
 
 ## RU-104 · ц х ч {#ru-104}
 
 **Tóm tắt:** `ц` [ts] viết là `ts` (cuối từ Thuần Việt viết là `t`); `х` viết là `kh`; `ч` [tɕ] viết là `ch` (vì là âm mềm nên `chi` + nguyên âm: `chia`, `chiu`).
 
+**Người Việt hay đọc sai:** {chữ} đọc `х` như `h` hay `x` vì trông giống chữ La-tinh (*хорошо* thành "hơ-ra-sô"), `ц` thành `x`. **Sửa:** `х` đọc như `kh` tiếng Việt, cọ hơi ở cuống lưỡi; `ц` là `t` và `x` đọc liền thật nhanh.
+
 ## RU-105 · Âm cuối tiếng Việt không có {#ru-105}
 
 **Tóm tắt:** Sát âm giữ nguyên phụ âm cuối; Thuần Việt đổi `b d g` thành `p t c`, `v f` thành `p`, `s z` thành `t`, `ʃ ɕ ʂ` thành tiếng `sơ`, `l` thành tiếng `lơ`. Phụ âm mềm ở cuối thì thêm âm cuối `i` phía trước.
+
+**Người Việt hay đọc sai:** {âm} nuốt phụ âm cuối như tiếng Việt, nên *брат* chỉ còn "bra". **Sửa:** bật nhẹ phụ âm cuối ra cho người nghe thấy; `б д г` ở cuối từ đọc như `p t k`.
 
 ## RU-106 · Nhiều phụ âm đi liền nhau {#ru-106}
 
 **Tóm tắt:** tiếng Việt chỉ có một phụ âm đầu và một phụ âm cuối. Phụ âm thừa thành tiếng riêng: Sát âm để đứng một mình, Thuần Việt thêm `ơ`.
 
-**Người Việt hay đọc sai:** chen `ơ` vào giữa (*здравствуйте* thành một chuỗi "zơ-đơ-ra..."). **Sửa:** đọc liền các phụ âm trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
+**Người Việt hay đọc sai:** {âm} chen `ơ` vào giữa (*здравствуйте* thành một chuỗi "zơ-đơ-ra..."). **Sửa:** đọc liền các phụ âm trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
 
 ## RU-107 · Nguyên âm + й {#ru-107}
 
 **Tóm tắt:** nguyên âm + `й` là âm cuối `i`: `oj` viết là `ôi`, `aj` là `ai`, `ɨj` là `ưi`, `ej` là `ây`, `ɔj` là `oi`, `uj` là `ui`, `ij` là `i`. Nếu còn phụ âm theo sau thì tách thành tiếng riêng.
 
+**Người Việt hay đọc sai:** {chữ} đọc `й` thành một tiếng riêng, hoặc bỏ mất (*мой* thành "mô"). **Sửa:** `й` cuối là âm `i` lướt, như `ôi` trong *tôi*: *мой* đọc như "môi".
+
 ## RU-108 · Trọng âm {#ru-108}
 
 **Tóm tắt:** từ có từ hai nguyên âm trở lên thì tiếng được nhấn viết HOA (*ma-la-CÔ*); dòng IPA hiện dấu nhấn. Trọng âm không bao giờ thành thanh điệu.
 
-**Người Việt hay đọc sai:** đọc mọi tiếng đều nhau. **Sửa:** đọc tiếng viết HOA to hơn, dài hơn; các tiếng còn lại đọc lướt.
+**Người Việt hay đọc sai:** {âm} đọc mọi tiếng đều nhau. **Sửa:** đọc tiếng viết HOA to hơn, dài hơn; các tiếng còn lại đọc lướt.
 
 ## RU-109 · Âm r rung {#ru-109}
 
@@ -76,12 +82,16 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Cách đọc:** thả lỏng đầu lưỡi đặt sau răng trên rồi thổi mạnh cho lưỡi rung nhiều lần, như tiếng "rrr" trẻ con giả tiếng xe máy.
 
-**Người Việt hay đọc sai:** đọc thành `z` kiểu miền Bắc hoặc `r` không rung. **Sửa:** tập rung lưỡi với "đờ-rrr" trước, rồi bỏ dần "đờ".
+**Người Việt hay đọc sai:** {âm} đọc thành `z` kiểu miền Bắc hoặc `r` không rung. **Sửa:** tập rung lưỡi với "đờ-rrr" trước, rồi bỏ dần "đờ".
 
 ## RU-110 · Phụ âm đôi {#ru-110}
 
 **Tóm tắt:** phụ âm đôi chỉ viết một lần (Vietify bỏ độ dài phụ âm).
 
+**Người Việt hay đọc sai:** {chữ} đọc phụ âm viết đôi thành hai tiếng (*касса* thành "cát-xa"). **Sửa:** chỉ đọc một phụ âm, giữ hơi lâu hơn một chút: *касса* gần "ca-xa".
+
 ## RU-112 · Giới từ chỉ có một phụ âm: в, к, с {#ru-112}
 
 **Tóm tắt:** từ chỉ có một phụ âm (в, с, к...) đọc liền với từ sau và rung cổ hay không theo âm đứng sau: *в доме* viết là `vơ-đô-mi`. Phụ âm đó vẫn là một tiếng riêng (Sát âm `v`, Thuần Việt `vơ`).
+
+**Người Việt hay đọc sai:** {âm} đọc giới từ thành một tiếng riêng rồi ngắt hẳn (*в доме* thành "vê đô-mê"). **Sửa:** đọc liền với từ sau như một từ; chữ `ơ` của Thuần Việt (*vơ-đô-mi*) đọc lướt thật nhẹ.

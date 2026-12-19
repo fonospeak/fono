@@ -38,7 +38,7 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Cách đọc:** đọc nguyên âm như bình thường nhưng cho hơi thoát ra mũi, lưỡi không chạm lên vòm miệng (chạm vào là thành `n`, `ng`). Người Việt quen nghe ɛ̃ thành `anh` hoặc `ăng` (*phanh* từ *frein*, *xăng* từ *essence*).
 
-**Người Việt hay đọc sai:** thêm hẳn `n` hoặc `ng` vào cuối (*bon* thành "bông"). **Sửa:** giữ lưỡi nằm yên, chỉ để hơi ra mũi; bịt mũi lại thì âm phải đổi hẳn.
+**Người Việt hay đọc sai:** {âm} thêm hẳn `n` hoặc `ng` vào cuối (*bon* thành "bông"). **Sửa:** giữ lưỡi nằm yên, chỉ để hơi ra mũi; bịt mũi lại thì âm phải đổi hẳn.
 
 Vietify lựa chọn: `ɛ̃`, `œ̃` viết là `ăng`; `ɑ̃` là `oong`; `ɔ̃` là `ông`. Sau âm `j` thì tách thành hai tiếng: `i-ăng`.
 
@@ -46,13 +46,15 @@ Vietify lựa chọn: `ɛ̃`, `œ̃` viết là `ăng`; `ɑ̃` là `oong`; `ɔ̃
 
 **Tóm tắt:** Thuần Việt: phụ âm cuối `n m ng` bị bỏ; phụ âm khác thành tiếng riêng có thêm `ơ`. Sát âm: giữ phụ âm ở cuối.
 
+**Người Việt hay đọc sai:** {âm} đọc nguyên âm mũi thành vần có `n`/`ng` rõ (*monde* thành "mông-đơ" với `ng` đóng hẳn). **Sửa:** để hơi ra mũi, đừng đóng lưỡi hay khép môi ở cuối nguyên âm; phụ âm sau thì bật nhẹ ra.
+
 ## FR-103 · Âm r tiếng Pháp (ʁ) {#fr-103}
 
 **Tóm tắt:** r tiếng Pháp phát ra ở cuống lưỡi, không cong đầu lưỡi, nghe gần `kh`, `g` nhẹ hoặc `h` khàn. Sát âm giữ `ʁ`, Thuần Việt viết là `g`/`c`/`gơ`; cạnh âm không rung cổ thì luôn viết là `kh`.
 
 **Cách đọc:** nâng cuống lưỡi lên gần lưỡi gà rồi đẩy hơi qua, như đang súc miệng; có thể rung nhẹ trong họng. Đầu lưỡi nằm yên sau răng dưới. Âm này không giống `r` tiếng Việt (dùng đầu lưỡi).
 
-**Người Việt hay đọc sai:** đọc thành `r` tiếng Việt hoặc `z` kiểu miền Bắc (*Paris* thành "pa-zi"). **Sửa:** ép đầu lưỡi xuống chân răng dưới, để âm phát ra ở cổ họng.
+**Người Việt hay đọc sai:** {âm} đọc thành `r` tiếng Việt hoặc `z` kiểu miền Bắc (*Paris* thành "pa-zi"). **Sửa:** ép đầu lưỡi xuống chân răng dưới, để âm phát ra ở cổ họng.
 
 Vietify viết:
 
@@ -67,7 +69,7 @@ Vietify viết:
 
 **Cách đọc:** đặt lưỡi như khi đọc `i` (hoặc `ê`, `e`), giữ nguyên lưỡi rồi chu tròn môi như khi đọc `u`.
 
-**Người Việt hay đọc sai:** y thành `u` hoặc `uy`, nên *tu* nghe như *tout*. ø, œ thành `ơ` hoặc `âu`. **Sửa:** cứ đọc `i` rồi tròn môi lại, đừng để lưỡi lùi về sau.
+**Người Việt hay đọc sai:** {âm} y thành `u` hoặc `uy`, nên *tu* nghe như *tout*. ø, œ thành `ơ` hoặc `âu`. **Sửa:** cứ đọc `i` rồi tròn môi lại, đừng để lưỡi lùi về sau.
 
 Âm `ɥ` (*huit*, *nuit*): Sát âm viết là `ü` + nguyên âm, Thuần Việt `uy` + nguyên âm. `yi` viết là `uy` ở cả hai chế độ.
 
@@ -75,23 +77,25 @@ Vietify viết:
 
 **Tóm tắt:** ʃ như *sh* trong *show*, giống `s` trong giọng miền Nam: viết là `sh`. ʒ như `gi` miền Nam hoặc *s* trong *vision*: Sát âm giữ `ʒ`, Thuần Việt viết là `gi`.
 
-**Người Việt hay đọc sai:** ʃ thành `x` (*chat* thành "xa"); ʒ thành `d` kiểu miền Bắc. **Sửa:** chu môi ra khi đọc cả hai âm; ʒ thì cổ rung.
+**Người Việt hay đọc sai:** {âm} ʃ thành `x` (*chat* thành "xa"); ʒ thành `d` kiểu miền Bắc. **Sửa:** chu môi ra khi đọc cả hai âm; ʒ thì cổ rung.
 
 ## FR-106 · jø viết là ia {#fr-106}
 
 **Tóm tắt:** `jø` (*yeux*) nghe gần `ia`, còn `iơ` thì tiếng Việt không có. Vietify viết là `ia`, nếu là âm đầu thì `ya`.
 
+**Người Việt hay đọc sai:** {chữ} đọc *yeux* theo mặt chữ thành "y-ơ-x" hoặc "dơ". **Sửa:** *yeux* chỉ là một tiếng, đọc gần "ia" với môi tròn.
+
 ## FR-110 · Âm cuối tiếng Việt không có {#fr-110}
 
 **Tóm tắt:** tiếng Việt chỉ kết thúc bằng `p t c ch m n ng nh`. Sát âm giữ nguyên phụ âm cuối; Thuần Việt đổi: `s z` thành `t`, `ʁ` thành `c`, `b d ɡ` thành `p t c`, `f v` thành `p`.
 
-**Người Việt hay đọc sai:** bỏ luôn âm cuối (*rose* thành "rô"). **Sửa:** đọc nhẹ âm cuối ra; tiếng Pháp đọc âm cuối rõ hơn tiếng Việt.
+**Người Việt hay đọc sai:** {âm} bỏ luôn âm cuối (*rose* thành "rô"). **Sửa:** đọc nhẹ âm cuối ra; tiếng Pháp đọc âm cuối rõ hơn tiếng Việt.
 
 ## FR-111 · Nhiều phụ âm đi liền nhau {#fr-111}
 
 **Tóm tắt:** tiếng Việt chỉ có một phụ âm đầu và một phụ âm cuối. Phụ âm thừa thành tiếng riêng: Sát âm để đứng một mình, Thuần Việt thêm `ơ`.
 
-**Người Việt hay đọc sai:** chen `ơ` vào giữa (*plat* thành "pơ-la"). **Sửa:** đọc liền các phụ âm trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
+**Người Việt hay đọc sai:** {âm} chen `ơ` vào giữa (*plat* thành "pơ-la"). **Sửa:** đọc liền các phụ âm trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
 
 ## FR-112 · Nối âm {#fr-112}
 
@@ -99,21 +103,31 @@ Vietify viết:
 
 Vietify tìm chỗ nối âm bằng cách so từ đọc riêng với từ đọc trong câu, nên không cần danh sách từ.
 
+**Người Việt hay đọc sai:** {chữ} đọc từng từ tách rời, quên nối âm (*deux amis* thành "đơ a-mi"). **Sửa:** phụ âm cuối vốn câm của từ trước được đọc khi từ sau bắt đầu bằng nguyên âm: *deux amis* là "đơ za-mi".
+
 ## FR-113 · j sau nguyên âm {#fr-113}
 
 **Tóm tắt:** `j` sau nguyên âm là âm cuối `i`: `aj` viết là `ai`, `ɛj` là `ây`, `ɔj` là `oi`, `uj` là `ui`, `œj` là `ơi`; sau `i` thì bỏ.
+
+**Người Việt hay đọc sai:** {chữ} đọc chữ `ill`, `il` theo mặt chữ thành `l` (*travail* thành "tra-van"). **Sửa:** `il`, `ill` sau nguyên âm thường đọc là âm `i` lướt: *travail* gần "tra-vai".
 
 ## FR-114 · Trọng âm và độ dài {#fr-114}
 
 **Tóm tắt:** trọng âm tiếng Pháp (luôn ở tiếng cuối) không được đánh dấu, độ dài nguyên âm cũng bỏ qua.
 
+**Người Việt hay đọc sai:** {âm} nhấn tiếng đầu như tiếng Anh, hoặc nhấn đều mọi tiếng như tiếng Việt. **Sửa:** tiếng Pháp nhấn nhẹ và kéo dài tiếng cuối của cả cụm: *merci beaucoup* nhấn ở "cu".
+
 ## FR-115 · Từ tiếng Anh trong câu tiếng Pháp {#fr-115}
 
 **Tóm tắt:** eSpeak đánh dấu từ tiếng Anh chen trong câu tiếng Pháp; Vietify viết từ đó theo quy tắc tiếng Anh. Chọn `fr.english=keep` để giữ nguyên.
 
+**Người Việt hay đọc sai:** {chữ} đọc từ tiếng Anh trong câu tiếng Pháp theo kiểu Pháp, hoặc ngược lại (*le week-end* thành "uê-kăng"). **Sửa:** từ mượn tiếng Anh vẫn đọc gần kiểu Anh; Vietify tự nhận ra và viết theo quy tắc tiếng Anh.
+
 ## FR-116 · ɲ ở cuối {#fr-116}
 
 **Tóm tắt:** `ɲ` cuối từ (*montagne*) thành tiếng riêng: Sát âm viết là `nh`, Thuần Việt `nhơ`. Vietify không viết `-nh` ở cuối, vì `nh` cuối tiếng Việt không đọc là [ɲ].
+
+**Người Việt hay đọc sai:** {âm} đọc `gn` cuối thành `n` hoặc `ng` (*montagne* thành "mông-tan"). **Sửa:** cuối từ, áp mặt lưỡi lên vòm như đọc `nh` rồi thả ra nhẹ: *montagne* gần "mông-ta-nhơ".
 
 ## FR-120 · l ở cuối {#fr-120}
 
@@ -121,4 +135,4 @@ Vietify tìm chỗ nối âm bằng cách so từ đọc riêng với từ đọ
 
 **Cách đọc:** đầu lưỡi chạm chân răng trên, hơi thoát ra hai bên lưỡi, giống `l` ở đầu tiếng nhưng đặt ở cuối. Vietify không chọn `n` vì sẽ lẫn với `n` thật.
 
-**Người Việt hay đọc sai:** l cuối thành `n` hoặc bị bỏ luôn (*belle* thành "be"). **Sửa:** cuối từ, đưa đầu lưỡi lên chạm chân răng trên.
+**Người Việt hay đọc sai:** {âm} l cuối thành `n` hoặc bị bỏ luôn (*belle* thành "be"). **Sửa:** cuối từ, đưa đầu lưỡi lên chạm chân răng trên.

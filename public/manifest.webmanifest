@@ -1,0 +1,16 @@
+{
+  "name": "Vietify · Bản đồ âm",
+  "short_name": "Vietify",
+  "description": "Bản đồ âm cho người Việt học ngoại ngữ: âm Việt nào gần nhất, chỗ nào khác, người Việt hay đọc sai ở đâu.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#b8332a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

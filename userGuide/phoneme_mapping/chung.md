@@ -63,6 +63,8 @@ Chữ `d` người Bắc đọc là [z], tuy nhiên Vietify lựa chọn `z` đ�
 
 **Tóm tắt:** `gi` không đứng cuối tiếng được, nên ở Thuần Việt dʒ cuối từ viết `ch` (*judge* → `giâch`). Sát âm giữ nguyên ký hiệu `dʒ`.
 
+Chữ `gi` người Bắc đọc là [z], người Nam đọc gần [j]. Khi `gi` ghi âm ʒ, dʒ của tiếng nước ngoài thì đừng đọc thành `z`: chạm đầu lưỡi lên chân răng trên rồi mới bật ra, cổ rung.
+
 ## VI-013 · Âm bật hơi: `th` là [tʰ] {#vi-013}
 
 **Tóm tắt:** tiếng Việt chỉ có một âm bật hơi (phả hơi mạnh ra) là `th` [tʰ], nên mọi `t` bật hơi đều viết `th`. Các âm bật hơi khác (xuất hiện trong tiếng Trung/Hàn chẳng hạn như k, p, ch) Sát âm đánh dấu bằng dấu nháy `'`.

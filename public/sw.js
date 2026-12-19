@@ -3,7 +3,7 @@
 // (libraries in folders named with their version): cache first.
 // everything else: network first, so a new release shows at once; the cache answers when offline,
 // or when the network has not answered after NETWORK_TIMEOUT (a slow or hanging connection).
-const CACHE = "vietify-2";
+const CACHE = "vietify-3";
 const NETWORK_TIMEOUT = 3000;
 
 self.addEventListener("install", () => self.skipWaiting());

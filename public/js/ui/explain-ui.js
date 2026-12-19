@@ -4,6 +4,11 @@
 import { loadGuide, recordsFor, sliceIpa, sliceParts, specialRecord } from "./explain.js";
 
 const OUTPUT_MODES = ["close", "native"]; // the spelling lines a card compares (IPA is the sound itself)
+// sounds whose letters northern speakers read as [z]: r (guide VI-007) and gi for ʒ dʒ (VI-009)
+const DIALECT_NOTES = [
+  { sounds: new Set(["ɹ", "ɾ", "r", "ɻ"]), letters: "r", key: "u_dialect_r" },
+  { sounds: new Set(["ʒ", "dʒ"]), letters: "gi", key: "u_dialect_gi" },
+];
 
 const span = (text, keys, epen = false) => {
   const node = document.createElement("span");
@@ -96,7 +101,9 @@ function writtenFor(trace, mode, key) {
 function recordHtml(record, t) {
   const note = record.cls === "adapted" ? `<p class="tip-note">${t("u_adapted_note")}</p>` : "";
   const badge = record.cls === "general" ? "" : `<span class="badge ${record.cls}">${t(record.cls === "adapted" ? "u_adapted" : "u_matched")}</span>`;
-  return `<div class="tip-record">${badge}${note}<p class="tip-sum">${record.summary}</p>`
+  const kind = record.pitfall_kind ? `<span class="pit-kind">${t(`u_kind_${record.pitfall_kind}`)}</span> ` : "";
+  const pitfall = record.pitfall ? `<p class="tip-pit">${kind}⚠️ ${record.pitfall}</p>` : "";
+  return `<div class="tip-record">${badge}${note}<p class="tip-sum">${record.summary}</p>${pitfall}`
     + `<button type="button" class="tip-more" data-file="${record.file}" data-anchor="${record.anchor}">${record.id} ›</button></div>`;
 }
 
@@ -119,7 +126,9 @@ function cardHtml(trace, index, keys, epen, t) {
     const shownRecords = records.slice(0, 2).map((r) => recordHtml(r, t)).join("");
     const more = records.length > 2 ? `<p class="muted">+${records.length - 2}</p>` : "";
     const none = records.length || !index ? "" : `<p class="muted">${t("u_no_record")}</p>`;
-    rows.push(`<div class="tip-unit"><b class="c-ipa">${escapeHtml(shown)}</b> → ${outputs.join(" ")}</div>${shownRecords}${more}${none}`);
+    const note = DIALECT_NOTES.find((n) => n.sounds.has(shown) && OUTPUT_MODES.some((mode) => writtenFor(trace, mode, key).includes(n.letters)));
+    const dialect = note ? `<p class="tip-note">${t(note.key)}</p>` : "";
+    rows.push(`<div class="tip-unit"><b class="c-ipa">${escapeHtml(shown)}</b> → ${outputs.join(" ")}</div>${dialect}${shownRecords}${more}${none}`);
   }
   return rows.join('<hr class="tip-sep">');
 }

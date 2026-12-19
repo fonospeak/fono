@@ -20,6 +20,7 @@ import html
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
@@ -98,9 +99,33 @@ def read_decisions(files):
 
 # ---- Markdown ---------------------------------------------------------------------------------
 
+PITFALL = "**Người Việt hay đọc sai:**"
+FIX = "**Sửa:**"
+# the kind tag after PITFALL: a spelling trap Vietify's letters remove, or a sound Vietnamese lacks
+PITFALL_KINDS = {"{chữ}": ("letter", "Lỗi mặt chữ · khỏi lo"), "{âm}": ("sound", "Âm tiếng Việt không có · tập dần")}
+
+
+def pitfall_of(code, rid, text):
+    """(kind, inline HTML) of the record's 'Người Việt hay đọc sai' sentence (up to 'Sửa:'), or None."""
+    line = next((l for l in text if l.startswith(PITFALL)), None)
+    if line is None:
+        return None
+    rest = line[len(PITFALL):].strip()
+    tag = next((t for t in PITFALL_KINDS if rest.startswith(t)), None)
+    if tag is None:
+        fail(f"{code}: pitfall of {rid} needs a kind tag {' or '.join(PITFALL_KINDS)} after '{PITFALL}'")
+        return None
+    sentence = rest[len(tag):].split(FIX)[0].strip()
+    if len(sentence) > 240:
+        fail(f"{code}: pitfall of {rid} is {len(sentence)} characters (max 240)")
+    return PITFALL_KINDS[tag][0], inline(sentence)
+
+
 def inline(text):
     """Inline Markdown (code, bold, italic, links) -> HTML."""
     text = html.escape(text, quote=False)
+    for tag, (kind, label) in PITFALL_KINDS.items():
+        text = text.replace(tag, f'<span class="pit-kind {kind}">{label}</span>')
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", text)
@@ -299,6 +324,9 @@ def build_page(code, index):
             guide["records"][rid] = {
                 "title": heading, "cls": cls, "summary": inline(summary), "anchor": anchor,
             }
+            pitfall = pitfall_of(code, rid, text)
+            if pitfall:
+                guide["records"][rid]["pitfall_kind"], guide["records"][rid]["pitfall"] = pitfall
         body.append(f"<h{level}{attrs}>{inline(heading)}{badge}</h{level}>")
         if rid and class_of(rid) == "adapted":
             body.append(f'<p class="note">{ADAPTED_NOTE}</p>')
@@ -327,6 +355,21 @@ def build_page(code, index):
     (OUT / f"{code}.html").write_text(page_html(code, title, "\n".join(body), toc), encoding="utf-8")
 
 
+SITE = "https://vietify-spelling.github.io/vietify-web/"
+
+
+def write_sitemap():
+    """public/sitemap.xml: the front page and every guide page of PAGES."""
+    today = date.today().isoformat()
+    urls = [SITE] + [f"{SITE}guide/{code}.html" for code in PAGES]
+    entries = "".join(f"  <url><loc>{url}</loc><lastmod>{today}</lastmod></url>\n" for url in urls)
+    (root / "public" / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + "</urlset>\n",
+        encoding="utf-8",
+    )
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     index = {}
@@ -336,6 +379,7 @@ def main():
         print("\n".join(f"error: {message}" for message in errors))
         sys.exit(1)
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_sitemap()
     covers = sum(len(g["covers"]) for g in index.values())
     print(f"wrote {OUT} ({len(index)} pages, {covers} covered symbols)")
 

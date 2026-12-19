@@ -1,4 +1,5 @@
-// Which sounds of the examples (decision records + the golden corpus) have no guide section?
+// Which sounds of the examples (decision records + the golden corpus) have no guide section, and which
+// adapted records have no "Người Việt hay đọc sai" line?
 //   node tools/guide_coverage.mjs [language ...]      (needs ../vietify for the decision examples)
 import { readFileSync, readdirSync } from "node:fs";
 import { textToVietifyTrace } from "../public/js/api.js";
@@ -59,4 +60,10 @@ console.log(`${covered}/${total} units explained`);
 for (const [code, map] of missing) {
   console.log(`\n${code}: ${map.size} symbols without a record`);
   for (const [key, example] of map) console.log(`  ${key}   e.g. ${example}`);
+}
+
+// "Thích nghi" records (a sound Vietnamese lacks) with no "Người Việt hay đọc sai" line: the hover card shows no mistake
+for (const [code, guide] of Object.entries(index)) {
+  const bare = Object.entries(guide.records).filter(([, record]) => record.cls === "adapted" && !record.pitfall).map(([id]) => id);
+  if (bare.length) console.log(`\n${code}: ${bare.length} adapted records without a pitfall: ${bare.join(" ")}`);
 }

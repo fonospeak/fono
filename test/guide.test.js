@@ -2,7 +2,7 @@
 // the corpus produces, and every record it names must exist.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { textToVietifyTrace } from "../public/js/api.js";
 import { guideOf, recordsFor, specialRecord, unitKeys } from "../public/js/ui/explain.js";
 import { getEngine } from "./helpers.js";
@@ -26,6 +26,17 @@ test("guide index: every covered record has a section with a summary", () => {
   }
 });
 
+test("guide index: every pitfall has its kind; letter traps and missing sounds are told apart", () => {
+  for (const [page, guide] of Object.entries(index)) {
+    for (const [id, record] of Object.entries(guide.records)) {
+      if (record.pitfall) assert.match(record.pitfall_kind, /^(letter|sound)$/, `${page}: ${id}`);
+    }
+  }
+  assert.equal(index.en.records["EN-101"].pitfall_kind, "sound");
+  assert.ok(index.en.records["EN-101"].pitfall.includes("thinh"));
+  assert.equal(index.zh.records["ZH-001"].pitfall_kind, "letter");
+});
+
 test("guide index: the special cases of the hover exist", () => {
   for (const name of ["epen", "unknown", "silent"]) assert.ok(specialRecord(index, name), `no section for ${name}`);
 });
@@ -47,4 +58,13 @@ test("guide: every sound of the corpus has a record", () => {
     }
   }
   assert.deepEqual([...missing].slice(0, 10), [], `${missing.size} sounds without a record`);
+});
+
+test("sitemap lists the front page and every guide page", () => {
+  const sitemap = readFileSync(new URL("../public/sitemap.xml", import.meta.url), "utf8");
+  const site = "https://vietify-spelling.github.io/vietify-web/";
+  assert.ok(sitemap.includes(`<loc>${site}</loc>`), "front page missing");
+  for (const file of readdirSync(new URL("../public/guide/", import.meta.url)).filter((name) => name.endsWith(".html"))) {
+    assert.ok(sitemap.includes(`<loc>${site}guide/${file}</loc>`), `${file} missing from sitemap`);
+  }
 });

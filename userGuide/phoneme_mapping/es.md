@@ -34,36 +34,42 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Cách đọc:** β là `b` nhưng hai môi không khép hẳn, hơi vẫn lọt qua. ð: đầu lưỡi chạm nhẹ mép răng trên. Nghe gần nhất thì ð giống `đ`, `d` hoặc `z`.
 
+**Người Việt hay đọc sai:** {âm} đọc b, d giữa hai nguyên âm bật mạnh như ở đầu từ (*cada* thành "ca-đa"). **Sửa:** để môi, lưỡi chạm hờ cho hơi vẫn lọt qua; d giữa từ nghe gần *th* trong *this* tiếng Anh.
+
 ## ES-102 · Hai âm r: ɾ và r rung {#es-102}
 
 **Tóm tắt:** `ɾ` (*pero*, đầu lưỡi đánh một cái) viết là `r`. `r` rung (*perro*, *rey*) giữa hai nguyên âm: Sát âm viết là `rr`, Thuần Việt `r`; ở đầu từ hoặc sau phụ âm thì luôn là `r`.
 
 **Cách đọc:** `ɾ` là đầu lưỡi đánh nhẹ một lần vào chân răng trên, giống `r` miền Nam nói nhanh. r rung là để đầu lưỡi rung liên tục nhiều lần, như tiếng "rrr" trẻ con giả tiếng xe máy.
 
-**Người Việt hay đọc sai:** không rung được, nên *perro* (con chó) nghe thành *pero* (nhưng). **Sửa:** thả lỏng đầu lưỡi đặt sau răng trên, thổi mạnh cho lưỡi tự rung; tập với "đờ-rrr" cho quen.
+**Người Việt hay đọc sai:** {âm} không rung được, nên *perro* (con chó) nghe thành *pero* (nhưng). **Sửa:** thả lỏng đầu lưỡi đặt sau răng trên, thổi mạnh cho lưỡi tự rung; tập với "đờ-rrr" cho quen.
 
 ## ES-103 · Âm cuối tiếng Việt không có {#es-103}
 
 **Tóm tắt:** Sát âm giữ nguyên phụ âm cuối; Thuần Việt đổi `s z θ d` thành `t`, `x` thành `c`; `l` cuối tách thành `lơ`; `r` cuối thì giữ `r` ở cả hai chế độ.
 
-**Người Việt hay đọc sai:** bỏ `s` cuối (*gracias* thành "gra-xi-a"). **Sửa:** đọc rõ `s` cuối, nhất là `s` của số nhiều.
+**Người Việt hay đọc sai:** {âm} bỏ `s` cuối (*gracias* thành "gra-xi-a"). **Sửa:** đọc rõ `s` cuối, nhất là `s` của số nhiều.
 
 ## ES-104 · n đổi theo phụ âm đứng sau {#es-104}
 
 **Tóm tắt:** `n` ở cuối tiếng đọc theo phụ âm đứng sau nó: thành `ng` trước `k g x` (*banco*), thành `m` trước `p b m f`.
 
+**Người Việt hay đọc sai:** {chữ} đọc `n` lúc nào cũng là `n`, nên *banco* thành "ban-cô". **Sửa:** để `n` theo âm đứng sau: trước `c`, `g` thì thành `ng` (*banco* gần "bang-cô"), trước `p`, `b` thì khép môi thành `m`.
+
 ## ES-105 · Âm θ (z, ce, ci ở Tây Ban Nha) {#es-105}
 
 **Tóm tắt:** θ giống *th* trong *think* tiếng Anh: thè đầu lưỡi giữa hai hàm răng rồi thổi hơi. Đầu tiếng Sát âm giữ `θ`, Thuần Việt viết là `th`; cuối tiếng Thuần Việt viết là `t`. Giọng Mỹ Latinh không có θ (đọc là `s`, viết là `x`).
 
-**Người Việt hay đọc sai:** θ thành `th` hoặc `x`. **Sửa:** soi gương, phải thấy đầu lưỡi thò ra giữa hai hàm răng.
+**Người Việt hay đọc sai:** {âm} θ thành `th` hoặc `x`. **Sửa:** soi gương, phải thấy đầu lưỡi thò ra giữa hai hàm răng.
 
 ## ES-106 · y và ll: ʝ ʎ {#es-106}
 
 **Tóm tắt:** ʝ và ʎ (*yo*, *calle*, *llave*) đều viết là `y`: `yô`, `ca-yê`, `ya-vê`. Vietify không giữ âm ʎ riêng của giọng Tây Ban Nha.
 
+**Người Việt hay đọc sai:** {chữ} đọc `ll` thành chữ `l` (*calle* thành "ca-lê"), hoặc `y` thành `gi` kiểu giọng Bắc (*yo* thành "zô"). **Sửa:** `ll` và `y` đều đọc gần `y` tiếng Việt: *calle* gần "ca-yê", *yo* gần "yô".
+
 ## ES-107 · Nhiều phụ âm đứng đầu {#es-107}
 
 **Tóm tắt:** pr, tr, bl, fl... không đứng đầu một tiếng Việt được: phụ âm đầu tách thành tiếng riêng, Sát âm để đứng một mình, Thuần Việt thêm `ơ` (*tres* thành `t-rês` / `tơ-rêt`).
 
-**Người Việt hay đọc sai:** chen `ơ` rõ vào giữa (*tres* thành "tơ-rét"). **Sửa:** đọc liền `t` với `r` trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.
+**Người Việt hay đọc sai:** {âm} chen `ơ` rõ vào giữa (*tres* thành "tơ-rét"). **Sửa:** đọc liền `t` với `r` trong một hơi; chữ `ơ` của Thuần Việt chỉ để dễ đọc, bạn đọc thật nhẹ nhé.

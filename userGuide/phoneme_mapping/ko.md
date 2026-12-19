@@ -28,27 +28,31 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Cách đọc:** ㄱ ㄷ ㅂ không bật hơi; ở đầu từ, tuỳ người nghe mà thấy gần `g d b` hay `c t p`.
 
+**Người Việt hay đọc sai:** {chữ} đọc ㄱ ㄷ ㅂ giữa từ không rung cổ (*아기* thành "a-ki"), hoặc đầu từ bật hơi mạnh. **Sửa:** giữa hai nguyên âm thì rung cổ: *아기* gần "a-ghi"; đầu từ đọc nhẹ, không bật hơi.
+
 ## KO-102 · ㅋ ㅍ ㅊ (bật hơi) {#ko-102}
 
 **Tóm tắt:** Sát âm đánh dấu bật hơi bằng dấu nháy sau chữ: `k'`, `p'`, `ch'`. Thuần Việt không đánh dấu: `c/k`, `p`, `ch`.
 
-**Người Việt hay đọc sai:** không phân biệt ba loại phụ âm, nên 가 (thường), 카 (bật hơi), 까 (căng) nghe như nhau. **Sửa:** với ㅋ ㅍ ㅊ, đặt tay trước miệng phải thấy hơi phả mạnh; với âm căng xem KO-111.
+**Người Việt hay đọc sai:** {âm} không phân biệt ba loại phụ âm, nên 가 (thường), 카 (bật hơi), 까 (căng) nghe như nhau. **Sửa:** với ㅋ ㅍ ㅊ, đặt tay trước miệng phải thấy hơi phả mạnh; với âm căng xem KO-111.
 
 ## KO-103 · ㄹ ở cuối {#ko-103}
 
 **Tóm tắt:** tiếng Việt không có `l` cuối. Sát âm giữ `l` ở cuối âm tiết, Thuần Việt viết thêm tiếng `lơ`. ㄹ đứng trước nguyên âm thì là `r` (KO-001).
 
-**Người Việt hay đọc sai:** ㄹ cuối thành `n` hoặc bỏ luôn (*서울* thành "xơ-un"). **Sửa:** cuối âm tiết, đưa đầu lưỡi lên chạm chân răng trên và giữ ở đó.
+**Người Việt hay đọc sai:** {âm} ㄹ cuối thành `n` hoặc bỏ luôn (*서울* thành "xơ-un"). **Sửa:** cuối âm tiết, đưa đầu lưỡi lên chạm chân răng trên và giữ ở đó.
 
 ## KO-104 · ㅓ: `â` hoặc `ơ` {#ko-104}
 
 **Tóm tắt:** ㅓ [ʌ] viết là `â` khi âm tiết có phụ âm, và `ơ` khi âm tiết chỉ có mình nguyên âm này. Quy tắc này giống ʌ trong tiếng Anh.
 
-**Người Việt hay đọc sai:** lẫn ㅓ với ㅗ, nên 거 và 고 nghe như nhau. **Sửa:** ㅓ thì miệng mở, môi không tròn (gần `ơ`); ㅗ thì môi tròn, chu ra (như `ô`).
+**Người Việt hay đọc sai:** {âm} lẫn ㅓ với ㅗ, nên 거 và 고 nghe như nhau. **Sửa:** ㅓ thì miệng mở, môi không tròn (gần `ơ`); ㅗ thì môi tròn, chu ra (như `ô`).
 
 ## KO-105 · Nguyên âm có y, w đứng trước {#ko-105}
 
 **Tóm tắt:** ㅑ viết là `ia`, ㅕ là `iơ`, ㅛ là `iô`, ㅠ là `iu`, ㅖ ㅒ là `iê`, ㅘ là `oa`, ㅝ là `uơ`, ㅙ ㅞ ㅚ là `uê`, ㅟ là `uy`; ở đầu âm tiết thì `i` viết là `y` (`야` thành `ya`).
+
+**Người Việt hay đọc sai:** {âm} lẫn ㅕ với ㅛ, nên 여 và 요 nghe như nhau. **Sửa:** ㅕ là `i` rồi `ơ`, miệng mở, môi không tròn; ㅛ là `i` rồi `ô`, môi tròn.
 
 ## KO-107 · ㅅ trước i và y: [ɕ] {#ko-107}
 
@@ -56,10 +60,12 @@ Cách viết thường gặp của từng âm (có thể khác đi tuỳ vị tr
 
 **Cách đọc:** [ɕ] là tiếng xì nhẹ, mặt lưỡi áp gần vòm miệng, gần `s` miền Nam.
 
+**Người Việt hay đọc sai:** {âm} đọc 시 thành "xi" (`x` tiếng Việt), hoặc "si" uốn lưỡi kiểu giọng Nam. **Sửa:** áp mặt lưỡi lên gần vòm miệng rồi xì nhẹ: 시 gần "shi" nhưng không cong lưỡi.
+
 ## KO-111 · ㄲ ㄸ ㅃ ㅉ ㅆ (âm căng) {#ko-111}
 
 **Tóm tắt:** Sát âm viết âm căng bằng chữ gấp đôi: `cc/kk`, `tt`, `pp`, `chch`, `xx`. Thuần Việt không đánh dấu, viết chữ đơn `c t p ch x`.
 
 **Cách đọc:** gồng cổ họng, nén hơi lại rồi bật ra gọn, không có hơi phả ra như âm bật hơi. Gần nhất là `c t p ch` tiếng Việt, vì phụ âm tiếng Việt vốn đã không bật hơi.
 
-**Người Việt hay đọc sai:** đọc âm căng như âm thường. **Sửa:** đọc như đang nói nhấn, giọng hơi cao lên ở nguyên âm theo sau.
+**Người Việt hay đọc sai:** {âm} đọc âm căng như âm thường. **Sửa:** đọc như đang nói nhấn, giọng hơi cao lên ở nguyên âm theo sau.

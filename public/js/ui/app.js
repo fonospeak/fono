@@ -26,7 +26,8 @@ const els = {
   viewSwitch: $("view-switch"), copyLink: $("copy-link"), linkNote: $("link-note"), hoverHint: $("hover-hint"),
   guide: $("guide-drawer"), guideFrame: $("guide-frame"), guideClose: $("guide-close"), guideOpen: $("guide-open"), guideLink: $("guide-link"),
   langOptions: $("lang-options"), optionsBox: $("lang-options-box"), optionsSummary: $("lang-options-summary"),
-  drop: $("drop"), flags: $("flags"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
+  drop: $("drop"), flags: $("flags"), intro: $("intro"), introTry: $("intro-try"), introClose: $("intro-close"),
+  install: $("install"), installHint: $("install-hint"), feedbackFoot: $("feedback-foot"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
 };
 
 function readJson(key) {
@@ -181,15 +182,58 @@ function renderInputHelp() {
   els.examples.append(Object.assign(document.createElement("span"), { className: "muted", textContent: t("try_example") }));
   for (const example of EXAMPLES[language] ?? []) {
     const button = Object.assign(document.createElement("button"), { type: "button", className: "link", textContent: example });
-    button.addEventListener("click", () => {
-      els.text.value = example;
-      state.pickFrom = "input";
-      renderInputHelp();
-      updateSpeakButton();
-      convert();
-    });
+    button.addEventListener("click", () => tryExample(example));
     els.examples.append(button);
   }
+}
+
+function tryExample(example) {
+  els.text.value = example;
+  state.pickFrom = "input";
+  renderInputHelp();
+  updateSpeakButton();
+  convert();
+}
+
+// ---- the ladder ("Lộ trình 4 bậc"): the spelling lines as steps towards the IPA, then the voice ------------
+const LADDER = ["native", "close", "ipa"];
+const STEP_MARK = { native: "①", close: "②", ipa: "③" };
+
+function ladderStrip(card) {
+  const strip = document.createElement("div");
+  strip.className = "ladder";
+  strip.title = t("ladder_hint");
+  strip.append(Object.assign(document.createElement("span"), { textContent: t("ladder_title") }));
+  const shown = new Set(visible(state.orderMain));
+  for (const mode of LADDER.filter((m) => shown.has(m))) {
+    const step = Object.assign(document.createElement("button"), { type: "button", textContent: `${STEP_MARK[mode]} ${t(`tag_${mode}`)}` });
+    step.dataset.step = mode;
+    step.addEventListener("click", () => {
+      const row = card.querySelector(`.line.${mode}`);
+      row.classList.remove("flash");
+      void row.offsetWidth; // restart the animation
+      row.classList.add("flash");
+    });
+    strip.append(step, " → ");
+  }
+  const listen = Object.assign(document.createElement("button"), { type: "button", textContent: `🔊 ${t("ladder_listen")}` });
+  listen.dataset.step = "listen";
+  listen.disabled = els.speak.disabled;
+  listen.addEventListener("click", () => els.speak.click());
+  strip.append(listen);
+  return strip;
+}
+
+// ---- feedback: a GitHub issue filled in with the conversion; nothing is sent until the visitor submits it ----
+const ISSUES = "https://github.com/vietify-spelling/vietify-web/issues/new";
+const FEEDBACK_TEXT_MAX = 500; // keeps the link short enough for every browser
+
+function feedbackUrl(source, values) {
+  if (!source) return ISSUES;
+  const text = source.original ?? source.text;
+  const body = [`Ngôn ngữ / language: ${source.language}`, `Văn bản / text: ${text.slice(0, FEEDBACK_TEXT_MAX)}`,
+    ...["ipa", "native", "close"].map((mode) => `${mode}: ${values[mode] ?? ""}`), "", "Cách đọc đúng / what it should be:", ""].join("\n");
+  return `${ISSUES}?${new URLSearchParams({ title: `Cách đọc sai: ${text.slice(0, 60)}`, body })}`;
 }
 
 function renderStaticText() {
@@ -425,12 +469,18 @@ function renderSingle(single) {
     const out = document.createElement("output");
     out.append(lineContent(trace, mode, grouped));
     out.tabIndex = 0;
-    row.append(Object.assign(document.createElement("span"), { className: `tag ${mode}`, textContent: modeLabel(mode) }), out, copyButton(values[mode], out));
+    const tag = Object.assign(document.createElement("span"), { className: `tag ${mode}`, textContent: modeLabel(mode) });
+    tag.dataset.step = STEP_MARK[mode];
+    row.append(tag, out, copyButton(values[mode], out));
     card.append(row);
   }
+  card.insertBefore(ladderStrip(card), card.querySelector(".line:not(.print-only)"));
   const all = [original ?? state.lastSource.text, romanized?.display, values.ipa, values.native, values.close].filter((line) => line != null).join("\n");
   card.append(Object.assign(document.createElement("div"), { className: "card-foot" }));
-  card.lastChild.append(copyButton(all, null, "copy_all"));
+  const report = Object.assign(document.createElement("a"), {
+    className: "feedback", href: feedbackUrl(state.lastSource, values), target: "_blank", rel: "noopener", textContent: t("feedback_card"), title: t("feedback_title"),
+  });
+  card.lastChild.append(report, copyButton(all, null, "copy_all"));
   els.results.replaceChildren(card);
   state.ilSelected = new Map();
   bindExplainer(trace);
@@ -1065,6 +1115,32 @@ if (webSpeech.available) speechSynthesis.addEventListener("voiceschanged", () =>
 
 els.convertHint.textContent = convertShortcut();
 els.convertHint.hidden = !els.convertHint.textContent;
+
+// ---- first visit: what this is, one example to try ----------------------------------------------------
+els.intro.hidden = store.get("vietify.intro") === "closed";
+els.introTry.addEventListener("click", () => tryExample(EXAMPLES[currentLanguage()]?.[0] ?? ""));
+els.introClose.addEventListener("click", () => { els.intro.hidden = true; store.set("vietify.intro", "closed"); });
+els.feedbackFoot.href = ISSUES;
+
+// ---- "Lưu vào homescreen" / "Cài app": the install prompt where the browser has one (Chromium), a hint on iPhone ----
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const iosSafari = /iPhone|iPad|iPod/.test(navigator.userAgent) && !/CriOS|FxiOS|EdgiOS/.test(navigator.userAgent);
+let installPrompt = null;
+els.install.dataset.i18n = matchMedia("(pointer: coarse)").matches ? "install" : "install_desktop"; // "home screen" means nothing on a computer
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  installPrompt = event;
+  els.install.hidden = standalone;
+});
+window.addEventListener("appinstalled", () => { installPrompt = null; els.install.hidden = true; });
+els.install.hidden = !(iosSafari && !standalone);
+els.install.addEventListener("click", async () => {
+  if (!installPrompt) { els.installHint.hidden = !els.installHint.hidden; return; }
+  installPrompt.prompt();
+  await installPrompt.userChoice;
+  installPrompt = null;
+  els.install.hidden = true;
+});
 
 polyfillCountryFlagEmojis("Twemoji Country Flags", new URL("../../vendor/country-flag-emoji-polyfill@0.1.10/TwemojiCountryFlags.woff2", import.meta.url).href);
 renderStaticText();

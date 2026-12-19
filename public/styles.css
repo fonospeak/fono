@@ -226,6 +226,21 @@ button.tag { border: 0; cursor: pointer; font-family: inherit; }
 .seg button + button { border-left: 1px solid var(--line); }
 .seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 .results.stale { opacity: 0.55; }
+.tip-pit { margin: 6px 0 0; color: var(--warn-ink); background: var(--warn-bg); border-radius: 6px; padding: 4px 8px; }
+.pit-kind { display: inline-block; font-size: 0.75rem; font-weight: 600; border: 1px solid currentColor; border-radius: 999px; padding: 0 6px; margin-right: 2px; }
+.result .line > .tag[data-step]::before { content: attr(data-step) " "; }
+.ladder { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 0 0 8px; font-size: 0.85rem; color: var(--muted); }
+.ladder button { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 999px; padding: 2px 10px; cursor: pointer; font: inherit; }
+.ladder button:hover, .ladder button:focus-visible { border-color: var(--accent); }
+.line.flash { animation: flash 0.9s ease-out; }
+@keyframes flash { from { background: var(--accent-soft); } to { background: transparent; } }
+.intro { position: relative; margin: 16px 0 0; padding: 14px 44px 14px 16px; border-radius: 12px; background: var(--accent-soft); }
+.intro p { margin: 0 0 6px; }
+.intro .muted { font-size: 0.9rem; }
+.intro .btn.primary { margin-top: 6px; }
+.intro-close { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 1.4rem; line-height: 1; cursor: pointer; color: var(--muted); }
+.feedback { margin-right: auto; align-self: center; font-size: 0.85rem; color: var(--muted); }
+.install-hint { font-size: 0.85rem; }
 .card-foot { padding: 8px 0 4px; border-top: 1px solid var(--line); display: flex; justify-content: flex-end; }
 .sentences { padding: 14px 18px 6px; }
 .notes details { margin-top: 6px; }
@@ -250,7 +265,7 @@ kbd[hidden] { display: none; }
 .pair.reading { background: var(--accent-soft); }
 .print-only { display: none; }
 @media print {
-  .top, .card, .notes, .foot, #hover-hint, .drawer, .tip, .seg, #copy-link, #link-note, .card-foot, .result .btn, .play, .sel-speak { display: none !important; }
+  .top, .card, .notes, .foot, #hover-hint, .intro, .ladder, .feedback, .drawer, .tip, .seg, #copy-link, #link-note, .card-foot, .result .btn, .play, .sel-speak { display: none !important; }
   body { background: #fff; color: #000; }
   .wrap { max-width: none; padding: 0; }
   .result { border: 0; padding: 0; }

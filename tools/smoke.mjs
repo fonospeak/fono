@@ -66,7 +66,7 @@ const rows = (page) => page.waitForFunction(() => document.querySelectorAll("#re
 await scenario("examples: shown, one click converts, then hidden", async (page) => {
   assert.equal(await page.$eval("#examples", (el) => el.hidden), false);
   await setLanguage(page, "fr");
-  assert.equal(await text(page, "#examples .link"), "Bonjour tout le monde.");
+  assert.equal(await text(page, "#examples .link"), "Tu veux du pain ou du riz ?");
   await page.click("#examples .link");
   await rows(page);
   assert.equal(await page.$eval("#examples", (el) => el.hidden), true);
@@ -76,7 +76,7 @@ await scenario("examples: shown, one click converts, then hidden", async (page) 
 
 await scenario("result card: three coloured rows, chips hide and move a line", async (page) => {
   await setLanguage(page, "fr");
-  await typeText(page, "Bonjour tout le monde.");
+  await typeText(page, "Tu veux du pain ou du riz ?");
   await rows(page);
   assert.deepEqual(await tags(page, "#results .result > .line:not(.print-only) > .tag"), ["💯 IPA", "🤪 Thuần Việt", "🤓 Sát âm"]);
   await page.evaluate(() => [...document.querySelectorAll("#modes .tag")].find((n) => n.textContent.includes("Sát")).click());
@@ -107,6 +107,82 @@ await scenario("hover card in the interface language; hint goes after the first 
   assert.ok(card.includes("Close") && card.includes("Native"), card);
   assert.equal(await page.$eval("#hover-hint", (el) => el.hidden), true);
   assert.equal(await text(page, "#guide-open"), "Guide");
+});
+
+await scenario("intro: shown on a first visit, its button converts, × hides it for good", async (page) => {
+  assert.equal(await page.$eval("#intro", (el) => el.hidden), false);
+  await setLanguage(page, "en-us");
+  await page.click("#intro-try");
+  await rows(page);
+  assert.equal(await page.$eval("#text", (el) => el.value), "I think these three things are worth it.");
+  await page.click("#intro-close");
+  assert.equal(await page.$eval("#intro", (el) => el.hidden), true);
+  await page.reload();
+  await page.waitForFunction(() => document.getElementById("status").textContent);
+  assert.equal(await page.$eval("#intro", (el) => el.hidden), true);
+});
+
+await scenario("ladder: the steps of the shown lines, a step lights its row, a hidden line loses its step", async (page) => {
+  await setLanguage(page, "en-us");
+  await typeText(page, "think");
+  await rows(page);
+  assert.deepEqual(await tags(page, "#results .ladder button"), ["① Thuần Việt", "② Sát âm", "③ IPA", "🔊 nghe"]);
+  await page.click('#results .ladder button[data-step="close"]');
+  assert.equal(await page.$eval("#results .line.close", (el) => el.classList.contains("flash")), true);
+  await page.evaluate(() => [...document.querySelectorAll("#modes .tag")].find((n) => n.textContent.includes("Sát")).click());
+  assert.deepEqual(await tags(page, "#results .ladder button"), ["① Thuần Việt", "③ IPA", "🔊 nghe"]);
+});
+
+await scenario("hover card: the mistake Vietnamese speakers make, with its kind; r gets the northern-accent note", async (page) => {
+  await setLanguage(page, "en-us");
+  await typeText(page, "think very job");
+  await rows(page);
+  const hint = await text(page, "#hover-hint");
+  assert.ok(hint.includes("soi lỗi"), hint);
+  const cardOf = async (symbol) => {
+    await page.evaluate((s) => [...document.querySelectorAll("#results .line.ipa .u")].find((n) => n.textContent === s)
+      .dispatchEvent(new MouseEvent("mouseover", { bubbles: true })), symbol);
+    await page.waitForFunction(() => document.querySelector(".tip") && !document.querySelector(".tip").hidden);
+    return text(page, ".tip");
+  };
+  const theta = await cardOf("θ");
+  assert.ok(theta.includes("thinh") && theta.includes("Âm tiếng Việt không có"), theta);
+  const r = await cardOf("ɹ");
+  assert.ok(r.includes("Giọng Bắc") && r.includes("chữ r"), r);
+  const j = await cardOf("dʒ");
+  assert.ok(j.includes("đọc gi thành z"), j);
+});
+
+await scenario("feedback: the card link fills an issue with the text; the footer links the issues", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, "Bonjour");
+  await rows(page);
+  const href = await page.$eval("#results .feedback", (el) => el.href);
+  assert.ok(href.startsWith("https://github.com/vietify-spelling/vietify-web/issues/new?") && href.includes("Bonjour"), href);
+  assert.equal(await page.$eval("#feedback-foot", (el) => el.href), "https://github.com/vietify-spelling/vietify-web/issues/new");
+});
+
+await scenario("install: hidden until the browser offers it, then one click opens its prompt", async (page) => {
+  assert.equal(await page.$eval("#install", (el) => el.hidden), true);
+  await page.evaluate(() => {
+    const event = new Event("beforeinstallprompt");
+    event.prompt = () => { window.prompted = true; };
+    event.userChoice = Promise.resolve({ outcome: "accepted" });
+    window.dispatchEvent(event);
+  });
+  assert.equal(await page.$eval("#install", (el) => el.hidden), false);
+  assert.equal(await text(page, "#install"), "Cài app"); // headless Chrome has a mouse: the desktop label
+  await page.click("#install");
+  await page.waitForFunction(() => window.prompted && document.getElementById("install").hidden);
+});
+
+await scenario("share card and app manifest are in the page head", async (page) => {
+  const meta = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll("meta[property^='og:'], meta[name^='twitter:']")]
+    .map((m) => [m.getAttribute("property") ?? m.getAttribute("name"), m.content])));
+  assert.equal(meta["og:image"], "https://vietify-spelling.github.io/vietify-web/og.png");
+  assert.equal(meta["twitter:card"], "summary_large_image");
+  const manifest = await page.evaluate(async () => (await fetch(document.querySelector("link[rel=manifest]").href)).json());
+  assert.equal(manifest.icons.length, 3);
 });
 
 await scenario("selecting a word lights up the same word in the other lines", async (page) => {
@@ -307,7 +383,7 @@ await scenario("the clear icon empties the box and the result, and the examples 
 
 await scenario("print: only the results, with the original text", async (page) => {
   await setLanguage(page, "fr");
-  await typeText(page, "Bonjour tout le monde.");
+  await typeText(page, "Tu veux du pain ou du riz ?");
   await rows(page);
   await page.emulateMediaType("print");
   const shown = (selector) => page.$eval(selector, (el) => getComputedStyle(el).display !== "none");
