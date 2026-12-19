@@ -9,10 +9,11 @@ import { dictionarySize, hasOriginalScript, stripMarks, isLoaded as scriptLoaded
 import { decodeHash, encodeHash } from "./url.js";
 import { DEFAULT_COMPARE_ORDER, DEFAULT_MAIN_ORDER, moveMode, normalizeOrder, normalizeShown, toggleShown } from "./order.js";
 import { interleaveRows } from "./interleave.js";
-import { DEFAULT_UI_LANGUAGE, LANGUAGE_NAMES, MODE_EMOJI, OPTION_LABELS, UI_LANGUAGES, translate } from "./i18n.js";
+import { DEFAULT_UI_LANGUAGE, LANGUAGE_FLAGS, LANGUAGE_NAMES, MODE_EMOJI, OPTION_LABELS, UI_LANGUAGES, translate } from "./i18n.js";
 import { getLanguage } from "../core/languages.js";
 import { InputError, PhonemizerError } from "../core/errors.js";
 import { CHOICES, DEFAULTS } from "../core/options.js";
+import { polyfillCountryFlagEmojis } from "../../vendor/country-flag-emoji-polyfill@0.1.10/index.mjs";
 
 // an option belongs to the languages of the family its name starts with (`fr.liaison` -> French)
 const optionApplies = (name, language) => getLanguage(language).family === name.split(".")[0];
@@ -25,7 +26,7 @@ const els = {
   viewSwitch: $("view-switch"), copyLink: $("copy-link"), linkNote: $("link-note"), hoverHint: $("hover-hint"),
   guide: $("guide-drawer"), guideFrame: $("guide-frame"), guideClose: $("guide-close"), guideOpen: $("guide-open"), guideLink: $("guide-link"),
   langOptions: $("lang-options"), optionsBox: $("lang-options-box"), optionsSummary: $("lang-options-summary"),
-  drop: $("drop"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
+  drop: $("drop"), flags: $("flags"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
 };
 
 function readJson(key) {
@@ -201,6 +202,7 @@ function renderStaticText() {
     ...LANGUAGES.map((code) => new Option(LANGUAGE_NAMES[state.ui][code], code, false, code === language)),
   );
 
+  renderFlags();
   renderModeChips();
   renderOptions();
   applyFileModeUi();
@@ -208,6 +210,24 @@ function renderStaticText() {
   if (state.statusKey) setStatus(state.statusKey, state.statusValues, state.statusIsError);
   renderInputHelp();
   rerenderResults();
+}
+
+function renderFlags() {
+  const language = currentLanguage();
+  els.flags.replaceChildren(...Object.entries(LANGUAGE_FLAGS).map(([code, flag]) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "flag";
+    button.textContent = flag;
+    button.title = LANGUAGE_NAMES[state.ui][code];
+    button.setAttribute("aria-label", button.title);
+    button.setAttribute("aria-pressed", String(code === language));
+    button.addEventListener("click", () => {
+      els.language.value = code;
+      els.language.dispatchEvent(new Event("change"));
+    });
+    return button;
+  }));
 }
 
 /** "Ctrl+Enter", "⌘+Enter" on a Mac, nothing on a touch screen. */
@@ -984,7 +1004,7 @@ els.uiLanguage.addEventListener("change", () => {
 });
 els.convert.addEventListener("click", convert);
 els.text.addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); convert(); } });
-els.language.addEventListener("change", () => { stopSpeech(); updateSpeakButton(); renderOptions(); renderInputHelp(); store.set("vietify.lang", currentLanguage()); preloadEngine(); refreshResults(); });
+els.language.addEventListener("change", () => { renderFlags(); stopSpeech(); updateSpeakButton(); renderOptions(); renderInputHelp(); store.set("vietify.lang", currentLanguage()); preloadEngine(); refreshResults(); });
 els.speak.addEventListener("click", toggleSpeech);
 for (const type of ["select", "keyup", "mouseup", "focus"]) {
   els.text.addEventListener(type, () => { state.pickFrom = "input"; updateSpeakButton(); });
@@ -1046,10 +1066,12 @@ if (webSpeech.available) speechSynthesis.addEventListener("voiceschanged", () =>
 els.convertHint.textContent = convertShortcut();
 els.convertHint.hidden = !els.convertHint.textContent;
 
+polyfillCountryFlagEmojis("Twemoji Country Flags", new URL("../../vendor/country-flag-emoji-polyfill@0.1.10/TwemojiCountryFlags.woff2", import.meta.url).href);
 renderStaticText();
 const savedLanguage = store.get("vietify.lang");
 if (LANGUAGES.includes(savedLanguage)) els.language.value = savedLanguage;
 const shared = applyHash(); // a shared link beats the saved language
+renderFlags();
 renderOptions();
 renderInputHelp();
 updateSpeakButton();

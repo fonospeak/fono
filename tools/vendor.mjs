@@ -11,6 +11,8 @@ const LIBRARIES = {
   "pinyin-pro": [["dist/esm", "."], ["LICENSE", "LICENSE"]],
   // the browser build, the dictionary (gzip files, 18 MB: loaded only when Japanese kanji are typed),
   // and the notices the licence asks for
+  // flag emoji on Windows, which has none: the font loads only where flags do not render
+  "country-flag-emoji-polyfill": [["dist/index.mjs", "index.mjs"], ["dist/TwemojiCountryFlags.woff2", "TwemojiCountryFlags.woff2"], ["LICENSE.md", "LICENSE.md"]],
   kuromoji: [["build/kuromoji.js", "kuromoji.js"], ["dict", "dict"], ["LICENSE-2.0.txt", "LICENSE-2.0.txt"], ["NOTICE.md", "NOTICE.md"]],
 };
 

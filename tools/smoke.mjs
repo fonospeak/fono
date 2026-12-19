@@ -328,6 +328,19 @@ await scenario("changing the language converts again", async (page) => {
   await page.waitForFunction((was) => document.querySelector("#results .line.close output")?.textContent !== was, {}, before);
 });
 
+await scenario("flags: one per language, the clicked one picks the language and is marked", async (page) => {
+  const pressed = () => page.$$eval("#flags .flag[aria-pressed=true]", (nodes) => nodes.map((node) => node.textContent));
+  assert.equal(await count(page, "#flags .flag"), 10);
+  assert.deepEqual(await pressed(), ["🇺🇸"]);
+  await page.click("#flags .flag[title*='Nhật']");
+  assert.equal(await page.$eval("#language", (el) => el.value), "ja");
+  assert.deepEqual(await pressed(), ["🇯🇵"]);
+});
+
+await scenario("a shared link marks the flag of its language", async (page) => {
+  assert.deepEqual(await page.$$eval("#flags .flag[aria-pressed=true]", (nodes) => nodes.map((node) => node.textContent)), ["🇫🇷"]);
+}, `${base}#l=fr&t=Bonjour`);
+
 await scenario("wrong script and invalid input: a short message, the detail folded", async (page) => {
   await setLanguage(page, "ch");
   await typeText(page, "こんにちは");

@@ -6,6 +6,11 @@ export const UI_LANGUAGES = { vi: "Tiếng Việt", en: "English" };
 // the playful emoji of each result line, shown in its coloured tag
 export const MODE_EMOJI = { ipa: "💯", native: "🤪", close: "🤓" };
 
+// the flag row in the header; IPA has none
+export const LANGUAGE_FLAGS = {
+  "en-gb": "🇬🇧", "en-us": "🇺🇸", fr: "🇫🇷", de: "🇩🇪", "es-es": "🇪🇸", "es-419": "🇲🇽", ru: "🇷🇺", ch: "🇨🇳", ja: "🇯🇵", ko: "🇰🇷",
+};
+
 export const LANGUAGE_NAMES = {
   en: {
     "en-gb": "English (UK)", "en-us": "English (US)", fr: "French", de: "German",

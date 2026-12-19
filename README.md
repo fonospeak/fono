@@ -4,6 +4,8 @@
 
 **Give foreign pronunciation a Vietnamese-style spelling.**
 
+<h1>🇬🇧 🇺🇸 🇫🇷 🇩🇪 🇪🇸 🇲🇽 🇷🇺 🇨🇳 🇯🇵 🇰🇷</h1>
+
 [![Try the web app](https://img.shields.io/badge/▶%20Try%20the%20web%20app-b8332a?style=for-the-badge)](https://vietify-spelling.github.io/vietify-web/)
 [![Runs offline-ready](https://img.shields.io/badge/runs-in%20your%20browser-2d8a4e?style=flat-square)](https://vietify-spelling.github.io/vietify-web/)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
@@ -18,7 +20,7 @@
 >
 > Type or paste text (or drop a `.txt` file), pick a language, and get the Vietnamese-style spelling. Works on phone and desktop. Nothing is uploaded: everything runs locally in your browser.
 
-Supports **English (UK/US), French, German, Spanish (Spain/Latin America), Russian, Mandarin (Chinese characters or pinyin), Japanese (kanji, kana or Hepburn), Korean (Hangul)** and raw **IPA** input. The interface is in **Tiếng Việt** or **English**.
+Supports 🇬🇧🇺🇸 **English (UK/US)**, 🇫🇷 **French**, 🇩🇪 **German**, 🇪🇸🇲🇽 **Spanish (Spain/Latin America)**, 🇷🇺 **Russian**, 🇨🇳 **Mandarin** (Chinese characters or pinyin), 🇯🇵 **Japanese** (kanji, kana or Hepburn), 🇰🇷 **Korean** (Hangul) and raw **IPA** input. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
 
 ---
 

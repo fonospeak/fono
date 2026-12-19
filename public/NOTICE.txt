@@ -36,3 +36,11 @@ fonts/ipa.woff2 and fonts/ipa-italic.woff2 are subsets of Noto Sans Regular and 
 cut to the IPA letters and combining marks by tools/subset_ipa_font.sh. Noto Sans is licensed
 under the SIL Open Font License, Version 1.1 (https://openfontlicense.org). The font is used
 only for IPA characters (CSS unicode-range); the subset is not sold by itself.
+
+vendor/country-flag-emoji-polyfill@0.1.10/ is country-flag-emoji-polyfill
+(https://github.com/talkjs/country-flag-emoji-polyfill, MIT License, copyright (c) 2022 TalkJS)
+with its font TwemojiCountryFlags.woff2, whose flag art comes from Twemoji
+(https://github.com/twitter/twemoji, Copyright Twitter, Inc. and other contributors,
+CC-BY 4.0, https://creativecommons.org/licenses/by/4.0/); unmodified, LICENSE.md is in
+that folder. The font loads only on systems that cannot draw flag emoji (Windows) and is
+used only for the flags (CSS unicode-range).
