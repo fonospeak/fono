@@ -1,0 +1,18 @@
+{
+  "repo": "vietify-spelling/vietify-web",
+  "dict": {
+    "tag": "kuromoji-dict-0.1.2",
+    "file": "kuromoji-dict-0.1.2.tar",
+    "sha256": "e4bd69663664d3555ec7ab7c164ac9b765160f27b790ec62c5a051c02f04f334"
+  },
+  "scorer": {
+    "tag": "pronunciada-wasm-1.4.0",
+    "file": "pronunciada-module-1.4.0.wasm",
+    "sha256": "1f1dfe6722468f86c09067c6fe96bc53b147101fb12d3d150b142b39932bdc9a"
+  },
+  "lex": {
+    "tag": "pronunciada-lex-1.4.1",
+    "file": "pronunciada-lex-1.4.1.tar",
+    "sha256": "e5f508724faef7533e044c1273dea06a6e6a1d0fd03ca1590c8138c1c40b36c5"
+  }
+}

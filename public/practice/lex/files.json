@@ -1,0 +1,20 @@
+{
+ "pronunciada": "1.4.1",
+ "files": {
+  "de.tsv.gz": 4444755,
+  "de_lts.tsv.gz": 40830,
+  "en.tsv.gz": 882360,
+  "en_lts.tsv.gz": 88142,
+  "es_words.txt.gz": 1430420,
+  "fr.tsv.gz": 1112749,
+  "fr_lts.tsv.gz": 16722,
+  "it.tsv.gz": 582127,
+  "it_lts.tsv.gz": 33763,
+  "pt.tsv.gz": 182734,
+  "ru.tsv.gz": 1522974,
+  "ru_stress.tsv.gz": 28572,
+  "ru_stress_extra.tsv.gz": 71534,
+  "ru_stress_fix.tsv.gz": 3185,
+  "ru_vowels.json": 12267
+ }
+}

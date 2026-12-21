@@ -5,5 +5,8 @@ wasm/.build/
 __pycache__/
 devDoc/
 dist-assets/
-# the Japanese dictionary is a release asset (tools/dict-asset.mjs), not in git
+# big vendored files are release assets (tools/assets.mjs), not in git
 public/vendor/kuromoji@*/dict/*.dat.gz
+public/vendor/pronunciada@*/*.wasm
+public/practice/lex/*
+!public/practice/lex/files.json
