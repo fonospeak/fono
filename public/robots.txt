@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vietify-spelling.github.io/vietify-web/sitemap.xml
+Sitemap: https://fonospeak.github.io/fono/sitemap.xml

@@ -7,7 +7,7 @@ export const FILES_BASE = "https://huggingface.co/spaces/kimitonatsu/pronunciada
 const VENDOR = new URL("../../vendor/pronunciada@1.4.0/", import.meta.url).href;
 const CACHE = "scorer-1"; // the service worker never deletes this one (it only prunes its own "vietify-" caches)
 
-// vietify-web language code -> pronunciada code. Hindi and Portugal's Portuguese have none (decision D7-A).
+// web app language code -> pronunciada code. Hindi and Portugal's Portuguese have none (decision D7-A).
 export const SCORER_LANGUAGE = Object.freeze({
   "en-us": "en", "en-gb": "en", fr: "fr", de: "de", it: "it", ru: "ru", ko: "ko",
   "es-es": "es", "es-419": "es", "pt-br": "pt", ch: "zh", ja: "ja",

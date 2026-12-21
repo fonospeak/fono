@@ -185,8 +185,8 @@ await scenario("feedback: the card link fills an issue with the text; the footer
   await typeText(page, "Bonjour");
   await rows(page);
   const href = await page.$eval("#results .feedback", (el) => el.href);
-  assert.ok(href.startsWith("https://github.com/vietify-spelling/vietify-web/issues/new?") && href.includes("Bonjour"), href);
-  assert.equal(await page.$eval("#feedback-foot", (el) => el.href), "https://github.com/vietify-spelling/vietify-web/issues/new");
+  assert.ok(href.startsWith("https://github.com/fonospeak/fono/issues/new?") && href.includes("Bonjour"), href);
+  assert.equal(await page.$eval("#feedback-foot", (el) => el.href), "https://github.com/fonospeak/fono/issues/new");
 });
 
 await scenario("install: hidden until the browser offers it, then one click opens its prompt", async (page) => {
@@ -206,7 +206,7 @@ await scenario("install: hidden until the browser offers it, then one click open
 await scenario("share card and app manifest are in the page head", async (page) => {
   const meta = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll("meta[property^='og:'], meta[name^='twitter:']")]
     .map((m) => [m.getAttribute("property") ?? m.getAttribute("name"), m.content])));
-  assert.equal(meta["og:image"], "https://vietify-spelling.github.io/vietify-web/og.png");
+  assert.equal(meta["og:image"], "https://fonospeak.github.io/fono/og.png");
   assert.equal(meta["og:title"], "Fono · Luyện phát âm ngoại ngữ cho người Việt");
   assert.equal(meta["og:site_name"], "Fono");
   assert.equal(await page.title(), "Fono · Luyện phát âm ngoại ngữ cho người Việt");

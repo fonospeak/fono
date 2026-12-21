@@ -392,7 +392,7 @@ def build_page(code, index):
     (OUT / f"{code}.html").write_text(page_html(code, title, "\n".join(body), toc), encoding="utf-8")
 
 
-SITE = "https://vietify-spelling.github.io/vietify-web/"
+SITE = "https://fonospeak.github.io/fono/"
 
 
 def write_sitemap():

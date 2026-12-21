@@ -6,8 +6,8 @@
 
 <h1>🇬🇧 🇺🇸 🇫🇷 🇩🇪 🇪🇸 🇲🇽 🇷🇺 🇨🇳 🇯🇵 🇰🇷</h1>
 
-[![Try the web app](https://img.shields.io/badge/▶%20Try%20the%20web%20app-b8332a?style=for-the-badge)](https://vietify-spelling.github.io/vietify-web/)
-[![Runs offline-ready](https://img.shields.io/badge/runs-in%20your%20browser-2d8a4e?style=flat-square)](https://vietify-spelling.github.io/vietify-web/)
+[![Try the web app](https://img.shields.io/badge/▶%20Try%20the%20web%20app-b8332a?style=for-the-badge)](https://fonospeak.github.io/fono/)
+[![Runs offline-ready](https://img.shields.io/badge/runs-in%20your%20browser-2d8a4e?style=flat-square)](https://fonospeak.github.io/fono/)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
 
 </div>
@@ -20,13 +20,13 @@
 
 ## 🌐 Web app — no install needed
 
-> **👉 [Open the web app](https://vietify-spelling.github.io/vietify-web/)**
+> **👉 [Open the web app](https://fonospeak.github.io/fono/)**
 >
 > Type or paste text (or drop a `.txt` file), pick a language, and get the Vietnamese-style spelling. Works on phone and desktop. Nothing is uploaded: everything runs locally in your browser.
 
 Supports 🇬🇧🇺🇸 **English (UK/US)**, 🇫🇷 **French**, 🇩🇪 **German**, 🇪🇸🇲🇽 **Spanish (Spain/Latin America)**, 🇷🇺 **Russian**, 🇮🇹 **Italian**, 🇵🇹🇧🇷 **Portuguese (Portugal/Brazil)**, 🇮🇳 **Hindi** (Devanagari), 🇨🇳 **Mandarin** (Chinese characters or pinyin), 🇯🇵 **Japanese** (kanji, kana or Hepburn), 🇰🇷 **Korean** (Hangul) and raw **IPA** input. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
 
-Found a wrong spelling? [Open an issue](https://github.com/vietify-spelling/vietify-web/issues/new) (the web app's "Báo cách đọc sai" link fills one in for you).
+Found a wrong spelling? [Open an issue](https://github.com/fonospeak/fono/issues/new) (the web app's "Báo cách đọc sai" link fills one in for you).
 
 ---
 

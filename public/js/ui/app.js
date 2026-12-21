@@ -244,7 +244,7 @@ async function addPracticeButton(strip) {
 }
 
 // ---- feedback: a GitHub issue filled in with the conversion; nothing is sent until the visitor submits it ----
-const ISSUES = "https://github.com/vietify-spelling/vietify-web/issues/new";
+const ISSUES = "https://github.com/fonospeak/fono/issues/new";
 const FEEDBACK_TEXT_MAX = 500; // keeps the link short enough for every browser
 
 function feedbackUrl(source, values) {

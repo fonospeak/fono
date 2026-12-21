@@ -1,5 +1,5 @@
 {
-  "name": "vietify-web",
+  "name": "fono",
   "version": "0.1.0",
   "description": "Vietify as a static web app: give foreign pronunciation a Vietnamese-style spelling, fully in the browser.",
   "private": true,

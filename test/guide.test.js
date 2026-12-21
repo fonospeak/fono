@@ -62,7 +62,7 @@ test("guide: every sound of the corpus has a record", () => {
 
 test("sitemap lists the front page and every guide page", () => {
   const sitemap = readFileSync(new URL("../public/sitemap.xml", import.meta.url), "utf8");
-  const site = "https://vietify-spelling.github.io/vietify-web/";
+  const site = "https://fonospeak.github.io/fono/";
   assert.ok(sitemap.includes(`<loc>${site}</loc>`), "front page missing");
   for (const file of readdirSync(new URL("../public/guide/", import.meta.url)).filter((name) => name.endsWith(".html"))) {
     assert.ok(sitemap.includes(`<loc>${site}guide/${file}</loc>`), `${file} missing from sitemap`);
