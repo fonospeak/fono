@@ -4,7 +4,7 @@ Last updated: 2026-11-28. Status: implemented for all 8 languages; open points a
 
 ## Brief (owner)
 
-Explain, in Vietnamese and very concisely, how the phonemes of each language map into Vietify's spelling (`userGuide/phoneme_mapping/`, built from `../vietify/devDoc/decision` and `devDoc/reference`). Two uses: a detailed, not-only-for-developers reference; and a hover on the IPA line of the web page that links each sound to its part of the guide. The hover works between the IPA line and the spelling lines, never the original input (`hier` → `yêc`: hovering the final `ʁ` says how to say it and why `c` approximates it; `moi`: `wa` → `oa` is a matched case).
+Explain, in Vietnamese and very concisely, how the phonemes of each language map into Vietify's spelling (`userGuide/phoneme_mapping/`, built from `../vietify/decision` and `devDoc/reference`). Two uses: a detailed, not-only-for-developers reference; and a hover on the IPA line of the web page that links each sound to its part of the guide. The hover works between the IPA line and the spelling lines, never the original input (`hier` → `yêc`: hovering the final `ʁ` says how to say it and why `c` approximates it; `moi`: `wa` → `oa` is a matched case).
 
 ## Decisions made (owner, 2026-11-28) and where they live
 
@@ -15,7 +15,7 @@ Explain, in Vietnamese and very concisely, how the phonemes of each language map
 | Page skeleton; adapted sections say "Tiếng Việt không có âm hay cách ghép tương đương." once, then compare the real sound with **several** Vietnamese options | one overview + summary table (generated from the rule tables) + one section per record; the sentence is added by the build to every `xx-1nn` section and card |
 | Anchors and tooltip text: ID anchor `{#fr-103}`; first line `**Tóm tắt:**`; class from the ID; examples | `build_guide.py`: class from `xx-0nn`/`xx-1nn`; examples copied from each record's `Examples` (tested in Python), so the guide cannot show a wrong output |
 | Content: Claude drafts **all** languages | done (see open point 1: review) |
-| Link: `Covers:` line in each decision record | GEN-019; 95 records carry it (`devDoc/decision/*.md`); README format updated |
+| Link: `Covers:` line in each decision record | GEN-019; 95 records carry it (`decision/*.md`); README format updated |
 | Unit: slot level (onset, glide + vowel + offglide, coda) | `core/trace.js`, `explain.js` (`unitKeys`) |
 | Trace in JS only; parity test | `textToVietifyTrace`; `test/trace.test.js` replays the 481 golden cases: output unchanged, units and parts consistent |
 | IPA shown: eSpeak IPA (not the normalized one) | shown line + piece spans mapped by edit-distance alignment |
@@ -37,7 +37,7 @@ Deviations from the brainstorm you accepted: (a) IPA ↔ normalized IPA uses an 
 7. **The sentence-by-sentence comparison view has no hover.** It aligns by word, not by sound. **decide**: add hover there (needs the trace per word inside `interleave.js`), or keep it as it is. Recommended: later, after use of the main view. <Decision: >
 8. **Completeness check lives in JS.** GEN-019 asked for a test in vietify. `test_covers.py` checks the lines' syntax and that a symbol belongs to its slot; "every sound a language really produces is covered" is `npm run lint:guide` and `test/guide.test.js` (golden corpus only). **decide**: also port the unit enumeration to Python (`unmapped --usage` knows the used table entries), or keep the check in vietify-web. Recommended: keep. <Decision: >
 9. **The card is always Vietnamese,** also when the interface language is English (your decision: all explanation in Vietnamese). **decide**: confirm for the English interface. <Decision: >
-10. **Generated files in git.** `public/guide/` (HTML + `index.json`) and `public/js/core/rules.generated.js` are generated; the site is static, so they must be committed or built in deployment. Also the rebuilt `public/espeak/espeak.data` (≈ 4.5 MB, only needed for Spanish and Korean voices). **decide**: commit them (recommended for a static host), or build in CI. <Decision: >
+10. **Generated files in git.** `public/guide/` (HTML + `index.json`) and `public/js/rules/generated.js` are generated; the site is static, so they must be committed or built in deployment. Also the rebuilt `public/espeak/espeak.data` (≈ 4.5 MB, only needed for Spanish and Korean voices). **decide**: commit them (recommended for a static host), or build in CI. <Decision: >
 11. **The build needs the sibling repo** (`../vietify` for decisions and rule tables; its venv-less Python is enough). **decide**: keep (path argument `python tools/build_guide.py path/to/vietify`), or copy the decision records into this repo at build time. Recommended: keep. <Decision: >
-12. **`devDoc/reference/` is still ignored in vietify** (problems item 3.1 is only half settled: `devDoc/decision/` is tracked, the reference pages and `devDoc/etc/` are not). The guide does not read the reference pages; nothing here depends on them. **decide**: leave. <Decision: >
+12. **`devDoc/reference/` is still ignored in vietify** (problems item 3.1 is only half settled: `decision/` is tracked, the reference pages and `devDoc/etc/` are not). The guide does not read the reference pages; nothing here depends on them. **decide**: leave. <Decision: >
 13. **More languages / hover for `-l ipa`.** Raw IPA input has no language guide, so a hover shows the mapping and the general records only (VI-007, VI-013, VI-019). **decide**: leave, or let the user pick a guide language for raw IPA. Recommended: leave. <Decision: >

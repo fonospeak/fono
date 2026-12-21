@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import puppeteer from "puppeteer-core";
 
 const ROOT = fileURLToPath(new URL("../public/", import.meta.url));
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".wasm": "application/wasm", ".txt": "text/plain" };
+const TYPES = { ".gz": "application/gzip", ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".wasm": "application/wasm", ".txt": "text/plain" };
 const CHROME = [process.env.CHROME_PATH, "/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium", "/usr/bin/chromium-browser",
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"].find((path) => path && existsSync(path));
 if (!CHROME) { console.error("Chrome not found: set CHROME_PATH"); process.exit(2); }
@@ -27,7 +27,14 @@ const server = createServer(async (request, response) => {
 await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
 const base = `http://127.0.0.1:${server.address().port}/`;
 
-const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ["--no-sandbox", "--disable-gpu"] });
+// The practice scenario that scores a take runs only with PRACTICE_FILES (a folder with model.onnx and
+// pronunciada-en.bin, served in place of Hugging Face) and PRACTICE_WAV (a recording the fake microphone plays).
+const PRACTICE_FILES = process.env.PRACTICE_FILES;
+const PRACTICE_WAV = process.env.PRACTICE_WAV;
+const browser = await puppeteer.launch({
+  executablePath: CHROME, headless: true,
+  args: ["--no-sandbox", "--disable-gpu", "--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream", ...(PRACTICE_WAV ? [`--use-file-for-fake-audio-capture=${PRACTICE_WAV}`] : [])],
+});
 let failed = 0;
 const results = [];
 
@@ -126,11 +133,11 @@ await scenario("ladder: the steps of the shown lines, a step lights its row, a h
   await setLanguage(page, "en-us");
   await typeText(page, "think");
   await rows(page);
-  assert.deepEqual(await tags(page, "#results .ladder button"), ["① Thuần Việt", "② Sát âm", "③ IPA", "🔊 nghe"]);
+  assert.deepEqual(await tags(page, '#results .ladder button:not([data-step="practice"])'), ["① Thuần Việt", "② Sát âm", "③ IPA", "🔊 nghe"]);
   await page.click('#results .ladder button[data-step="close"]');
   assert.equal(await page.$eval("#results .line.close", (el) => el.classList.contains("flash")), true);
   await page.evaluate(() => [...document.querySelectorAll("#modes .tag")].find((n) => n.textContent.includes("Sát")).click());
-  assert.deepEqual(await tags(page, "#results .ladder button"), ["① Thuần Việt", "③ IPA", "🔊 nghe"]);
+  assert.deepEqual(await tags(page, '#results .ladder button:not([data-step="practice"])'), ["① Thuần Việt", "③ IPA", "🔊 nghe"]);
 });
 
 await scenario("hover card: the mistake Vietnamese speakers make, with its kind; r gets the northern-accent note", async (page) => {
@@ -200,6 +207,10 @@ await scenario("share card and app manifest are in the page head", async (page) 
   const meta = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll("meta[property^='og:'], meta[name^='twitter:']")]
     .map((m) => [m.getAttribute("property") ?? m.getAttribute("name"), m.content])));
   assert.equal(meta["og:image"], "https://vietify-spelling.github.io/vietify-web/og.png");
+  assert.equal(meta["og:title"], "Fono · Luyện phát âm ngoại ngữ cho người Việt");
+  assert.equal(meta["og:site_name"], "Fono");
+  assert.equal(await page.title(), "Fono · Luyện phát âm ngoại ngữ cho người Việt");
+  assert.equal(await text(page, "h1"), "Fono");
   assert.equal(meta["twitter:card"], "summary_large_image");
   const manifest = await page.evaluate(async () => (await fetch(document.querySelector("link[rel=manifest]").href)).json());
   assert.equal(manifest.icons.length, 3);
@@ -426,7 +437,7 @@ await scenario("changing the language converts again", async (page) => {
 
 await scenario("flags: one per language, the clicked one picks the language and is marked", async (page) => {
   const pressed = () => page.$$eval("#flags .flag[aria-pressed=true]", (nodes) => nodes.map((node) => node.textContent));
-  assert.equal(await count(page, "#flags .flag"), 10);
+  assert.equal(await count(page, "#flags .flag"), 14);
   assert.deepEqual(await pressed(), ["🇺🇸"]);
   await page.click("#flags .flag[title*='Nhật']");
   assert.equal(await page.$eval("#language", (el) => el.value), "ja");
@@ -627,6 +638,172 @@ await scenario("IPA font: guide body, code, italics, headings and tables draw IP
   const face = await page.evaluate(() => [...document.fonts].filter((f) => f.family.includes("Vietify IPA")).map((f) => f.style));
   assert.deepEqual(face.sort(), ["italic", "normal"]);
 }, `${base}guide/en.html`);
+
+await scenario("practice tab: lessons, an item with its map and mic; the converter's 🎙 opens the lesson item", async (page) => {
+  await page.waitForFunction(() => document.querySelectorAll(".pr-lesson").length >= 16);
+  assert.equal(await page.$eval("#tab-map", (node) => node.hidden), true);
+  await page.click('.pr-lesson[data-lesson="EN-101"]');
+  await page.waitForSelector('.pr-item-row [data-item="0"]');
+  await page.click('.pr-item-row [data-item="0"]');
+  await page.waitForFunction(() => document.querySelectorAll(".pr-map .line").length === 3);
+  assert.equal(await text(page, ".pr-prompt"), "think");
+  assert.ok(await count(page, ".pr-map .native .s") >= 2, "native line cut into syllables (S14)");
+  assert.ok(await page.$(".pr-rec"), "the record button");
+  assert.match(await text(page, ".pr-credit"), /Pronunciada/);
+  assert.equal(await page.evaluate(() => location.hash), "#luyen=en-us/EN-101/0");
+  await page.click('[data-tab="map"]');
+  await typeText(page, "Thank you very much.");
+  await rows(page);
+  await page.waitForSelector('.ladder [data-step="practice"]');
+  await page.click('.ladder [data-step="practice"]');
+  await page.waitForFunction(() => !document.getElementById("tab-practice").hidden && document.querySelector(".pr-prompt")?.textContent === "Thank you very much.");
+  // an English text that is no lesson item: the button opens the text itself (S13)
+  await page.click('[data-tab="map"]');
+  await page.$eval('.ladder [data-step="practice"]', (node) => { node.dataset.old = "1"; });
+  await typeText(page, "thin glorpy");
+  await page.waitForFunction(() => { const b = document.querySelector('.ladder [data-step="practice"]'); return b && !b.dataset.old && b.textContent.includes("Nói thử"); });
+  await page.click('.ladder [data-step="practice"]');
+  await page.waitForFunction(() => document.querySelector(".pr-prompt")?.textContent === "thin glorpy");
+  assert.equal(await page.evaluate(() => location.hash), "#luyen=en-us/~thin%20glorpy/0");
+  // pressing Nói builds the target in the page (the ported text front-end): the guessed word is named
+  await page.click(".pr-rec");
+  await page.waitForFunction(() => document.querySelector(".pr-guess")?.textContent.includes("glorpy"), { timeout: 20000 });
+}, `${base}#luyen`);
+
+await scenario("practice: a typed text of two sentences is practised one sentence at a time", async (page) => {
+  await page.waitForSelector('.pr-item-row [data-item="1"]');
+  assert.equal(await text(page, ".pr-items h3"), "Câu bạn nhập");
+  await page.click('.pr-item-row [data-item="1"]');
+  await page.waitForFunction(() => document.querySelector(".pr-prompt")?.textContent === "How are you?");
+  await page.click(".pr-panel > .linkish");
+  await page.waitForSelector('.pr-item-row [data-item="0"]');
+}, `${base}#luyen=en-us/~${encodeURIComponent("Hello there. How are you?")}`);
+
+await scenario("practice: the strictness control is remembered across a reload", async (page) => {
+  await page.waitForSelector(".pr-strict .seg");
+  assert.deepEqual(await tags(page, ".pr-strict .seg button"), ["Được hiểu", "Kỹ", "Chuẩn"]);
+  const pressed = () => page.$$eval(".pr-strict .seg button", (b) => b.map((x) => x.getAttribute("aria-pressed")));
+  assert.deepEqual(await pressed(), ["false", "true", "false"]);
+  await page.click('.pr-strict [data-strict="1"]');
+  assert.deepEqual(await pressed(), ["false", "false", "true"]);
+  await page.reload();
+  await page.waitForSelector(".pr-strict .seg");
+  assert.deepEqual(await pressed(), ["false", "false", "true"]);
+}, `${base}#luyen=en-us/EN-101/0`);
+
+await scenario("practice: a minimal-pair drill opens from its lesson, with a mic for each word", async (page) => {
+  await page.waitForSelector('.pr-lesson[data-lesson="EN-101"]');
+  await page.click('.pr-lesson[data-lesson="EN-101"]');
+  await page.waitForSelector("[data-drill]");
+  assert.deepEqual(await tags(page, "[data-drill]"), ["thin ↔ tin", "think ↔ sink"]);
+  await page.click('[data-drill="0"]');
+  await page.waitForSelector(".pr-drill");
+  assert.equal(await page.evaluate(() => location.hash), "#luyen=en-us/EN-101:p0");
+  assert.deepEqual(await tags(page, ".pr-drill .pr-drill-word .pr-prompt"), ["thin", "tin"]);
+  assert.equal(await count(page, ".pr-drill .pr-rec"), 2);
+  assert.match(await text(page, ".pr-drill .pr-credit"), /Gợi ý/);
+  await page.reload();
+  await page.waitForSelector(".pr-drill");
+}, `${base}#luyen`);
+
+await scenario("practice: a French typed text opens with no lessons and no way back to an empty list (S18)", async (page) => {
+  await page.waitForSelector(".pr-prompt");
+  assert.equal(await text(page, ".pr-prompt"), "Bonjour");
+  assert.equal(await page.$eval("#practice-language", (node) => node.value), "fr");
+  assert.equal(await page.$eval(".pr-panel > .linkish", (node) => node.hidden), true);
+  assert.ok(await page.$(".pr-rec"), "the record button");
+}, `${base}#luyen=fr/~Bonjour/0`);
+
+await scenario("practice: the sounds often wrong are listed with their lesson; the list clears for good", async (page) => {
+  await page.waitForSelector(".pr-trouble [data-sound]");
+  assert.deepEqual(await page.$$eval(".pr-trouble [data-sound]", (n) => n.map((x) => x.dataset.sound)), ["θ"]);
+  await page.click(".pr-trouble [data-lesson]");
+  await page.waitForSelector(".pr-item-row");
+  assert.match(await page.evaluate(() => location.hash), /^#luyen=en-us\/EN-\d+$/u);
+  await page.click(".pr-items > .linkish"); // back to all lessons
+  await page.waitForSelector(".pr-trouble .pr-clear");
+  await page.click(".pr-trouble .pr-clear");
+  await page.reload();
+  await page.waitForFunction(() => document.querySelectorAll(".pr-lesson").length >= 16);
+  assert.equal(await page.$(".pr-trouble"), null);
+}, `${base}#luyen`, {
+  async before(page) {
+    await page.evaluateOnNewDocument(() => {
+      if (!sessionStorage.getItem("seeded")) {
+        sessionStorage.setItem("seeded", "1");
+        localStorage.setItem("vietify.progress", JSON.stringify({ "en-us": { θ: { ipa: "θ", slot: "onset", stress: 1, miss: 2, hit: 0, last: 1 } } }));
+      }
+    });
+  },
+});
+
+await scenario("practice: Hindi has no 🎙 on the converter", async (page) => {
+  await setLanguage(page, "hi");
+  await typeText(page, "नमस्ते");
+  await rows(page);
+  await new Promise((resolve) => setTimeout(resolve, 500));
+  assert.equal(await page.$('.ladder [data-step="practice"]'), null);
+});
+
+if (PRACTICE_FILES && PRACTICE_WAV) {
+  await scenario("practice: a take is scored on the device and the result is drawn", async (page) => {
+    await page.waitForSelector('.pr-item-row [data-item="0"]');
+    await page.click('.pr-item-row [data-item="0"]');
+    await page.waitForSelector(".pr-rec");
+    await page.click(".pr-rec");
+    await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 }); // download + load first
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+    await page.click(".pr-rec");
+    await page.waitForFunction(() => document.querySelector(".pr-out details, .pr-status")?.textContent, { timeout: 20000 });
+    const out = await page.$eval(".pr-panel", (node) => node.textContent);
+    assert.doesNotMatch(out, /Could not|Không chấm|Không tải/, out);
+    // replay buttons, then another strictness redraws the stored result without recording again
+    await page.waitForSelector(".pr-replay [data-replay='own']");
+    assert.ok(await page.$(".pr-replay [data-replay='voice']"), "browser voice button");
+    await page.$eval(".pr-details", (node) => { node.dataset.old = "1"; });
+    await page.click('.pr-strict [data-strict="1"]');
+    await page.waitForFunction(() => document.querySelector(".pr-details") && !document.querySelector(".pr-details").dataset.old);
+    assert.equal(await page.$eval('.pr-strict [data-strict="1"]', (b) => b.getAttribute("aria-pressed")), "true");
+    assert.doesNotMatch(await page.$eval(".pr-panel", (n) => n.textContent), /\+\d+\s?%/);
+  }, `${base}#luyen=en-us/EN-101`, { before: servePracticeFiles });
+
+  await scenario("practice: a typed text is scored with a target built in the page", async (page) => {
+    await page.waitForSelector(".pr-rec");
+    await page.click(".pr-rec");
+    await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 });
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+    await page.click(".pr-rec");
+    await page.waitForSelector(".pr-out .pr-details", { timeout: 20000 });
+    assert.equal(await count(page, ".pr-prompt .w.ok, .pr-prompt .w.bad"), 2, "both typed words are marked");
+    assert.ok(await count(page, ".pr-map .s.ok, .pr-map .s.bad") > 0, "map syllables are coloured (S14)");
+  }, `${base}#luyen=en-us/~${encodeURIComponent("three trees")}/0`, { before: servePracticeFiles });
+
+  await scenario("practice: both words of a drill are scored, then the hint is shown", async (page) => {
+    await page.waitForSelector(".pr-drill .pr-rec");
+    for (const k of [0, 1]) {
+      const rec = `.pr-drill-word:nth-of-type(${k + 1}) .pr-rec`;
+      await page.waitForSelector(rec);
+      await page.click(rec);
+      await page.waitForFunction((sel) => document.querySelector(sel)?.classList.contains("on"), { timeout: 60000 }, rec);
+      await new Promise((resolve) => setTimeout(resolve, 1500));
+      await page.click(rec);
+      await page.waitForFunction((i) => document.querySelectorAll(".pr-drill-mark")[i]?.textContent || document.querySelectorAll(".pr-drill .pr-out")[i]?.textContent, { timeout: 20000 }, k);
+    }
+    await page.waitForFunction(() => document.querySelector(".pr-drill-hint")?.textContent, { timeout: 20000 });
+    assert.match(await text(page, ".pr-drill-hint"), /Gợi ý/);
+  }, `${base}#luyen=en-us/EN-101:p0`, { before: servePracticeFiles });
+}
+
+async function servePracticeFiles(page) {
+  await page.evaluateOnNewDocument(() => localStorage.setItem("vietify.scorerConsent", "1"));
+  await page.setRequestInterception(true);
+  page.on("request", async (request) => {
+    const url = new URL(request.url());
+    if (url.hostname !== "huggingface.co") { request.continue(); return; }
+    const body = await readFile(join(PRACTICE_FILES, url.pathname.split("/").pop()));
+    request.respond({ status: 200, headers: { "Access-Control-Allow-Origin": "*", "Content-Length": String(body.length) }, body });
+  });
+}
 
 await scenario("the service worker registers", async (page) => {
   await page.waitForFunction(async () => Boolean(await navigator.serviceWorker.getRegistration()));

@@ -1,0 +1,7390 @@
+{
+ "format": 1,
+ "pronunciada": "1.4.1",
+ "npm": "1.4.0",
+ "lang": "en-us",
+ "scorer": "en",
+ "lessons": [
+  {
+   "id": "EN-101",
+   "record": "EN-101",
+   "title": {
+    "vi": "Âm th: θ và ð",
+    "en": "The th sounds: θ and ð"
+   },
+   "items": [
+    {
+     "text": "think",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "think",
+      "warnings": [],
+      "words": [
+       {
+        "text": "think",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "θ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ŋ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "three",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "three",
+      "warnings": [],
+      "words": [
+       {
+        "text": "three",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "θ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "this",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "this",
+      "warnings": [],
+      "words": [
+       {
+        "text": "this",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "mother",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "mother",
+      "warnings": [],
+      "words": [
+       {
+        "text": "mother",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Thank you very much.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "Thank you very much.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Thank",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "θ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ŋ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "you",
+        "char_span": [
+         6,
+         9
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "very",
+        "char_span": [
+         10,
+         14
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "much",
+        "char_span": [
+         15,
+         19
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-102",
+   "record": "EN-102",
+   "title": {
+    "vi": "Âm sh, zh và j: ʃ ʒ dʒ",
+    "en": "sh, zh and j: ʃ ʒ dʒ"
+   },
+   "items": [
+    {
+     "text": "she",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "she",
+      "warnings": [],
+      "words": [
+       {
+        "text": "she",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ship",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "ship",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ship",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "job",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "job",
+      "warnings": [],
+      "words": [
+       {
+        "text": "job",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dʒ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "oʊ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "measure",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "measure",
+      "warnings": [],
+      "words": [
+       {
+        "text": "measure",
+        "char_span": [
+         0,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʒ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "She just got a job.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "She just got a job.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "She",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "just",
+        "char_span": [
+         4,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dʒ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -1.3862943611198906
+             ],
+             [
+              "ʔ",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "got",
+        "char_span": [
+         9,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "a",
+        "char_span": [
+         13,
+         14
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -0.6931471805599453
+             ],
+             [
+              "eɪ",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "job",
+        "char_span": [
+         15,
+         18
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dʒ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "oʊ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-103",
+   "record": "EN-103",
+   "title": {
+    "vi": "Âm r tiếng Anh",
+    "en": "The English r"
+   },
+   "items": [
+    {
+     "text": "right",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "right",
+      "warnings": [],
+      "words": [
+       {
+        "text": "right",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "red",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "red",
+      "warnings": [],
+      "words": [
+       {
+        "text": "red",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "very",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "very",
+      "warnings": [],
+      "words": [
+       {
+        "text": "very",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "sorry",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "sorry",
+      "warnings": [],
+      "words": [
+       {
+        "text": "sorry",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Read it right.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "Read it right.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Read",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "it",
+        "char_span": [
+         5,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʔ",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "right",
+        "char_span": [
+         8,
+         13
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-104",
+   "record": "EN-104",
+   "title": {
+    "vi": "Âm ʌ (như trong cut)",
+    "en": "The vowel ʌ (as in cut)"
+   },
+   "items": [
+    {
+     "text": "cut",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "cut",
+      "warnings": [],
+      "words": [
+       {
+        "text": "cut",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "but",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "but",
+      "warnings": [],
+      "words": [
+       {
+        "text": "but",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "love",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "love",
+      "warnings": [],
+      "words": [
+       {
+        "text": "love",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "money",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "money",
+      "warnings": [],
+      "words": [
+       {
+        "text": "money",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "I love the sun.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "I love the sun.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "I",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "love",
+        "char_span": [
+         2,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "the",
+        "char_span": [
+         7,
+         10
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "sun",
+        "char_span": [
+         11,
+         14
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-105",
+   "record": "EN-105",
+   "title": {
+    "vi": "Nguyên âm đôi: cake, go",
+    "en": "Diphthongs: cake, go"
+   },
+   "items": [
+    {
+     "text": "cake",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "cake",
+      "warnings": [],
+      "words": [
+       {
+        "text": "cake",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "go",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "go",
+      "warnings": [],
+      "words": [
+       {
+        "text": "go",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "name",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "name",
+      "warnings": [],
+      "words": [
+       {
+        "text": "name",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "home",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "home",
+      "warnings": [],
+      "words": [
+       {
+        "text": "home",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "I know the name.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "I know the name.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "I",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "know",
+        "char_span": [
+         2,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "the",
+        "char_span": [
+         7,
+         10
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "name",
+        "char_span": [
+         11,
+         15
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-106",
+   "record": "EN-106",
+   "title": {
+    "vi": "Âm æ (bad khác bed)",
+    "en": "The vowel æ (bad, not bed)"
+   },
+   "items": [
+    {
+     "text": "bad",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "bad",
+      "warnings": [],
+      "words": [
+       {
+        "text": "bad",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "cat",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "cat",
+      "warnings": [],
+      "words": [
+       {
+        "text": "cat",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "man",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "man",
+      "warnings": [],
+      "words": [
+       {
+        "text": "man",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "happy",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "happy",
+      "warnings": [],
+      "words": [
+       {
+        "text": "happy",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "The black cat sat.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "The black cat sat.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "The",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "black",
+        "char_span": [
+         4,
+         9
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "cat",
+        "char_span": [
+         10,
+         13
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʔ",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "sat",
+        "char_span": [
+         14,
+         17
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-110",
+   "record": "EN-110",
+   "title": {
+    "vi": "Âm cuối: cats, fixed",
+    "en": "Final sounds: cats, fixed"
+   },
+   "items": [
+    {
+     "text": "cats",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "cats",
+      "warnings": [],
+      "words": [
+       {
+        "text": "cats",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "books",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "books",
+      "warnings": [],
+      "words": [
+       {
+        "text": "books",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "fixed",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "fixed",
+      "warnings": [],
+      "words": [
+       {
+        "text": "fixed",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "friends",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "friends",
+      "warnings": [],
+      "words": [
+       {
+        "text": "friends",
+        "char_span": [
+         0,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "She likes cats.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "She likes cats.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "She",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "likes",
+        "char_span": [
+         4,
+         9
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "cats",
+        "char_span": [
+         10,
+         14
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-111",
+   "record": "EN-111",
+   "title": {
+    "vi": "Chữ r sau nguyên âm",
+    "en": "r after a vowel"
+   },
+   "items": [
+    {
+     "text": "car",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "car",
+      "warnings": [],
+      "words": [
+       {
+        "text": "car",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "more",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "more",
+      "warnings": [],
+      "words": [
+       {
+        "text": "more",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "bird",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "bird",
+      "warnings": [],
+      "words": [
+       {
+        "text": "bird",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "here",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "here",
+      "warnings": [],
+      "words": [
+       {
+        "text": "here",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Park the car.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "Park the car.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Park",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "the",
+        "char_span": [
+         5,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "car",
+        "char_span": [
+         9,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-112",
+   "record": "EN-112",
+   "title": {
+    "vi": "Phụ âm đi liền nhau: street",
+    "en": "Consonant clusters: street"
+   },
+   "items": [
+    {
+     "text": "street",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "street",
+      "warnings": [],
+      "words": [
+       {
+        "text": "street",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "spring",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "spring",
+      "warnings": [],
+      "words": [
+       {
+        "text": "spring",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɜ˞",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ŋ",
+            "nucleus": false,
+            "alts": [
+             [
+              "n",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "school",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "school",
+      "warnings": [],
+      "words": [
+       {
+        "text": "school",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "class",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "class",
+      "warnings": [],
+      "words": [
+       {
+        "text": "class",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Stop at the street.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "Stop at the street.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Stop",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "at",
+        "char_span": [
+         5,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʔ",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "the",
+        "char_span": [
+         8,
+         11
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "street",
+        "char_span": [
+         12,
+         18
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-113",
+   "record": "EN-113",
+   "title": {
+    "vi": "Âm t giữa hai nguyên âm: water",
+    "en": "t between vowels: water"
+   },
+   "items": [
+    {
+     "text": "water",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "water",
+      "warnings": [],
+      "words": [
+       {
+        "text": "water",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "better",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "better",
+      "warnings": [],
+      "words": [
+       {
+        "text": "better",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "city",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "city",
+      "warnings": [],
+      "words": [
+       {
+        "text": "city",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "butter",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "butter",
+      "warnings": [],
+      "words": [
+       {
+        "text": "butter",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "A little better.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "A little better.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "A",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -0.6931471805599453
+             ],
+             [
+              "eɪ",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "little",
+        "char_span": [
+         2,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "better",
+        "char_span": [
+         9,
+         15
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-114",
+   "record": "EN-114",
+   "title": {
+    "vi": "Bật hơi p t k: pin khác bin",
+    "en": "Aspirated p t k: pin, not bin"
+   },
+   "items": [
+    {
+     "text": "pin",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "pin",
+      "warnings": [],
+      "words": [
+       {
+        "text": "pin",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "time",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "time",
+      "warnings": [],
+      "words": [
+       {
+        "text": "time",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "cold",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "cold",
+      "warnings": [],
+      "words": [
+       {
+        "text": "cold",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "pay",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "pay",
+      "warnings": [],
+      "words": [
+       {
+        "text": "pay",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Take two cups.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "Take two cups.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Take",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "two",
+        "char_span": [
+         5,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "cups",
+        "char_span": [
+         9,
+         13
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-115",
+   "record": "EN-115",
+   "title": {
+    "vi": "Phụ âm cuối sau ai, ao: time, house",
+    "en": "Finals after ai, ao: time, house"
+   },
+   "items": [
+    {
+     "text": "time",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "time",
+      "warnings": [],
+      "words": [
+       {
+        "text": "time",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "house",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "house",
+      "warnings": [],
+      "words": [
+       {
+        "text": "house",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "nice",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "nice",
+      "warnings": [],
+      "words": [
+       {
+        "text": "nice",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "like",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "like",
+      "warnings": [],
+      "words": [
+       {
+        "text": "like",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "I like the house.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "I like the house.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "I",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "like",
+        "char_span": [
+         2,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [
+             [
+              "l̴",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "the",
+        "char_span": [
+         7,
+         10
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "house",
+        "char_span": [
+         11,
+         16
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-116",
+   "record": "EN-116",
+   "title": {
+    "vi": "Chữ l ở cuối: bell, call",
+    "en": "Final l: bell, call"
+   },
+   "items": [
+    {
+     "text": "bell",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "bell",
+      "warnings": [],
+      "words": [
+       {
+        "text": "bell",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "call",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "call",
+      "warnings": [],
+      "words": [
+       {
+        "text": "call",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "feel",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "feel",
+      "warnings": [],
+      "words": [
+       {
+        "text": "feel",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "people",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "people",
+      "warnings": [],
+      "words": [
+       {
+        "text": "people",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "I feel well.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "I feel well.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "I",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "feel",
+        "char_span": [
+         2,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "well",
+        "char_span": [
+         7,
+         11
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l̴",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-117",
+   "record": "EN-117",
+   "title": {
+    "vi": "Nguyên âm đôi trước ơ: fire, our",
+    "en": "Diphthong before ə: fire, our"
+   },
+   "items": [
+    {
+     "text": "fire",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "fire",
+      "warnings": [],
+      "words": [
+       {
+        "text": "fire",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɹ",
+              -1.3862943611198906
+             ],
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "our",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "our",
+      "warnings": [],
+      "words": [
+       {
+        "text": "our",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "aʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɹ",
+              -1.3862943611198906
+             ],
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "hour",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "hour",
+      "warnings": [],
+      "words": [
+       {
+        "text": "hour",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "aʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɹ",
+              -1.3862943611198906
+             ],
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "tired",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "tired",
+      "warnings": [],
+      "words": [
+       {
+        "text": "tired",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Our fire is hot.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "Our fire is hot.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Our",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "aʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɹ",
+              -1.3862943611198906
+             ],
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "fire",
+        "char_span": [
+         4,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɹ",
+              -1.3862943611198906
+             ],
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "is",
+        "char_span": [
+         9,
+         11
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "hot",
+        "char_span": [
+         12,
+         15
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-121",
+   "record": "EN-121",
+   "title": {
+    "vi": "Phụ âm + w/y: queen, music",
+    "en": "Consonant + w/y: queen, music"
+   },
+   "items": [
+    {
+     "text": "queen",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "queen",
+      "warnings": [],
+      "words": [
+       {
+        "text": "queen",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "music",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "music",
+      "warnings": [],
+      "words": [
+       {
+        "text": "music",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "cute",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "cute",
+      "warnings": [],
+      "words": [
+       {
+        "text": "cute",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "continue",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "continue",
+      "warnings": [],
+      "words": [
+       {
+        "text": "continue",
+        "char_span": [
+         0,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Continue the music.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "Continue the music.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Continue",
+        "char_span": [
+         0,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "the",
+        "char_span": [
+         9,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ð",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "music",
+        "char_span": [
+         13,
+         18
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "EN-122",
+   "record": "EN-122",
+   "title": {
+    "vi": "Trọng âm: baNAna",
+    "en": "Stress: baNAna"
+   },
+   "items": [
+    {
+     "text": "banana",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "banana",
+      "warnings": [],
+      "words": [
+       {
+        "text": "banana",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "computer",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "computer",
+      "warnings": [],
+      "words": [
+       {
+        "text": "computer",
+        "char_span": [
+         0,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɜ˞",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə˞",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "important",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "important",
+      "warnings": [],
+      "words": [
+       {
+        "text": "important",
+        "char_span": [
+         0,
+         9
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 2,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "photograph",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "photograph",
+      "warnings": [],
+      "words": [
+       {
+        "text": "photograph",
+        "char_span": [
+         0,
+         10
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 2,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "æ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "It is important.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "en",
+      "text": "It is important.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "It",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "is",
+        "char_span": [
+         3,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "important",
+        "char_span": [
+         6,
+         15
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 2,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɹ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -1.3862943611198906
+             ],
+             [
+              "d",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.3025850929940455
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

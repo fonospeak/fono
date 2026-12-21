@@ -99,7 +99,7 @@ function writtenFor(trace, mode, key) {
   return pieces.join("");
 }
 
-function recordHtml(record, t) {
+export function recordHtml(record, t) {
   const note = record.cls === "adapted" ? `<p class="tip-note">${t("u_adapted_note")}</p>` : "";
   const badge = record.cls === "general" ? "" : `<span class="badge ${record.cls}">${t(record.cls === "adapted" ? "u_adapted" : "u_matched")}</span>`;
   const kind = record.pitfall_kind ? `<span class="pit-kind">${t(`u_kind_${record.pitfall_kind}`)}</span> ` : "";

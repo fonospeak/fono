@@ -2,7 +2,8 @@ import { groupsFor, loadEspeak, VOICES } from "../espeak/engine.js";
 import { createWebSpeech, stripMarkers } from "../speech/webspeech.js";
 import { LANGUAGES, PHONEMIZED_LANGUAGES, formatBatch, processLines, textToVietifyTrace } from "../api.js";
 import { columnContent, columnSlice, createExplainer, ipaContent, ipaSlice } from "./explain-ui.js";
-import { loadGuide, stressRecord, wordSpans } from "./explain.js";
+import { loadGuide, recordsFor, stressRecord, wordSpans } from "./explain.js";
+import { createPractice, parseRoute, practiceFor } from "../practice/view.js";
 import { EXAMPLES, HINTED } from "./examples.js";
 import { scriptProblem } from "./scripts.js";
 import { dictionarySize, hasOriginalScript, stripMarks, isLoaded as scriptLoaded, needsDictionary, needsRomanization, romanize } from "../script/index.js";
@@ -28,6 +29,7 @@ const els = {
   langOptions: $("lang-options"), optionsBox: $("lang-options-box"), optionsSummary: $("lang-options-summary"),
   drop: $("drop"), flags: $("flags"), intro: $("intro"), introTry: $("intro-try"), introClose: $("intro-close"),
   install: $("install"), installHint: $("install-hint"), feedbackFoot: $("feedback-foot"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
+  tabs: $("tabs"), tabPractice: $("tab-practice"), tabMap: $("tab-map"),
 };
 
 function readJson(key) {
@@ -64,6 +66,7 @@ const state = {
   noteData: { warnings: [], errors: [] }, // what the last conversion found
   errorDetail: null, // the technical detail of the status error, shown in the notes box
   ilPlaying: null, // position of the sentence being read with its own button
+  tab: "map", // "practice" or "map"
   ilSelected: new Map(), // sentence number → the part of its source selected in the comparison (kept when a button click drops the selection)
 };
 
@@ -221,7 +224,23 @@ function ladderStrip(card) {
   listen.disabled = els.speak.disabled;
   listen.addEventListener("click", () => els.speak.click());
   strip.append(listen);
+  addPracticeButton(strip);
   return strip;
+}
+
+/** "🎙 Nói thử" after the strip (D3-B): the lesson item that is this text, else the text itself (English, S13), else the lesson of one of its sounds. */
+async function addPracticeButton(strip) {
+  const source = state.lastSource;
+  const trace = state.lastSingle?.trace;
+  if (!source || !trace) return;
+  const index = await loadGuide();
+  const ids = [...new Set(trace.ipa.units.flatMap((unit) => recordsFor(index, unit).map((r) => r.id)))];
+  const route = await practiceFor(source.language, source.original ?? source.text, ids);
+  if (!route || state.lastSource !== source) return;
+  const button = Object.assign(document.createElement("button"), { type: "button", textContent: `🎙 ${t(route.text != null || route.item != null ? "practice_try" : "practice_try_lesson")}` });
+  button.dataset.step = "practice";
+  button.addEventListener("click", () => setTab("practice", route));
+  strip.append(" → ", button);
 }
 
 // ---- feedback: a GitHub issue filled in with the conversion; nothing is sent until the visitor submits it ----
@@ -254,6 +273,36 @@ function renderStaticText() {
   if (state.statusKey) setStatus(state.statusKey, state.statusValues, state.statusIsError);
   renderInputHelp();
   rerenderResults();
+  if (state.tab === "practice") practice.rerender();
+}
+
+// ---- tabs: Luyện nói | Tra âm (D2-B) ----------------------------------------------
+const practice = createPractice(els.tabPractice, {
+  t, store,
+  ui: () => state.ui,
+  languageName: (code) => LANGUAGE_NAMES[state.ui][code],
+  modeLabel: (mode) => modeLabel(mode),
+  async mapFor(text, language) {
+    await ensureEngine(language, text);
+    const trace = textToVietifyTrace(text, language, state.engine, {});
+    return { ipa: trace.ipa.text, native: trace.native.text, close: trace.close.text, trace: { units: trace.ipa.units, native: trace.native, close: trace.close } };
+  },
+  speak: (text, language) => { stopSpeech(); speakText(text, language); },
+  canSpeak: (language, text) => canSpeakIn(language, text),
+  openGuide: (file, anchor) => openGuide(file, anchor),
+  setHash(hash) { try { history.replaceState(null, "", hash); } catch { /* not allowed here */ } },
+});
+
+function setTab(tab, route = null) {
+  state.tab = tab;
+  store.set("vietify.tab", tab);
+  els.tabPractice.hidden = tab !== "practice";
+  els.tabMap.hidden = tab !== "map";
+  for (const button of els.tabs.querySelectorAll("[data-tab]")) button.setAttribute("aria-selected", String(button.dataset.tab === tab));
+  stopSpeech();
+  if (tab !== "practice") practice.leave();
+  if (tab === "practice") practice.show(route);
+  else syncHash();
 }
 
 function renderFlags() {
@@ -709,6 +758,7 @@ function refreshResults() {
 
 // ---- the link ----------------------------------------------------------------
 function syncHash() {
+  if (state.tab === "practice") return; // the practice tab keeps its own link
   const source = state.lastSource;
   const hash = source && !source.file ? encodeHash({ language: source.language, text: source.original ?? source.text, options: source.options }) : "";
   try { history.replaceState(null, "", hash || `${location.pathname}${location.search}`); } catch { /* not allowed here */ }
@@ -1059,6 +1109,10 @@ els.uiLanguage.addEventListener("change", () => {
   renderStaticText();
 });
 els.convert.addEventListener("click", convert);
+els.tabs.addEventListener("click", (event) => {
+  const tab = event.target.closest("[data-tab]")?.dataset.tab;
+  if (tab && tab !== state.tab) setTab(tab);
+});
 els.text.addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); convert(); } });
 els.language.addEventListener("change", () => { renderFlags(); stopSpeech(); updateSpeakButton(); renderOptions(); renderInputHelp(); store.set("vietify.lang", currentLanguage()); preloadEngine(); refreshResults(); });
 els.speak.addEventListener("click", toggleSpeech);
@@ -1162,6 +1216,10 @@ setStatus("ready");
 // connection, not for a language eSpeak does not read), or when a conversion needs them
 preloadEngine();
 if (shared) convert();
+// a practice link opens the practice tab; a shared conversion the map; else the tab of the last visit (the map at first:
+// practice stays the second tab while it is "Thử nghiệm", P1-B)
+const practiceRoute = parseRoute(location.hash);
+setTab(practiceRoute ? "practice" : !shared && store.get("vietify.tab") === "practice" ? "practice" : "map", practiceRoute);
 
 // keep the engine and the page for the next visit, and offline
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});

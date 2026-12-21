@@ -375,7 +375,24 @@
     "summary": "θ (<em>think</em>) nghe gần <code>th</code>, <code>t</code> hoặc <code>x</code>; ð (<em>this</em>) gần <code>đ</code>, <code>d</code> hoặc <code>z</code>. Sát âm giữ <code>θ ð</code>, Thuần Việt viết <code>th</code>, <code>đ</code>.",
     "anchor": "en-101",
     "pitfall_kind": "sound",
-    "pitfall": "θ thành <code>th</code> hoặc <code>x</code> (<em>think</em> thành \"thinh\", \"xinh\"), ð thành <code>d</code> hoặc <code>đ</code> (<em>this</em> thành \"dít\")."
+    "pitfall": "θ thành <code>th</code> hoặc <code>x</code> (<em>think</em> thành \"thinh\", \"xinh\"), ð thành <code>d</code> hoặc <code>đ</code> (<em>this</em> thành \"dít\").",
+    "pairs": [
+     [
+      "θ",
+      [
+       "tʰ",
+       "s"
+      ]
+     ],
+     [
+      "ð",
+      [
+       "z",
+       "j",
+       "ɗ"
+      ]
+     ]
+    ]
    },
    "EN-102": {
     "title": "EN-102 · Âm sh, zh và j: ʃ ʒ dʒ",
@@ -383,7 +400,22 @@
     "summary": "ʃ (<em>ship</em>) giống <code>s</code> trong giọng miền Nam; ʒ (<em>vision</em>) và dʒ (<em>judge</em>) gần <code>gi</code>, <code>z</code> hoặc <code>ch</code>. ʃ viết <code>sh</code>; ʒ, dʒ Sát âm giữ ký hiệu gốc, Thuần Việt viết <code>gi</code> (cuối từ thì viết <code>ch</code>).",
     "anchor": "en-102",
     "pitfall_kind": "sound",
-    "pitfall": "ʃ thành <code>x</code> (<em>she</em> nghe như <em>see</em>); dʒ thành <code>gi</code> hoặc <code>z</code> kiểu miền Bắc (<em>job</em> thành \"zóp\")."
+    "pitfall": "ʃ thành <code>x</code> (<em>she</em> nghe như <em>see</em>); dʒ thành <code>gi</code> hoặc <code>z</code> kiểu miền Bắc (<em>job</em> thành \"zóp\").",
+    "pairs": [
+     [
+      "ʃ",
+      [
+       "s"
+      ]
+     ],
+     [
+      "dʒ",
+      [
+       "z",
+       "j"
+      ]
+     ]
+    ]
    },
    "EN-103": {
     "title": "EN-103 · Âm r tiếng Anh",
@@ -391,7 +423,15 @@
     "summary": "ɹ đầu tiếng viết <code>r</code> ở cả hai chế độ. Người miền Nam đọc <code>r</code> gần với ɹ, người miền Bắc lại đọc thành <code>z</code>.",
     "anchor": "en-103",
     "pitfall_kind": "sound",
-    "pitfall": "đọc <code>r</code> như <code>z</code> (<em>right</em> thành \"zai\") ."
+    "pitfall": "đọc <code>r</code> như <code>z</code> (<em>right</em> thành \"zai\") .",
+    "pairs": [
+     [
+      "ɹ",
+      [
+       "z"
+      ]
+     ]
+    ]
    },
    "EN-104": {
     "title": "EN-104 · Âm ʌ (như trong *cut*)",
@@ -399,7 +439,15 @@
     "summary": "ʌ (<em>cut</em>, <em>up</em>) nghe giữa <code>â</code> và <code>ơ</code>: viết <code>â</code>; riêng tiếng chỉ có mình nguyên âm này (<em>uh</em>) thì viết <code>ơ</code>.",
     "anchor": "en-104",
     "pitfall_kind": "sound",
-    "pitfall": "đọc chữ <code>u</code> trong <em>cut</em>, <em>but</em> theo mặt chữ thành <code>u</code> (<em>but</em> thành \"bút\")."
+    "pitfall": "đọc chữ <code>u</code> trong <em>cut</em>, <em>but</em> theo mặt chữ thành <code>u</code> (<em>but</em> thành \"bút\").",
+    "pairs": [
+     [
+      "ʌ",
+      [
+       "u"
+      ]
+     ]
+    ]
    },
    "EN-105": {
     "title": "EN-105 · Nguyên âm đôi tiếng Việt không có",
@@ -415,7 +463,16 @@
     "summary": "æ (<em>cat</em>) nằm giữa <code>a</code> và <code>e</code>: Sát âm viết <code>ae</code>, Thuần Việt viết <code>a</code>. ɑ, ɐ viết <code>a</code>; ɒ (giọng Anh) viết <code>o</code>.",
     "anchor": "en-106",
     "pitfall_kind": "sound",
-    "pitfall": "æ thành <code>a</code> hoặc <code>e</code>, nên <em>bad</em> và <em>bed</em> nghe giống nhau."
+    "pitfall": "æ thành <code>a</code> hoặc <code>e</code>, nên <em>bad</em> và <em>bed</em> nghe giống nhau.",
+    "pairs": [
+     [
+      "æ",
+      [
+       "a",
+       "e"
+      ]
+     ]
+    ]
    },
    "EN-110": {
     "title": "EN-110 · Âm cuối tiếng Việt không có",
@@ -447,7 +504,15 @@
     "summary": "ɾ (<code>t</code>, <code>d</code> giữa hai nguyên âm kiểu Mỹ, như <em>water</em>) viết là <code>đ</code>. <code>l n m</code> tự đứng thành tiếng thì viết thêm <code>ơ</code> + phụ âm.",
     "anchor": "en-113",
     "pitfall_kind": "sound",
-    "pitfall": "đọc <code>t</code> giữa hai nguyên âm kiểu Mỹ thành <code>t</code> bật rõ (<em>water</em> thành \"uô-tơ\")."
+    "pitfall": "đọc <code>t</code> giữa hai nguyên âm kiểu Mỹ thành <code>t</code> bật rõ (<em>water</em> thành \"uô-tơ\").",
+    "pairs": [
+     [
+      "ɾ",
+      [
+       "t"
+      ]
+     ]
+    ]
    },
    "EN-114": {
     "title": "EN-114 · Bật hơi, trọng âm, độ dài",
@@ -455,7 +520,27 @@
     "summary": "<code>t</code> bật hơi ở đầu tiếng được nhấn và phiên âm là <code>th</code> (<em>tin</em> thành <code>thin</code>, còn <em>stop</em> vẫn là <code>t</code>). Tiếng được nhấn viết HOA (EN-122); độ dài nguyên âm không được ghi.",
     "anchor": "en-114",
     "pitfall_kind": "sound",
-    "pitfall": "đọc <code>p t k</code> đầu tiếng được nhấn không bật hơi, nên <em>pin</em> nghe như <em>bin</em>."
+    "pitfall": "đọc <code>p t k</code> đầu tiếng được nhấn không bật hơi, nên <em>pin</em> nghe như <em>bin</em>.",
+    "pairs": [
+     [
+      "pʰ",
+      [
+       "p"
+      ]
+     ],
+     [
+      "tʰ",
+      [
+       "t"
+      ]
+     ],
+     [
+      "kʰ",
+      [
+       "k"
+      ]
+     ]
+    ]
    },
    "EN-115": {
     "title": "EN-115 · Vần có `i/u` cuối không đi với phụ âm cuối",
@@ -471,7 +556,15 @@
     "summary": "tiếng Việt không có <code>l</code> cuối. Gần nhất là <code>n</code> cuối (nhiều người nghe như vậy), hoặc kéo thành <code>u/o</code>. Sát âm giữ <code>l</code>, Thuần Việt viết thêm <code>lơ</code>.",
     "anchor": "en-116",
     "pitfall_kind": "sound",
-    "pitfall": "l cuối thành <code>n</code> (<em>bell</em> thành \"ben\") hoặc bị bỏ luôn (<em>call</em> thành \"co\")."
+    "pitfall": "l cuối thành <code>n</code> (<em>bell</em> thành \"ben\") hoặc bị bỏ luôn (<em>call</em> thành \"co\").",
+    "pairs": [
+     [
+      "l",
+      [
+       "n"
+      ]
+     ]
+    ]
    },
    "EN-117": {
     "title": "EN-117 · Nguyên âm đôi trước âm ơ",

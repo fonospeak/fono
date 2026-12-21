@@ -4,7 +4,7 @@
 
 Sources
   - the guide pages (Vietnamese Markdown, one per language, plus chung.md and tieng-viet.md);
-  - the decision records of ../vietify/devDoc/decision/*.md, for three things the guide must not
+  - the decision records of ../vietify/decision/*.md, for three things the guide must not
     copy by hand: the `Covers:` lines (which IPA each record explains), the `Examples:` (shown
     under each section, they are tested by the Python suite) and the record status;
   - the rule tables of the Python package, for the summary table of each language.
@@ -32,7 +32,7 @@ from vietify.rules import get_rules  # noqa: E402
 
 SRC = root / "userGuide" / "phoneme_mapping"
 OUT = root / "public" / "guide"
-DECISIONS = repo / "devDoc" / "decision"
+DECISIONS = repo / "decision"
 
 # page -> (decision files, rule-table language or None, title)
 PAGES = {
@@ -108,10 +108,35 @@ PITFALL = "**Người Việt hay đọc sai:**"
 FIX = "**Sửa:**"
 # the kind tag after PITFALL: a spelling trap Vietify's letters remove, or a sound Vietnamese lacks
 PITFALL_KINDS = {"{chữ}": ("letter", "Lỗi mặt chữ · khỏi lo"), "{âm}": ("sound", "Âm tiếng Việt không có · tập dần")}
+# optional pair tag right after the kind tag: `{pair: θ>tʰ,s; ð>z,ɗ}` = groups `target>sub1,sub2` split by `;`,
+# IPA as in the Covers lines (target must be one of the record's Covers symbols); read by drills/lessons
+PAIR_TAG = re.compile(r"\{pair:([^{}]*)\}")
 
 
-def pitfall_of(code, rid, text):
-    """(kind, inline HTML) of the record's 'Người Việt hay đọc sai' sentence (up to 'Sửa:'), or None."""
+def parse_pairs(code, rid, rest, record):
+    """(rest without the pair tag, [[target, [substitutes]], ...]); fails on a malformed tag or target not in Covers."""
+    match = PAIR_TAG.search(rest)
+    if match is None:
+        if "{pair" in rest:
+            fail(f"{code}: pitfall of {rid} has a malformed pair tag")
+        return rest, []
+    rest = (rest[:match.start()] + rest[match.end():]).strip()
+    allowed = {s for symbols in (record["covers"] if record else {}).values() for s in symbols}
+    pairs = []
+    for group in match.group(1).split(";"):
+        target, arrow, subs = group.partition(">")
+        target, subs = target.strip(), [x.strip() for x in subs.split(",")]
+        if not arrow or not target or not all(subs) or " " in target or any(" " in x for x in subs):
+            fail(f"{code}: pitfall of {rid}: malformed pair group {group.strip()!r} (want target>sub1,sub2)")
+        elif record is not None and target not in allowed:
+            fail(f"{code}: pitfall of {rid}: pair target {target!r} is not in the Covers of {rid}")
+        else:
+            pairs.append([target, subs])
+    return rest, pairs
+
+
+def pitfall_of(code, rid, text, record=None):
+    """(kind, inline HTML, pairs) of the record's 'Người Việt hay đọc sai' sentence (up to 'Sửa:'), or None."""
     line = next((l for l in text if l.startswith(PITFALL)), None)
     if line is None:
         return None
@@ -120,14 +145,16 @@ def pitfall_of(code, rid, text):
     if tag is None:
         fail(f"{code}: pitfall of {rid} needs a kind tag {' or '.join(PITFALL_KINDS)} after '{PITFALL}'")
         return None
-    sentence = rest[len(tag):].split(FIX)[0].strip()
+    rest, pairs = parse_pairs(code, rid, rest[len(tag):].strip(), record)
+    sentence = rest.split(FIX)[0].strip()
     if len(sentence) > 240:
         fail(f"{code}: pitfall of {rid} is {len(sentence)} characters (max 240)")
-    return PITFALL_KINDS[tag][0], inline(sentence)
+    return PITFALL_KINDS[tag][0], inline(sentence), pairs
 
 
 def inline(text):
     """Inline Markdown (code, bold, italic, links) -> HTML."""
+    text = PAIR_TAG.sub("", text)
     text = html.escape(text, quote=False)
     for tag, (kind, label) in PITFALL_KINDS.items():
         text = text.replace(tag, f'<span class="pit-kind {kind}">{label}</span>')
@@ -329,9 +356,12 @@ def build_page(code, index):
             guide["records"][rid] = {
                 "title": heading, "cls": cls, "summary": inline(summary), "anchor": anchor,
             }
-            pitfall = pitfall_of(code, rid, text)
+            pitfall = pitfall_of(code, rid, text, records.get(rid))
             if pitfall:
-                guide["records"][rid]["pitfall_kind"], guide["records"][rid]["pitfall"] = pitfall
+                entry = guide["records"][rid]
+                entry["pitfall_kind"], entry["pitfall"], pairs = pitfall
+                if pairs:
+                    entry["pairs"] = pairs
         body.append(f"<h{level}{attrs}>{inline(heading)}{badge}</h{level}>")
         if rid and class_of(rid) == "adapted":
             body.append(f'<p class="note">{ADAPTED_NOTE}</p>')

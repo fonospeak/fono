@@ -44,3 +44,47 @@ with its font TwemojiCountryFlags.woff2, whose flag art comes from Twemoji
 CC-BY 4.0, https://creativecommons.org/licenses/by/4.0/); unmodified, LICENSE.md is in
 that folder. The font loads only on systems that cannot draw flag emoji (Windows) and is
 used only for the flags (CSS unicode-range).
+
+vendor/pronunciada@1.4.0/ is the on-device scorer of Pronunciada
+(https://github.com/moglearn/pronunciada, Apache License 2.0). It scores a learner's
+recording in the browser; the audio never leaves the device. The scorer targets in
+practice/*.json are made offline with the Python package pronunciada 1.4.1 (tools/make_targets.py).
+js/practice/text/ is a JavaScript port of Pronunciada 1.4.1's text front-ends for English, French,
+Spanish, Italian, Portuguese (Brazil), Russian and German (pronunciada/text/_eu_common.py, _eu_base.py,
+_eu_lts.py, en.py, fr.py, es.py, it.py, pt.py, ru.py, de.py, numbers.py and core.phones_for, r20.py number
+readings; Apache License 2.0). CHANGED: translated from Python to JavaScript; tools/port_check.py checks it
+gives the same targets. The files in practice/lex/ are Pronunciada's lexicons, copied unchanged:
+  en.tsv.gz, en_lts.tsv.gz        CMUdict (BSD-2-Clause-style, (C) 1993-2015 Carnegie Mellon University)
+  de.tsv.gz, de_lts.tsv.gz        ipa-dict "de" (open-dict-data/ipa-dict, MIT License)
+  fr.tsv.gz, fr_lts.tsv.gz        ipa-dict "fr_FR" (MIT License)
+  es_words.txt.gz                 word list of ipa-dict "es_MX" (MIT License)
+  it.tsv.gz, it_lts.tsv.gz        WikiPron "ita_latn_broad" (Wiktionary contributors, CC BY-SA 4.0)
+  pt.tsv.gz                       WikiPron "por_latn_bz_broad" (Wiktionary contributors, CC BY-SA 4.0)
+  ru.tsv.gz, ru_stress.tsv.gz     WikiPron "rus_cyrl_narrow" (Wiktionary contributors, CC BY-SA 4.0)
+  ru_stress_fix.tsv.gz            corrections of ru.tsv.gz from silero-stress (MIT), CC BY-SA 4.0
+  ru_stress_extra.tsv.gz, ru_vowels.json   made by the Pronunciada project (Apache License 2.0; inputs FLEURS CC BY 4.0, Common Voice CC0)
+The it, pt and ru files (it.tsv.gz, it_lts.tsv.gz, pt.tsv.gz, ru.tsv.gz, ru_stress.tsv.gz, ru_stress_fix.tsv.gz)
+are share-alike data under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode), extracted with
+WikiPron (Lee et al., LREC 2020, https://github.com/CUNY-CL/wikipron) from English Wiktionary
+(https://en.wiktionary.org); they keep that licence and attribution. Their sources and licences are listed in
+Pronunciada's data/lex/LICENSE.txt and SOURCES-eu.txt.
+The notices below are those of Pronunciada's NOTICE file, which this use requires.
+
+  Acoustic model (downloaded at first use when you open the practice view, not part of this
+  site): ZIPA, anyspeech/zipa-small-crctc-500k, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+  Zhu et al., "ZIPA: A family of efficient models for multilingual phone recognition",
+  github.com/lingjzhu/zipa. The file loaded is Pronunciada's quantized copy (models/model.onnx of the
+  Hugging Face Space kimitonatsu/pronunciada):
+  CHANGED from the original ZIPA model.onnx (quantized and converted by Pronunciada: weights stored in
+  4, 8 or 16 bits, six identical tables merged). The changed copy is CC BY 4.0 with the same attribution.
+
+  Language data downloaded with the scorer (pronunciada-<language>.bin): the Italian, Portuguese and
+  Russian files derive from WikiPron / Wiktionary (attribution: "Wiktionary contributors") and the
+  output adapters for them are adaptations of that data. These files are licensed CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/); share-alike applies: anyone who redistributes
+  them or a modified version must keep the CC BY-SA license and this attribution. It does not reach
+  the code of this site. The English and French data derive from CMUdict (BSD-2-Clause-style,
+  (C) Carnegie Mellon University) and ipa-dict (MIT). The other language files are Apache-2.0.
+
+  The scorer binary contains ONNX Runtime (MIT, (C) Microsoft Corporation) and
+  kaldi-native-fbank (Apache-2.0), which bundles KISS FFT (BSD-3-Clause, (C) Mark Borgerding).

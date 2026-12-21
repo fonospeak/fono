@@ -7,17 +7,20 @@
   "license": "GPL-3.0-or-later",
   "scripts": {
     "test": "node --test \"test/*.test.js\"",
-    "serve": "python3 -m http.server 8080 --directory public",
+    "serve": "python3 -m http.server 8080 --bind 127.0.0.1 --directory public",
     "build:wasm": "wasm/build.sh",
     "export:rules": "python3 tools/export_rules.py",
     "export:golden": "python3 tools/make_golden.py",
+    "build:targets": "python3 tools/make_targets.py",
+    "port:check": "python3 tools/port_check.py",
+    "port:copy": "python3 tools/port_check.py --copy",
     "build:guide": "python3 tools/build_guide.py",
     "lint:guide": "node tools/guide_coverage.mjs",
     "test:browser": "node tools/smoke.mjs",
     "og:image": "node tools/og-image.mjs",
     "vendor": "node tools/vendor.mjs",
-    "vendor:dict": "node tools/dict-asset.mjs fetch",
-    "pack:dict": "node tools/dict-asset.mjs pack"
+    "vendor:assets": "node tools/assets.mjs fetch dict && node tools/assets.mjs fetch scorer && node tools/assets.mjs fetch lex",
+    "pack:assets": "node tools/assets.mjs pack dict && node tools/assets.mjs pack scorer && node tools/assets.mjs pack lex"
   },
   "devDependencies": {
     "puppeteer-core": "^25.19.0"
@@ -25,6 +28,7 @@
   "dependencies": {
     "country-flag-emoji-polyfill": "0.1.10",
     "kuromoji": "0.1.2",
-    "pinyin-pro": "3.29.5"
+    "pinyin-pro": "3.29.5",
+    "pronunciada": "1.4.0"
   }
 }

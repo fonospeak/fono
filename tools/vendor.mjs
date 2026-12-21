@@ -13,6 +13,8 @@ const LIBRARIES = {
   // and the notices the licence asks for
   // flag emoji on Windows, which has none: the font loads only where flags do not render
   "country-flag-emoji-polyfill": [["dist/index.mjs", "index.mjs"], ["dist/TwemojiCountryFlags.woff2", "TwemojiCountryFlags.woff2"], ["LICENSE.md", "LICENSE.md"]],
+  // on-device pronunciation scorer: the loader and its wasm (the wasm is git-ignored, a release asset: tools/assets.mjs); the model and language files are downloaded by public/js/practice/scorer.js
+  pronunciada: [["index.mjs", "index.mjs"], ["pronunciada-module.mjs", "pronunciada-module.mjs"], ["pronunciada-module.wasm", "pronunciada-module.wasm"], ["LICENSE", "LICENSE"], ["NOTICE", "NOTICE"]],
   kuromoji: [["build/kuromoji.js", "kuromoji.js"], ["dict", "dict"], ["LICENSE-2.0.txt", "LICENSE-2.0.txt"], ["NOTICE.md", "NOTICE.md"]],
 };
 

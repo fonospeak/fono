@@ -6,12 +6,12 @@ import { textToVietifyTrace } from "../public/js/api.js";
 import { guideOf, unitKeys } from "../public/js/ui/explain.js";
 import { getEngine } from "../test/helpers.js";
 
-const decisions = new URL("../../vietify/devDoc/decision/", import.meta.url);
+const decisions = new URL("../../vietify/decision/", import.meta.url);
 const index = JSON.parse(readFileSync(new URL("../public/guide/index.json", import.meta.url), "utf8"));
 const golden = JSON.parse(readFileSync(new URL("../test/golden.json", import.meta.url), "utf8"));
 const engine = await getEngine();
 
-const PREFIX = { EN: "en-us", FR: "fr", DE: "de", ES: "es-es", KO: "ko", RU: "ru", ZH: "ch", JA: "ja" };
+const PREFIX = { EN: "en-us", FR: "fr", DE: "de", ES: "es-es", KO: "ko", RU: "ru", ZH: "ch", JA: "ja", IT: "it", PT: "pt-pt", HI: "hi" };
 const only = new Set(process.argv.slice(2));
 
 // examples of the decision records: [language, input]
@@ -66,4 +66,20 @@ for (const [code, map] of missing) {
 for (const [code, guide] of Object.entries(index)) {
   const bare = Object.entries(guide.records).filter(([, record]) => record.cls === "adapted" && !record.pitfall).map(([id]) => id);
   if (bare.length) console.log(`\n${code}: ${bare.length} adapted records without a pitfall: ${bare.join(" ")}`);
+}
+
+// records with a pitfall line but no `{pair: ...}` tag: drills cannot be generated from them
+for (const [code, guide] of Object.entries(index)) {
+  const bare = Object.entries(guide.records).filter(([, record]) => record.pitfall && !record.pairs).map(([id]) => id);
+  if (bare.length) console.log(`\n${code}: ${bare.length} pitfalls without a pair tag: ${bare.join(" ")}`);
+}
+
+// pitfalls with no practice lesson (practice/lessons/<guide>.json; `no_lesson` gives the reason a record is left out)
+const lessonDir = new URL("../practice/lessons/", import.meta.url);
+for (const file of readdirSync(lessonDir).filter((name) => name.endsWith(".json"))) {
+  const code = file.replace(/\.json$/, "");
+  const source = JSON.parse(readFileSync(new URL(file, lessonDir), "utf8"));
+  const taught = new Set([...source.lessons.map((lesson) => lesson.record), ...Object.keys(source.no_lesson ?? {})]);
+  const missing = Object.entries(index[code]?.records ?? {}).filter(([id, record]) => record.pitfall && !taught.has(id)).map(([id]) => id);
+  console.log(missing.length ? `\n${code}: ${missing.length} pitfalls without a practice lesson: ${missing.join(" ")}` : `\n${code}: every pitfall has a practice lesson`);
 }

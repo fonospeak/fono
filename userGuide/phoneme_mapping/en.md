@@ -40,7 +40,7 @@ Có ba chữ khác với tiếng Anh: `d` viết `đ`, `f` viết `ph`, `s` vi�
 
 **Cách đọc:** thè đầu lưỡi ra giữa hai hàm răng rồi thổi hơi qua. ð cũng vậy nhưng cổ rung (đặt tay lên cổ sẽ thấy). `th` tiếng Việt chỉ bật hơi ra chứ không thổi hơi qua kẽ răng, nên chỉ gần đúng.
 
-**Người Việt hay đọc sai:** {âm} θ thành `th` hoặc `x` (*think* thành "thinh", "xinh"), ð thành `d` hoặc `đ` (*this* thành "dít"). **Sửa:** soi gương, phải thấy đầu lưỡi thò ra giữa hai hàm răng.
+**Người Việt hay đọc sai:** {âm} {pair: θ>tʰ,s; ð>z,j,ɗ} θ thành `th` hoặc `x` (*think* thành "thinh", "xinh"), ð thành `d` hoặc `đ` (*this* thành "dít"). **Sửa:** soi gương, phải thấy đầu lưỡi thò ra giữa hai hàm răng.
 
 ## EN-102 · Âm sh, zh và j: ʃ ʒ dʒ {#en-102}
 
@@ -48,7 +48,7 @@ Có ba chữ khác với tiếng Anh: `d` viết `đ`, `f` viết `ph`, `s` vi�
 
 **Cách đọc:** ʃ: chu môi ra, lưỡi lùi vào trong một chút rồi thổi hơi, như khi bạn "suỵt" bảo người khác im lặng. ʒ cũng vậy nhưng cổ rung. dʒ: đầu lưỡi chạm chân răng trên rồi bật ra thành ʒ, cổ rung.
 
-**Người Việt hay đọc sai:** {âm} ʃ thành `x` (*she* nghe như *see*); dʒ thành `gi` hoặc `z` kiểu miền Bắc (*job* thành "zóp"). **Sửa:** nhớ chu môi khi đọc ʃ; với dʒ, chạm lưỡi rồi mới bật ra.
+**Người Việt hay đọc sai:** {âm} {pair: ʃ>s; dʒ>z,j} ʃ thành `x` (*she* nghe như *see*); dʒ thành `gi` hoặc `z` kiểu miền Bắc (*job* thành "zóp"). **Sửa:** nhớ chu môi khi đọc ʃ; với dʒ, chạm lưỡi rồi mới bật ra.
 
 ## EN-103 · Âm r tiếng Anh {#en-103}
 
@@ -56,13 +56,13 @@ Có ba chữ khác với tiếng Anh: `d` viết `đ`, `f` viết `ph`, `s` vi�
 
 **Cách đọc:** cong đầu lưỡi lên về phía sau, không chạm vào đâu, môi hơi tròn. Đừng rung lưỡi (r rung là của tiếng Tây Ban Nha, tiếng Nga).
 
-**Người Việt hay đọc sai:** {âm} đọc `r` như `z` (*right* thành "zai") . **Sửa:** cong lưỡi lại, không để lưỡi chạm răng hay vòm miệng.
+**Người Việt hay đọc sai:** {âm} {pair: ɹ>z} đọc `r` như `z` (*right* thành "zai") . **Sửa:** cong lưỡi lại, không để lưỡi chạm răng hay vòm miệng.
 
 ## EN-104 · Âm ʌ (như trong *cut*) {#en-104}
 
 **Tóm tắt:** ʌ (*cut*, *up*) nghe giữa `â` và `ơ`: viết `â`; riêng tiếng chỉ có mình nguyên âm này (*uh*) thì viết `ơ`.
 
-**Người Việt hay đọc sai:** {âm} đọc chữ `u` trong *cut*, *but* theo mặt chữ thành `u` (*but* thành "bút"). **Sửa:** ʌ là âm giữa `â` và `ơ`, miệng mở vừa: *but* gần "bất", *cut* gần "cất".
+**Người Việt hay đọc sai:** {âm} {pair: ʌ>u} đọc chữ `u` trong *cut*, *but* theo mặt chữ thành `u` (*but* thành "bút"). **Sửa:** ʌ là âm giữa `â` và `ơ`, miệng mở vừa: *but* gần "bất", *cut* gần "cất".
 
 ## EN-105 · Nguyên âm đôi tiếng Việt không có {#en-105}
 
@@ -76,7 +76,7 @@ Có ba chữ khác với tiếng Anh: `d` viết `đ`, `f` viết `ph`, `s` vi�
 
 **Cách đọc:** æ: há miệng rộng như đọc `a` nhưng kéo môi sang hai bên như đọc `e`.
 
-**Người Việt hay đọc sai:** {âm} æ thành `a` hoặc `e`, nên *bad* và *bed* nghe giống nhau. **Sửa:** hạ hàm xuống thấp hơn khi đọc `e`.
+**Người Việt hay đọc sai:** {âm} {pair: æ>a,e} æ thành `a` hoặc `e`, nên *bad* và *bed* nghe giống nhau. **Sửa:** hạ hàm xuống thấp hơn khi đọc `e`.
 
 ## EN-110 · Âm cuối tiếng Việt không có {#en-110}
 
@@ -102,7 +102,7 @@ Tiếng Việt cũng từng vay từ tiếng Pháp như vậy (*ga* từ *gare*)
 
 **Tóm tắt:** ɾ (`t`, `d` giữa hai nguyên âm kiểu Mỹ, như *water*) viết là `đ`. `l n m` tự đứng thành tiếng thì viết thêm `ơ` + phụ âm.
 
-**Người Việt hay đọc sai:** {âm} đọc `t` giữa hai nguyên âm kiểu Mỹ thành `t` bật rõ (*water* thành "uô-tơ"). **Sửa:** giọng Mỹ chạm đầu lưỡi thật nhanh lên lợi, nghe gần `đ`: *water* gần "uo-đơ".
+**Người Việt hay đọc sai:** {âm} {pair: ɾ>t} đọc `t` giữa hai nguyên âm kiểu Mỹ thành `t` bật rõ (*water* thành "uô-tơ"). **Sửa:** giọng Mỹ chạm đầu lưỡi thật nhanh lên lợi, nghe gần `đ`: *water* gần "uo-đơ".
 
 ## EN-114 · Bật hơi, trọng âm, độ dài {#en-114}
 
@@ -110,7 +110,7 @@ Tiếng Việt cũng từng vay từ tiếng Pháp như vậy (*ga* từ *gare*)
 
 Tiếng Việt có đúng âm [tʰ] này, nên `th` là chữ đúng nhất.
 
-**Người Việt hay đọc sai:** {âm} đọc `p t k` đầu tiếng được nhấn không bật hơi, nên *pin* nghe như *bin*. **Sửa:** đặt tay trước miệng, đọc *pin*, *tin*, *kin* phải thấy hơi phả ra; `t` bật hơi chính là `th` tiếng Việt.
+**Người Việt hay đọc sai:** {âm} {pair: pʰ>p; tʰ>t; kʰ>k} đọc `p t k` đầu tiếng được nhấn không bật hơi, nên *pin* nghe như *bin*. **Sửa:** đặt tay trước miệng, đọc *pin*, *tin*, *kin* phải thấy hơi phả ra; `t` bật hơi chính là `th` tiếng Việt.
 
 ## EN-115 · Vần có `i/u` cuối không đi với phụ âm cuối {#en-115}
 
@@ -124,7 +124,7 @@ Tiếng Việt có đúng âm [tʰ] này, nên `th` là chữ đúng nhất.
 
 **Cách đọc:** đầu lưỡi chạm chân răng trên, hơi thoát ra hai bên lưỡi. l cuối từ (như *bell*) đọc trầm, nghe như có chút `ư` lẫn vào.
 
-**Người Việt hay đọc sai:** {âm} l cuối thành `n` (*bell* thành "ben") hoặc bị bỏ luôn (*call* thành "co"). **Sửa:** cuối từ, đưa đầu lưỡi lên chạm chân răng trên và giữ ở đó.
+**Người Việt hay đọc sai:** {âm} {pair: l>n} l cuối thành `n` (*bell* thành "ben") hoặc bị bỏ luôn (*call* thành "co"). **Sửa:** cuối từ, đưa đầu lưỡi lên chạm chân răng trên và giữ ở đó.
 
 ## EN-117 · Nguyên âm đôi trước âm ơ {#en-117}
 

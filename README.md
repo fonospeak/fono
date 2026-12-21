@@ -14,6 +14,10 @@
 
 ---
 
+**Fono** is the new name of the web app: a pronunciation coach for Vietnamese speakers. The *Luyện nói* (practise speaking) tab lets you record a word, scores it on your device with the [Pronunciada](https://github.com/moglearn/pronunciada) WASM scorer, marks the words that pass or fail and shows the one weakest sound with its guide card. The *Tra âm* tab is the converter, the "Bản đồ âm" (sound map). Code, URLs and repository names keep "Vietify" for now.
+
+---
+
 ## 🌐 Web app — no install needed
 
 > **👉 [Open the web app](https://vietify-spelling.github.io/vietify-web/)**
@@ -117,15 +121,15 @@ Everything is plain static files: no server, no build step, no framework. The Py
 
 ```sh
 npm run serve        # http://localhost:8080  (needs http, not file://)
-npm test             # Node ≥ 22, no dependencies
+npm test             # Node ≥ 22; run npm run vendor:assets once first (the typed-text tests read the lexicons)
 npm run build:wasm   # rebuild the eSpeak engine (emsdk, autotools, espeak-ng 1.51 data)
-npm run vendor       # copy pinyin-pro and kuromoji (script + dictionary) from node_modules to public/vendor/ (after npm install; commit pinyin-pro and kuromoji.js, the dictionary is git-ignored)
-npm run vendor:dict  # fetch the 18 MB Japanese dictionary from the GitHub release (what the Pages workflow does); npm run pack:dict makes the release file
+npm run vendor       # copy pinyin-pro and kuromoji (script + dictionary) from node_modules to public/vendor/ (after npm install; commit pinyin-pro and kuromoji.js; the dictionary and the pronunciada wasm are git-ignored)
+npm run vendor:assets  # fetch the 18 MB Japanese dictionary, the 13 MB pronunciada wasm and its 10 MB lexicons from the GitHub releases (what the Pages workflow does); npm run pack:assets makes the release files
 npm run build:guide  # userGuide/phoneme_mapping/*.md + ../vietify decisions -> public/guide/
 npm run lint:guide   # sounds of the decision examples and the corpus that no record covers
 ```
 
-**The guide.** Each language page is written in Vietnamese in `userGuide/phoneme_mapping/<lang>.md`: one `## FR-103 · title {#fr-103}` section per decision record with a one-line `**Tóm tắt:**` (shown in the hover card). What the build adds from the Python repo: the examples under each section (from the record's `Examples`), the summary table (from the rule tables), and which sounds a record explains (its `Covers:` line, GEN-019). After a decision changes: edit the record (and its `Covers:` line) in `../vietify/devDoc/decision/`, the section here, then `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
+**The guide.** Each language page is written in Vietnamese in `userGuide/phoneme_mapping/<lang>.md`: one `## FR-103 · title {#fr-103}` section per decision record with a one-line `**Tóm tắt:**` (shown in the hover card). What the build adds from the Python repo: the examples under each section (from the record's `Examples`), the summary table (from the rule tables), and which sounds a record explains (its `Covers:` line, GEN-019). After a decision changes: edit the record (and its `Covers:` line) in `../vietify/decision/`, the section here, then `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
 
 ---
 
@@ -138,6 +142,8 @@ Contributions, bug fixes and new ideas are welcome. Open an issue or a pull requ
 ## 📜 License
 
 **GPL-3.0-or-later** (the app bundles eSpeak NG and ports Vietify, both GPL). Based on [ipa-to-vie](https://github.com/vuadu/ipa-to-vie) by Rezza Inc. (MIT). See [`public/NOTICE.txt`](public/NOTICE.txt).
+
+**Credits:** pronunciation scoring in the practice view runs on-device with [Pronunciada](https://github.com/moglearn/pronunciada) (Apache-2.0; speech model ZIPA, CC BY 4.0). Details in [`public/NOTICE.txt`](public/NOTICE.txt).
 
 ---
 

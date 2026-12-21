@@ -1,0 +1,22 @@
+{
+  "lang": "en-us",
+  "lessons": [
+    {"id": "EN-101", "record": "EN-101", "title": {"vi": "Âm th: θ và ð", "en": "The th sounds: θ and ð"}, "items": ["think", "three", "this", "mother", "Thank you very much."]},
+    {"id": "EN-102", "record": "EN-102", "title": {"vi": "Âm sh, zh và j: ʃ ʒ dʒ", "en": "sh, zh and j: ʃ ʒ dʒ"}, "items": ["she", "ship", "job", "measure", "She just got a job."]},
+    {"id": "EN-103", "record": "EN-103", "title": {"vi": "Âm r tiếng Anh", "en": "The English r"}, "items": ["right", "red", "very", "sorry", "Read it right."]},
+    {"id": "EN-104", "record": "EN-104", "title": {"vi": "Âm ʌ (như trong cut)", "en": "The vowel ʌ (as in cut)"}, "items": ["cut", "but", "love", "money", "I love the sun."]},
+    {"id": "EN-105", "record": "EN-105", "title": {"vi": "Nguyên âm đôi: cake, go", "en": "Diphthongs: cake, go"}, "items": ["cake", "go", "name", "home", "I know the name."]},
+    {"id": "EN-106", "record": "EN-106", "title": {"vi": "Âm æ (bad khác bed)", "en": "The vowel æ (bad, not bed)"}, "items": ["bad", "cat", "man", "happy", "The black cat sat."]},
+    {"id": "EN-110", "record": "EN-110", "title": {"vi": "Âm cuối: cats, fixed", "en": "Final sounds: cats, fixed"}, "items": ["cats", "books", "fixed", "friends", "She likes cats."]},
+    {"id": "EN-111", "record": "EN-111", "title": {"vi": "Chữ r sau nguyên âm", "en": "r after a vowel"}, "items": ["car", "more", "bird", "here", "Park the car."]},
+    {"id": "EN-112", "record": "EN-112", "title": {"vi": "Phụ âm đi liền nhau: street", "en": "Consonant clusters: street"}, "items": ["street", "spring", "school", "class", "Stop at the street."]},
+    {"id": "EN-113", "record": "EN-113", "title": {"vi": "Âm t giữa hai nguyên âm: water", "en": "t between vowels: water"}, "items": ["water", "better", "city", "butter", "A little better."]},
+    {"id": "EN-114", "record": "EN-114", "title": {"vi": "Bật hơi p t k: pin khác bin", "en": "Aspirated p t k: pin, not bin"}, "items": ["pin", "time", "cold", "pay", "Take two cups."]},
+    {"id": "EN-115", "record": "EN-115", "title": {"vi": "Phụ âm cuối sau ai, ao: time, house", "en": "Finals after ai, ao: time, house"}, "items": ["time", "house", "nice", "like", "I like the house."]},
+    {"id": "EN-116", "record": "EN-116", "title": {"vi": "Chữ l ở cuối: bell, call", "en": "Final l: bell, call"}, "items": ["bell", "call", "feel", "people", "I feel well."]},
+    {"id": "EN-117", "record": "EN-117", "title": {"vi": "Nguyên âm đôi trước ơ: fire, our", "en": "Diphthong before ə: fire, our"}, "items": ["fire", "our", "hour", "tired", "Our fire is hot."]},
+    {"id": "EN-121", "record": "EN-121", "title": {"vi": "Phụ âm + w/y: queen, music", "en": "Consonant + w/y: queen, music"}, "items": ["queen", "music", "cute", "continue", "Continue the music."]},
+    {"id": "EN-122", "record": "EN-122", "title": {"vi": "Trọng âm: baNAna", "en": "Stress: baNAna"}, "items": ["banana", "computer", "important", "photograph", "It is important."]}
+  ],
+  "no_lesson": {"EN-118": "French words inside English: the English scorer expects an English reading, so it would mark the right (French) one."}
+}
