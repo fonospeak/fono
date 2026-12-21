@@ -18,7 +18,7 @@ const MASKABLE = ICON.replace('rx="14"', 'rx="0"').replace('font-size="40"', 'fo
 
 const OG = page(`
 <div class="card">
-  <div class="head">${ICON}<div><h1>Vietify</h1><p class="name">Bản đồ âm cho người Việt học ngoại ngữ</p></div></div>
+  <div class="head">${ICON}<div><h1>Fono</h1><p class="name">Luyện phát âm ngoại ngữ cho người Việt</p></div></div>
   <table>
     <tr><td class="word" rowspan="3">think</td><td class="step">① Thuần Việt</td><td class="out">thinh-cơ</td></tr>
     <tr><td class="step">② Sát âm</td><td class="out">θinh-k</td></tr>

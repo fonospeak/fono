@@ -1,7 +1,7 @@
 {
-  "name": "Vietify · Bản đồ âm",
-  "short_name": "Vietify",
-  "description": "Bản đồ âm cho người Việt học ngoại ngữ: âm Việt nào gần nhất, chỗ nào khác, người Việt hay đọc sai ở đâu.",
+  "name": "Fono · Luyện phát âm",
+  "short_name": "Fono",
+  "description": "Luyện phát âm ngoại ngữ cho người Việt: nói thử, biết âm nào cần sửa, xem Bản đồ âm.",
   "lang": "vi",
   "start_url": "./",
   "scope": "./",
