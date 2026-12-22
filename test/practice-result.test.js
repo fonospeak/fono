@@ -18,8 +18,8 @@ const target = {
 const result = {
   prob: 0.6,
   words: [
-    { text: "think", prob: 0.31, phones: [{ ipa: "θ", prob: 0.12 }, { ipa: "ɪ", prob: 0.8 }, { ipa: "ŋ", prob: 0.7 }, { ipa: "k", prob: 0.4 }] },
-    { text: "it", prob: 0.9, phones: [{ ipa: "ɪ", prob: 0.9 }, { ipa: "t", prob: 0.95 }] },
+    { text: "think", prob: 0.31, score: 6.24, phones: [{ ipa: "θ", prob: 0.12 }, { ipa: "ɪ", prob: 0.8 }, { ipa: "ŋ", prob: 0.7 }, { ipa: "k", prob: 0.4 }] },
+    { text: "it", prob: 0.9, score: 9.96, phones: [{ ipa: "ɪ", prob: 0.9 }, { ipa: "t", prob: 0.95 }] },
   ],
 };
 
@@ -33,6 +33,10 @@ test("word marks: pass at 0.5, an omitted word fails, words found by character s
   assert.equal(wordMarks(omitted, target)[0].pass, false);
   // the input has an extra space: the span still finds the second word
   assert.deepEqual(wordMarks(result, target, "think it").map((w) => w.words), [[0], [1]]);
+});
+
+test("word marks carry the grade out of 100", () => {
+  assert.deepEqual(wordMarks(result, target).map((w) => w.score), [62, 100]);
 });
 
 test("the weakest sound is the lowest below the bar; none when all pass", () => {

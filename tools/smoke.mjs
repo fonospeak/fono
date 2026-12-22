@@ -752,7 +752,48 @@ await scenario("practice: Hindi has no 🎙 on the converter", async (page) => {
   assert.equal(await page.$('.ladder [data-step="practice"]'), null);
 });
 
+await scenario("the header fits a phone: no sideways scroll", async (page) => {
+  for (const width of [375, 320]) {
+    await page.setViewport({ width, height: 700 });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${width} px`);
+  }
+});
+
+await scenario("practice: the daily review goes through the items of the due sounds and ends with a summary", async (page) => {
+  await page.waitForSelector(".pr-review .btn");
+  assert.match(await text(page, ".pr-review"), /2 câu/);
+  await page.click(".pr-review .btn");
+  for (const n of [1, 2]) {
+    await page.waitForFunction((k) => document.querySelector(".pr-review")?.textContent.includes(`Câu ${k}/2`), {}, n);
+    assert.ok(await page.$(".pr-rec"), "the record button");
+    await page.click(".pr-review .linkish");
+  }
+  await page.waitForSelector(".pr-panel .pr-marks");
+  assert.match(await text(page, ".pr-panel .pr-marks"), /θ.*chưa nói/);
+}, `${base}#luyen`, {
+  before: (page) => page.evaluateOnNewDocument(() => {
+    localStorage.setItem("vietify.progress", JSON.stringify({ "en-us": { θ: { ipa: "θ", slot: "onset", stress: 1, miss: 2, hit: 0, last: 1 } } }));
+  }),
+});
+
 if (PRACTICE_FILES && PRACTICE_WAV) {
+  await scenario("practice: listen then repeat records by itself and draws both rhythms; a word opens to its sounds", async (page) => {
+    await page.waitForSelector(".pr-shadow:not([disabled])");
+    await page.click(".pr-shadow");
+    await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 }); // after the sample
+    await new Promise((resolve) => setTimeout(resolve, 2500));
+    await page.click(".pr-rec");
+    await page.waitForSelector(".pr-sentence", { timeout: 20000 });
+    assert.equal(await count(page, ".pr-sentence dd"), 3);
+    const heard = !(await tags(page, ".pr-score-num")).includes("–"); // times mean nothing when a word was not heard
+    if (heard) assert.equal(await count(page, ".pr-lane"), 2);
+    const last = "li:last-child > button.pr-score";
+    if (await page.$eval(last, (b) => b.getAttribute("aria-expanded")) !== "true") await page.click(last);
+    assert.equal(await text(page, ".pr-detail h4"), "much");
+    await page.click(last);
+    assert.equal(await page.$(".pr-detail"), null, "a second press closes it");
+  }, `${base}#luyen=en-us/EN-101/4`, { before: servePracticeFiles });
+
   await scenario("practice: a take is scored on the device and the result is drawn", async (page) => {
     await page.waitForSelector('.pr-item-row [data-item="0"]');
     await page.click('.pr-item-row [data-item="0"]');
@@ -761,16 +802,20 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 }); // download + load first
     await new Promise((resolve) => setTimeout(resolve, 2000));
     await page.click(".pr-rec");
-    await page.waitForFunction(() => document.querySelector(".pr-out details, .pr-status")?.textContent, { timeout: 20000 });
+    await page.waitForFunction(() => document.querySelector(".pr-out .pr-scores, .pr-status")?.textContent, { timeout: 20000 });
     const out = await page.$eval(".pr-panel", (node) => node.textContent);
     assert.doesNotMatch(out, /Could not|chưa chấm được|Không tải/, out);
     // replay buttons, then another strictness redraws the stored result without recording again
     await page.waitForSelector(".pr-replay [data-replay='own']");
     assert.ok(await page.$(".pr-replay [data-replay='voice']"), "browser voice button");
-    await page.$eval(".pr-details", (node) => { node.dataset.old = "1"; });
+    const grades = () => tags(page, ".pr-score-num");
+    const before = await grades();
+    assert.ok(before.length > 0 && before.every((n) => /^(\d{1,3}|–)$/u.test(n)), before.join());
+    await page.$eval(".pr-scores", (node) => { node.dataset.old = "1"; });
     await page.click('.pr-strict [data-strict="1"]');
-    await page.waitForFunction(() => document.querySelector(".pr-details") && !document.querySelector(".pr-details").dataset.old);
+    await page.waitForFunction(() => document.querySelector(".pr-scores") && !document.querySelector(".pr-scores").dataset.old);
     assert.equal(await page.$eval('.pr-strict [data-strict="1"]', (b) => b.getAttribute("aria-pressed")), "true");
+    assert.deepEqual(await grades(), before, "the grade does not move with the strictness");
     assert.doesNotMatch(await page.$eval(".pr-panel", (n) => n.textContent), /\+\d+\s?%/);
   }, `${base}#luyen=en-us/EN-101`, { before: servePracticeFiles });
 
@@ -780,8 +825,9 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 });
     await new Promise((resolve) => setTimeout(resolve, 2000));
     await page.click(".pr-rec");
-    await page.waitForSelector(".pr-out .pr-details", { timeout: 20000 });
+    await page.waitForSelector(".pr-out .pr-scores", { timeout: 20000 });
     assert.equal(await count(page, ".pr-prompt .w.ok, .pr-prompt .w.bad"), 2, "both typed words are marked");
+    assert.deepEqual(await tags(page, ".pr-score-word"), ["three", "trees"]);
     assert.ok(await count(page, ".pr-map .s.ok, .pr-map .s.bad") > 0, "map syllables are coloured (S14)");
   }, `${base}#luyen=en-us/~${encodeURIComponent("three trees")}/0`, { before: servePracticeFiles });
 

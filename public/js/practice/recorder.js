@@ -177,7 +177,7 @@ export function cutClip(take, startSec, endSec) {
 
 // ---- recording ---------------------------------------------------------------------
 
-async function to16k(samples, rate) {
+export async function to16k(samples, rate) {
   if (rate === SAMPLE_RATE) return samples;
   try {
     const buffer = new AudioBuffer({ length: samples.length, sampleRate: rate, numberOfChannels: 1 });

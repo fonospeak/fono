@@ -25,7 +25,8 @@ export function targetPhones(target) {
 const spansOf = (text) => [...text.matchAll(/\S+/gu)].map((m) => [m.index, m.index + m[0].length]);
 
 /**
- * One entry per scored word: { text, prob, pass, omitted, words } where `words` are the indexes of
+ * One entry per scored word: { text, prob, score, pass, omitted, words } where `score` is the grade to show
+ * (0 to 100, the same at every strictness; `prob`, which decides `pass`, is not) and `words` are the indexes of
  * the whitespace words of `text` its character span overlaps (P10: by span, not by position, so a
  * fused or split word still lands on the right input word).
  */
@@ -35,7 +36,8 @@ export function wordMarks(result, target, text = target?.text ?? "") {
     const [a, b] = target?.words?.[i]?.char_span ?? [0, 0];
     const words = spans.flatMap(([from, to], k) => (from < b && a < to ? [k] : []));
     const omitted = Boolean(word.omitted);
-    return { text: word.text, prob: word.prob, pass: !omitted && word.prob >= PASS, omitted, words };
+    const score = Math.round(word.score * 10); // the WASM build gives 0 to 10, Python 0 to 1
+    return { text: word.text, prob: word.prob, score, pass: !omitted && word.prob >= PASS, omitted, words };
   });
 }
 

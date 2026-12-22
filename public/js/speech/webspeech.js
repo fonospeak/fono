@@ -134,8 +134,11 @@ export function createWebSpeech(synth = globalThis.speechSynthesis, Utterance = 
 
     voiceFor(language) { return pickVoice(voices.length ? voices : synth.getVoices(), language, allowLocal); },
 
-    /** `onChunk(sentence)` is called before each piece is spoken, and with null at the end. */
-    async speak(text, language, onChunk = null) {
+    /**
+     * `onChunk(sentence)` is called before each piece is spoken, and with null at the end; `onEvent(type, char)`
+     * at the "start" and "end" of a piece and at each "word" (local voices only), `char` counted in the piece.
+     */
+    async speak(text, language, onChunk = null, onEvent = null) {
       const voice = this.voiceFor(language);
       if (!voice) throw new Error(`no network voice for ${language}`);
       const mine = ++session;
@@ -152,7 +155,11 @@ export function createWebSpeech(synth = globalThis.speechSynthesis, Utterance = 
         if (mine !== session) return; // stopped or replaced
         onChunk?.(utterance.sentence);
         await new Promise((resolve, reject) => {
-          utterance.onend = resolve;
+          if (onEvent) {
+            utterance.onstart = () => onEvent("start", 0);
+            utterance.onboundary = (event) => { if (event.name !== "sentence") onEvent("word", event.charIndex); };
+          }
+          utterance.onend = () => { onEvent?.("end", utterance.text.length); resolve(); };
           utterance.onerror = (event) => {
             // cancel() reports "canceled"/"interrupted": that is a stop, not a failure
             if (event?.error === "canceled" || event?.error === "interrupted") resolve();

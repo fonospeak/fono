@@ -291,6 +291,8 @@ const practice = createPractice(els.tabPractice, {
   },
   speak: (text, language) => { stopSpeech(); speakText(text, language); },
   canSpeak: (language, text) => canSpeakIn(language, text),
+  sample: (text, language) => playSample(text, language),
+  stopSpeech: () => stopSpeech(),
   openGuide: (file, anchor) => openGuide(file, anchor),
   setHash(hash) { try { history.replaceState(null, "", hash); } catch { /* not allowed here */ } },
 });
@@ -1010,8 +1012,9 @@ function stopSpeech() {
   setReading(null);
   if (state.speaking) { state.speaking = false; webSpeech.stop(); updateSpeakButton(); }
   if (!state.audio) return;
-  const { ctx, source } = state.audio;
+  const { ctx, source, onStop } = state.audio;
   state.audio = null;
+  onStop?.();
   try { source.onended = null; source.stop(); } catch { /* already stopped */ }
   ctx.close().catch(() => {});
   updateSpeakButton();
@@ -1037,7 +1040,8 @@ async function speakWithBrowser(text, language, track = false) {
   }
 }
 
-async function speakWithEspeak(text, language) {
+/** `onEnd` gets the audio when it was read to the end, null when it was stopped. True when it started. */
+async function speakWithEspeak(text, language, onEnd = null) {
   if (!engineReady(language, text)) {
     setStatus("loading_engine");
     try { await ensureEngine(language, text); } catch (error) { setStatus("engine_failed", { error: error.message }, true); return; }
@@ -1053,15 +1057,51 @@ async function speakWithEspeak(text, language) {
     const source = ctx.createBufferSource();
     source.buffer = buffer;
     source.connect(ctx.destination);
-    source.onended = stopSpeech;
-    state.audio = { ctx, source };
+    source.onended = () => { onEnd?.({ samples: channel.slice(), sampleRate }); stopSpeech(); };
+    state.audio = { ctx, source, onStop: () => onEnd?.(null) };
     source.start();
     updateSpeakButton();
     setStatus("speaking", { language: LANGUAGE_NAMES[state.ui][language] });
+    return true;
   } catch (error) {
     console.error(error);
     setStatus("speech_failed", { error: error.message }, true);
   }
+}
+
+/**
+ * Reads a sentence to its end for shadowing and tells what is known of its timing: { samples, sampleRate } from
+ * eSpeak, { seconds, events: [{ char, at }] } from a browser voice, null when it was stopped or could not be read.
+ */
+async function playSample(text, language) {
+  stopSpeech();
+  if (webSpeech.canSpeak(language)) {
+    const mine = ++speechRun;
+    state.speaking = true;
+    updateSpeakButton();
+    let start = 0;
+    let end = 0;
+    let pieces = 0;
+    const events = [];
+    try {
+      await webSpeech.speak(text, language, null, (type, char) => {
+        const now = performance.now() / 1000;
+        if (type === "start") { pieces++; start ||= now; }
+        else if (type === "end") end = now;
+        else events.push({ char, at: now - start });
+      });
+      if (mine !== speechRun || !state.speaking) return null;
+      return start && end ? { seconds: end - start, events: pieces === 1 ? events : [] } : {};
+    } catch (error) {
+      console.error(error);
+      if (mine !== speechRun || !(language in VOICES)) return null;
+    } finally {
+      if (mine === speechRun) { state.speaking = false; updateSpeakButton(); }
+    }
+  }
+  return new Promise((resolve) => {
+    speakWithEspeak(text, language, resolve).then((started) => { if (!started) resolve(null); });
+  });
 }
 
 /** Read aloud: the highlighted part (of the input, or of the sentence view) if there is one, else all the text; always the original text. */
