@@ -15,7 +15,7 @@ for (const lang of TEXT_LANGUAGES) {
 }
 
 test("loadFrontEnd: only the languages with a ported front-end", async () => {
-  assert.deepEqual(TEXT_LANGUAGES, ["en", "fr", "es", "it", "pt", "ru", "de", "ko"]);
+  assert.deepEqual(TEXT_LANGUAGES, ["en", "fr", "es", "it", "pt", "ru", "de", "ko", "zh"]);
   await assert.rejects(loadFrontEnd("ja"), RangeError);
 });
 
@@ -43,7 +43,7 @@ test("typed text: a route keeps any text (slashes, #, accents) and a sentence in
 test("typed text in a language with a text front-end but no lessons (S18)", async () => {
   const { freeText, practiceFor } = await import("../public/js/practice/view.js");
   assert.deepEqual(["en-us", "fr", "de", "es-419", "pt-br", "ru", "it", "ja", "ch", "ko", "hi"].map(freeText),
-    [true, true, true, true, true, true, true, false, false, true, false]);
+    [true, true, true, true, true, true, true, false, true, true, false]);
   assert.deepEqual(await practiceFor("fr", "Bonjour. Ça va ?"), { language: "fr", text: "Bonjour. Ça va ?", item: null });
   assert.equal(await practiceFor("ja", "konnichiwa"), null);
   assert.deepEqual(await practiceFor("ko", "\u1102\u1166"), { language: "ko", text: "네", item: 0 }, "loose jamo are put together");

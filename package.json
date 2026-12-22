@@ -12,6 +12,7 @@
     "export:rules": "python3 tools/export_rules.py",
     "export:golden": "python3 tools/make_golden.py",
     "build:targets": "python3 tools/make_targets.py",
+    "build:zh-data": "python3 tools/make_zh_data.py",
     "port:check": "python3 tools/port_check.py",
     "port:copy": "python3 tools/port_check.py --copy",
     "build:guide": "python3 tools/build_guide.py",
@@ -27,7 +28,9 @@
   },
   "dependencies": {
     "country-flag-emoji-polyfill": "0.1.10",
+    "jieba-wasm": "2.4.0",
     "kuromoji": "0.1.2",
+    "opencc-js": "1.4.2",
     "pinyin-pro": "3.29.5",
     "pronunciada": "1.4.0"
   }

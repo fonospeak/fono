@@ -9,6 +9,9 @@ const root = fileURLToPath(new URL("..", import.meta.url));
 // name -> [from, to] pairs, relative to the package and to the vendor folder
 const LIBRARIES = {
   "pinyin-pro": [["dist/esm", "."], ["LICENSE", "LICENSE"]],
+  // typed Chinese practice (public/js/practice/text/zh.js): word splitting, Traditional -> Simplified
+  "jieba-wasm": [["pkg/web/jieba_rs_wasm.js", "jieba_rs_wasm.js"], ["pkg/web/jieba_rs_wasm_bg.wasm", "jieba_rs_wasm_bg.wasm"], ["LICENSE", "LICENSE"]],
+  "opencc-js": [["dist/esm/t2cn.js", "t2cn.js"], ["LICENSE", "LICENSE"], ["THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.md"]],
   // the browser build, the dictionary (gzip files, 18 MB: loaded only when Japanese kanji are typed),
   // and the notices the licence asks for
   // flag emoji on Windows, which has none: the font loads only where flags do not render

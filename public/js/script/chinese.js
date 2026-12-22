@@ -1,7 +1,8 @@
 // Chinese characters -> pinyin text that the pinyin front end reads (inputs/pinyin). Web only (the
 // Python version reads pinyin only, ZH-Q11). pinyin-pro gives the reading of each character from
-// its dictionary of words (so 银行 is *háng*, 行走 is *xíng*); the words come from the browser's own
-// segmenter (`Intl.Segmenter`, no download). Design and open points: devDoc/hanzi_kana_input.md.
+// its dictionary of words (so 银行 is *háng*, 行走 is *xíng*); the words come from jieba, and Traditional
+// characters are read as their Simplified ones (hanzi.js). Without jieba (no network yet) the browser's own
+// segmenter (`Intl.Segmenter`) finds the words. Design and open points: devDoc/hanzi_kana_input.md.
 //
 // Conventions of the pinyin written here:
 // - tone marks, tones as they are written: pinyin-pro's own 一/不 sandhi is off, ZH-108 does it
@@ -15,6 +16,7 @@
 //   pinyin beside the characters is kept, other words (Latin names, kana) are left out, with a warning.
 
 import { FIXED_TONE, parseToken } from "../inputs/pinyin/parser.js";
+import { pinyinReader, segment, simplified } from "./hanzi.js";
 import { createWriter, droppedWarnings, newDropped, otherText } from "./text.js";
 
 const HAN_RUN = /\p{Script=Han}+/gu;
@@ -46,29 +48,11 @@ function wordSegmenter() {
   return segmenter;
 }
 
-/** [start, end) of each word of a run of characters (indexes of its code points); without a segmenter, each character. */
-function wordBounds(run) {
-  const count = [...run].length;
-  const seg = wordSegmenter();
-  if (!seg) return Array.from({ length: count }, (_, i) => [i, i + 1]);
-  const bounds = [];
-  let at = 0;
-  for (const { segment } of seg.segment(run)) {
-    const length = [...segment].length;
-    bounds.push([at, at + length]);
-    at += length;
-  }
-  return bounds;
-}
-
-/** One reading per character of the run, as pinyin-pro gives them in the context of the whole run. */
-function readings(run, lib, toneType) {
-  const options = { type: "array", toneType, toneSandhi: false, v: false };
-  const chars = [...run];
-  const all = lib.pinyin(run, options);
-  if (Array.isArray(all) && all.length === chars.length) return all;
-  return chars.map((char) => lib.pinyin(char, options)[0] ?? char); // a run the library counted differently
-}
+/** What reads a text while jieba and OpenCC are not there: the browser's words (without a segmenter, each character), characters as typed. */
+export const BROWSER_WORDS = {
+  cut: (text) => { const seg = wordSegmenter(); return seg ? Array.from(seg.segment(text), (part) => part.segment) : [...text]; },
+  simplify: (text) => text,
+};
 
 /** The apostrophe goes before a syllable that starts with a, e, o after another syllable. */
 const joinSyllables = (syllables, separator = (s) => (startsWithVowel(s) ? "'" : "")) => syllables.map((s, i) => (i ? separator(s) + s : s)).join("");
@@ -82,11 +66,13 @@ function parsesAs(text, count) {
  * The words of a run of characters: [{ src, rom }] where `rom` is the pinyin. A character with no
  * reading is left out, with a warning.
  */
-function romanizeRun(run, lib, warnings) {
+function romanizeRun(run, lib, { cut, simplify }, warnings) {
   const chars = [...run];
-  const marked = readings(run, lib, "symbol");
-  const numbered = readings(run, lib, "num");
-  const bounds = wordBounds(run);
+  const words = segment(simplified(chars, simplify).join(""), cut);
+  const numbered = pinyinReader(lib).read(words).map((syllable) => syllable.replace("v", "ü").replace("5", "0"));
+  const marked = numbered.map((syllable) => syllable && lib.convert(syllable));
+  let at = 0;
+  const bounds = words.map((word) => [at, at += [...word].length]);
   // a yi1 that is not 一 and a bu4 that is not 不 (衣, 部): ZH-108 must not change their tones
   chars.forEach((char, i) => {
     if ((numbered[i] === "yi1" && char !== "一") || (numbered[i] === "bu4" && char !== "不")) {
@@ -131,19 +117,19 @@ function romanizeRun(run, lib, warnings) {
 
   // 有点儿, 一会儿, 好玩儿 …: the erhua word joins the one character before it, so the written word is
   // the one ZH-112 knows for `zh.erhua=south` (youdianr, yihuir, haowanr)
-  const words = [];
+  const written = [];
   for (const word of all.filter((w) => w.parts.syllables.length)) {
-    const before = words.at(-1);
+    const before = written.at(-1);
     if (word.erhua && [...word.src].length === 2 && before && !before.erhua && ERHUA_PREFIXES.includes(before.src)) {
       before.src += word.src;
       before.erhua = true;
       before.parts.syllables.push(...word.parts.syllables);
       before.parts.numbers.push(...word.parts.numbers);
-    } else words.push(word);
+    } else written.push(word);
   }
 
   const done = [];
-  for (const word of words) {
+  for (const word of written) {
     // a character with no reading is left out (a rare character: pinyin-pro has none), with a warning
     const keep = word.parts.syllables.map((s) => PINYIN_LETTERS.test(s));
     if (keep.includes(false)) warnings.push(`no pinyin for ${[...word.src].filter((_, i) => !keep[i]).join("")}: left out`);
@@ -166,10 +152,11 @@ function isPinyin(word) {
 
 /**
  * Chinese text -> { text, tokens, warnings }: `text` is pinyin (words separated by a space, the
- * punctuation of the text kept), `tokens` is [{ src, rom }] for each word, `lib` is pinyin-pro.
+ * punctuation of the text kept), `tokens` is [{ src, rom }] for each word, `lib` is pinyin-pro,
+ * `words` is hanzi.js#loadWords.
  * Text that is not Chinese characters (pinyin typed beside them, Latin words) is kept.
  */
-export function romanizeHanzi(text, lib) {
+export function romanizeHanzi(text, lib, words = BROWSER_WORDS) {
   const source = text.normalize("NFKC");
   const warnings = [];
   const dropped = newDropped();
@@ -179,7 +166,7 @@ export function romanizeHanzi(text, lib) {
   let last = 0;
   for (const match of source.matchAll(HAN_RUN)) {
     writer.push(otherText(source.slice(last, match.index), dropped, isPinyin));
-    for (const word of romanizeRun(match[0], lib, warnings)) {
+    for (const word of romanizeRun(match[0], lib, words, warnings)) {
       writer.push(word.rom);
       tokens.push(word);
     }

@@ -7,6 +7,10 @@ import { PINYIN_PRO_URL, hasHan, loadPinyin, needsDictionary, needsRomanization,
 import { ER_SYLLABLE_WORDS, romanizeHanzi } from "../public/js/script/chinese.js";
 import { alignOriginal } from "../public/js/ui/align.js";
 import { interleaveRows } from "../public/js/ui/interleave.js";
+import { JIEBA_URL, OPENCC_URL } from "../public/js/script/hanzi.js";
+import { loadChineseWords } from "./helpers.js";
+
+const jieba = await loadChineseWords();
 
 const pinyin = async (text) => (await romanize(text, "ch")).text;
 
@@ -23,11 +27,15 @@ test("needs the pre-step only for Chinese characters under ch", () => {
   assert.equal(needsDictionary("ch", "你好"), false);
 });
 
-test("the vendored pinyin-pro is the version of package.json", () => {
+test("the vendored Chinese libraries are the versions of package.json", () => {
   const { dependencies } = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
   assert.ok(PINYIN_PRO_URL.includes(`pinyin-pro@${dependencies["pinyin-pro"]}/`), PINYIN_PRO_URL);
   assert.ok(existsSync(new URL(PINYIN_PRO_URL)), "run npm run vendor");
   assert.ok(existsSync(new URL("LICENSE", PINYIN_PRO_URL)));
+  for (const [name, url] of [["jieba-wasm", JIEBA_URL], ["opencc-js", OPENCC_URL]]) {
+    assert.ok(url.includes(`${name}@${dependencies[name]}/`), url);
+    assert.ok(existsSync(new URL(url)), "run npm run vendor");
+  }
 });
 
 test("a text with no characters gives null; the library loads once", async () => {
@@ -37,9 +45,30 @@ test("a text with no characters gives null; the library loads once", async () =>
 
 test("words, tone marks, punctuation", async () => {
   assert.equal(await pinyin("你好，世界！"), "nǐhǎo, shìjiè!");
-  assert.equal(await pinyin("银行行长重庆很重要"), "yínháng hángzhǎng chóngqìng hěn zhòngyào"); // 行 is read by its word
-  assert.equal(await pinyin("“你好”，他说。《红楼梦》很好看"), "“nǐhǎo”, tā shuō. “hónglóumèng” hěnhǎo kàn");
-  assert.equal(await pinyin("們說東京國語"), "mén shuō dōngjīng guóyǔ"); // traditional characters
+  assert.equal(await pinyin("银行行长重庆很重要"), "yínhánghángzhǎng chóngqìng hěn zhòngyào"); // 行 is read by its word; jieba has 银行行长 as one
+  assert.equal(await pinyin("“你好”，他说。《红楼梦》很好看"), "“nǐhǎo”, tā shuō. “hónglóumèng” hěn hǎokàn");
+  assert.equal(await pinyin("們說東京國語"), "men shuō dōngjīng guóyǔ"); // traditional characters
+});
+
+test("Traditional characters are read as the Simplified ones and shown as typed", async () => {
+  for (const [traditional, simple] of [["公車還有嗎", "公车还有吗"], ["我們為什麼喜歡", "我们为什么喜欢"], ["頭髮很乾淨", "头发很干净"], ["看著我", "看着我"]]) {
+    const r = await romanize(traditional, "ch");
+    assert.equal(r.text, await pinyin(simple));
+    assert.equal(r.tokens.map((token) => token.src).join(""), traditional);
+  }
+  assert.equal(await pinyin("公車還有嗎"), "gōngchē háiyǒu ma");
+});
+
+test("jieba's words: where they are cut, and readings by the word", async () => {
+  assert.equal(await pinyin("我们一起去公园"), "wǒmen yīqǐ qù gōngyuán");
+  assert.equal(await pinyin("计算机科学"), "jìsuànjīkēxué");
+  assert.equal(await pinyin("有若干事项"), "yǒu ruògān shìxiàng");
+  assert.equal(await pinyin("只有三只猫"), "zhǐyǒu sānzhī māo");
+  assert.equal(await pinyin("大只王子"), "dà zhī wángzǐ");
+});
+
+test("without jieba the browser's words are used", async () => {
+  assert.equal(romanizeHanzi("你好，我们学习。", await loadPinyin()).text, "nǐhǎo, wǒmen xuéxí.");
 });
 
 test("an apostrophe before a syllable that starts with a, e, o (ZH-109)", async () => {
@@ -63,10 +92,10 @@ test("erhua: 儿 ends a word -> r; in a word of its own it stays a syllable", as
 
 test("numbers and words that are not pinyin are left out with a warning; typed pinyin is kept", async () => {
   const r = await romanize("2026年3月，我在 Paris 学习 hello。我想 xiang 你 ni3", "ch");
-  assert.equal(r.text, "nián yuè, wǒzài xuéxí. wǒxiǎng xiang nǐ ni3");
+  assert.equal(r.text, "nián yuè, wǒ zài xuéxí. wǒ xiǎng xiang nǐ ni3");
   assert.deepEqual(r.warnings, ["numbers are not read, left out: 2026, 3", "not pinyin, left out: Paris, hello"]);
   textToVietifyAll(r.text, "ch", null, {}); // and the rest converts
-  assert.equal((await romanize("我用 iPhone，很好", "ch")).text, "wǒ yòng, hěnhǎo");
+  assert.equal((await romanize("我用 iPhone，很好", "ch")).text, "wǒyòng, hěn hǎo");
 });
 
 test("a character with no reading is left out with a warning, the rest converts", async () => {
@@ -77,9 +106,9 @@ test("a character with no reading is left out with a warning, the rest converts"
 
 test("lines stay lines; sentences pair the characters with their pinyin", async () => {
   const r = await romanize("你好。我很好！\n谢谢", "ch");
-  assert.equal(r.text, "nǐhǎo. wǒ hěnhǎo!\nxièxie");
+  assert.equal(r.text, "nǐhǎo. wǒ hěn hǎo!\nxièxie");
   assert.deepEqual(r.sentences.map((s) => s.original), ["你好。", "我很好！", "谢谢"]);
-  assert.deepEqual(r.sentences.map((s) => s.text), ["nǐhǎo.", "wǒ hěnhǎo!", "xièxie"]);
+  assert.deepEqual(r.sentences.map((s) => s.text), ["nǐhǎo.", "wǒ hěn hǎo!", "xièxie"]);
   assert.deepEqual(r.tokens.map((token) => token.src).join(""), "你好我很好谢谢");
 });
 
@@ -99,7 +128,7 @@ test("every common character gives pinyin the converter reads", async () => {
   for (let code = 0x4e00; code <= 0x9fa5; code++) chars.push(String.fromCodePoint(code));
   for (let i = 0; i < chars.length; i += 4) {
     const word = chars.slice(i, i + 4).join("");
-    const r = romanizeHanzi(word, lib);
+    const r = romanizeHanzi(word, lib, jieba);
     if (r.warnings.some((w) => !w.startsWith("no pinyin for"))) bad.push([word, r.warnings]); // a reading the converter cannot read
     else textToVietifyAll(r.text, "ch", null, {});
   }
@@ -137,7 +166,7 @@ test("yi and bu that are not 一 and 不 keep their tones in sandhi (ZH-108 only
   // from the characters: 一 and 不 change, 衣 and 部 do not
   assert.equal(await close("一架"), typed("yījià"));
   assert.equal(await close("衣架"), typed("yījià", { "zh.sandhi": "off" }));
-  assert.equal(await close("不对"), typed("bùduì"));
+  assert.equal(await close("不对"), typed("bù duì"));
   assert.equal(await close("部件"), typed("bùjiàn", { "zh.sandhi": "off" }));
   assert.equal(await close("不见"), typed("bùjiàn"));
   // the text to show has no invisible mark

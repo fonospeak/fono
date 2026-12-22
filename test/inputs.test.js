@@ -9,7 +9,9 @@ import { CHOICES } from "../public/js/core/options.js";
 import { textToVietifyTrace } from "../public/js/api.js";
 import { STRINGS } from "../public/js/ui/i18n.js";
 import { romanize } from "../public/js/script/index.js";
-import { getEngine, getTokenize } from "./helpers.js";
+import { getEngine, getTokenize, loadChineseWords } from "./helpers.js";
+
+await loadChineseWords();
 
 test("script check: Chinese, Japanese, Korean and Latin languages", () => {
   assert.equal(scriptProblem("ch", "你好"), null); // Chinese characters are romanized first (script/)

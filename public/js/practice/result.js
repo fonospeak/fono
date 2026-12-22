@@ -21,13 +21,19 @@ export function targetPhones(target) {
   }));
 }
 
-/** The [start, end) offsets of the whitespace-separated words of a text. */
-const spansOf = (text) => [...text.matchAll(/\S+/gu)].map((m) => [m.index, m.index + m[0].length]);
+/** A text cut where the page can mark it: the words between spaces, each Chinese character by itself; spaces are parts too. */
+export const promptParts = (text) => text.match(/\s+|\p{Script=Han}|[^\s\p{Script=Han}]+/gu) ?? [];
+
+/** The [start, end) offsets of the parts of a text that are not spaces. */
+function spansOf(text) {
+  let at = 0;
+  return promptParts(text).map((part) => [part, at, at += part.length]).filter(([part]) => /\S/u.test(part)).map(([, from, to]) => [from, to]);
+}
 
 /**
  * One entry per scored word: { text, prob, score, pass, omitted, words } where `score` is the grade to show
  * (0 to 100, the same at every strictness; `prob`, which decides `pass`, is not) and `words` are the indexes of
- * the whitespace words of `text` its character span overlaps (P10: by span, not by position, so a
+ * the parts of `text` (promptParts) its character span overlaps (P10: by span, not by position, so a
  * fused or split word still lands on the right input word).
  */
 export function wordMarks(result, target, text = target?.text ?? "") {

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the JS port of Pronunciada's text front-ends (public/js/practice/text/: en fr es it pt ru de ko)
+"""Check the JS port of Pronunciada's text front-ends (public/js/practice/text/: en fr es it pt ru de ko zh)
 against the Python original (pronunciada.core.phones_for, pinned 1.4.1).
 
 Writes the Python targets of a list of texts, in order, as JSON lines; tools/port_check.mjs builds the
@@ -15,15 +15,20 @@ lists every difference.
 The fixture texts: the lesson items (English), the corpus of ../vietify/test/testcases/<lang>*, TRICKY and
 TRICKY_LANG below, a sample of the lexicon words, reversed and capitalised words (letter rules,
 abbreviations), runs of 8 words and numbers with decimals, ordinals and huge values (--full: all of them).
+
+Chinese takes its pinyin from pinyin-pro, not from pypinyin as Python does, so its rows also hold pypinyin's readings:
+the JS front-end is checked with those (words, script, tones, sounds must be equal).
 """
 import argparse
 import gzip
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 PINNED = "1.4.1"
@@ -45,6 +50,7 @@ LANGS = {
                ords=["-й", "-го", "-му", "й", "е", "-я", "-е", "-х", "-ми", "-ю", "-ое", "-ая", "-ой"]),
     "de": dict(corpus=["de"], words="de.tsv.gz", files=["de.tsv.gz", "de_lts.tsv.gz", "en.tsv.gz", "en_lts.tsv.gz"], ords=[]),
     "ko": dict(corpus=["ko"], words=None, files=[], ords=[]),  # no lexicon: hangul() below
+    "zh": dict(corpus=[], words=None, files=[], ords=[]),  # no lexicon: chinese() below; the corpus is pinyin
 }
 
 
@@ -97,7 +103,17 @@ TRICKY_LANG = {
            "6월 10월 11월 6 월", "3개월 5개국 3개 20개 19명 30명", "010-1234-5678", "50% 3.5% 1,234,567원", "10000 110000 100000000 1000000000000",
            "K팝 BTS와 LG", "It's 한국", "ㅋㅋㅋ 네ㅋ", "한국語 中国", "２０２４년 ５월", "½컵 ²개 ①번", "(서울) 부산·대구 “네” 1.2.3", "안녕\n하세요\t네",
            "각 낱 닻 부엌 앞 꽃 밭 히읗", "ª가 ß나 ʰ다 Ⅳ라 Å마"],
+    "zh": ["我们一起去公园吧", "银行行长在长沙长大", "他得了第一名，觉得很高兴！", "这个音乐会在首都北京", "重庆的重要工厂重新开工", "他慢慢地走过来了",
+           "有效地寻找", "东西太重了，我拿不动", "你数一数有多少数字", "校长在学校校对文章", "這個週末我們一起去臺灣旅行", "頭髮長了，要去理髮", "乾隆皇帝很乾淨",
+           "她的头发很漂亮", "小老虎很好玩", "展览馆", "我也想买五把好雨伞", "想想，走走，姐姐，小姐，哪里", "是不是？好不好？看一看", "看不见 看得见 对不起 怎么样 不对",
+           "一个 一天 一年 一起 统一 第一 十一 一月 一号 一九九五 一万 二十一万 一百一十", "花儿 女儿 哪儿 玩儿 一点儿 新生儿 儿子", "孩子 原子 分子 王子 桌子",
+           "他去过北京。过来！", "顯著的著作，看著我", "2019年 2个 第2 2年 2000 200 20 12 10 0 007 13800138000", "3.5 45% 7,000 1,234,567.8 1,2,3 1,2.5%",
+           "我有2019個蘋果，10000元，3.5億", "２０２４年５月１日，百分之５０％", "我爱Beijing和K-pop！", "〇 二〇二四年", "他说：“你好。”", "面包 很高 安静 看书 新年",
+           "雨 吕 绿 女 略 学 月 元 云 用 有 翁 我", "资次四 知吃是日 波破摸佛", "嗯 哦 欸 呣 哼", "期 企业 危险 质量 知识 研究 星期 突击", "吉野家 㐀", "あ你 안好 ½个 ②你", "12345678901234567890个"],
 }
+
+PINYIN = ["ni3 hao3", "nǐ hǎo", "nǐhǎo, wǒ shì Mínmín!", "xī'ān xi1an1 xian1", "zhi1·dao4 =zen3'me5'=yang4", "huār nar3 na3r nü3 lv4 nǚ'ér",
+          "xiao3lao3hu3 zhan3lan3guan3", "wo3 xiang3 mai3 yu3san3", "ma1ma jie3jie5 ma0", "zhuāng shuǐ liú jiǒng xióng quánmiàn", "Hen3 Gao1", "wo3 hen3 hao3. hao3!"]
 
 
 def hangul(full):
@@ -115,6 +131,24 @@ def hangul(full):
     out += ["".join(chr(0xAC00 + (i * 7919 + k * 5557) % 11172) + " " * (k % 3 == 2) for k in range(12)) for i in range(5000 if full else 300)]
     counters = ["살", "시", "시간", "명", "개", "개월", "월", "번", " 병", "%", "원"]
     return out + [f"{n}{c}" for n in range(0, 101, 1 if full else 3) for c in counters]
+
+
+def chinese(full):
+    """Sentences of Common Voice (CC0, in the pronunciada source tree next to the repos, if there), jieba's words, runs of words."""
+    import jieba
+
+    out = []
+    for f in sorted((ROOT.parent / "vietify").glob(f"pronunciada-{PINNED}/bench/data/cv_real/zh-*.jsonl")):
+        sentences = list(dict.fromkeys(json.loads(line)["sentence"] for line in f.read_text(encoding="utf-8").splitlines()))
+        out += sentences[::1 if full else 5]
+    jieba.initialize()
+    words = [w for w, n in jieba.dt.FREQ.items() if n and all("\u4e00" <= c <= "\u9fff" for c in w)]
+    out += words[::1 if full else 401]
+    common = sorted(words, key=lambda w: -jieba.dt.FREQ[w])[:20000]
+    out += ["".join(common[(i * 7919 + k * 5557) % len(common)] for k in range(7)) for i in range(20000 if full else 300)]
+    third = [c for c in "我你好买小老想有五九也很美水手马雨伞给可以把写点早晚打反法使表走跑品海管理"]
+    out += ["".join(third[(i * 31 + k * 17 + i * k) % len(third)] for k in range(3 + i % 5)) for i in range(5000 if full else 200)]
+    return out + [f"{n}{c}" for n in range(0, 101, 1 if full else 7) for c in ["", "年", "个", "月", "号", "%", " 天"]]
 
 
 def numbers(lang, full):
@@ -175,6 +209,10 @@ def texts(lang, full):
     out += TRICKY + TRICKY_LANG.get(lang, [])
     if lang == "ko":
         return out + hangul(full) + numbers(lang, full)
+    if lang == "zh":
+        out += [t for les in json.loads((ROOT / "practice" / "lessons" / "zh.json").read_text(encoding="utf-8"))["lessons"] for t in les["items"]]
+        # Latin letters alone are read as pinyin, which Python has as another function (PINYIN)
+        return [t for t in out + chinese(full) + numbers(lang, full) if not re.search(r"[A-Za-z]", unicodedata.normalize("NFKD", t)) or re.search(r"[\u3400-\u9fff]", t)]
     words = lexicon_words(lang)
     step = 1 if full else (40 if lang == "en" else max(40, len(words) // FIXTURE_WORDS))
     out += words[::step]
@@ -186,11 +224,28 @@ def texts(lang, full):
 
 
 def targets(items, lang):
-    from pronunciada.core import phones_for
+    from pronunciada.core import phones_for, phones_from_pinyin
 
+    extra = {}
+    if lang == "zh":
+        from pronunciada.text import get_g2p
+
+        for text in PINYIN:
+            yield {"text": text, "pinyin": [w["syllables"] for w in phones_from_pinyin(text)["words"]]}
+        g2p, lazy = get_g2p("zh"), get_g2p("zh")._lazy
+
+        def record(words, **options):
+            out = lazy(words, **options)
+            extra["alone" if isinstance(words, str) else "readings"].append([words, out[0]] if isinstance(words, str) else out)
+            return out
+
+        g2p._lazy = record
     for text in items:
+        if lang == "zh":
+            extra = {"readings": [], "alone": []}
+            g2p._cit.clear()
         try:
-            yield {"text": text, "target": phones_for(text, lang)}
+            yield {"text": text, "target": phones_for(text, lang), **extra}
         except (ValueError, TypeError) as e:
             yield {"text": text, "error": type(e).__name__}
 
@@ -207,6 +262,7 @@ def main():
     ap.add_argument("--full", action="store_true", help="every lexicon word and number, not a sample")
     ap.add_argument("--write", action="store_true", help="rewrite the fixtures")
     ap.add_argument("--copy", action="store_true", help="copy the lexicon files into public/practice/lex/")
+    ap.add_argument("--part", default="0/1", help="only slice i of n of the texts, as i/n: run the slices of a --full check side by side")
     ap.add_argument("--lang", default=",".join(LANGS), help="comma-separated Pronunciada codes (default: all)")
     args = ap.parse_args()
     langs = args.lang.split(",")
@@ -229,9 +285,12 @@ def main():
         (LEX_OUT / "files.json").write_text(json.dumps({"pronunciada": PINNED, "files": sizes}, indent=1) + "\n")
         print(f"copied {len(names)} files to {LEX_OUT.relative_to(ROOT)} (+ files.json)")
         return
+    part, parts = map(int, args.part.split("/"))
+    if args.write and parts > 1:
+        raise SystemExit("--write needs every text")
     failed = 0
     for lang in langs:
-        items = texts(lang, args.full)
+        items = texts(lang, args.full)[part::parts]
         if args.write:
             path = fixture(lang)
             path.parent.mkdir(parents=True, exist_ok=True)

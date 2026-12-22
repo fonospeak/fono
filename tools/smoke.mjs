@@ -724,6 +724,16 @@ await scenario("practice: a typed Korean sentence is practised as typed, no dict
   assert.ok(!page.requests.some((path) => path.includes("/practice/lex/")));
 }, `${base}#luyen=ko/~${encodeURIComponent("저는 BTS 팬이에요.")}/0`);
 
+await scenario("practice: a typed Chinese text is cut in sentences and read with jieba", async (page) => {
+  await page.waitForFunction(() => document.querySelectorAll(".pr-map .line").length === 3, { timeout: 20000 });
+  assert.equal(await text(page, ".pr-prompt"), "這個音樂會很好，BTS也去。");
+  assert.ok(await count(page, ".pr-prompt .w") >= 9, "a mark for each character");
+  await page.click(".pr-rec");
+  await page.waitForFunction(() => document.querySelector(".pr-guess")?.textContent.includes("BTS"), { timeout: 20000 });
+  assert.match(await text(page, ".pr-guess"), /chữ Hán/u);
+  assert.ok(page.requests.some((path) => path.includes("/vendor/jieba-wasm")));
+}, `${base}#luyen=ch/~${encodeURIComponent("你好。這個音樂會很好，BTS也去。")}/1`);
+
 await scenario("practice: a Chinese lesson item in characters gets its map from the pinyin", async (page) => {
   await page.waitForFunction(() => document.querySelectorAll(".pr-map .line").length === 3, { timeout: 20000 });
   assert.equal(await text(page, ".pr-prompt"), "你好");

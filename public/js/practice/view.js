@@ -5,12 +5,12 @@ import { SCORER_LANGUAGE, isDownloaded, loadScorer, score } from "./scorer.js";
 import { SCORER_CONSENT, askForScorer } from "./consent.js";
 import { cutClip, inAppBrowser, micSupported, startRecording, to16k } from "./recorder.js";
 import { letterResult, letterTarget, scorerTarget } from "./hangul.js";
-import { recordsForPhone, soundPassed, weakestPhone, wordMarks } from "./result.js";
+import { promptParts, recordsForPhone, soundPassed, weakestPhone, wordMarks } from "./result.js";
 import { rhythmCard, sentenceCard, wordCards } from "./cards.js";
 import { SENTENCE_WORDS, issuesOf, rhythmOfEvents, rhythmOfResult, sentenceMarks } from "./delivery.js";
 import { saveReview, todaysReview } from "./review.js";
 import { PROGRESS_KEY, readProgress, recordTake, troubleSounds } from "./progress.js";
-import { LEX_FILES, TEXT_LANGUAGES, loadFrontEnd, phonesFor } from "./text/target.js";
+import { TEXT_LANGUAGES, loadFrontEnd, phonesFor } from "./text/target.js";
 import { drillHint, drillsFor } from "./drills.js";
 import { markOf, syllablesOf, unitProbs } from "./align.js";
 import { guideOf, loadGuide } from "../ui/explain.js";
@@ -29,6 +29,8 @@ const STRICTNESS_KEY = "vietify.strictness";
 const LEVELS = [["understood", 0], ["careful", 0.5], ["native", 1]]; // D8-B
 const LOOP = ["listen", "map", "speak", "check", "again"];
 const REVIEW = "review"; // the lesson id of the daily review in a route
+// what a first typed text downloads, for the message (Korean: nothing); Chinese: jieba
+const TEXT_MB = { en: 1, fr: 1, es: 1, it: 1, pt: 1, ru: 2, de: 5, zh: 3 };
 const MAX_SECONDS = 8; // a take stops by itself after this
 
 const lessonCache = new Map();
@@ -44,14 +46,14 @@ export function loadLessons(language) {
   return lessonCache.get(url);
 }
 
-const normalize = (text) => text.trim().toLowerCase().replace(/[.!?,;:]+$/u, "").replace(/\s+/gu, " ");
+const normalize = (text) => text.trim().toLowerCase().replace(/[.!?,;:。！？，]+$/u, "").replace(/\s+/gu, " ");
 const MAX_TEXT = 2000; // a typed text is cut here; it is practised one sentence at a time
 
 /** Languages whose typed text can be scored (S13 English, S18 the other ported text front-ends; lessons may not exist). */
 export const freeText = (language) => TEXT_LANGUAGES.includes(SCORER_LANGUAGE[language]);
 
 /** A typed text in sentences, each practised on its own (a take is at most MAX_SECONDS long). NFC: Hangul pasted from a Mac may come as loose jamo. */
-export const sentencesOf = (text) => text.slice(0, MAX_TEXT).normalize("NFC").split(/(?<=[.!?…])\s+|\n+/u).map((s) => s.trim()).filter(Boolean);
+export const sentencesOf = (text) => text.slice(0, MAX_TEXT).normalize("NFC").split(/(?<=[.!?…])\s+|(?<=[。！？][”’」』）]*)(?![。！？”’」』）])|\n+/u).map((s) => s.trim()).filter(Boolean);
 
 /**
  * What the converter's 🎙 button opens for a text: the lesson item that is this text, else the
@@ -370,7 +372,7 @@ export function createPractice(root, host) {
     }
     const prompt = el("p", { className: "pr-prompt" });
     prompt.dataset.text = item.text;
-    item.text.split(/(\s+)/u).forEach((part) => prompt.append(/\S/u.test(part) ? el("span", { className: "w", textContent: part }) : part));
+    promptParts(item.text).forEach((part) => prompt.append(/\S/u.test(part) ? el("span", { className: "w", textContent: part }) : part));
     const listen = el("button", { type: "button", className: "btn", textContent: `🔊 ${t("practice_listen")}`, disabled: !host.canSpeak(language, item.text) });
     const hear = () => { mark(strip, "listen"); host.speak(item.text, language); };
     listen.addEventListener("click", hear);
@@ -530,7 +532,7 @@ export function createPractice(root, host) {
   async function targetReady(ctx, note) {
     if (ctx.item.target) return true;
     const lang = SCORER_LANGUAGE[ctx.language];
-    if (Object.keys(LEX_FILES[lang]).length) note.textContent = t("practice_text_loading");
+    if (TEXT_MB[lang]) note.textContent = t("practice_text_loading", { mb: TEXT_MB[lang] });
     try {
       const target = phonesFor(await loadFrontEnd(lang), ctx.item.text);
       note.textContent = "";
@@ -538,8 +540,8 @@ export function createPractice(root, host) {
       ctx.item.target = lang === "ko" ? letterTarget(target) : target;
       targets.set(`${ctx.language}/${ctx.item.text}`, ctx.item.target);
       const guessed = target.words.filter((w) => w.oov).map((w) => w.text);
-      const skipped = target.warnings.flatMap((w) => /^skipped non-Korean text: (.+)/u.exec(w)?.[1] ?? []);
-      ctx.guess.textContent = [guessed.length && t("practice_text_guess", { words: guessed.join(", ") }), skipped.length && t("practice_text_skipped", { words: skipped.join(", ") })].filter(Boolean).join(" ");
+      const skipped = target.warnings.flatMap((w) => /^skipped non-\w+ text: (.+)/u.exec(w)?.[1] ?? []);
+      ctx.guess.textContent = [guessed.length && t("practice_text_guess", { words: guessed.join(", ") }), skipped.length && t("practice_text_skipped", { words: skipped.join(", "), script: t(`practice_script_${lang}`) })].filter(Boolean).join(" ");
       return true;
     } catch (error) {
       console.error(error);
@@ -617,7 +619,7 @@ export function createPractice(root, host) {
     for (const line of box.querySelectorAll(".pr-map output")) {
       const mapped = [...line.querySelectorAll(".w")];
       mapped.forEach((w) => w.classList.remove("ok", "bad"));
-      if (mapped.length === words.length) for (const m of marks) for (const k of m.words) mapped[k]?.classList.add(m.pass ? "ok" : "bad");
+      if (mapped.length === words.length && item.text.split(/\s+/u).length === words.length) for (const m of marks) for (const k of m.words) mapped[k]?.classList.add(m.pass ? "ok" : "bad");
     }
     out.replaceChildren();
     release();

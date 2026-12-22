@@ -1,5 +1,7 @@
+import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
+import { loadWords } from "../public/js/script/hanzi.js";
 import { loadEspeak } from "../public/js/espeak/engine.js";
 
 const espeakDir = new URL("../public/espeak/", import.meta.url);
@@ -27,6 +29,9 @@ export async function getTokenize() {
   }
   return tokenizer;
 }
+
+/** jieba and OpenCC for the Chinese pre-step (the page fetches the wasm): call it before romanize(…, "ch"). */
+export const loadChineseWords = () => loadWords({ wasm: readFileSync(new URL("../public/vendor/jieba-wasm@2.4.0/jieba_rs_wasm_bg.wasm", import.meta.url)) });
 
 /** A new engine that has only the base tables: for tests of what a language needs. */
 export const newEngine = () => loadEspeak({ locateFile });

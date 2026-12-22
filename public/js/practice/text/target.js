@@ -1,5 +1,5 @@
 // Text -> Pronunciada target in the browser (S13, S18): the port of pronunciada 1.4.1 core.phones_for for
-// en fr es it pt ru de ko, so any typed sentence can be scored. Same JSON as tools/make_targets.py (checked by
+// en fr es it pt ru de ko zh, so any typed sentence can be scored. Same JSON as tools/make_targets.py (checked by
 // tools/port_check.py). The lexicon files are Pronunciada's, copied to public/practice/lex/.
 
 import { num2words } from "./numbers.js";
@@ -14,15 +14,17 @@ export class TextError extends Error {
   name = "TextError";
 }
 
-/** The prompt as clean text (pronunciada.text.base.prepare_text, for a language written with spaces). */
-export function prepareText(text) {
+/** The prompt as clean text (pronunciada.text.base.prepare_text). */
+export function prepareText(text, lang) {
   if (text == null) throw new TextError("text is empty");
   text = String(text);
   if ([...text].length > MAX_TEXT_CHARS) throw new TextError(`text is longer than ${MAX_TEXT_CHARS} characters`);
   text = text.replace(INVISIBLE, "")
     .replace(/[\u0000-\u001f\u007f-\u009f]/gu, " ")
-    .replace(/[\ud800-\udbff](?![\udc00-\udfff])|(?<![\ud800-\udbff])[\udc00-\udfff]/gu, "")
-    .replace(/[\uff10-\uff19\uff21-\uff3a\uff41-\uff5a]/gu, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
+    .replace(/[\ud800-\udbff](?![\udc00-\udfff])|(?<![\ud800-\udbff])[\udc00-\udfff]/gu, "");
+  if (!text.trim()) throw new TextError("text is empty");
+  if (lang === "zh") return text; // the rest is for languages written with spaces
+  text = text.replace(/[\uff10-\uff19\uff21-\uff3a\uff41-\uff5a]/gu, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
     .replaceAll("\u3000", " ");
   if (!text.trim()) throw new TextError("text is empty");
   const run = LONG_RUN.exec(text);
@@ -114,13 +116,13 @@ function textFragments(g2p, ref, wi) {
 }
 
 const syllablesOf = (ref, s0, s1) => ref.syllables.slice(s0, s1).map((sy) => ({
-  text: sy.text ?? "", stress: sy.stress, tone: null, tone_lexical: null, tone_alts: [],
+  text: sy.text ?? "", stress: sy.stress, tone: sy.tone ?? null, tone_lexical: sy.tone_lexical ?? null, tone_alts: [...(sy.tone_alts ?? [])],
   phones: ref.phones.slice(...sy.phones).map((p) => ({ ipa: p.ipa, nucleus: p.nucleus, alts: p.alts.map(([a, x]) => [a, x]), tense: p.tense ?? null, length: null })),
 }));
 
 /** The target of `text` (core.phones_for: target_from_reference with the round-20 number readings, on for Spanish only). */
 export function phonesFor(g2p, text) {
-  const ref = g2p.reference(prepareText(text));
+  const ref = g2p.reference(prepareText(text, g2p.lang));
   validate(ref);
   const alts = ref.words.map((_, wi) => textFragments(g2p, ref, wi));
   const { oov, uncertain } = flags(ref);
@@ -152,6 +154,7 @@ const FRONT_ENDS = {
   ru: () => import("./ru.js"),
   de: () => import("./de.js"),
   ko: () => import("./ko.js"),
+  zh: () => import("./zh.js"),
 };
 
 /** Per Pronunciada language: the lexicon files of public/practice/lex/ the front-end is built from (nested = another language's, German reads English too). */
@@ -164,6 +167,7 @@ export const LEX_FILES = {
   ru: { stress: "ru.tsv.gz", stressModel: "ru_stress.tsv.gz", extra: "ru_stress_extra.tsv.gz", fix: "ru_stress_fix.tsv.gz", vowels: "ru_vowels.json" },
   de: { lexicon: "de.tsv.gz", lts: "de_lts.tsv.gz", english: { lexicon: "en.tsv.gz", lts: "en_lts.tsv.gz" } },
   ko: {}, // Hangul is read by rules alone
+  zh: {}, // its libraries are in vendor/ (zh.js)
 };
 
 export const TEXT_LANGUAGES = Object.keys(LEX_FILES);

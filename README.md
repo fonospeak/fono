@@ -107,7 +107,7 @@ Everything is plain static files: no server, no build step, no framework. The Py
 | `public/js/inputs/` | `ipa/`, `pinyin/`, `hepburn/`, `hangul/`: parser, slots and front end of each input. |
 | `public/js/rules/` | Rule tables per mode and language, the IPA clean-up and its hooks; `generated.js` holds the Python tables (generated). |
 | `public/js/espeak/` | The eSpeak WASM wrapper (loads the data of one language at a time) and the `phonemizer` replacement. |
-| `public/js/script/` | The pre-step for text in the original script of a language: Chinese characters → pinyin (`pinyin-pro`), Japanese kanji and kana → Hepburn (`kuromoji` in a Web Worker + our own kana table). Libraries load when first needed. Web only; `convert` stays synchronous and the same as Python. |
+| `public/js/script/` | The pre-step for text in the original script of a language: Chinese characters → pinyin (`opencc-js` for Traditional, `jieba-wasm` for the words, `pinyin-pro` for the readings), Japanese kanji and kana → Hepburn (`kuromoji` in a Web Worker + our own kana table). Libraries load when first needed. Web only; `convert` stays synchronous and the same as Python. |
 | `public/vendor/` | Libraries copied from `node_modules` by `npm run vendor`, in folders named with their version (no bundler). |
 | `public/js/ui/` | The page: `app.js`, the hover card (`explain.js`, `explain-ui.js`), the comparison view (`align`, `interleave`, `sentences`), `i18n.js`. |
 | `userGuide/phoneme_mapping/` | The guide sources (Vietnamese Markdown, one page per language). |
@@ -123,7 +123,7 @@ Everything is plain static files: no server, no build step, no framework. The Py
 npm run serve        # http://localhost:8080  (needs http, not file://)
 npm test             # Node ≥ 22; run npm run vendor:assets once first (the typed-text tests read the lexicons)
 npm run build:wasm   # rebuild the eSpeak engine (emsdk, autotools, espeak-ng 1.51 data)
-npm run vendor       # copy pinyin-pro and kuromoji (script + dictionary) from node_modules to public/vendor/ (after npm install; commit pinyin-pro and kuromoji.js; the dictionary and the pronunciada wasm are git-ignored)
+npm run vendor       # copy pinyin-pro, jieba-wasm, opencc-js and kuromoji (script + dictionary) from node_modules to public/vendor/ (after npm install; commit all but the ignored files; the dictionary and the pronunciada wasm are git-ignored)
 npm run vendor:assets  # fetch the 18 MB Japanese dictionary, the 13 MB pronunciada wasm and its 10 MB lexicons from the GitHub releases (what the Pages workflow does); npm run pack:assets makes the release files
 npm run build:guide  # userGuide/phoneme_mapping/*.md + ../vietify decisions -> public/guide/
 npm run lint:guide   # sounds of the decision examples and the corpus that no record covers

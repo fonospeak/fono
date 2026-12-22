@@ -1,13 +1,14 @@
 // Script pre-step: text in the script of a language -> the romanization the converter reads
 // (Chinese characters -> pinyin, Japanese kanji and kana -> Hepburn). It runs before `convert`,
 // which stays synchronous and the same as the Python version; this step is web only for now. The
-// libraries load when first needed (pinyin-pro: a few hundred KB; the Japanese dictionary: about
+// libraries load when first needed (Chinese: about 3 MB, mostly jieba; the Japanese dictionary: about
 // 18 MB, only for kanji, and the page asks first: ja-dictionary.js).
 
 import { splitSentences } from "../ui/sentences.js";
 import { VietifyError } from "../core/errors.js";
 import { FIXED_TONE } from "../inputs/pinyin/parser.js";
-import { hasHan, romanizeHanzi } from "./chinese.js";
+import { BROWSER_WORDS, hasHan, romanizeHanzi } from "./chinese.js";
+import { loadWords, wordsLoaded } from "./hanzi.js";
 import { hasJapanese, hasKanji, romanizeKana, romanizeTokens } from "./japanese.js";
 import * as dictionary from "./ja-dictionary.js";
 import { applyChineseWords } from "./custom-words.js";
@@ -45,7 +46,7 @@ export const needsRomanization = hasOriginalScript;
 export const needsDictionary = (language, text) => language === "ja" && hasKanji(text);
 
 /** True once the library for this language is loaded (the first conversion waits for it). */
-export const isLoaded = (language) => (language === "ch" ? loadedPinyin !== null : language !== "ja" || dictionary.isLoaded());
+export const isLoaded = (language) => (language === "ch" ? loadedPinyin !== null && wordsLoaded() : language !== "ja" || dictionary.isLoaded());
 
 export { dictionarySize } from "./ja-dictionary.js";
 
@@ -57,12 +58,15 @@ export const stripMarks = (text) => text.replaceAll(FIXED_TONE, "");
 const linesOf = (text) => text.replace(/\r\n?/g, "\n").split("\n");
 
 async function chinese(original, { lib }) {
-  const pinyin = lib ?? await loadPinyin();
+  const [pinyin, words] = await Promise.all([lib ?? loadPinyin(), loadWords().catch((error) => {
+    console.warn("jieba did not load, the browser's words are used", error);
+    return BROWSER_WORDS;
+  })]);
   applyChineseWords(pinyin);
   const tokens = [];
   const warnings = [];
   const lines = linesOf(original).map((line) => {
-    const done = romanizeHanzi(line, pinyin);
+    const done = romanizeHanzi(line, pinyin, words);
     tokens.push(...done.tokens);
     warnings.push(...done.warnings);
     return done.text;
@@ -72,7 +76,7 @@ async function chinese(original, { lib }) {
   return {
     original, text, display: stripMarks(text), tokens, warnings: [...new Set(warnings)],
     get sentences() {
-      sentences ??= splitSentences(original, "ch").map((sentence) => ({ original: sentence, ...romanizeHanzi(sentence, pinyin) }));
+      sentences ??= splitSentences(original, "ch").map((sentence) => ({ original: sentence, ...romanizeHanzi(sentence, pinyin, words) }));
       return sentences;
     },
   };
