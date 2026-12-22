@@ -1,0 +1,14 @@
+{
+  "lang": "it",
+  "lessons": [
+    {"id": "IT-101", "record": "IT-101", "title": {"vi": "Phụ âm đôi: fatto, palla", "en": "Double consonants: fatto, palla"}, "items": ["fatto", "palla", "bello", "freddo", "Fa freddo oggi."]},
+    {"id": "IT-102", "record": "IT-102", "title": {"vi": "Âm r: caro, carro", "en": "The r: caro, carro"}, "items": ["caro", "carro", "terra", "Roma", "Roma è una bella città."]},
+    {"id": "IT-003", "record": "IT-003", "title": {"vi": "z đọc là ts: pizza, grazie", "en": "z said ts: pizza, grazie"}, "items": ["pizza", "ragazza", "azione", "grazie", "Grazie per la pizza."]},
+    {"id": "IT-103", "record": "IT-103", "title": {"vi": "z đọc là dz: zero, zona", "en": "z said dz: zero, zona"}, "items": ["zero", "zucchero", "zona", "romanzo", "Ho letto un romanzo."]},
+    {"id": "IT-104", "record": "IT-104", "title": {"vi": "Trọng âm: citTÀ, perCHÉ", "en": "Stress: citTÀ, perCHÉ"}, "items": ["città", "perché", "papà", "università", "La città è bella."]},
+    {"id": "IT-105", "record": "IT-105", "title": {"vi": "gn: sogno, bagno", "en": "gn: sogno, bagno"}, "items": ["sogno", "ragno", "bagno", "montagna", "Ho fatto un bel sogno."]},
+    {"id": "IT-106", "record": "IT-106", "title": {"vi": "gli: âm ʎ", "en": "gli: the sound ʎ"}, "items": ["figlio", "famiglia", "aglio", "foglia", "La famiglia è grande."]},
+    {"id": "IT-108", "record": "IT-108", "title": {"vi": "sc giữa hai nguyên âm: pesce", "en": "sc between vowels: pesce"}, "items": ["pesce", "lasciare", "uscire", "conoscere", "Mangio il pesce."]},
+    {"id": "IT-110", "record": "IT-110", "title": {"vi": "gi, ge và sci, sce: gelato, scena", "en": "gi, ge and sci, sce: gelato, scena"}, "items": ["gelato", "giorno", "scena", "scienza", "Il gelato è buono."]}
+  ]
+}

@@ -9,11 +9,17 @@ import { PROGRESS_KEY, readProgress, recordTake, troubleSounds } from "./progres
 import { TEXT_LANGUAGES, loadFrontEnd, phonesFor } from "./text/target.js";
 import { drillHint, drillsFor } from "./drills.js";
 import { markOf, syllablesOf, unitProbs } from "./align.js";
-import { loadGuide } from "../ui/explain.js";
+import { guideOf, loadGuide } from "../ui/explain.js";
 import { recordHtml } from "../ui/explain-ui.js";
 
-// the prebuilt targets of each language (tools/make_targets.py); en-GB is judged as US English (D7-A)
-const LESSON_FILES = { "en-us": "practice/en.json", "en-gb": "practice/en.json" };
+// the prebuilt targets of each language (tools/make_targets.py); en-GB is judged as US English (D7-A),
+// Spain's Spanish as Latin American (Pronunciada's Spanish says s for z and ce, ci)
+const LESSON_FILES = {
+  "en-us": "practice/en.json", "en-gb": "practice/en.json", fr: "practice/fr.json", de: "practice/de.json",
+  "es-419": "practice/es.json", "es-es": "practice/es.json", it: "practice/it.json", "pt-br": "practice/pt.json",
+  ru: "practice/ru.json", ko: "practice/ko.json", ch: "practice/zh.json", ja: "practice/ja.json",
+};
+const JUDGED_AS = { "en-gb": "practice_us_judge", "es-es": "practice_latam_judge" };
 export const PRACTICE_LANGUAGES = Object.keys(LESSON_FILES);
 const STRICTNESS_KEY = "vietify.strictness";
 const LEVELS = [["understood", 0], ["careful", 0.5], ["native", 1]]; // D8-B
@@ -143,7 +149,7 @@ export function createPractice(root, host) {
     else root.append(panel(current, item, language));
   }
 
-  /** The language picker, the en-GB note and the experiment badge. */
+  /** The language picker, the note on the accent it is judged by and the experiment badge. */
   function head(language) {
     const box = el("div", { className: "pr-head" });
     const select = el("select", { id: "practice-language", ariaLabel: t("language") });
@@ -152,7 +158,7 @@ export function createPractice(root, host) {
     select.addEventListener("change", () => go({ language: select.value }));
     box.append(el("label", { className: "field" }, el("span", { textContent: t("language") }), select));
     box.append(el("span", { className: "badge-exp", textContent: t("practice_beta") }));
-    if (language === "en-gb") box.append(el("p", { className: "muted pr-note", textContent: t("practice_us_judge") }));
+    if (JUDGED_AS[language]) box.append(el("p", { className: "muted pr-note", textContent: t(JUDGED_AS[language]) }));
     return box;
   }
 
@@ -162,7 +168,7 @@ export function createPractice(root, host) {
     if (trouble) list.append(trouble);
     list.append(el("p", { className: "muted", textContent: t("practice_pick_lesson") }));
     for (const lesson of data.lessons) {
-      const record = guide?.[lessonGuide(language)]?.records?.[lesson.record];
+      const record = guide?.[guideOf(language)]?.records?.[lesson.record];
       const button = el("button", { type: "button", className: "pr-lesson" },
         el("b", { textContent: lesson.title[host.ui()] ?? lesson.title.vi }),
         el("small", { className: "muted", textContent: `${lesson.record} · ${lesson.items.map((i) => i.text).slice(0, 3).join(", ")}` }));
@@ -220,8 +226,8 @@ export function createPractice(root, host) {
     back.hidden = !LESSON_FILES[language]; // a typed text in a language with no lessons
     box.append(back, el("h3", { textContent: lesson.title[host.ui()] ?? lesson.title.vi }));
     if (lesson.text != null) box.append(el("p", { className: "muted", textContent: t("practice_text_pick") }));
-    const record = guide?.[lessonGuide(language)]?.records?.[lesson.record];
-    if (record) box.append(el("div", { className: "pr-record", innerHTML: recordHtml({ id: lesson.record, ...record, file: guide[lessonGuide(language)].file }, t) }));
+    const record = guide?.[guideOf(language)]?.records?.[lesson.record];
+    if (record) box.append(el("div", { className: "pr-record", innerHTML: recordHtml({ id: lesson.record, ...record, file: guide[guideOf(language)].file }, t) }));
     const row = el("div", { className: "pr-item-row" });
     lesson.items.forEach((item, i) => {
       const button = el("button", { type: "button", className: "btn", textContent: item.text });
@@ -601,7 +607,6 @@ export function createPractice(root, host) {
   return api;
 }
 
-const lessonGuide = (language) => (language.startsWith("en") ? "en" : language);
 const stripTags = (html) => html.replace(/<[^>]+>/gu, "");
 const escapeHtml = (text) => text.replace(/[&<>"]/gu, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 

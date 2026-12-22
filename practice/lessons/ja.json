@@ -1,0 +1,13 @@
+{
+  "lang": "ja",
+  "lessons": [
+    {"id": "JA-101", "record": "JA-101", "title": {"vi": "ん (âm mũi n đứng riêng)", "en": "ん (the moraic n)"}, "items": ["かんぱい", "にほんご", "みかん", "おんせん", "かんぱい!"]},
+    {"id": "JA-102", "record": "JA-102", "title": {"vi": "Âm sh ch ts j z", "en": "sh ch ts j z"}, "items": ["しゃしん", "つき", "ちかてつ", "じかん", "しつれいします。"]},
+    {"id": "JA-103", "record": "JA-103", "title": {"vi": "Phụ âm + y: kyō, hyaku", "en": "Consonant + y: kyō, hyaku"}, "items": ["きょう", "ひゃく", "りょこう", "ぎゅうにゅう", "ひゃくえん"]},
+    {"id": "JA-105", "record": "JA-105", "title": {"vi": "Nguyên âm dài: Tōkyō", "en": "Long vowels: Tōkyō"}, "items": ["とうきょう", "きのう", "おおきい", "せんせい", "おはようございます。"]},
+    {"id": "JA-108", "record": "JA-108", "title": {"vi": "Phụ âm đôi: gakkō, kippu", "en": "Double consonants: gakkō, kippu"}, "items": ["がっこう", "ちょっと", "きっぷ", "にっぽん", "ちょっとまって。"]},
+    {"id": "JA-111", "record": "JA-111", "title": {"vi": "Âm r", "en": "The r"}, "items": ["りんご", "さくら", "くるま", "よる", "ありがとう。"]},
+    {"id": "JA-112", "record": "JA-112", "title": {"vi": "Âm h: hito, fune", "en": "The h: hito, fune"}, "items": ["ひと", "ふね", "はな", "ふじさん", "はじめまして。"]},
+    {"id": "JA-116", "record": "JA-116", "title": {"vi": "Nguyên âm đọc lướt: desu, shita", "en": "Devoiced vowels: desu, shita"}, "items": ["です", "ます", "した", "すき", "ありがとうございます。"]}
+  ]
+}

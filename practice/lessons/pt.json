@@ -1,0 +1,14 @@
+{
+  "lang": "pt-br",
+  "lessons": [
+    {"id": "PT-101", "record": "PT-101", "title": {"vi": "Nguyên âm đọc nhẹ đi: cidade, casa", "en": "Reduced vowels: cidade, casa"}, "items": ["cidade", "leite", "casa", "gato", "A casa é grande."]},
+    {"id": "PT-102", "record": "PT-102", "title": {"vi": "Nguyên âm mũi: campo, bom", "en": "Nasal vowels: campo, bom"}, "items": ["campo", "ponto", "lindo", "bom", "Bom dia!"]},
+    {"id": "PT-103", "record": "PT-103", "title": {"vi": "Nguyên âm đôi mũi: pão, mãe", "en": "Nasal diphthongs: pão, mãe"}, "items": ["pão", "mãe", "limão", "bem", "Minha mãe come pão."]},
+    {"id": "PT-105", "record": "PT-105", "title": {"vi": "Các âm r: caro, carro", "en": "The r sounds: caro, carro"}, "items": ["caro", "carro", "rato", "mar", "O carro é caro."]},
+    {"id": "PT-106", "record": "PT-106", "title": {"vi": "lh: âm ʎ", "en": "lh: the sound ʎ"}, "items": ["filho", "filha", "trabalho", "olho", "Meu filho trabalha muito."]},
+    {"id": "PT-109", "record": "PT-109", "title": {"vi": "Âm ʃ và ʒ: chave, jogo", "en": "ʃ and ʒ: chave, jogo"}, "items": ["chave", "jogo", "chá", "português", "Eu falo português."]},
+    {"id": "PT-110", "record": "PT-110", "title": {"vi": "t, d trước i: dia, leite", "en": "t, d before i: dia, leite"}, "items": ["dia", "leite", "tarde", "cidade", "Bom dia, tudo bem?"]},
+    {"id": "PT-114", "record": "PT-114", "title": {"vi": "l cuối: sol, Brasil", "en": "Final l: sol, Brasil"}, "items": ["sol", "Brasil", "mal", "papel", "O sol do Brasil."]},
+    {"id": "PT-003", "record": "PT-003", "title": {"vi": "Trọng âm: obriGAdo", "en": "Stress: obriGAdo"}, "items": ["café", "você", "sábado", "obrigado", "Obrigado, você é legal."]}
+  ]
+}

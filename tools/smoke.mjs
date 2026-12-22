@@ -706,13 +706,20 @@ await scenario("practice: a minimal-pair drill opens from its lesson, with a mic
   await page.waitForSelector(".pr-drill");
 }, `${base}#luyen`);
 
-await scenario("practice: a French typed text opens with no lessons and no way back to an empty list (S18)", async (page) => {
+await scenario("practice: a French typed text opens with the record button and a way back to the French lessons (S18)", async (page) => {
   await page.waitForSelector(".pr-prompt");
   assert.equal(await text(page, ".pr-prompt"), "Bonjour");
   assert.equal(await page.$eval("#practice-language", (node) => node.value), "fr");
-  assert.equal(await page.$eval(".pr-panel > .linkish", (node) => node.hidden), true);
   assert.ok(await page.$(".pr-rec"), "the record button");
+  await page.click(".pr-panel > .linkish");
+  await page.waitForSelector('.pr-lesson[data-lesson="FR-103"]');
 }, `${base}#luyen=fr/~Bonjour/0`);
+
+await scenario("practice: a Chinese lesson item in characters gets its map from the pinyin", async (page) => {
+  await page.waitForFunction(() => document.querySelectorAll(".pr-map .line").length === 3, { timeout: 20000 });
+  assert.equal(await text(page, ".pr-prompt"), "你好");
+  assert.ok(await count(page, ".pr-map .native .s") >= 2, "two syllables");
+}, `${base}#luyen=ch/ZH-108/0`);
 
 await scenario("practice: the sounds often wrong are listed with their lesson; the list clears for good", async (page) => {
   await page.waitForSelector(".pr-trouble [data-sound]");

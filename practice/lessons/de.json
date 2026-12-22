@@ -1,0 +1,15 @@
+{
+  "lang": "de",
+  "lessons": [
+    {"id": "DE-101", "record": "DE-101", "title": {"vi": "Nguyên âm tròn môi: Tür, schön", "en": "Rounded front vowels: Tür, schön"}, "items": ["Tür", "müde", "schön", "können", "Die Tür ist schön."]},
+    {"id": "DE-102", "record": "DE-102", "title": {"vi": "Âm ich và ach: ç x", "en": "The ich and ach sounds: ç x"}, "items": ["ich", "ach", "Buch", "lachen", "Ich lache nicht."]},
+    {"id": "DE-103", "record": "DE-103", "title": {"vi": "Âm ts và pf: Zug, Apfel", "en": "ts and pf: Zug, Apfel"}, "items": ["Zug", "Zeit", "Pfanne", "Apfel", "Der Zug kommt um zehn."]},
+    {"id": "DE-104", "record": "DE-104", "title": {"vi": "Âm sch và sp, st ở đầu từ", "en": "sch, and sp, st at the start"}, "items": ["Stadt", "Tisch", "sprechen", "Straße", "Wir sprechen Deutsch."]},
+    {"id": "DE-105", "record": "DE-105", "title": {"vi": "r sau nguyên âm: Bier, Uhr", "en": "r after a vowel: Bier, Uhr"}, "items": ["Bier", "Uhr", "Jahr", "Ohr", "Wie viel Uhr ist es?"]},
+    {"id": "DE-106", "record": "DE-106", "title": {"vi": "Đuôi -er: Mutter, Wasser", "en": "The -er ending: Mutter, Wasser"}, "items": ["Mutter", "Wasser", "Fenster", "Bücher", "Mutter trinkt Wasser."]},
+    {"id": "DE-107", "record": "DE-107", "title": {"vi": "Nguyên âm dài và ngắn: Staat, Stadt", "en": "Long and short vowels: Staat, Stadt"}, "items": ["Staat", "Stadt", "Miete", "Mitte", "Mein Vater wohnt in der Stadt."]},
+    {"id": "DE-108", "record": "DE-108", "title": {"vi": "Âm cuối tiếng Việt không có", "en": "Finals Vietnamese does not have"}, "items": ["Haus", "Zeit", "Platz", "jetzt", "Ich gehe jetzt nach Hause."]},
+    {"id": "DE-110", "record": "DE-110", "title": {"vi": "Bật hơi p t k: Tag, Kind", "en": "Aspirated p t k: Tag, Kind"}, "items": ["Tag", "Tisch", "Kind", "Post", "Guten Tag!"]},
+    {"id": "DE-112", "record": "DE-112", "title": {"vi": "Trọng âm: verSTEhen", "en": "Stress: verSTEhen"}, "items": ["Bahnhof", "verstehen", "bekommen", "Universität", "Ich verstehe das nicht."]}
+  ]
+}

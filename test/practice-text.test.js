@@ -19,11 +19,14 @@ test("loadFrontEnd: only the languages with a ported front-end", async () => {
   await assert.rejects(loadFrontEnd("ja"), RangeError);
 });
 
-test("port: a lesson item gets the same target as the shipped lessons file", async () => {
-  const { readFileSync } = await import("node:fs");
-  const lessons = JSON.parse(readFileSync(new URL("../public/practice/en.json", import.meta.url), "utf8")).lessons;
-  for (const item of lessons.flatMap((l) => l.items)) assert.deepEqual(phonesFor(g2p, item.text), item.target, item.text);
-});
+for (const name of ["en", "fr", "de", "es", "it", "pt", "ru"]) {
+  test(`port ${name}: a lesson item gets the same target as the shipped lessons file`, async () => {
+    const { readFileSync } = await import("node:fs");
+    const { scorer, lessons } = JSON.parse(readFileSync(new URL(`../public/practice/${name}.json`, import.meta.url), "utf8"));
+    const front = scorer === "en" ? g2p : await loadLang(scorer);
+    for (const item of lessons.flatMap((l) => l.items)) assert.deepEqual(phonesFor(front, item.text), item.target, item.text);
+  });
+}
 
 test("typed text: a route keeps any text (slashes, #, accents) and a sentence index", async () => {
   const { parseRoute, routeHash, sentencesOf } = await import("../public/js/practice/view.js");

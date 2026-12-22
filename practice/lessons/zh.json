@@ -1,0 +1,12 @@
+{
+  "lang": "ch",
+  "lessons": [
+    {"id": "ZH-101", "record": "ZH-101", "title": {"vi": "Ba nhóm z c s / zh ch sh / j q x", "en": "z c s / zh ch sh / j q x"}, "items": ["早上", "出租车", "中国", "学习", "我们去学校。"]},
+    {"id": "ZH-102", "record": "ZH-102", "title": {"vi": "Nguyên âm \"vo ve\": zi ci si zhi chi shi ri", "en": "The buzzing vowel: zi ci si zhi chi shi ri"}, "items": ["是", "吃", "四", "日", "这是十四。"]},
+    {"id": "ZH-103", "record": "ZH-103", "title": {"vi": "ü và üe, üan, ün", "en": "ü and üe, üan, ün"}, "items": ["女", "绿", "学", "元", "我学中文。"]},
+    {"id": "ZH-106", "record": "ZH-106", "title": {"vi": "er và đuôi r", "en": "er and the r suffix"}, "items": ["二", "儿子", "哪儿", "花儿", "这儿有花儿。"]},
+    {"id": "ZH-107", "record": "ZH-107", "title": {"vi": "Thanh điệu: mā má mǎ mà", "en": "Tones: mā má mǎ mà"}, "items": ["妈", "麻", "马", "骂", "妈妈骂马。"]},
+    {"id": "ZH-108", "record": "ZH-108", "title": {"vi": "Biến điệu: nǐ hǎo, bú duì", "en": "Tone sandhi: nǐ hǎo, bú duì"}, "items": ["你好", "很好", "不对", "一个", "我很好。"]},
+    {"id": "ZH-111", "record": "ZH-111", "title": {"vi": "p và k bật hơi", "en": "Aspirated p and k"}, "items": ["怕", "开", "跑", "看", "我看书。"]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "lang": "fr",
+  "lessons": [
+    {"id": "FR-101", "record": "FR-101", "title": {"vi": "Nguyên âm mũi", "en": "Nasal vowels"}, "items": ["bon", "pain", "blanc", "un", "Un bon vin blanc."]},
+    {"id": "FR-102", "record": "FR-102", "title": {"vi": "Nguyên âm mũi + phụ âm: tante", "en": "Nasal vowel + consonant: tante"}, "items": ["tante", "cinq", "monde", "chambre", "Ma tante chante."]},
+    {"id": "FR-103", "record": "FR-103", "title": {"vi": "Âm r tiếng Pháp (ʁ)", "en": "The French r (ʁ)"}, "items": ["rue", "rouge", "père", "trois", "Il fait trop froid."]},
+    {"id": "FR-104", "record": "FR-104", "title": {"vi": "Nguyên âm tròn môi: lune, deux, huit", "en": "Rounded front vowels: lune, deux, huit"}, "items": ["lune", "deux", "sœur", "huit", "Une nuit sur la lune."]},
+    {"id": "FR-105", "record": "FR-105", "title": {"vi": "Âm ʃ và ʒ: chat, jour", "en": "ʃ and ʒ: chat, jour"}, "items": ["chat", "chien", "jour", "manger", "Je cherche le chat."]},
+    {"id": "FR-110", "record": "FR-110", "title": {"vi": "Âm cuối tiếng Việt không có", "en": "Finals Vietnamese does not have"}, "items": ["neuf", "chaise", "rêve", "hier", "Mon père a neuf ans."]},
+    {"id": "FR-111", "record": "FR-111", "title": {"vi": "Phụ âm đi liền nhau: train, bleu", "en": "Consonant clusters: train, bleu"}, "items": ["train", "bleu", "grand", "spécial", "Le grand train bleu."]},
+    {"id": "FR-112", "record": "FR-112", "title": {"vi": "Nối âm: les enfants", "en": "Liaison: les enfants"}, "items": ["deux amis", "petit enfant", "un ami", "les enfants", "Les enfants ont un ami."]},
+    {"id": "FR-113", "record": "FR-113", "title": {"vi": "j sau nguyên âm: travail, soleil", "en": "j after a vowel: travail, soleil"}, "items": ["travail", "fille", "soleil", "feuille", "Le soleil brille."]},
+    {"id": "FR-116", "record": "FR-116", "title": {"vi": "ɲ ở cuối: montagne", "en": "Final ɲ: montagne"}, "items": ["montagne", "campagne", "ligne", "Espagne", "La montagne en Espagne."]},
+    {"id": "FR-120", "record": "FR-120", "title": {"vi": "l ở cuối: ville, bol", "en": "Final l: ville, bol"}, "items": ["ville", "bol", "belle", "sel", "Elle aime la ville."]}
+  ]
+}

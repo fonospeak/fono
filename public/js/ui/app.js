@@ -283,8 +283,10 @@ const practice = createPractice(els.tabPractice, {
   languageName: (code) => LANGUAGE_NAMES[state.ui][code],
   modeLabel: (mode) => modeLabel(mode),
   async mapFor(text, language) {
-    await ensureEngine(language, text);
-    const trace = textToVietifyTrace(text, language, state.engine, {});
+    // Chinese and Japanese lessons are written in characters (the scorer reads those); the converter reads their romanization
+    const source = (await romanize(text, language, { useDictionary: store.get(DICT_CONSENT) === "1" }))?.text ?? text;
+    await ensureEngine(language, source);
+    const trace = textToVietifyTrace(source, language, state.engine, {});
     return { ipa: trace.ipa.text, native: trace.native.text, close: trace.close.text, trace: { units: trace.ipa.units, native: trace.native, close: trace.close } };
   },
   speak: (text, language) => { stopSpeech(); speakText(text, language); },

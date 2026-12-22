@@ -1,0 +1,13 @@
+{
+  "lang": "ko",
+  "lessons": [
+    {"id": "KO-101", "record": "KO-101", "title": {"vi": "ㄱ ㄷ ㅂ ㅈ theo vị trí", "en": "ㄱ ㄷ ㅂ ㅈ by position"}, "items": ["가다", "부산", "대구", "아버지", "아버지가 부산에 가요."]},
+    {"id": "KO-102", "record": "KO-102", "title": {"vi": "ㅋ ㅍ ㅊ (bật hơi)", "en": "ㅋ ㅍ ㅊ (aspirated)"}, "items": ["커피", "김치", "풀", "차", "커피 한 잔 주세요."]},
+    {"id": "KO-111", "record": "KO-111", "title": {"vi": "ㄲ ㄸ ㅃ ㅉ ㅆ (âm căng)", "en": "ㄲ ㄸ ㅃ ㅉ ㅆ (tense)"}, "items": ["뿔", "싸다", "까다", "짜다", "김치가 짜요."]},
+    {"id": "KO-003", "record": "KO-003", "title": {"vi": "Phụ âm cuối: 밥, 맛, 국", "en": "Final stops: 밥, 맛, 국"}, "items": ["밥", "맛", "국", "김", "밥 먹었어요?"]},
+    {"id": "KO-103", "record": "KO-103", "title": {"vi": "ㄹ ở cuối: 서울, 물", "en": "Final ㄹ: 서울, 물"}, "items": ["서울", "물", "살다", "신라", "서울에 살아요."]},
+    {"id": "KO-104", "record": "KO-104", "title": {"vi": "ㅓ: 어머니, 먹다", "en": "ㅓ: 어머니, 먹다"}, "items": ["어머니", "서울", "먹다", "어디", "어디에 가요?"]},
+    {"id": "KO-105", "record": "KO-105", "title": {"vi": "Nguyên âm có y, w đứng trước", "en": "Glide + vowel"}, "items": ["여기", "학교", "회사", "의사", "학교가 여기 있어요."]},
+    {"id": "KO-107", "record": "KO-107", "title": {"vi": "ㅅ trước i và y: 시간", "en": "ㅅ before i and y: 시간"}, "items": ["시간", "사과", "신발", "맛있다", "사과가 맛있어요."]}
+  ]
+}

@@ -1,0 +1,4585 @@
+{
+ "format": 1,
+ "pronunciada": "1.4.1",
+ "npm": "1.4.0",
+ "lang": "ja",
+ "scorer": "ja",
+ "lessons": [
+  {
+   "id": "JA-101",
+   "record": "JA-101",
+   "title": {
+    "vi": "ん (âm mũi n đứng riêng)",
+    "en": "ん (the moraic n)"
+   },
+   "items": [
+    {
+     "text": "かんぱい",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "かんぱい",
+      "warnings": [],
+      "words": [
+       {
+        "text": "かんぱい",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "カ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "ŋ",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "パ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "イ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "j",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "にほんご",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "にほんご",
+      "warnings": [],
+      "words": [
+       {
+        "text": "にほんご",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "ニ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ホ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ゴ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [
+             [
+              "ŋ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "みかん",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "みかん",
+      "warnings": [],
+      "words": [
+       {
+        "text": "みかん",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "ミ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "カ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "おんせん",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "おんせん",
+      "warnings": [],
+      "words": [
+       {
+        "text": "おんせん",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "オ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "セ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "かんぱい!",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "かんぱい!",
+      "warnings": [],
+      "words": [
+       {
+        "text": "かんぱい",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "カ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "ŋ",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "パ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "イ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "j",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "JA-102",
+   "record": "JA-102",
+   "title": {
+    "vi": "Âm sh ch ts j z",
+    "en": "sh ch ts j z"
+   },
+   "items": [
+    {
+     "text": "しゃしん",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "しゃしん",
+      "warnings": [],
+      "words": [
+       {
+        "text": "しゃしん",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "シャ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "シ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "つき",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "つき",
+      "warnings": [],
+      "words": [
+       {
+        "text": "つき",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "ツ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "キ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ちかてつ",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ちかてつ",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ちかてつ",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "チ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "カ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "テ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ツ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "じかん",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "じかん",
+      "warnings": [],
+      "words": [
+       {
+        "text": "じかん",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "ジ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dʒ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʒ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "カ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "しつれいします。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "しつれいします。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "しつれい",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "シ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ツ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "レー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ],
+             [
+              "d",
+              -1.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eː",
+            "nucleus": true,
+            "alts": [
+             [
+              "e",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "し",
+        "char_span": [
+         4,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "シ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "ます",
+        "char_span": [
+         5,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "マ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ス",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "JA-103",
+   "record": "JA-103",
+   "title": {
+    "vi": "Phụ âm + y: kyō, hyaku",
+    "en": "Consonant + y: kyō, hyaku"
+   },
+   "items": [
+    {
+     "text": "きょう",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "きょう",
+      "warnings": [],
+      "words": [
+       {
+        "text": "きょう",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "キョー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ひゃく",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ひゃく",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ひゃく",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "ヒャ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ク",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "りょこう",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "りょこう",
+      "warnings": [],
+      "words": [
+       {
+        "text": "りょこう",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "リョ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "コー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ぎゅうにゅう",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ぎゅうにゅう",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ぎゅうにゅう",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "ギュー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "uː",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯː",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ニュー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɲ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "uː",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯː",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ひゃくえん",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ひゃくえん",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ひゃく",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "ヒャ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ク",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "えん",
+        "char_span": [
+         3,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "エ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "j",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "JA-105",
+   "record": "JA-105",
+   "title": {
+    "vi": "Nguyên âm dài: Tōkyō",
+    "en": "Long vowels: Tōkyō"
+   },
+   "items": [
+    {
+     "text": "とうきょう",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "とうきょう",
+      "warnings": [],
+      "words": [
+       {
+        "text": "とうきょう",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "トー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "キョー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "きのう",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "きのう",
+      "warnings": [],
+      "words": [
+       {
+        "text": "きのう",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "キ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ノー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "おおきい",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "おおきい",
+      "warnings": [],
+      "words": [
+       {
+        "text": "おおきい",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "オー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "キイ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "iː",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "せんせい",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "せんせい",
+      "warnings": [],
+      "words": [
+       {
+        "text": "せんせい",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "セ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "セ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "イ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "j",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "おはようございます。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "おはようございます。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "おはよう",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "オ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ハ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ヨー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "ござい",
+        "char_span": [
+         4,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "ゴ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ザ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [
+             [
+              "dz",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "イ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "j",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "ます",
+        "char_span": [
+         7,
+         9
+        ],
+        "syllables": [
+         {
+          "text": "マ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ス",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "JA-108",
+   "record": "JA-108",
+   "title": {
+    "vi": "Phụ âm đôi: gakkō, kippu",
+    "en": "Double consonants: gakkō, kippu"
+   },
+   "items": [
+    {
+     "text": "がっこう",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "がっこう",
+      "warnings": [],
+      "words": [
+       {
+        "text": "がっこう",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "ガ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ッコー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "kk",
+            "nucleus": false,
+            "alts": [
+             [
+              "k",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ちょっと",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ちょっと",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ちょっと",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "チョ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ット",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tt",
+            "nucleus": false,
+            "alts": [
+             [
+              "t",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "きっぷ",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "きっぷ",
+      "warnings": [],
+      "words": [
+       {
+        "text": "きっぷ",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "キ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ップ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "pp",
+            "nucleus": false,
+            "alts": [
+             [
+              "p",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "にっぽん",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "にっぽん",
+      "warnings": [],
+      "words": [
+       {
+        "text": "にっぽん",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "ニ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ッポ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "pp",
+            "nucleus": false,
+            "alts": [
+             [
+              "p",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ちょっとまって。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ちょっとまって。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ちょっと",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "チョ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ット",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tt",
+            "nucleus": false,
+            "alts": [
+             [
+              "t",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "ま",
+        "char_span": [
+         4,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "マ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "って",
+        "char_span": [
+         5,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "ッテ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tt",
+            "nucleus": false,
+            "alts": [
+             [
+              "t",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "JA-111",
+   "record": "JA-111",
+   "title": {
+    "vi": "Âm r",
+    "en": "The r"
+   },
+   "items": [
+    {
+     "text": "りんご",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "りんご",
+      "warnings": [],
+      "words": [
+       {
+        "text": "りんご",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "リ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ],
+             [
+              "d",
+              -1.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ゴ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [
+             [
+              "ŋ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "さくら",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "さくら",
+      "warnings": [],
+      "words": [
+       {
+        "text": "さくら",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "サ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ク",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ラ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ],
+             [
+              "d",
+              -1.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "くるま",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "くるま",
+      "warnings": [],
+      "words": [
+       {
+        "text": "くるま",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "ク",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ル",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ],
+             [
+              "d",
+              -1.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "マ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "よる",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "よる",
+      "warnings": [],
+      "words": [
+       {
+        "text": "よる",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "ヨ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ル",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ],
+             [
+              "d",
+              -1.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ありがとう。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ありがとう。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ありがとう",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "ア",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "リ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ],
+             [
+              "d",
+              -1.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ガ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [
+             [
+              "ŋ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "トー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "JA-112",
+   "record": "JA-112",
+   "title": {
+    "vi": "Âm h: hito, fune",
+    "en": "The h: hito, fune"
+   },
+   "items": [
+    {
+     "text": "ひと",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ひと",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ひと",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "ヒ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [
+             [
+              "ç",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ト",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ふね",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ふね",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ふ",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "フ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɸ",
+              -0.3
+             ],
+             [
+              "h",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "ね",
+        "char_span": [
+         1,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "ネ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "はな",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "はな",
+      "warnings": [],
+      "words": [
+       {
+        "text": "はな",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "ハ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ナ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ふじさん",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ふじさん",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ふじ",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "フ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɸ",
+              -0.3
+             ],
+             [
+              "h",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ジ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dʒ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʒ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "さん",
+        "char_span": [
+         2,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "サ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ン",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ŋ",
+            "nucleus": true,
+            "alts": [
+             [
+              "n",
+              -0.7
+             ],
+             [
+              "m",
+              -0.7
+             ],
+             [
+              "ɴ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "はじめまして。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "はじめまして。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "はじめまして",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "ハ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ジ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dʒ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʒ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "メ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "マ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "シ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "テ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "JA-116",
+   "record": "JA-116",
+   "title": {
+    "vi": "Nguyên âm đọc lướt: desu, shita",
+    "en": "Devoiced vowels: desu, shita"
+   },
+   "items": [
+    {
+     "text": "です",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "です",
+      "warnings": [],
+      "words": [
+       {
+        "text": "です",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "デ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ス",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ます",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ます",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ます",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "マ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ス",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "した",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "した",
+      "warnings": [],
+      "words": [
+       {
+        "text": "し",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "シ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "た",
+        "char_span": [
+         1,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "タ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "すき",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "すき",
+      "warnings": [],
+      "words": [
+       {
+        "text": "すき",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "ス",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "キ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ありがとうございます。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ja",
+      "text": "ありがとうございます。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ありがとう",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "ア",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "リ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ],
+             [
+              "d",
+              -1.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ガ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [
+             [
+              "ŋ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "トー",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oː",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "ございます",
+        "char_span": [
+         5,
+         10
+        ],
+        "syllables": [
+         {
+          "text": "ゴ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ザ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [
+             [
+              "dz",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "イ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "j",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "マ",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "ス",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "",
+              -0.2
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "lang": "es-419",
+  "lessons": [
+    {"id": "ES-101", "record": "ES-101", "title": {"vi": "b d g giữa hai nguyên âm: dedo, lago", "en": "b d g between vowels: dedo, lago"}, "items": ["dedo", "lago", "nada", "agua", "Bebo agua todo el día."]},
+    {"id": "ES-102", "record": "ES-102", "title": {"vi": "Hai âm r: pero khác perro", "en": "The two r's: pero, not perro"}, "items": ["pero", "perro", "rey", "tierra", "El perro corre rápido."]},
+    {"id": "ES-103", "record": "ES-103", "title": {"vi": "Âm cuối s, l, r: más, sol, amor", "en": "Final s, l, r: más, sol, amor"}, "items": ["más", "sol", "amor", "Madrid", "Hay sol en Madrid."]},
+    {"id": "ES-104", "record": "ES-104", "title": {"vi": "n đổi theo phụ âm sau: banco, cinco", "en": "n takes the next consonant's place: banco, cinco"}, "items": ["banco", "cinco", "invierno", "tengo", "Tengo cinco hermanos."]},
+    {"id": "ES-106", "record": "ES-106", "title": {"vi": "y và ll: yo, calle", "en": "y and ll: yo, calle"}, "items": ["yo", "ayer", "calle", "llave", "Ayer llovió en la calle."]},
+    {"id": "ES-107", "record": "ES-107", "title": {"vi": "Phụ âm đứng đầu đi liền nhau: tres, flor", "en": "Onset clusters: tres, flor"}, "items": ["tres", "flor", "Pablo", "grande", "Pablo tiene tres flores."]},
+    {"id": "ES-108", "record": "ES-108", "title": {"vi": "Trọng âm: teLÉfono", "en": "Stress: teLÉfono"}, "items": ["papá", "café", "teléfono", "canción", "Mi papá toma café."]}
+  ]
+}
