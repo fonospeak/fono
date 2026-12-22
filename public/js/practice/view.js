@@ -1,5 +1,5 @@
 // The "Luyện nói" tab: lessons, then one item at a time through the loop
-// Nghe → Xem bản đồ → Nói → Soi lỗi → Nói lại (decision D3-B). Scoring runs on the device (Pronunciada WASM).
+// Nghe → Xem âm tương ứng → Nói → Soi lỗi → Nói lại (decision D3-B). Scoring runs on the device (Pronunciada WASM).
 
 import { SCORER_LANGUAGE, isDownloaded, loadScorer, score } from "./scorer.js";
 import { SCORER_CONSENT, askForScorer } from "./consent.js";
@@ -105,8 +105,8 @@ export function createPractice(root, host) {
 
   const strictness = () => {
     const raw = store.get(STRICTNESS_KEY);
-    const saved = raw == null || raw === "" ? NaN : Number(raw); // Number(null) is 0: nothing saved must not read as "Được hiểu"
-    return [0, 0.5, 1].includes(saved) ? saved : 0.5; // "Kỹ" by default (D18-A; back to 0 if S12 shows > 1/10 false marks)
+    const saved = raw == null || raw === "" ? NaN : Number(raw); // Number(null) is 0: nothing saved must not read as "Dễ"
+    return [0, 0.5, 1].includes(saved) ? saved : 0.5; // "Vừa" by default (D18-A; back to 0 if S12 shows > 1/10 false marks)
   };
 
   function release() {

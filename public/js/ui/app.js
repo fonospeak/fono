@@ -250,7 +250,7 @@ const FEEDBACK_TEXT_MAX = 500; // keeps the link short enough for every browser
 function feedbackUrl(source, values) {
   if (!source) return ISSUES;
   const text = source.original ?? source.text;
-  const body = [`Ngôn ngữ / language: ${source.language}`, `Văn bản / text: ${text.slice(0, FEEDBACK_TEXT_MAX)}`,
+  const body = [`Ngôn ngữ / language: ${source.language}`, `Câu / text: ${text.slice(0, FEEDBACK_TEXT_MAX)}`,
     ...["ipa", "native", "close"].map((mode) => `${mode}: ${values[mode] ?? ""}`), "", "Cách đọc đúng / what it should be:", ""].join("\n");
   return `${ISSUES}?${new URLSearchParams({ title: `Cách đọc sai: ${text.slice(0, 60)}`, body })}`;
 }

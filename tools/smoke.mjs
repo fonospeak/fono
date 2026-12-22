@@ -681,7 +681,7 @@ await scenario("practice: a typed text of two sentences is practised one sentenc
 
 await scenario("practice: the strictness control is remembered across a reload", async (page) => {
   await page.waitForSelector(".pr-strict .seg");
-  assert.deepEqual(await tags(page, ".pr-strict .seg button"), ["Được hiểu", "Kỹ", "Chuẩn"]);
+  assert.deepEqual(await tags(page, ".pr-strict .seg button"), ["Dễ", "Vừa", "Khó"]);
   const pressed = () => page.$$eval(".pr-strict .seg button", (b) => b.map((x) => x.getAttribute("aria-pressed")));
   assert.deepEqual(await pressed(), ["false", "true", "false"]);
   await page.click('.pr-strict [data-strict="1"]');
@@ -701,7 +701,7 @@ await scenario("practice: a minimal-pair drill opens from its lesson, with a mic
   assert.equal(await page.evaluate(() => location.hash), "#luyen=en-us/EN-101:p0");
   assert.deepEqual(await tags(page, ".pr-drill .pr-drill-word .pr-prompt"), ["thin", "tin"]);
   assert.equal(await count(page, ".pr-drill .pr-rec"), 2);
-  assert.match(await text(page, ".pr-drill .pr-credit"), /Gợi ý/);
+  assert.match(await text(page, ".pr-drill .pr-credit"), /tham khảo/);
   await page.reload();
   await page.waitForSelector(".pr-drill");
 }, `${base}#luyen`);
@@ -763,7 +763,7 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     await page.click(".pr-rec");
     await page.waitForFunction(() => document.querySelector(".pr-out details, .pr-status")?.textContent, { timeout: 20000 });
     const out = await page.$eval(".pr-panel", (node) => node.textContent);
-    assert.doesNotMatch(out, /Could not|Không chấm|Không tải/, out);
+    assert.doesNotMatch(out, /Could not|chưa chấm được|Không tải/, out);
     // replay buttons, then another strictness redraws the stored result without recording again
     await page.waitForSelector(".pr-replay [data-replay='own']");
     assert.ok(await page.$(".pr-replay [data-replay='voice']"), "browser voice button");
@@ -797,7 +797,7 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
       await page.waitForFunction((i) => document.querySelectorAll(".pr-drill-mark")[i]?.textContent || document.querySelectorAll(".pr-drill .pr-out")[i]?.textContent, { timeout: 20000 }, k);
     }
     await page.waitForFunction(() => document.querySelector(".pr-drill-hint")?.textContent, { timeout: 20000 });
-    assert.match(await text(page, ".pr-drill-hint"), /Gợi ý/);
+    assert.match(await text(page, ".pr-drill-hint"), /từ/);
   }, `${base}#luyen=en-us/EN-101:p0`, { before: servePracticeFiles });
 }
 

@@ -14,7 +14,7 @@
 
 ---
 
-**Fono** is the new name of the web app: a pronunciation coach for Vietnamese speakers. The *Luyện nói* (practise speaking) tab lets you record a word, scores it on your device with the [Pronunciada](https://github.com/moglearn/pronunciada) WASM scorer, marks the words that pass or fail and shows the one weakest sound with its guide card. The *Tra âm* tab is the converter, the "Bản đồ âm" (sound map). Code, URLs and repository names keep "Vietify" for now.
+**Fono** is the new name of the web app: a pronunciation coach for Vietnamese speakers. The *Luyện nói* (practise speaking) tab lets you record a word, scores it on your device with the [Pronunciada](https://github.com/moglearn/pronunciada) WASM scorer, marks the words that pass or fail and shows the one weakest sound with its guide card. The *Tra âm* tab is the converter: it shows which Vietnamese sound each foreign sound corresponds to. Code, URLs and repository names keep "Vietify" for now.
 
 ---
 
