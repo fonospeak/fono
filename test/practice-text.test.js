@@ -1,4 +1,4 @@
-// The JS port of Pronunciada's English text front-end gives the Python targets (fixture: tools/port_check.py --write).
+// The JS port of Pronunciada's text front-ends gives the Python targets (fixture: tools/port_check.py --write).
 import test from "node:test";
 import assert from "node:assert/strict";
 import { compare, loadLang, readRows } from "../tools/port_check.mjs";
@@ -15,11 +15,11 @@ for (const lang of TEXT_LANGUAGES) {
 }
 
 test("loadFrontEnd: only the languages with a ported front-end", async () => {
-  assert.deepEqual(TEXT_LANGUAGES, ["en", "fr", "es", "it", "pt", "ru", "de"]);
+  assert.deepEqual(TEXT_LANGUAGES, ["en", "fr", "es", "it", "pt", "ru", "de", "ko"]);
   await assert.rejects(loadFrontEnd("ja"), RangeError);
 });
 
-for (const name of ["en", "fr", "de", "es", "it", "pt", "ru"]) {
+for (const name of ["en", "fr", "de", "es", "it", "pt", "ru", "ko"]) {
   test(`port ${name}: a lesson item gets the same target as the shipped lessons file`, async () => {
     const { readFileSync } = await import("node:fs");
     const { scorer, lessons } = JSON.parse(readFileSync(new URL(`../public/practice/${name}.json`, import.meta.url), "utf8"));
@@ -43,7 +43,8 @@ test("typed text: a route keeps any text (slashes, #, accents) and a sentence in
 test("typed text in a language with a text front-end but no lessons (S18)", async () => {
   const { freeText, practiceFor } = await import("../public/js/practice/view.js");
   assert.deepEqual(["en-us", "fr", "de", "es-419", "pt-br", "ru", "it", "ja", "ch", "ko", "hi"].map(freeText),
-    [true, true, true, true, true, true, true, false, false, false, false]);
+    [true, true, true, true, true, true, true, false, false, true, false]);
   assert.deepEqual(await practiceFor("fr", "Bonjour. Ça va ?"), { language: "fr", text: "Bonjour. Ça va ?", item: null });
   assert.equal(await practiceFor("ja", "konnichiwa"), null);
+  assert.deepEqual(await practiceFor("ko", "\u1102\u1166"), { language: "ko", text: "네", item: 0 }, "loose jamo are put together");
 });

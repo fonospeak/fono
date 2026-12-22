@@ -4,12 +4,13 @@
 import { SCORER_LANGUAGE, isDownloaded, loadScorer, score } from "./scorer.js";
 import { SCORER_CONSENT, askForScorer } from "./consent.js";
 import { cutClip, inAppBrowser, micSupported, startRecording, to16k } from "./recorder.js";
+import { letterResult, letterTarget, scorerTarget } from "./hangul.js";
 import { recordsForPhone, soundPassed, weakestPhone, wordMarks } from "./result.js";
 import { rhythmCard, sentenceCard, wordCards } from "./cards.js";
 import { SENTENCE_WORDS, issuesOf, rhythmOfEvents, rhythmOfResult, sentenceMarks } from "./delivery.js";
 import { saveReview, todaysReview } from "./review.js";
 import { PROGRESS_KEY, readProgress, recordTake, troubleSounds } from "./progress.js";
-import { TEXT_LANGUAGES, loadFrontEnd, phonesFor } from "./text/target.js";
+import { LEX_FILES, TEXT_LANGUAGES, loadFrontEnd, phonesFor } from "./text/target.js";
 import { drillHint, drillsFor } from "./drills.js";
 import { markOf, syllablesOf, unitProbs } from "./align.js";
 import { guideOf, loadGuide } from "../ui/explain.js";
@@ -36,7 +37,10 @@ const lessonCache = new Map();
 export function loadLessons(language) {
   const url = LESSON_FILES[language];
   if (!url) return Promise.resolve(null);
-  if (!lessonCache.has(url)) lessonCache.set(url, fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  if (!lessonCache.has(url)) {
+    const letter = ({ lessons, ...data }) => ({ ...data, lessons: lessons.map((l) => ({ ...l, items: l.items.map((i) => ({ ...i, target: letterTarget(i.target) })) })) });
+    lessonCache.set(url, fetch(url).then((r) => (r.ok ? r.json() : null)).then((data) => (data && language === "ko" ? letter(data) : data)).catch(() => null));
+  }
   return lessonCache.get(url);
 }
 
@@ -46,8 +50,8 @@ const MAX_TEXT = 2000; // a typed text is cut here; it is practised one sentence
 /** Languages whose typed text can be scored (S13 English, S18 the other ported text front-ends; lessons may not exist). */
 export const freeText = (language) => TEXT_LANGUAGES.includes(SCORER_LANGUAGE[language]);
 
-/** A typed text in sentences, each practised on its own (a take is at most MAX_SECONDS long). */
-export const sentencesOf = (text) => text.slice(0, MAX_TEXT).split(/(?<=[.!?…])\s+|\n+/u).map((s) => s.trim()).filter(Boolean);
+/** A typed text in sentences, each practised on its own (a take is at most MAX_SECONDS long). NFC: Hangul pasted from a Mac may come as loose jamo. */
+export const sentencesOf = (text) => text.slice(0, MAX_TEXT).normalize("NFC").split(/(?<=[.!?…])\s+|\n+/u).map((s) => s.trim()).filter(Boolean);
 
 /**
  * What the converter's 🎙 button opens for a text: the lesson item that is this text, else the
@@ -100,7 +104,7 @@ const el = (tag, props = {}, ...children) => {
 export function createPractice(root, host) {
   const { t, store } = host;
   const state = { route: { language: "en-us", lesson: null, item: null, text: null }, take: null, sample: null, result: null, run: 0 };
-  const targets = new Map(); // typed sentence -> its target (built once)
+  const targets = new Map(); // "language/typed sentence" -> its target (built once)
   const lastWeak = new Map(); // item key → the sound that was weakest in its previous take (S8)
   const clips = []; // object URLs made for replay, revoked when the panel is left
   let audio = null;
@@ -139,7 +143,7 @@ export function createPractice(root, host) {
     if (run !== state.run) return;
     root.replaceChildren(head(language));
     if (text != null && freeText(language)) {
-      const typed = typedLesson(text);
+      const typed = typedLesson(text, language);
       root.append(item != null && typed.items[item] ? panel(typed, item, language) : itemList(typed, language));
       return;
     }
@@ -268,9 +272,9 @@ export function createPractice(root, host) {
   }
 
   /** A typed text as a lesson of its sentences; targets are built when a sentence is practised. */
-  function typedLesson(text) {
+  function typedLesson(text, language) {
     const title = { vi: t("practice_text_title"), en: t("practice_text_title") };
-    return { id: null, text, record: null, title, items: sentencesOf(text).map((sentence) => ({ text: sentence, target: targets.get(sentence) ?? null })) };
+    return { id: null, text, record: null, title, items: sentencesOf(text).map((sentence) => ({ text: sentence, target: targets.get(`${language}/${sentence}`) ?? null })) };
   }
 
   /** Where an item or the back link of a lesson goes. */
@@ -320,7 +324,7 @@ export function createPractice(root, host) {
     const results = [];
     box.append(back, el("h3", { textContent: drill.words.join(" ↔ ") }), el("p", { className: "muted", textContent: t("drill_intro", { sound: drill.sound, other: drill.other }) }));
     drill.words.forEach((word, i) => {
-      const item = { text: word, target: targets.get(word) ?? null };
+      const item = { text: word, target: targets.get(`${language}/${word}`) ?? null };
       const mic = el("div", { className: "pr-mic" });
       const out = el("div", { className: "pr-out" });
       const verdict = el("span", { className: "pr-drill-mark" });
@@ -477,7 +481,7 @@ export function createPractice(root, host) {
       state.take = take;
       if (state.sample?.samples) {
         const { samples, sampleRate } = state.sample;
-        try { state.sample = { scored: score(state.scorer, await to16k(samples, sampleRate), ctx.item.target) }; }
+        try { state.sample = { scored: score(state.scorer, await to16k(samples, sampleRate), scorerTarget(ctx.item.target)) }; }
         catch (error) { console.error(error); state.sample = null; }
       }
       runScore(ctx);
@@ -525,15 +529,17 @@ export function createPractice(root, host) {
   /** A typed sentence gets its target from the ported text front-end (S13); false when it has nothing to score. */
   async function targetReady(ctx, note) {
     if (ctx.item.target) return true;
-    note.textContent = t("practice_text_loading");
+    const lang = SCORER_LANGUAGE[ctx.language];
+    if (Object.keys(LEX_FILES[lang]).length) note.textContent = t("practice_text_loading");
     try {
-      const target = phonesFor(await loadFrontEnd(SCORER_LANGUAGE[ctx.language]), ctx.item.text);
+      const target = phonesFor(await loadFrontEnd(lang), ctx.item.text);
       note.textContent = "";
       if (!target.words.length) { note.textContent = t("practice_text_nothing"); return false; }
-      targets.set(ctx.item.text, target);
-      ctx.item.target = target;
+      ctx.item.target = lang === "ko" ? letterTarget(target) : target;
+      targets.set(`${ctx.language}/${ctx.item.text}`, ctx.item.target);
       const guessed = target.words.filter((w) => w.oov).map((w) => w.text);
-      ctx.guess.textContent = guessed.length ? t("practice_text_guess", { words: guessed.join(", ") }) : "";
+      const skipped = target.warnings.flatMap((w) => /^skipped non-Korean text: (.+)/u.exec(w)?.[1] ?? []);
+      ctx.guess.textContent = [guessed.length && t("practice_text_guess", { words: guessed.join(", ") }), skipped.length && t("practice_text_skipped", { words: skipped.join(", ") })].filter(Boolean).join(" ");
       return true;
     } catch (error) {
       console.error(error);
@@ -567,7 +573,8 @@ export function createPractice(root, host) {
   /** Scores the stored take; `again` = same take at another strictness (no progress message, no new history). */
   function runScore(ctx, { again = false } = {}) {
     try {
-      state.result = score(state.scorer, state.take.samples, ctx.item.target, strictness());
+      const { target } = ctx.item;
+      state.result = letterResult(score(state.scorer, state.take.samples, scorerTarget(target), strictness()), target);
     } catch (error) {
       console.error(error);
       (ctx.note ?? ctx.out).textContent = t("practice_score_failed");

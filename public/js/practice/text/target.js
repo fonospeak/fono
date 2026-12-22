@@ -1,5 +1,5 @@
 // Text -> Pronunciada target in the browser (S13, S18): the port of pronunciada 1.4.1 core.phones_for for
-// en fr es it pt ru de, so any typed sentence can be scored. Same JSON as tools/make_targets.py (checked by
+// en fr es it pt ru de ko, so any typed sentence can be scored. Same JSON as tools/make_targets.py (checked by
 // tools/port_check.py). The lexicon files are Pronunciada's, copied to public/practice/lex/.
 
 import { num2words } from "./numbers.js";
@@ -114,8 +114,8 @@ function textFragments(g2p, ref, wi) {
 }
 
 const syllablesOf = (ref, s0, s1) => ref.syllables.slice(s0, s1).map((sy) => ({
-  text: "", stress: sy.stress, tone: null, tone_lexical: null, tone_alts: [],
-  phones: ref.phones.slice(...sy.phones).map((p) => ({ ipa: p.ipa, nucleus: p.nucleus, alts: p.alts.map(([a, x]) => [a, x]), tense: null, length: null })),
+  text: sy.text ?? "", stress: sy.stress, tone: null, tone_lexical: null, tone_alts: [],
+  phones: ref.phones.slice(...sy.phones).map((p) => ({ ipa: p.ipa, nucleus: p.nucleus, alts: p.alts.map(([a, x]) => [a, x]), tense: p.tense ?? null, length: null })),
 }));
 
 /** The target of `text` (core.phones_for: target_from_reference with the round-20 number readings, on for Spanish only). */
@@ -151,6 +151,7 @@ const FRONT_ENDS = {
   pt: () => import("./pt.js"),
   ru: () => import("./ru.js"),
   de: () => import("./de.js"),
+  ko: () => import("./ko.js"),
 };
 
 /** Per Pronunciada language: the lexicon files of public/practice/lex/ the front-end is built from (nested = another language's, German reads English too). */
@@ -162,6 +163,7 @@ export const LEX_FILES = {
   pt: { known: "pt.tsv.gz" },
   ru: { stress: "ru.tsv.gz", stressModel: "ru_stress.tsv.gz", extra: "ru_stress_extra.tsv.gz", fix: "ru_stress_fix.tsv.gz", vowels: "ru_vowels.json" },
   de: { lexicon: "de.tsv.gz", lts: "de_lts.tsv.gz", english: { lexicon: "en.tsv.gz", lts: "en_lts.tsv.gz" } },
+  ko: {}, // Hangul is read by rules alone
 };
 
 export const TEXT_LANGUAGES = Object.keys(LEX_FILES);
@@ -198,7 +200,7 @@ async function fetchText(name) {
 const loading = new Map();
 
 /**
- * The text front-end of one Pronunciada language code (en fr es it pt ru de), for phonesFor(g2p, text).
+ * The text front-end of one Pronunciada language code (one of TEXT_LANGUAGES), for phonesFor(g2p, text).
  * Downloads that language's lexicon once (the service worker keeps it) and imports only its module;
  * rejects with a RangeError for any other code (see TEXT_LANGUAGES).
  */

@@ -64,7 +64,7 @@ export function unitProbs(result, units) {
   const heard = [];
   for (const word of result?.words ?? []) {
     for (const phone of word.phones ?? []) {
-      for (const sound of soundsOf(phone.ipa)) heard.push({ sound, prob: word.omitted ? 0 : phone.prob });
+      for (const sound of soundsOf(phone.raw ?? phone.ipa)) heard.push({ sound, prob: word.omitted ? 0 : phone.prob });
     }
   }
   const said = units.flatMap((unit) => soundsOf(unit.norm).map((sound) => ({ sound, key: unit.key })));

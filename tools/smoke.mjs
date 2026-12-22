@@ -715,6 +715,15 @@ await scenario("practice: a French typed text opens with the record button and a
   await page.waitForSelector('.pr-lesson[data-lesson="FR-103"]');
 }, `${base}#luyen=fr/~Bonjour/0`);
 
+await scenario("practice: a typed Korean sentence is practised as typed, no dictionary to download", async (page) => {
+  await page.waitForFunction(() => document.querySelectorAll(".pr-map .line").length === 3);
+  assert.equal(await text(page, ".pr-prompt"), "저는 BTS 팬이에요.");
+  assert.ok(await page.$(".pr-rec"), "the record button");
+  await page.click(".pr-rec");
+  await page.waitForFunction(() => document.querySelector(".pr-guess")?.textContent.includes("BTS")); // not Hangul: said to be left out
+  assert.ok(!page.requests.some((path) => path.includes("/practice/lex/")));
+}, `${base}#luyen=ko/~${encodeURIComponent("저는 BTS 팬이에요.")}/0`);
+
 await scenario("practice: a Chinese lesson item in characters gets its map from the pinyin", async (page) => {
   await page.waitForFunction(() => document.querySelectorAll(".pr-map .line").length === 3, { timeout: 20000 });
   assert.equal(await text(page, ".pr-prompt"), "你好");

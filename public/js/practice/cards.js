@@ -52,9 +52,20 @@ function lengthRow(marks, t) {
   return row;
 }
 
+/** Korean ㅑ is scored as two sounds, j and a: one card, with the lower marks. */
+function joinGlides(phones) {
+  const out = [];
+  phones.forEach((phone, i) => {
+    const before = phones[i - 1];
+    if (phone.raw && ["j", "w"].includes(before?.raw)) out[out.length - 1] = { ...phone, prob: Math.min(phone.prob, before.prob), score: Math.min(phone.score, before.score) };
+    else out.push(phone);
+  });
+  return out;
+}
+
 function soundRow(phones, t) {
   const row = el("ul", { className: "pr-marks" });
-  for (const phone of phones) {
+  for (const phone of joinGlides(phones)) {
     const percent = Math.round(phone.score * 50); // the WASM build grades a sound 0 to 2
     const pass = phone.prob >= PASS;
     row.append(el("li", { className: `pr-score pr-sound ${pass ? "ok" : "bad"}` }, el("b", { className: "c-ipa", textContent: phone.ipa }), bar(percent),

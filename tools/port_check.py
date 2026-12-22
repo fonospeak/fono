@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the JS port of Pronunciada's text front-ends (public/js/practice/text/: en fr es it pt ru de)
+"""Check the JS port of Pronunciada's text front-ends (public/js/practice/text/: en fr es it pt ru de ko)
 against the Python original (pronunciada.core.phones_for, pinned 1.4.1).
 
 Writes the Python targets of a list of texts, in order, as JSON lines; tools/port_check.mjs builds the
@@ -44,6 +44,7 @@ LANGS = {
                files=["ru.tsv.gz", "ru_stress.tsv.gz", "ru_stress_extra.tsv.gz", "ru_stress_fix.tsv.gz", "ru_vowels.json"],
                ords=["-й", "-го", "-му", "й", "е", "-я", "-е", "-х", "-ми", "-ю", "-ое", "-ая", "-ой"]),
     "de": dict(corpus=["de"], words="de.tsv.gz", files=["de.tsv.gz", "de_lts.tsv.gz", "en.tsv.gz", "en_lts.tsv.gz"], ords=[]),
+    "ko": dict(corpus=["ko"], words=None, files=[], ords=[]),  # no lexicon: hangul() below
 }
 
 
@@ -90,7 +91,30 @@ TRICKY_LANG = {
            "z.B. das, d.h. dies, u.a. usw. bzw.", "Dr. Müller und Prof. Schmidt, Hr. Meier", "Straßenbahnhaltestelle Donaudampfschifffahrt",
            "Kivu-See und Nord-Süd-Verbindung", "Computer, Handy, Team, Bluetooth, Jeans", "ÄÖÜ äöü ß", "NASA und EU, die USA", "Zwölf Boxkämpfer",
            "der die das den dem des ein eine", "Haus Häuser Hausmeister Arbeitszeit", "Mio. und Mrd., ca. 5 kg"],
+    "ko": ["안녕하세요. 만나서 반갑습니다!", "국물이 같이 좋다. 신라 읽다 123", "값이 비싸요", "밟다 밟아 밟는 밟", "옷 안에 꽃잎", "할 일이 많아요",
+           "무슨 일 있어요?", "나의 의사 희망 주의 의의", "독립문 종로 설날 침략", "좋아 좋고 좋네 않다 않는 잃다 잃어", "굳이 닫히다 핥이다 같이",
+           "닭이 닭과 닭 여덟 삶다 앉다 없다 읊다 값", "커피 2잔, 물 3병", "저는 29살이에요", "20살 21살 99살 100살", "7시 30분, 13시 5분, 12시간",
+           "6월 10월 11월 6 월", "3개월 5개국 3개 20개 19명 30명", "010-1234-5678", "50% 3.5% 1,234,567원", "10000 110000 100000000 1000000000000",
+           "K팝 BTS와 LG", "It's 한국", "ㅋㅋㅋ 네ㅋ", "한국語 中国", "２０２４년 ５월", "½컵 ²개 ①번", "(서울) 부산·대구 “네” 1.2.3", "안녕\n하세요\t네",
+           "각 낱 닻 부엌 앞 꽃 밭 히읗", "ª가 ß나 ʰ다 Ⅳ라 Å마"],
 }
+
+
+def hangul(full):
+    """Every coda before every onset, in one word and across two; every syllable alone. Not full: two vowels, one syllable in 7."""
+    from pronunciada.hangul import L, T, V
+
+    block = lambda l, v, t: chr(0xAC00 + (L.index(l) * 21 + V.index(v)) * 28 + T.index(t))
+    out = []
+    for t in T:
+        for l in L:
+            for v in V if full else "ㅏㅣ":
+                a, b = block("ㄱ", "ㅏ", t), block(l, v, "")
+                out += [a + b, f"{a} {b}"]
+    out += [chr(c) for c in range(0xAC00, 0xAC00 + 11172, 1 if full else 7)]
+    out += ["".join(chr(0xAC00 + (i * 7919 + k * 5557) % 11172) + " " * (k % 3 == 2) for k in range(12)) for i in range(5000 if full else 300)]
+    counters = ["살", "시", "시간", "명", "개", "개월", "월", "번", " 병", "%", "원"]
+    return out + [f"{n}{c}" for n in range(0, 101, 1 if full else 3) for c in counters]
 
 
 def numbers(lang, full):
@@ -149,6 +173,8 @@ def texts(lang, full):
         for f in sorted(CORPUS.glob(f"{pattern}/*.txt")):
             out += [line.strip() for line in f.read_text(encoding="utf-8").splitlines() if line.strip()]
     out += TRICKY + TRICKY_LANG.get(lang, [])
+    if lang == "ko":
+        return out + hangul(full) + numbers(lang, full)
     words = lexicon_words(lang)
     step = 1 if full else (40 if lang == "en" else max(40, len(words) // FIXTURE_WORDS))
     out += words[::step]

@@ -56,7 +56,7 @@ export function weakestPhone(result, target) {
         if (worst && worst.prob <= phone.prob) return;
         const known = slots[w]?.[k];
         const same = known && known.ipa === phone.ipa; // the result follows the target; trust the slot only when it agrees
-        worst = { word: w, index: k, ipa: phone.ipa, prob: phone.prob, slot: same ? known.slot : null, stress: same ? known.stress : null };
+        worst = { word: w, index: k, ipa: phone.ipa, prob: phone.prob, slot: same ? known.slot : null, stress: same ? known.stress : null, ...(phone.raw && { raw: phone.raw }) };
       });
     });
     return worst;
@@ -80,9 +80,18 @@ const SYMBOLS = {
   en: { "ɜ˞": ["ɹ", "ə"], "oʊ": ["oʊ", "əʊ"], "ɑ": ["ɑ", "ɒ", "a"], "ɔ": ["ɔ", "ɒ"], "ɛ": ["ɛ", "e"] },
 };
 
+// Korean sounds are named by their letter (hangul.js)
+const HANGUL = {
+  ㄱ: ["k"], ㄷ: ["t"], ㅂ: ["p"], ㅈ: ["tɕ"], ㅅ: ["s"], ㄲ: ["k͈"], ㄸ: ["t͈"], ㅃ: ["p͈"], ㅉ: ["t͈ɕ"], ㅆ: ["s͈"],
+  ㅋ: ["kʰ"], ㅌ: ["tʰ"], ㅍ: ["pʰ"], ㅊ: ["tɕʰ"], ㅁ: ["m"], ㄴ: ["n"], ㅇ: ["ŋ"], ㅎ: ["h"], ㄹ: ["ɾ", "l"],
+  ㅏ: ["a"], ㅐ: ["ɛ"], ㅓ: ["ʌ"], ㅔ: ["e"], ㅗ: ["o"], ㅜ: ["u"], ㅡ: ["ɯ"], ㅣ: ["i"], ㅑ: ["ja"], ㅒ: ["jɛ"], ㅕ: ["jʌ"],
+  ㅖ: ["je"], ㅛ: ["jo"], ㅠ: ["ju"], ㅘ: ["wa"], ㅙ: ["wɛ"], ㅚ: ["we"], ㅝ: ["wʌ"], ㅞ: ["we"], ㅟ: ["wi"], ㅢ: ["ɯj"],
+};
+
 /** The Vietify symbols a Pronunciada sound may be, in the context the scorer gave it. */
 export function vietifySymbols(scorerLang, phone) {
   const { ipa, slot, stress } = phone;
+  if (HANGUL[ipa]) return phone.raw === "ʃ" ? [ipa === "ㅆ" ? "ɕ͈" : "ɕ"] : HANGUL[ipa];
   const listed = SYMBOLS[scorerLang]?.[ipa] ?? SYMBOLS.all[ipa] ?? [ipa];
   if (scorerLang === "en") {
     // CMUdict has no ʌ: a stressed ə is the vowel of "cut" (EN-104)
@@ -110,6 +119,7 @@ export function recordsForPhone(index, language, scorerLang, phone) {
       for (const id of guide.covers[`${slot} ${symbol}`] ?? []) {
         if (!found.has(id)) found.set(id, { id, ...guide.records[id], file: guide.file, symbol });
       }
+      if (HANGUL[phone.ipa] && found.size) break; // a final ㄱ is another matter than a first one
     }
   }
   const rank = (record) => {
