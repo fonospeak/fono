@@ -4,6 +4,7 @@
 
 import { num2words } from "./numbers.js";
 import { isValid } from "./zipa.js";
+import { JIEBA_URL, wordsLoaded } from "../../script/hanzi.js";
 
 const MAX_TEXT_CHARS = 10000;
 const MAX_WORD_LETTERS = 100;
@@ -190,8 +191,10 @@ export async function readFiles(files, read) {
 
 // ------------------------------------------------------------------ browser: load the lexicon once per language
 
+const lexUrl = (name) => `practice/lex/${name}`;
+
 async function fetchText(name) {
-  const url = `practice/lex/${name}`;
+  const url = lexUrl(name);
   const response = await fetch(url);
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
   if (!name.endsWith(".gz")) return response.text();
@@ -202,6 +205,16 @@ async function fetchText(name) {
 }
 
 const loading = new Map();
+const namesOf = (files) => Object.values(files).flatMap((file) => (typeof file === "string" ? [file] : namesOf(file)));
+
+/** Whether loadFrontEnd(lang) needs no download: loaded on this page, or kept by the service worker. */
+export async function frontEndDownloaded(lang) {
+  if (loading.has(lang) || (lang === "zh" && wordsLoaded())) return true;
+  const urls = lang === "zh" ? [JIEBA_URL] : namesOf(LEX_FILES[lang]).map(lexUrl);
+  try {
+    return (await Promise.all(urls.map((url) => caches.match(url)))).every(Boolean);
+  } catch { return false; } // no Cache Storage
+}
 
 /**
  * The text front-end of one Pronunciada language code (one of TEXT_LANGUAGES), for phonesFor(g2p, text).

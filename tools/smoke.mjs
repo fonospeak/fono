@@ -667,8 +667,10 @@ await scenario("practice tab: lessons, an item with its map and mic; the convert
   assert.equal(await page.evaluate(() => location.hash), "#luyen=en-us/~thin%20glorpy/0");
   // pressing Nói builds the target in the page (the ported text front-end): the guessed word is named
   await page.click(".pr-rec");
+  await page.waitForSelector(".pr-out .dict-ask .btn.primary");
+  await page.click(".pr-out .dict-ask .btn.primary");
   await page.waitForFunction(() => document.querySelector(".pr-guess")?.textContent.includes("glorpy"), { timeout: 20000 });
-}, `${base}#luyen`);
+}, `${base}#luyen`, { before: blockScorer });
 
 await scenario("practice: a typed text of two sentences is practised one sentence at a time", async (page) => {
   await page.waitForSelector('.pr-item-row [data-item="1"]');
@@ -714,6 +716,24 @@ await scenario("practice: a French typed text opens with the record button and a
   await page.click(".pr-panel > .linkish");
   await page.waitForSelector('.pr-lesson[data-lesson="FR-103"]');
 }, `${base}#luyen=fr/~Bonjour/0`);
+
+await scenario("practice: a typed text asks once, dictionary and scorer together, before it downloads anything", async (page) => {
+  const lexicons = () => page.evaluate(() => performance.getEntriesByType("resource").map((r) => r.name).filter((name) => name.includes("/practice/lex/")));
+  await page.waitForSelector(".pr-rec");
+  await page.click(".pr-rec");
+  await page.waitForSelector(".pr-out .dict-ask");
+  assert.match(await text(page, ".pr-out .dict-ask p"), /69 MB/); // 64 scorer + 5 dictionary
+  await page.click(".pr-out .dict-ask .btn:not(.primary)");
+  await page.waitForFunction(() => !document.querySelector(".pr-out .dict-ask"));
+  assert.deepEqual(await lexicons(), []);
+  await page.evaluate(() => localStorage.setItem("vietify.scorerConsent", "1")); // the scorer was agreed to with a lesson
+  await page.click(".pr-rec");
+  await page.waitForSelector(".pr-out .dict-ask");
+  assert.match(await text(page, ".pr-out .dict-ask p"), /5 MB/);
+  assert.deepEqual(await lexicons(), []);
+  await page.click(".pr-out .dict-ask .btn.primary");
+  await page.waitForFunction(() => performance.getEntriesByType("resource").some((r) => r.name.endsWith("/de.tsv.gz")));
+}, `${base}#luyen=de/~Guten%20Tag/0`, { before: blockScorer });
 
 await scenario("practice: a typed Korean sentence is practised as typed, no dictionary to download", async (page) => {
   await page.waitForFunction(() => document.querySelectorAll(".pr-map .line").length === 3);
@@ -841,6 +861,8 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
   await scenario("practice: a typed text is scored with a target built in the page", async (page) => {
     await page.waitForSelector(".pr-rec");
     await page.click(".pr-rec");
+    await page.waitForSelector(".pr-out .dict-ask .btn.primary");
+    await page.click(".pr-out .dict-ask .btn.primary");
     await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 });
     await new Promise((resolve) => setTimeout(resolve, 2000));
     await page.click(".pr-rec");
@@ -864,6 +886,14 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     await page.waitForFunction(() => document.querySelector(".pr-drill-hint")?.textContent, { timeout: 20000 });
     assert.match(await text(page, ".pr-drill-hint"), /từ/);
   }, `${base}#luyen=en-us/EN-101:p0`, { before: servePracticeFiles });
+}
+
+/** The scorer files fail to load, for a scenario that agrees to the download but needs no score. */
+async function blockScorer(page) {
+  await page.evaluateOnNewDocument(() => {
+    const real = window.fetch;
+    window.fetch = (url, options) => (String(url).startsWith("https://huggingface.co/") ? Promise.reject(new TypeError("blocked")) : real(url, options));
+  });
 }
 
 async function servePracticeFiles(page) {

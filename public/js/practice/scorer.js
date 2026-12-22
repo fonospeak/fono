@@ -40,7 +40,7 @@ export const SIZES = Object.freeze({
   "pronunciada-ru.bin": 8283256,
   "pronunciada-zh.bin": 10661104,
 });
-const WASM_BYTES = 13202365;
+const WASM_BYTES = 3645551; // as transferred: GitHub Pages gzips it (13.2 MB unpacked)
 
 const files = (lang) => ["model.onnx", `pronunciada-${lang}.bin`];
 const urlOf = (name) => FILES_BASE + name;
@@ -69,6 +69,13 @@ export async function isDownloaded(lang) {
   if (!cache) return false;
   const hits = await Promise.all(files(lang).map((name) => cache.match(urlOf(name))));
   return hits.every(Boolean);
+}
+
+/** Asks the browser not to evict the files when the disk runs low. It may refuse; Firefox asks the learner. */
+async function keepFiles() {
+  try {
+    if (!(await navigator.storage.persisted())) await navigator.storage.persist();
+  } catch { /* no Storage API: the files stay evictable */ }
 }
 
 /** One file as bytes: from the cache, else downloaded (with progress), verified and kept. */
@@ -131,7 +138,9 @@ export function loadScorer(lang, { onProgress = () => {} } = {}) {
     const [model, bundle] = [await fetchFile(names[0], report), await fetchFile(names[1], report)];
     try {
       const { createScorer } = await import(`${VENDOR}index.mjs`);
-      return await createScorer({ lang, model, bundle, threads: 1, locateFile: (name) => VENDOR + name });
+      const scorer = await createScorer({ lang, model, bundle, threads: 1, locateFile: (name) => VENDOR + name });
+      keepFiles(); // not awaited: Firefox's question must not hold up the score
+      return scorer;
     } catch (error) {
       throw fail("memory", error); // the model needs about 300 MB; the usual failure is running out
     }

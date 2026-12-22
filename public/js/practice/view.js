@@ -1,8 +1,8 @@
 // The "Luyện nói" tab: lessons, then one item at a time through the loop
 // Nghe → Xem âm tương ứng → Nói → Soi lỗi → Nói lại (decision D3-B). Scoring runs on the device (Pronunciada WASM).
 
-import { SCORER_LANGUAGE, isDownloaded, loadScorer, score } from "./scorer.js";
-import { SCORER_CONSENT, askForScorer } from "./consent.js";
+import { SCORER_LANGUAGE, downloadMB, isDownloaded, loadScorer, score } from "./scorer.js";
+import { askForDownload, scorerAgreed } from "./consent.js";
 import { cutClip, inAppBrowser, micSupported, startRecording, to16k } from "./recorder.js";
 import { letterResult, letterTarget, scorerTarget } from "./hangul.js";
 import { promptParts, recordsForPhone, soundPassed, weakestPhone, wordMarks } from "./result.js";
@@ -10,7 +10,7 @@ import { rhythmCard, sentenceCard, wordCards } from "./cards.js";
 import { SENTENCE_WORDS, issuesOf, rhythmOfEvents, rhythmOfResult, sentenceMarks } from "./delivery.js";
 import { saveReview, todaysReview } from "./review.js";
 import { PROGRESS_KEY, readProgress, recordTake, troubleSounds } from "./progress.js";
-import { TEXT_LANGUAGES, loadFrontEnd, phonesFor } from "./text/target.js";
+import { TEXT_LANGUAGES, frontEndDownloaded, loadFrontEnd, phonesFor } from "./text/target.js";
 import { drillHint, drillsFor } from "./drills.js";
 import { markOf, syllablesOf, unitProbs } from "./align.js";
 import { guideOf, loadGuide } from "../ui/explain.js";
@@ -29,7 +29,7 @@ const STRICTNESS_KEY = "vietify.strictness";
 const LEVELS = [["understood", 0], ["careful", 0.5], ["native", 1]]; // D8-B
 const LOOP = ["listen", "map", "speak", "check", "again"];
 const REVIEW = "review"; // the lesson id of the daily review in a route
-// what a first typed text downloads, for the message (Korean: nothing); Chinese: jieba
+// what a first typed text downloads, for the question and the message (Korean: nothing); Chinese: jieba
 const TEXT_MB = { en: 1, fr: 1, es: 1, it: 1, pt: 1, ru: 2, de: 5, zh: 3 };
 const MAX_SECONDS = 8; // a take stops by itself after this
 
@@ -528,10 +528,22 @@ export function createPractice(root, host) {
     });
   }
 
+  const asksForScorer = async (lang) => state.scorerLang !== lang && !scorerAgreed() && !(await isDownloaded(lang));
+
+  /** One question for what is about to be downloaded: the dictionary of a typed text, the scorer, or both. */
+  async function agreed(ctx, { text = false, scorer }) {
+    const lang = SCORER_LANGUAGE[ctx.language];
+    const mb = (text ? TEXT_MB[lang] : 0) + (scorer ? downloadMB(lang) : 0);
+    const ok = await askForDownload(ctx.out, { what: scorer ? "scorer" : "text", mb, t });
+    ctx.out.replaceChildren();
+    return ok;
+  }
+
   /** A typed sentence gets its target from the ported text front-end (S13); false when it has nothing to score. */
   async function targetReady(ctx, note) {
     if (ctx.item.target) return true;
     const lang = SCORER_LANGUAGE[ctx.language];
+    if (TEXT_MB[lang] && !(await frontEndDownloaded(lang)) && !(await agreed(ctx, { text: true, scorer: await asksForScorer(lang) }))) return false;
     if (TEXT_MB[lang]) note.textContent = t("practice_text_loading", { mb: TEXT_MB[lang] });
     try {
       const target = phonesFor(await loadFrontEnd(lang), ctx.item.text);
@@ -554,11 +566,7 @@ export function createPractice(root, host) {
   async function scorerReady(ctx, note) {
     const lang = SCORER_LANGUAGE[ctx.language];
     if (state.scorerLang === lang) return true;
-    if (!(await isDownloaded(lang)) && store.get(SCORER_CONSENT) !== "1") {
-      const ok = await askForScorer(ctx.out, { lang, t });
-      ctx.out.replaceChildren();
-      if (!ok) return false;
-    }
+    if ((await asksForScorer(lang)) && !(await agreed(ctx, { scorer: true }))) return false;
     try {
       state.scorer = await loadScorer(lang, {
         onProgress: ({ loaded, total }) => { note.textContent = t("scorer_loading", { percent: total ? Math.round((100 * loaded) / total) : 0 }); },

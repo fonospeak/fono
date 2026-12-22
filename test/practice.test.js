@@ -39,8 +39,9 @@ test("SCORER_LANGUAGE maps the languages Pronunciada has, not Hindi or Portugal"
 });
 
 test("downloadMB sums wasm + model + language file; every mapped language has size and hash", () => {
-  assert.equal(downloadMB("en"), Math.round((13202365 + 52323977 + 9588704) / 1e6));
-  assert.equal(downloadMB("fr"), 69);
+  assert.equal(downloadMB("en"), 66);
+  assert.equal(downloadMB("zh"), 67);
+  assert.equal(downloadMB("fr"), 59);
   assert.throws(() => downloadMB("hi"), RangeError);
   for (const lang of new Set(Object.values(SCORER_LANGUAGE))) {
     assert.ok(SIZES[`pronunciada-${lang}.bin`] > 0);
