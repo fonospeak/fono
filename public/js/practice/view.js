@@ -3,7 +3,7 @@
 
 import { SCORER_LANGUAGE, downloadMB, isDownloaded, loadScorer, score } from "./scorer.js";
 import { askForDownload, scorerAgreed } from "./consent.js";
-import { cutClip, inAppBrowser, micSupported, startRecording, to16k } from "./recorder.js";
+import { cutClip, inAppBrowser, micSupported, startRecording, takeSeconds, to16k } from "./recorder.js";
 import { letterResult, letterTarget, scorerTarget } from "./hangul.js";
 import { promptParts, recordsForPhone, soundPassed, weakestPhone, wordMarks } from "./result.js";
 import { rhythmCard, sentenceCard, wordCards } from "./cards.js";
@@ -12,6 +12,7 @@ import { saveReview, todaysReview } from "./review.js";
 import { PROGRESS_KEY, readProgress, recordTake, troubleSounds } from "./progress.js";
 import { TEXT_LANGUAGES, frontEndDownloaded, loadFrontEnd, phonesFor } from "./text/target.js";
 import { drillHint, drillsFor } from "./drills.js";
+import { createGame, isGameRoute } from "./game.js";
 import { markOf, syllablesOf, unitProbs } from "./align.js";
 import { guideOf, loadGuide } from "../ui/explain.js";
 import { recordHtml } from "../ui/explain-ui.js";
@@ -31,7 +32,6 @@ const LOOP = ["listen", "map", "speak", "check", "again"];
 const REVIEW = "review"; // the lesson id of the daily review in a route
 // what a first typed text downloads, for the question and the message (Korean: nothing); Chinese: jieba
 const TEXT_MB = { en: 1, fr: 1, es: 1, it: 1, pt: 1, ru: 2, de: 5, zh: 3 };
-const MAX_SECONDS = 8; // a take stops by itself after this
 
 const lessonCache = new Map();
 
@@ -52,7 +52,7 @@ const MAX_TEXT = 2000; // a typed text is cut here; it is practised one sentence
 /** Languages whose typed text can be scored (S13 English, S18 the other ported text front-ends; lessons may not exist). */
 export const freeText = (language) => TEXT_LANGUAGES.includes(SCORER_LANGUAGE[language]);
 
-/** A typed text in sentences, each practised on its own (a take is at most MAX_SECONDS long). NFC: Hangul pasted from a Mac may come as loose jamo. */
+/** A typed text in sentences, each practised on its own (a take is at most 15 s long). NFC: Hangul pasted from a Mac may come as loose jamo. */
 export const sentencesOf = (text) => text.slice(0, MAX_TEXT).normalize("NFC").split(/(?<=[.!?…])\s+|(?<=[。！？][”’」』）]*)(?![。！？”’」』）])|\n+/u).map((s) => s.trim()).filter(Boolean);
 
 /**
@@ -100,7 +100,7 @@ const el = (tag, props = {}, ...children) => {
 /**
  * The practice tab in `root`. `host` gives what lives in the app: t(key, values), ui() (interface
  * language), mapFor(text, language) → { ipa, native, close } texts (+ trace: { units, native, close } columns,
- * api.js#textToVietifyTrace, for syllable colours), speak(text, language),
+ * api.js#textToVietifyTrace, for syllable colours), or { dictionary: { mb, agree() } } when that needs a download first, speak(text, language),
  * canSpeak(language, text), sample(text, language) → its timing once read (app.js#playSample), stopSpeech(), openGuide(file, anchor), setHash(hash), store {get, set}.
  */
 export function createPractice(root, host) {
@@ -108,6 +108,7 @@ export function createPractice(root, host) {
   const state = { route: { language: "en-us", lesson: null, item: null, text: null }, take: null, sample: null, result: null, run: 0 };
   const targets = new Map(); // "language/typed sentence" -> its target (built once)
   const lastWeak = new Map(); // item key → the sound that was weakest in its previous take (S8)
+  const recordings = new Set(); // what stops each running recording unscored, when its panel is left
   const clips = []; // object URLs made for replay, revoked when the panel is left
   let audio = null;
   let guide = null;
@@ -120,6 +121,8 @@ export function createPractice(root, host) {
   };
 
   function release() {
+    for (const cancel of recordings) cancel();
+    recordings.clear();
     audio?.pause();
     audio = null;
     for (const url of clips.splice(0)) URL.revokeObjectURL(url);
@@ -141,7 +144,7 @@ export function createPractice(root, host) {
     const run = ++state.run;
     release();
     const { language, lesson, item, text } = state.route;
-    const [data] = await Promise.all([loadLessons(language), guideReady]); // the guide names the lessons of listed sounds
+    const [data, , shipped] = await Promise.all([loadLessons(language), guideReady, game.load(language, lesson)]); // the guide names the lessons of listed sounds
     if (run !== state.run) return;
     root.replaceChildren(head(language));
     if (text != null && freeText(language)) {
@@ -150,12 +153,13 @@ export function createPractice(root, host) {
       return;
     }
     if (!data) { root.append(el("p", { className: "muted", textContent: t("practice_none") })); return; }
+    if (isGameRoute(lesson)) { root.append(game.view(language, lesson, item, shipped)); return; }
     if (lesson === REVIEW) { root.append(reviewPanel(data, language, item)); return; }
     const [lessonId, drillAt] = (lesson ?? "").split(":p"); // "EN-101:p0" = drill 0 of that lesson
     const current = data.lessons.find((l) => l.id === lessonId);
     const drill = drillAt == null ? null : drillsFor(guide, language, current?.record)[Number(drillAt)];
     if (drill) root.append(drillPanel(current, drill, language));
-    else if (!current || drillAt != null) root.append(lessonList(data, language));
+    else if (!current || drillAt != null) root.append(lessonList(data, language, shipped));
     else if (item == null || !current.items[item]) root.append(itemList(current, language));
     else root.append(panel(current, item, language));
   }
@@ -173,12 +177,13 @@ export function createPractice(root, host) {
     return box;
   }
 
-  function lessonList(data, language) {
+  function lessonList(data, language, shipped) {
     const list = el("div", { className: "pr-lessons" });
     const review = reviewCard(data, language);
     if (review) list.append(review);
     const trouble = troubleList(data, language);
     if (trouble) list.append(trouble);
+    list.append(game.section(language, shipped));
     list.append(el("p", { className: "muted", textContent: t("practice_pick_lesson") }));
     for (const lesson of data.lessons) {
       const record = guide?.[guideOf(language)]?.records?.[lesson.record];
@@ -354,8 +359,12 @@ export function createPractice(root, host) {
     return box;
   }
 
-  /** One item: the loop strip, the map lines, the mic, the result. `review` = { next(), save(result) } inside the daily review. */
-  function panel(lesson, index, language, review = null) {
+  /**
+   * One item: the loop strip, the map lines, the mic, the result. `run` puts it in a queue (the daily review):
+   * { next(), save(result, marks) once per fresh heard take, canNext(marks)? (missing: always, also after a take
+   * not heard), row? (a node under the prompt), backTo()? (what the back link does instead) }.
+   */
+  function panel(lesson, index, language, run = null) {
     const item = lesson.items[index];
     release();
     if (state.take) URL.revokeObjectURL(state.take.url);
@@ -363,7 +372,7 @@ export function createPractice(root, host) {
     const box = el("article", { className: "result pr-panel" });
     box.dataset.scope = "1";
     const back = el("button", { type: "button", className: "linkish", textContent: `‹ ${lesson.text != null && lesson.items.length === 1 ? t("practice_all_lessons") : lesson.title[host.ui()] ?? lesson.title.vi}` });
-    back.addEventListener("click", () => go(lesson.text != null && lesson.items.length === 1 ? { language } : routeOf(lesson, language)));
+    back.addEventListener("click", () => (run?.backTo ? run.backTo() : go(lesson.text != null && lesson.items.length === 1 ? { language } : routeOf(lesson, language))));
     const strip = el("div", { className: "ladder pr-loop" });
     for (const step of LOOP) {
       const node = el("span", { textContent: t(`practice_step_${step}`) });
@@ -381,14 +390,31 @@ export function createPractice(root, host) {
     const out = el("div", { className: "pr-out" });
     const strict = el("div", { className: "pr-strict" }); // the strictness control (S9)
     const guess = el("p", { className: "muted pr-guess" }); // typed text: words whose reading is a guess
-    back.hidden = lesson.text != null && lesson.items.length === 1 && !LESSON_FILES[language]; // nothing to go back to
-    box.append(back, strip, el("div", { className: "row-head" }, prompt, listen), guess, map, mic, strict, out,
+    back.hidden = !run?.backTo && lesson.text != null && lesson.items.length === 1 && !LESSON_FILES[language]; // nothing to go back to
+    box.append(back, strip, el("div", { className: "row-head" }, prompt, listen), ...(run?.row ? [run.row] : []), guess, map, mic, strict, out,
       el("p", { className: "muted pr-credit", textContent: t("practice_credit") }));
-    host.mapFor(item.text, language).then((lines) => { drawMap(map, lines); ctx.units = lines.trace?.units; mark(strip, "map"); }).catch(() => map.replaceChildren());
-    const ctx = { box, strip, out, item, language, strict, guess, review, key: lesson.text != null ? `${language}/~${item.text}` : `${language}/${lesson.id}/${index}`, hear };
+    const showMap = (failed = () => map.replaceChildren()) => host.mapFor(item.text, language).then((lines) => {
+      if (lines.dictionary) { offerDictionary(map, lines.dictionary, showMap); return; }
+      drawMap(map, lines);
+      ctx.units = lines.trace?.units;
+      mark(strip, "map");
+    }).catch(failed);
+    showMap();
+    const ctx = { box, strip, out, item, language, strict, guess, run, key: lesson.text != null ? `${language}/~${item.text}` : `${language}/${lesson.id}/${index}`, hear };
     drawStrict(strict, ctx);
     drawMic(mic, ctx);
     return box;
+  }
+
+  /** In place of the map lines of a text whose reading needs a download the learner has not agreed to. */
+  function offerDictionary(map, { mb, agree }, showMap) {
+    const button = el("button", { type: "button", className: "btn pr-reading", textContent: t("practice_show_reading", { mb }) });
+    button.addEventListener("click", () => {
+      agree();
+      map.replaceChildren(el("p", { className: "pr-status", role: "status", textContent: t("practice_text_loading", { mb }) }));
+      showMap(() => map.replaceChildren(el("p", { className: "pr-warn", textContent: t("practice_text_failed") })));
+    });
+    map.replaceChildren(button);
   }
 
   /** Three levels, remembered; a stored take is scored again at once (the WASM build has no rescore). */
@@ -465,13 +491,16 @@ export function createPractice(root, host) {
     ctx.note = note;
     let recording = null;
     let timer = 0;
+    const cancel = () => { clearTimeout(timer); recording?.cancel(); recording = null; };
     const finish = async () => {
       clearTimeout(timer);
       const current = recording;
       if (!current) return;
       recording = null;
+      recordings.delete(cancel);
       record.disabled = true;
-      const take = await current.stop(); // the same Take when the recorder already stopped itself at MAX_SECONDS
+      const take = await current.stop(); // the same Take when the recorder already stopped itself at maxSeconds
+      if (!ctx.box.isConnected) { URL.revokeObjectURL(take.url); return; }
       record.disabled = false;
       if (shadow) shadow.disabled = false;
       record.classList.remove("on");
@@ -490,16 +519,19 @@ export function createPractice(root, host) {
     };
     const ready = async () => (await targetReady(ctx, note)) && (await scorerReady(ctx, note));
     const start = async (sample = null) => {
+      const maxSeconds = takeSeconds(ctx.item.target.words.length); // start follows ready(): the target is there
       try {
-        recording = await startRecording({ onLevel: (level) => { meter.value = level; }, maxSeconds: MAX_SECONDS });
+        recording = await startRecording({ onLevel: (level) => { meter.value = level; }, maxSeconds });
       } catch (error) {
         note.textContent = t(error.code === "denied" ? "rec_denied" : error.code === "no-mic" ? "rec_no_mic" : "rec_unsupported");
         if (error.code === "denied") note.append(el("small", { className: "muted", textContent: ` ${t("rec_denied_help")}` }));
         return;
       }
+      if (!ctx.box.isConnected) { cancel(); return; } // left while the scorer loaded or the browser asked for the mic
+      recordings.add(cancel);
       state.sample = sample;
       if (shadow) shadow.disabled = true;
-      timer = setTimeout(finish, MAX_SECONDS * 1000);
+      timer = setTimeout(finish, maxSeconds * 1000);
       mark(ctx.strip, "speak");
       record.textContent = `■ ${t("practice_stop")}`;
       record.classList.add("on");
@@ -599,7 +631,7 @@ export function createPractice(root, host) {
       else lastWeak.delete(ctx.key);
       if (!state.result.warnings?.some((w) => /silent|heard/u.test(w))) {
         store.set(PROGRESS_KEY, JSON.stringify(recordTake(readProgress(store), ctx.language, state.result, weak)));
-        ctx.review?.save(state.result);
+        ctx.run?.save(state.result, wordMarks(state.result, ctx.item.target, ctx.item.text));
       }
     }
     mark(ctx.strip, "check");
@@ -631,16 +663,22 @@ export function createPractice(root, host) {
     }
     out.replaceChildren();
     release();
+    const addReplay = (heardMarks) => {
+      out.append(replay(ctx, heardMarks));
+      if (ctx.run?.canNext) out.querySelector('[data-replay="next"]')?.focus({ preventScroll: true }); // no jump past the scores
+    };
     // the WASM result has no audio check, only the "silent / not heard" warnings (all scores are then 0)
     if (result.warnings?.some((w) => /silent|heard/u.test(w))) {
-      out.append(el("p", { className: "pr-warn", textContent: t("practice_not_heard") }), replay(ctx));
+      out.append(el("p", { className: "pr-warn", textContent: t("practice_not_heard") }));
+      addReplay(null);
       return;
     }
     const weak = weakestPhone(result, item.target);
     drawScores(ctx, marks, weak);
     if (weak && marks[weak.word]?.omitted) {
       // a word read very differently comes back omitted, not as one weak sound (S1): no card, ask again
-      out.append(el("p", { className: "pr-warn", textContent: t("practice_word_unclear", { word: marks[weak.word].text }) }), replay(ctx));
+      out.append(el("p", { className: "pr-warn", textContent: t("practice_word_unclear", { word: marks[weak.word].text }) }));
+      addReplay(marks);
       return;
     }
     if (!weak) {
@@ -653,7 +691,7 @@ export function createPractice(root, host) {
       else console.info("[practice] no guide record for", language, weak.ipa, weak.slot); // P3-A: the bare sound only
     }
     if (state.progress) out.append(el("p", { className: "pr-good pr-progress", innerHTML: t("practice_progress", { sound: `<b class="c-ipa">${escapeHtml(state.progress)}</b>` }) }));
-    out.append(replay(ctx));
+    addReplay(marks);
     bindGuideLinks(out);
     host.onResult?.({ result, take: state.take, ctx, rescore: () => runScore(ctx, { again: true }) });
   }
@@ -692,7 +730,7 @@ export function createPractice(root, host) {
   }
 
   /** The whole take and the browser voice, to compare by ear (D10-A); a single word is played from its card. */
-  function replay(ctx) {
+  function replay(ctx, marks) {
     const row = el("div", { className: "pr-replay" });
     const button = (label, onClick, extra = {}) => {
       const node = el("button", { type: "button", className: "btn", textContent: label, ...extra });
@@ -702,7 +740,9 @@ export function createPractice(root, host) {
     };
     button(`▶ ${t("practice_own_all")}`, () => { host.stopSpeech(); play(state.take.url); }).dataset.replay = "own";
     button(`🔊 ${t("practice_voice")}`, () => { audio?.pause(); ctx.hear(); }, { disabled: !host.canSpeak(ctx.language, ctx.item.text) }).dataset.replay = "voice";
-    if (ctx.review) button(`${t("review_next")} ›`, ctx.review.next, { className: "btn primary" }).dataset.replay = "next";
+    const { run } = ctx;
+    // marks = null: the take was not heard, so there is nothing for canNext to judge
+    if (run && (marks ? run.canNext?.(marks) ?? true : !run.canNext)) button(`${t("review_next")} ›`, run.next, { className: "btn primary" }).dataset.replay = "next";
     return row;
   }
 
@@ -719,6 +759,8 @@ export function createPractice(root, host) {
     if (/Android/i.test(navigator.userAgent)) location.href = `intent://${url.replace(/^https?:\/\//u, "")}#Intent;scheme=https;package=com.android.chrome;end`;
     else navigator.clipboard?.writeText(url).then(() => alert(t("practice_link_copied")), () => {});
   }
+
+  const game = createGame({ host, el, go, panel, targetFor: (language, text) => targets.get(`${language}/${text}`) ?? null, ownLists: freeText });
 
   const api = {
     leave() { release(); if (state.take) URL.revokeObjectURL(state.take.url); state.take = null; },

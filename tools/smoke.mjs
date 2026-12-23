@@ -815,6 +815,53 @@ await scenario("practice: the daily review goes through the items of the due sou
   }),
 });
 
+const phraseList = { id: "my-test", language: "en-us", title: "Du lịch", items: [{ text: "Thank you very much.", vi: "Cảm ơn nhiều" }, { text: "Good morning.", vi: "Chào buổi sáng" }] };
+const withPhraseList = (page, list = phraseList) => page.evaluateOnNewDocument((l) => { if (!localStorage.getItem("vietify.lists")) localStorage.setItem("vietify.lists", JSON.stringify([l])); }, list);
+
+await scenario("phrase game: paste a list, play, skip, the end screen, and the counts stay after a reload", async (page) => {
+  await page.waitForSelector('.pr-game [data-list="new"]');
+  await page.click('.pr-game [data-list="new"]');
+  await page.waitForSelector(".pr-editor textarea");
+  assert.equal(await page.$eval('[data-game="save"]', (b) => b.disabled), true, "nothing to save yet");
+  await page.$eval(".pr-editor textarea", (area) => {
+    area.value = "Good morning.\tChào buổi sáng\nThank you.\tCảm ơn\nSee you.\nSee you.";
+    area.dispatchEvent(new Event("input"));
+  });
+  assert.match(await text(page, ".pr-preview"), /Có 3 câu\. Bỏ 1 câu bị lặp\./);
+  await page.type('.pr-editor input[type="text"]', "Du lịch");
+  await page.click('[data-game="save"]');
+  await page.waitForSelector('[data-game="start"]');
+  assert.equal(await count(page, ".pr-phrases li"), 3);
+  await page.click('[data-game="start"]');
+  for (const n of [1, 2, 3]) {
+    await page.waitForFunction((k) => document.querySelector(".pr-play")?.textContent.includes(`Câu ${k}/3`), {}, n);
+    assert.ok(await page.$(".pr-rec"), "the record button");
+    assert.equal(await page.$('[data-replay="next"]'), null, "no way on before the phrase is said");
+    await page.click('[data-game="skip"]');
+  }
+  await page.waitForSelector('.pr-game-end [data-sum="skipped"]');
+  assert.match(await text(page, '[data-sum="skipped"]'), /^3/);
+  await page.goto(`${base}#luyen=en-us`);
+  await page.reload();
+  await page.waitForSelector(".pr-game [data-list^='my-']");
+  await page.click(".pr-game [data-list^='my-']");
+  await page.waitForSelector(".pr-phrases li");
+  assert.ok((await tags(page, ".pr-phrases small")).every((s) => s === "bỏ qua 1 lần"));
+}, `${base}#luyen=en-us`);
+
+await scenario("phrase game: the meaning is shown and can be hidden for good; a link into a round that is gone opens the list", async (page) => {
+  await page.waitForSelector('[data-game="start"]');
+  await page.click('[data-game="start"]');
+  await page.waitForSelector(".pr-meaning");
+  await page.click(".pr-meaning .linkish");
+  assert.equal(await page.$eval(".pr-meaning span", (s) => s.hidden), true);
+  await page.click('[data-game="skip"]');
+  await page.waitForFunction(() => document.querySelector(".pr-play")?.textContent.includes("Câu 2/2"));
+  assert.equal(await page.$eval(".pr-meaning span", (s) => s.hidden), true);
+  await page.reload();
+  await page.waitForSelector('[data-game="start"]');
+}, `${base}#luyen=en-gb/@my-test/0`, { before: withPhraseList }); // en-gb is judged as en-us: one set of lists
+
 if (PRACTICE_FILES && PRACTICE_WAV) {
   await scenario("practice: listen then repeat records by itself and draws both rhythms; a word opens to its sounds", async (page) => {
     await page.waitForSelector(".pr-shadow:not([disabled])");
@@ -841,7 +888,7 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 }); // download + load first
     await new Promise((resolve) => setTimeout(resolve, 2000));
     await page.click(".pr-rec");
-    await page.waitForFunction(() => document.querySelector(".pr-out .pr-scores, .pr-status")?.textContent, { timeout: 20000 });
+    await page.waitForFunction(() => [...document.querySelectorAll(".pr-out .pr-scores, .pr-status")].some((node) => node.textContent), { timeout: 20000 });
     const out = await page.$eval(".pr-panel", (node) => node.textContent);
     assert.doesNotMatch(out, /Could not|chưa chấm được|Không tải/, out);
     // replay buttons, then another strictness redraws the stored result without recording again
@@ -878,6 +925,10 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
       const rec = `.pr-drill-word:nth-of-type(${k + 1}) .pr-rec`;
       await page.waitForSelector(rec);
       await page.click(rec);
+      if (k === 0) { // the words have no prebuilt target: the page asks for the dictionary once
+        await page.waitForSelector(".pr-out .dict-ask .btn.primary");
+        await page.click(".pr-out .dict-ask .btn.primary");
+      }
       await page.waitForFunction((sel) => document.querySelector(sel)?.classList.contains("on"), { timeout: 60000 }, rec);
       await new Promise((resolve) => setTimeout(resolve, 1500));
       await page.click(rec);
@@ -905,6 +956,306 @@ async function servePracticeFiles(page) {
     const body = await readFile(join(PRACTICE_FILES, url.pathname.split("/").pop()));
     request.respond({ status: 200, headers: { "Access-Control-Allow-Origin": "*", "Content-Length": String(body.length) }, body });
   });
+}
+
+/** Both translation services answered by the test: page.translations lists each request's service and texts. */
+async function fakeTranslators(page, { fail = false } = {}) {
+  page.translations = [];
+  await page.setRequestInterception(true);
+  page.on("request", (request) => {
+    const { hostname } = new URL(request.url());
+    const google = hostname === "translate.googleapis.com";
+    if (!google && hostname !== "edge.microsoft.com") { request.continue(); return; }
+    if (request.method() === "OPTIONS") {
+      request.respond({ status: 204, headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "Content-Type" } });
+      return;
+    }
+    const texts = google ? new URLSearchParams(request.postData()).getAll("q") : JSON.parse(request.postData());
+    page.translations.push({ service: google ? "google" : "microsoft", texts });
+    const out = texts.map((value) => `nghĩa: ${value}`);
+    request.respond({ status: fail ? 500 : 200, contentType: "application/json", headers: { "Access-Control-Allow-Origin": "*" },
+      body: JSON.stringify(google ? out : out.map((value) => ({ translations: [{ text: value }] }))) });
+  });
+}
+const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const meanings = (page) => tags(page, "#results .line.meaning .text");
+const twoSentences = "Bonjour à tous.\n\nMerci <fr>beaucoup</fr>.";
+
+await scenario("translation: off by default, converting asks no service", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, "Bonjour");
+  await page.click("#convert");
+  await rows(page);
+  await pause(1500);
+  assert.equal(await page.$eval("#translate", (el) => el.checked), false);
+  assert.equal(await page.$eval("#translate-note", (el) => el.hidden), true);
+  assert.equal(await count(page, "#results .line.meaning"), 0);
+  assert.deepEqual(page.translations, []);
+}, base, { before: fakeTranslators });
+
+await scenario("translation: on fills one row, then one per sentence with no new request, and is remembered", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, twoSentences);
+  await page.waitForSelector("#results .result");
+  await page.click("#translate");
+  await page.waitForFunction(() => document.querySelector("#results .line.meaning .text")?.textContent.startsWith("nghĩa"));
+  assert.deepEqual(await meanings(page), ["nghĩa: Bonjour à tous.\n\nnghĩa: Merci beaucoup."]);
+  assert.deepEqual(page.translations, [{ service: "google", texts: ["Bonjour à tous.", "Merci beaucoup."] }]);
+  assert.equal(await text(page, "#results .line.meaning .tag"), "Nghĩa");
+  assert.equal(await page.$eval("#results .line.meaning .text", (el) => el.lang), "vi");
+  assert.equal(await count(page, "#results .line.meaning .w, #results .line.meaning [data-g]"), 0);
+  assert.equal(await page.$eval("#translate-note", (el) => el.hidden), false);
+  await page.click('#view-switch [data-view="sentences"]');
+  await page.waitForFunction(() => document.querySelectorAll("#results .pair .line.meaning").length === 2
+    && document.querySelector("#results .pair .line.meaning .text").textContent.startsWith("nghĩa"));
+  assert.deepEqual(await meanings(page), ["nghĩa: Bonjour à tous.", "nghĩa: Merci beaucoup."]);
+  assert.equal(page.translations.length, 1);
+  await page.reload();
+  await page.waitForFunction(() => document.getElementById("status").textContent);
+  assert.equal(await page.$eval("#translate", (el) => el.checked), true);
+}, base, { before: fakeTranslators });
+
+await scenario("translation: both services down gives one message, the results stay", async (page) => {
+  await setLanguage(page, "fr");
+  await page.click("#translate");
+  await typeText(page, "Bonjour");
+  await page.waitForSelector("#results .line.close"); // rows() counts the meaning row too
+  await page.click("#convert");
+  await page.waitForSelector("#results .line.meaning.failed");
+  assert.deepEqual(await meanings(page), ["Chưa dịch được. Bạn thử lại sau nhé."]);
+  assert.ok((await text(page, "#results .line.close output")).length > 0);
+  assert.deepEqual(page.translations.map((request) => request.service), ["google", "microsoft"]);
+}, base, { before: (page) => fakeTranslators(page, { fail: true }) });
+
+await scenario("translation: typing ten letters makes one request", async (page) => {
+  await setLanguage(page, "fr");
+  await page.click("#translate");
+  await page.type("#text", "Bonsoir ", { delay: 30 });
+  await pause(600); // converted, the request still waiting
+  await page.type("#text", "tu", { delay: 300 });
+  await page.waitForFunction(() => document.querySelector("#results .line.meaning .text")?.textContent.startsWith("nghĩa"));
+  await pause(1500);
+  assert.deepEqual(page.translations.map((request) => request.texts), [["Bonsoir tu"]]);
+  // Convert clicked right after typing: asked at once, and the pending live conversion does not redraw
+  await page.type("#text", " vas");
+  await page.click("#convert");
+  await page.waitForFunction(() => document.querySelector("#results .line.meaning .text")?.textContent === "nghĩa: Bonsoir tu vas");
+  await page.$eval("#results .result", (node) => { node.dataset.old = "1"; });
+  await pause(700);
+  assert.equal(await count(page, "#results .result[data-old]"), 1);
+  assert.equal(page.translations.length, 2);
+}, base, { before: fakeTranslators });
+
+await scenario("translation: pinyin gets a hint and no row; English into English gets none", async (page) => {
+  await page.click("#translate");
+  await setLanguage(page, "ch");
+  await typeText(page, "nǐ hǎo");
+  await page.waitForSelector("#results .result");
+  assert.equal(await page.$eval("#translate-hint", (el) => el.hidden), false);
+  assert.equal(await count(page, "#results .line.meaning"), 0);
+  await page.select("#ui-language", "en");
+  await setLanguage(page, "en-us");
+  await typeText(page, "hello");
+  await page.waitForFunction(() => document.querySelector("#results .line.native")?.textContent.length > 0 && document.getElementById("translate-hint").hidden);
+  await pause(1500);
+  assert.equal(await count(page, "#results .line.meaning"), 0);
+  assert.deepEqual(page.translations, []);
+}, base, { before: fakeTranslators });
+
+await scenario("phrase game: an own list is edited and keeps its id, then deleted after being asked once", async (page) => {
+  await page.waitForSelector('[data-game="edit"]');
+  await page.click('[data-game="edit"]');
+  await page.waitForSelector(".pr-editor textarea");
+  assert.equal(await page.$eval(".pr-editor textarea", (a) => a.value), "Thank you very much.\tCảm ơn nhiều\nGood morning.\tChào buổi sáng");
+  await page.$eval(".pr-editor textarea", (area) => { area.value += "\nSee you."; area.dispatchEvent(new Event("input")); });
+  await page.click('[data-game="save"]');
+  await page.waitForSelector('[data-game="start"]');
+  assert.equal(await count(page, ".pr-phrases li"), 3);
+  assert.match(page.url(), /@my-test$/);
+  await page.click('[data-game="delete"]');
+  await page.click('[data-game="delete-no"]');
+  await page.click('[data-game="delete"]');
+  await page.click('[data-game="delete-yes"]');
+  await page.waitForSelector('.pr-game [data-list="new"]');
+  assert.equal(await count(page, ".pr-game [data-list^='my-']"), 0);
+  assert.equal(await page.evaluate(() => localStorage.getItem("vietify.lists")), "[]");
+}, `${base}#luyen=en-us/@my-test`, { before: withPhraseList });
+
+await scenario("phrase game: a backup downloaded on one device restores the list and counts on another", async (page) => {
+  await page.waitForSelector('[data-game="backup"]');
+  await page.evaluate(() => {
+    localStorage.setItem("vietify.phrases", JSON.stringify({ en: { "Good morning.": { pass: 1, fail: 2, skip: 0, last: 3 } } }));
+    URL.revokeObjectURL = () => {}; // the test reads the blob after the click
+    HTMLAnchorElement.prototype.click = function () { window.downloaded = [this.download, this.href]; };
+  });
+  await page.click('[data-game="backup"]');
+  const [name, json] = await page.evaluate(async () => [window.downloaded[0], await (await fetch(window.downloaded[1])).text()]);
+  assert.equal(name, "fono-phrases.json");
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await page.waitForSelector('.pr-game [data-list="new"]');
+  const give = (content) => page.$eval('.pr-game input[type="file"]', (input, value) => {
+    const data = new DataTransfer();
+    data.items.add(new File([value], "backup.json"));
+    input.files = data.files;
+    input.dispatchEvent(new Event("change"));
+  }, content);
+  await give("not a backup");
+  await page.waitForSelector('.pr-game .pr-warn[role="status"]');
+  assert.equal(await count(page, ".pr-game [data-list^='my-']"), 0);
+  await page.evaluate(() => localStorage.removeItem("vietify.lists"));
+  await give(json);
+  await page.waitForSelector(".pr-game [data-list='my-test']");
+  assert.match(await text(page, '.pr-game [role="status"]'), /Đã khôi phục/);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem("vietify.phrases")).en["Good morning."].fail), 2);
+}, `${base}#luyen=en-us`, { before: (page) => page.evaluateOnNewDocument((l) => { if (!sessionStorage.getItem("seeded")) { sessionStorage.setItem("seeded", "1"); localStorage.setItem("vietify.lists", JSON.stringify([l])); } }, phraseList) });
+
+await scenario("phrase game: missing meanings are filled once and saved; playing asks no service", async (page) => {
+  await page.waitForSelector('.pr-game [data-list="new"]');
+  await page.click('.pr-game [data-list="new"]');
+  await page.waitForSelector(".pr-editor textarea");
+  await page.$eval(".pr-editor textarea", (area) => {
+    area.value = "#title:Chào hỏi\nGood morning.\tChào\nThank you.\nSee you.";
+    area.dispatchEvent(new Event("input"));
+  });
+  assert.match(await text(page, '[data-game="translate"]'), /Dịch 2 câu/);
+  assert.match(await text(page, ".pr-translate"), /Google/);
+  assert.deepEqual(page.translations, []);
+  await page.click('[data-game="translate"]');
+  await page.waitForFunction(() => !document.querySelector('[data-game="translate"]'));
+  assert.match(await text(page, ".pr-preview"), /nghĩa: Thank you\./);
+  assert.deepEqual(page.translations, [{ service: "google", texts: ["Thank you.", "See you."] }]);
+  await page.click('[data-game="save"]');
+  await page.waitForSelector('[data-game="start"]');
+  assert.equal(await text(page, ".pr-game-list h3"), "Chào hỏi");
+  await page.click('[data-game="start"]');
+  await page.waitForSelector(".pr-meaning");
+  await page.click('[data-game="skip"]');
+  await pause(1000);
+  assert.equal(page.translations.length, 1);
+}, `${base}#luyen=en-us`, { before: fakeTranslators });
+
+await scenario("phrase game: a failed translation says so and leaves the text", async (page) => {
+  await page.waitForSelector(".pr-editor textarea");
+  await page.type(".pr-editor textarea", "Thank you.");
+  await page.click('[data-game="translate"]');
+  await page.waitForSelector(".pr-translate .pr-warn:not([hidden])");
+  assert.equal(await page.$eval(".pr-editor textarea", (a) => a.value), "Thank you.");
+  assert.equal(await page.$eval('[data-game="translate"]', (b) => b.disabled), false);
+}, `${base}#luyen=en-us/@new`, { before: (page) => fakeTranslators(page, { fail: true }) });
+
+for (const [language, name] of [["en-us", "en"], ["ja", "ja"], ["ch", "zh"], ["ko", "ko"], ["ru", "ru"], ["fr", "fr"], ["de", "de"], ["es-es", "es"], ["it", "it"], ["pt-br", "pt-br"]]) {
+  await scenario(`phrase game: the shipped ${language} list opens and plays with no dictionary download`, async (page) => {
+    await page.waitForSelector(`.pr-game [data-list="${name}"]`);
+    const fetched = () => page.requests.filter((path) => path.includes("/practice/lists/")).map((path) => path.split("/").pop());
+    assert.deepEqual(await fetched(), ["index.json"], "no list is downloaded before it is opened");
+    await page.click(`.pr-game [data-list="${name}"]`);
+    await page.waitForSelector('[data-game="start"]');
+    assert.deepEqual(await fetched(), ["index.json", `${name}.json`], "only the list that was opened");
+    assert.ok(await count(page, ".pr-phrases li") >= 10);
+    assert.match(await text(page, ".pr-game-list"), /Nguồn: /);
+    assert.equal(await page.$('[data-game="edit"]'), null, "a shipped list cannot be edited");
+    await page.click('[data-game="start"]');
+    await page.waitForSelector(".pr-rec");
+    // Japanese with kanji: a button in place of the map lines, and only the size list is fetched
+    await page.waitForSelector(language === "ja" ? ".pr-map .pr-reading" : ".pr-map .line.native");
+    if (language === "ja") assert.match(await text(page, ".pr-reading"), /^Xem cách đọc \(tải \d+ MB\)$/);
+    assert.ok(!page.requests.some((path) => path.includes("/practice/lex/") || path.endsWith(".dat.gz") || path.endsWith("kuromoji.js")));
+  }, `${base}#luyen=${language}`);
+}
+
+await scenario("phrase game: tags narrow the list and the round, are remembered, and can be cleared", async (page) => {
+  await page.waitForSelector('[data-tag="beginner"]');
+  const shown = () => count(page, ".pr-phrases li");
+  const chip = (tag) => page.$eval(`[data-tag="${tag}"]`, (b) => ({ on: b.getAttribute("aria-pressed") === "true", n: Number(/\((\d+)\)/.exec(b.textContent)[1]) }));
+  const all = await shown();
+  const [easy, useful] = [(await chip("beginner")).n, (await chip("useful")).n];
+  await page.click('[data-tag="beginner"]');
+  assert.equal(await shown(), easy);
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.tag), "beginner", "the focus stays on the chip");
+  await page.click('[data-tag="useful"]');
+  const both = await shown();
+  assert.ok(both > 0 && both < Math.min(easy, useful), "a level and useful: only phrases with both");
+  await page.reload();
+  await page.waitForSelector('[data-tag="beginner"]');
+  assert.deepEqual([(await chip("beginner")).on, (await chip("useful")).on, await shown()], [true, true, both]);
+  await page.click(".pr-game-start .seg button:last-child");
+  await page.click('[data-game="start"]');
+  await page.waitForSelector(".pr-review");
+  assert.match(await text(page, ".pr-review p"), new RegExp(`/${both}$`));
+  await page.$$eval(".pr-panel .linkish", (links) => links.find((link) => link.textContent.startsWith("‹")).click());
+  await page.waitForSelector('[data-game="clear-tags"]');
+  await page.click('[data-game="clear-tags"]');
+  assert.equal(await shown(), all);
+}, `${base}#luyen=en-us/@en`);
+
+await scenario("phrase game: a shipped list that cannot be loaded gives a message", async (page) => {
+  await page.waitForSelector(".pr-game-list, .pr-panel .pr-warn");
+  assert.match(await text(page, ".pr-panel .pr-warn"), /Chưa tải được bộ câu này/);
+}, `${base}#luyen=en-us/@no-such-list`);
+
+/** The microphone hears PRACTICE_WAV once, from its start: Chrome's fake one loops it from anywhere, which cuts words. */
+async function wavMicrophone(page) {
+  await page.evaluateOnNewDocument((wav) => {
+    navigator.mediaDevices.getUserMedia = async () => {
+      const ctx = new AudioContext();
+      const source = ctx.createBufferSource();
+      source.buffer = await ctx.decodeAudioData(Uint8Array.from(atob(wav), (c) => c.charCodeAt(0)).buffer);
+      const out = ctx.createMediaStreamDestination();
+      source.connect(out);
+      setTimeout(() => source.start(), 300);
+      return out.stream;
+    };
+  }, (await readFile(PRACTICE_WAV)).toString("base64"));
+}
+
+if (PRACTICE_FILES && PRACTICE_WAV) { // PRACTICE_WAV: someone saying "Thank you very much." (or not: both ends are checked)
+  for (const [name, phrase, passes] of [["a phrase that passes opens the way on", "Thank you very much.", true], ["another phrase than the one asked does not", "Good morning, Mister Brown.", false]]) {
+    await scenario(`phrase game: ${name}`, async (page) => {
+      await page.waitForSelector('[data-game="start"]');
+      await page.click('[data-game="start"]');
+      await page.waitForSelector(".pr-rec");
+      await page.click(".pr-rec");
+      await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on") || document.querySelector(".pr-out .dict-ask .btn.primary"), { timeout: 60000 });
+      await page.$eval(".pr-out .dict-ask .btn.primary", (b) => b.click()).catch(() => {});
+      await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 });
+      await new Promise((resolve) => setTimeout(resolve, 2500));
+      await page.click(".pr-rec");
+      await page.waitForFunction(() => document.querySelector(".pr-verdict")?.textContent, { timeout: 20000 });
+      assert.equal(Boolean(await page.$('[data-replay="next"]')), passes, await text(page, ".pr-out"));
+      const counts = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("vietify.phrases")).en)[0]);
+      assert.deepEqual([counts.pass, counts.fail], passes ? [1, 0] : [0, 1]);
+      if (!passes) return;
+      await page.keyboard.press("Enter"); // the button has the focus
+      await page.waitForSelector('.pr-game-end [data-sum="first"]');
+    }, `${base}#luyen=en-us/@my-test`, { before: async (page) => { await servePracticeFiles(page); await wavMicrophone(page); await withPhraseList(page, { ...phraseList, items: [{ text: phrase, vi: "" }] }); } });
+  }
+}
+
+if (PRACTICE_FILES && PRACTICE_WAV) {
+  await scenario("phrase game: skipping while recording drops the take: no fail counted, the mic is off", async (page) => {
+    await page.waitForSelector('[data-game="start"]');
+    await page.click('[data-game="start"]');
+    await page.waitForSelector(".pr-rec");
+    await page.click(".pr-rec");
+    await page.waitForSelector(".pr-out .dict-ask .btn.primary");
+    await page.click(".pr-out .dict-ask .btn.primary");
+    await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 });
+    await page.click('[data-game="skip"]');
+    await page.waitForFunction(() => document.querySelector(".pr-play")?.textContent.includes("Câu 2/2"));
+    assert.ok(await page.evaluate(() => window.micTracks.length === 1 && window.micTracks.every((track) => track.readyState === "ended")), "the mic is off");
+    await new Promise((resolve) => setTimeout(resolve, 9000)); // past the end of the take
+    const counts = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("vietify.phrases")).en));
+    assert.deepEqual(counts.map(({ pass, fail, skip }) => [pass, fail, skip]), [[0, 0, 1]]);
+  }, `${base}#luyen=en-us/@my-test`, { before: async (page) => {
+    await servePracticeFiles(page);
+    await withPhraseList(page);
+    await page.evaluateOnNewDocument(() => {
+      window.micTracks = [];
+      const real = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+      navigator.mediaDevices.getUserMedia = async (options) => { const stream = await real(options); window.micTracks.push(...stream.getTracks()); return stream; };
+    });
+  } });
 }
 
 await scenario("the service worker registers", async (page) => {

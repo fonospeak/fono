@@ -175,6 +175,9 @@ export function cutClip(take, startSec, endSec) {
   return wavUrl(take.samples.slice(from, Math.max(from, to)));
 }
 
+/** Seconds a take of this many words may last: 8 up to 6 words, then 1 more per word, at most 15. */
+export const takeSeconds = (words) => Math.min(15, Math.max(8, words + 2));
+
 // ---- recording ---------------------------------------------------------------------
 
 export async function to16k(samples, rate) {

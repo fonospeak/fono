@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import test from "node:test";
-import { checkSamples, cutClip, encodeWav, inAppBrowser, levelOf, mergeChunks, resampleLinear } from "../public/js/practice/recorder.js";
+import { checkSamples, cutClip, encodeWav, inAppBrowser, levelOf, mergeChunks, resampleLinear, takeSeconds } from "../public/js/practice/recorder.js";
 import { SCORER_LANGUAGE, SHA256, SIZES, downloadMB, sha256Hex } from "../public/js/practice/scorer.js";
 
 const UA = {
@@ -28,6 +28,10 @@ test("inAppBrowser names the app, null for real browsers", () => {
   assert.equal(inAppBrowser(UA.line), "Line");
   assert.equal(inAppBrowser(UA.webview), "WebView");
   for (const ua of [UA.chromeAndroid, UA.safariIos, UA.firefox, ""]) assert.equal(inAppBrowser(ua), null);
+});
+
+test("takeSeconds: 8 s up to 6 words, 1 s more per word, at most 15", () => {
+  assert.deepEqual([1, 6, 7, 12, 13, 40].map(takeSeconds), [8, 8, 9, 14, 15, 15]);
 });
 
 test("SCORER_LANGUAGE maps the languages Pronunciada has, not Hindi or Portugal", () => {

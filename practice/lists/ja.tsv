@@ -1,0 +1,1484 @@
+#language:ja
+#title:Câu tiếng Nhật
+#source:Tatoeba (CC BY 2.0 FR), Wikivoyage (CC BY-SA 4.0); nghĩa do AI dịch
+#tags column:3
+今日はいい天気ですね。	Hôm nay trời đẹp nhỉ.	beginner useful	fono
+お元気ですか。	Bạn khoẻ không?	beginner useful	fono
+これはいくらですか。	Cái này bao nhiêu tiền?	beginner useful	fono
+駅はどこですか。	Nhà ga ở đâu vậy?	beginner useful	fono
+もう一度お願いします。	Phiền bạn nói lại lần nữa.	beginner useful	fono
+水を一杯ください。	Cho tôi một ly nước.	beginner useful	fono
+日本語を勉強しています。	Mình đang học tiếng Nhật.	beginner useful	fono
+手伝ってくれてありがとう。	Cảm ơn bạn đã giúp mình.	beginner useful	fono
+よく分かりません。	Mình không hiểu lắm.	beginner useful	fono
+また明日会いましょう。	Mai mình gặp lại nhé.	beginner useful	fono
+こんにちは。	Xin chào.	beginner useful	wikivoyage
+はい、元気です。	Vâng, tôi khỏe.	beginner useful	wikivoyage
+田中さんは？	Còn anh Tanaka thì sao?	beginner useful	wikivoyage
+お名前は？	Tên bạn là gì?	beginner useful	wikivoyage
+田中です。	Tôi là Tanaka.	beginner useful	wikivoyage
+始めまして。どうぞ宜しくお願いします。	Rất vui được gặp bạn. Mong được bạn giúp đỡ.	beginner useful	wikivoyage
+お願いします。	Xin nhờ bạn.	beginner useful	wikivoyage
+どうぞ。	Xin mời.	beginner useful	wikivoyage
+こちらは田中さんです。	Đây là anh Tanaka.	beginner useful	wikivoyage
+どうもありがとうございました。	Xin chân thành cảm ơn.	beginner useful	wikivoyage
+ありがとうございます。	Cảm ơn bạn ạ.	beginner useful	wikivoyage
+ありがとう。	Cảm ơn.	beginner useful	wikivoyage
+どうも。	Cảm ơn nhé.	beginner useful	wikivoyage
+どういたしまして。	Không có gì.	beginner useful	wikivoyage
+はい。	Vâng.	beginner useful	wikivoyage
+いいえ。	Không.	beginner useful	wikivoyage
+すみません。	Xin lỗi.	beginner useful	wikivoyage
+ごめんなさい。	Tôi xin lỗi.	beginner useful	wikivoyage
+ごめん	Xin lỗi nhé	beginner useful	wikivoyage
+さようなら。	Tạm biệt.	beginner useful	wikivoyage
+じゃね。	Tạm biệt nhé.	beginner useful	wikivoyage
+日本語がよく話せません。	Tôi không nói tiếng Nhật giỏi lắm.	beginner useful	wikivoyage
+日本語が話せますか？	Bạn có nói được tiếng Nhật không?	beginner useful	wikivoyage
+はい、少し。	Vâng, một chút.	beginner useful	wikivoyage
+ゆっくり話してください。	Xin hãy nói chậm thôi.	beginner useful	wikivoyage
+もう一度言ってください。	Xin hãy nói lại lần nữa.	beginner useful	wikivoyage
+助けて！	Cứu tôi với!	beginner useful	wikivoyage
+危ない！	Nguy hiểm!	beginner useful	wikivoyage
+お早うございます。	Chào buổi sáng ạ.	beginner useful	wikivoyage
+おはよう。	Chào buổi sáng.	beginner useful	wikivoyage
+こんばんは。	Chào buổi tối.	beginner useful	wikivoyage
+お休みなさい。	Chúc ngủ ngon.	beginner useful	wikivoyage
+お休み。	Ngủ ngon nhé.	beginner useful	wikivoyage
+日本人ではありません。	Tôi không phải người Nhật.	beginner useful	wikivoyage
+お手洗いはどこですか？	Nhà vệ sinh ở đâu?	beginner useful	wikivoyage
+何？	Cái gì?	beginner useful	wikivoyage
+どこ？	Ở đâu?	beginner useful	wikivoyage
+誰？	Ai?	beginner useful	wikivoyage
+いつ？	Khi nào?	beginner useful	wikivoyage
+どれ？	Cái nào?	beginner useful	wikivoyage
+どうして	Tại sao	beginner useful	wikivoyage
+どうやって？	Làm thế nào?	beginner useful	wikivoyage
+いくら？	Bao nhiêu tiền?	beginner useful	wikivoyage
+どんな？	Loại như thế nào?	beginner useful	wikivoyage
+いいです。	Được rồi.	beginner useful	wikivoyage
+結構です。	Thôi, không cần đâu.	beginner useful	wikivoyage
+ちょっと難しいです。	Hơi khó một chút.	beginner useful	wikivoyage
+ダメです。	Không được.	beginner useful	wikivoyage
+違います。	Không phải đâu.	beginner useful	wikivoyage
+さわらないで！	Đừng chạm vào!	beginner useful	wikivoyage
+警察をよぶよ！	Tôi gọi cảnh sát đấy!	beginner useful	wikivoyage
+警察！	Cảnh sát ơi!	beginner useful	wikivoyage
+手伝ってください。	Xin hãy giúp tôi.	beginner useful	wikivoyage
+道に迷っています。	Tôi bị lạc đường.	beginner useful	wikivoyage
+鞄をなくしました。	Tôi làm mất cặp rồi.	beginner useful	wikivoyage
+財布をおとしました。	Tôi đánh rơi ví rồi.	beginner useful	wikivoyage
+病気です。	Tôi bị ốm.	beginner useful	wikivoyage
+具合がわるいです。	Tôi thấy trong người không khỏe.	beginner useful	wikivoyage
+怪我をしました。	Tôi bị thương.	beginner useful	wikivoyage
+医者を呼んでください。	Xin hãy gọi bác sĩ.	beginner useful	wikivoyage
+英語の出来る医者はいますか？	Có bác sĩ nào nói được tiếng Anh không?	beginner useful	wikivoyage
+医者に連れていって下さい。	Xin hãy đưa tôi đi bác sĩ.	beginner useful	wikivoyage
+妻が病気です。	Vợ tôi bị ốm.	beginner useful	wikivoyage
+旦那が病気です。	Chồng tôi bị ốm.	beginner useful	wikivoyage
+子供が病気です。	Con tôi bị ốm.	beginner useful	wikivoyage
+頭が痛い。	Tôi đau đầu.	beginner useful	wikivoyage
+気分が悪い。	Tôi thấy khó chịu trong người.	beginner useful	wikivoyage
+熱があります。	Tôi bị sốt.	beginner useful	wikivoyage
+咳がでます。	Tôi bị ho.	beginner useful	wikivoyage
+耳がよく聞こえません。	Tai tôi nghe không rõ.	beginner useful	wikivoyage
+京都までいくらですか？	Đến Kyoto hết bao nhiêu tiền?	beginner useful	wikivoyage
+京都まで一枚お願いします。	Cho tôi một vé đến Kyoto.	beginner useful	wikivoyage
+この電車はどこ行きですか？	Tàu này đi đâu?	beginner useful	wikivoyage
+京都行きの電車はどこですか？	Tàu đi Kyoto ở đâu?	beginner useful	wikivoyage
+この電車は京都に止まりますか？	Tàu này có dừng ở Kyoto không?	beginner useful	wikivoyage
+京都行きの電車は何時に出発しますか？	Tàu đi Kyoto khởi hành lúc mấy giờ?	beginner useful	wikivoyage
+この電車は何時に京都に着きますか？	Tàu này mấy giờ đến Kyoto?	beginner useful	wikivoyage
+博物館はどちらですか？	Bảo tàng ở hướng nào?	beginner useful	wikivoyage
+街の中心はどちらですか？	Trung tâm thành phố ở hướng nào?	beginner useful	wikivoyage
+ここから遠いですか?	Từ đây có xa không?	beginner useful	wikivoyage
+地図で指して下さい。	Xin hãy chỉ trên bản đồ.	beginner useful	wikivoyage
+左へ曲がってください。	Xin hãy rẽ trái.	beginner useful	wikivoyage
+タクシー!	Taxi!	beginner useful	wikivoyage
+空いてる部屋ありますか?	Có phòng trống không?	beginner useful	wikivoyage
+一人用の部屋はいくらですか？	Phòng đơn giá bao nhiêu?	beginner useful	wikivoyage
+部屋はエアコン付きですか？	Phòng có máy lạnh không?	beginner useful	wikivoyage
+部屋を見てもいいですか?	Tôi xem phòng được không?	beginner useful	wikivoyage
+もっと静かな部屋ありますか？	Có phòng nào yên tĩnh hơn không?	beginner useful	wikivoyage
+はい、これでいいです。	Vâng, phòng này được rồi.	beginner useful	wikivoyage
+三晩泊まります。	Tôi sẽ ở ba đêm.	beginner useful	wikivoyage
+朝食は付きますか？	Có kèm bữa sáng không?	beginner useful	wikivoyage
+朝食は何時ですか？	Bữa sáng lúc mấy giờ?	beginner useful	wikivoyage
+部屋を掃除してください。	Xin hãy dọn phòng.	beginner useful	wikivoyage
+7時に起こしてください。	Xin hãy đánh thức tôi lúc 7 giờ.	beginner useful	wikivoyage
+チェックアウトです。	Tôi trả phòng.	beginner useful	wikivoyage
+アメリカドルは使えますか？	Tôi dùng đô la Mỹ được không?	beginner useful	wikivoyage
+クレジットカードは使えますか？	Tôi dùng thẻ tín dụng được không?	beginner useful	wikivoyage
+いらっしゃい！	Mời vào!	beginner useful	wikivoyage
+お腹がすきました。	Tôi đói bụng rồi.	beginner useful	wikivoyage
+一人です。	Tôi đi một người.	beginner useful	wikivoyage
+二人です。	Chúng tôi đi hai người.	beginner useful	wikivoyage
+メニューを下さい。	Cho tôi xin thực đơn.	beginner useful	wikivoyage
+ベジタリアンです。	Tôi ăn chay.	beginner useful	wikivoyage
+豚肉はだめです。	Tôi không ăn được thịt lợn.	beginner useful	wikivoyage
+生の魚はだめです。	Tôi không ăn được cá sống.	beginner useful	wikivoyage
+水を下さい。	Cho tôi xin nước.	beginner useful	wikivoyage
+卵が入ってるものを下さい。	Cho tôi món có trứng.	beginner useful	wikivoyage
+お茶を一杯下さい。	Cho tôi một tách trà.	beginner useful	wikivoyage
+ビールを一本下さい。	Cho tôi một chai bia.	beginner useful	wikivoyage
+いただきます。	Mời cả nhà ăn cơm.	beginner useful	wikivoyage
+ご馳走さまでした。	Cảm ơn về bữa ăn ngon.	beginner useful	wikivoyage
+もしもし	A lô	beginner useful	wikivoyage
+田中さんをお願いします。	Cho tôi gặp anh Tanaka.	beginner useful	wikivoyage
+どなたですか？	Ai đấy ạ?	beginner useful	wikivoyage
+ちょっとお待ちください。	Xin vui lòng chờ một chút.	beginner useful	wikivoyage
+田中さんは今いません。	Anh Tanaka hiện không có ở đây.	beginner useful	wikivoyage
+後でまた電話します。	Lát nữa tôi sẽ gọi lại.	beginner useful	wikivoyage
+間違えました。	Tôi nhầm rồi.	beginner useful	wikivoyage
+電話番号は何番ですか？	Số điện thoại là số mấy?	beginner useful	wikivoyage
+赤ワイン一杯下さい。	Cho tôi một ly vang đỏ.	beginner useful	wikivoyage
+ビン下さい。	Cho tôi loại chai.	beginner useful	wikivoyage
+ウイスキーとソーダ下さい。	Cho tôi rượu whisky và nước soda.	beginner useful	wikivoyage
+もう一つください。	Cho tôi thêm một cái nữa.	beginner useful	wikivoyage
+私のサイズでありますか？	Có cỡ của tôi không?	beginner useful	wikivoyage
+高過ぎます。	Đắt quá.	beginner useful	wikivoyage
+千円ではどうですか？	Một nghìn yên thì sao?	beginner useful	wikivoyage
+そんなにお金がありません。	Tôi không có nhiều tiền đến thế.	beginner useful	wikivoyage
+要りません。	Tôi không cần.	beginner useful	wikivoyage
+興味ありません。	Tôi không quan tâm.	beginner useful	wikivoyage
+はい、それにします。	Vâng, tôi lấy cái đó.	beginner useful	wikivoyage
+袋を貰えますか？	Cho tôi xin một cái túi được không?	beginner useful	wikivoyage
+袋をください	Cho tôi xin cái túi	beginner useful	wikivoyage
+水が欲しいです。	Tôi muốn uống nước.	beginner useful	wikivoyage
+結婚していますか?	Bạn đã kết hôn chưa?	beginner useful	wikivoyage
+兄弟はいますか?	Bạn có anh chị em không?	beginner useful	wikivoyage
+子供はいますか?	Bạn có con không?	beginner useful	wikivoyage
+レンタカーお願いします。	Tôi muốn thuê xe ô tô.	beginner useful	wikivoyage
+何も悪いことをしていません。	Tôi không làm gì xấu cả.	beginner useful	wikivoyage
+何もしていません。	Tôi không làm gì cả.	beginner useful	wikivoyage
+どこへ連れて行くのですか？	Các anh đưa tôi đi đâu?	beginner useful	wikivoyage
+そうですね。	Đúng vậy nhỉ.	beginner useful	wikivoyage
+お待たせしました。	Xin lỗi đã để bạn chờ lâu.	beginner useful	wikivoyage
+お疲れさまでした。	Hôm nay bạn đã vất vả rồi.	beginner useful	wikivoyage
+頑張って！	Cố lên nhé!	beginner useful	wikivoyage
+頑張れ！	Cố lên!	beginner useful	wikivoyage
+失礼します。	Tôi xin phép.	beginner useful	wikivoyage
+大丈夫。	Không sao đâu.	beginner useful	wikivoyage
+凄い！	Tuyệt quá!	beginner useful	wikivoyage
+可愛い！	Dễ thương quá!	beginner useful	wikivoyage
+ウソ！	Xạo!	beginner useful	wikivoyage
+あなたは？	Còn bạn?	beginner useful	wikivoyage
+うるさい	Ồn quá	beginner useful	wikivoyage
+かなりいいと思う。	Tôi thấy khá là ổn.	beginner useful	tatoeba:12041758:small_snow
+捜しに行ってくる。	Tôi đi tìm đây.	beginner useful	tatoeba:11524717:small_snow
+散歩してきた。	Tôi vừa đi dạo về.	beginner useful	tatoeba:4079942:e4zh1nmcz
+どこが痛いの？	Bạn đau ở đâu?	beginner useful	tatoeba:10610345:small_snow
+パーティーに出席したくない。	Tôi không muốn dự tiệc.	beginner useful	tatoeba:8511072:small_snow
+わたしたちは急いでいます。	Chúng tôi đang vội.	beginner useful	tatoeba:3366946:arnab
+心配すんな。	Đừng lo.	beginner useful	tatoeba:10906689:small_snow
+行ってもよい。	Bạn đi cũng được.	beginner useful	tatoeba:173357:bunbuku
+ひとりにさせて！	Để tôi ở một mình!	beginner useful	tatoeba:5075:bunbuku
+みんなそう思う。	Mọi người đều nghĩ vậy.	beginner useful	tatoeba:2348983:wakatyann630
+いいえ、できません。	Không, tôi không làm được.	beginner useful	tatoeba:10985080:small_snow
+銀行に行かねば。	Phải đi ngân hàng thôi.	beginner useful	tatoeba:9489150:small_snow
+すみませんね。	Xin lỗi nhé.	beginner useful	tatoeba:10910321:small_snow
+ねえ、それいいアイディアだよ。	Này, ý đó hay đấy.	beginner useful	tatoeba:8908312:bunbuku
+飛行機に乗るのはこれが初めて？	Đây là lần đầu bạn đi máy bay à?	beginner useful	tatoeba:10177586:small_snow
+大丈夫です。	Không sao đâu ạ.	beginner useful	tatoeba:2304911:bunbuku
+時間なの？	Đến giờ rồi à?	beginner useful	tatoeba:8703098:bunbuku
+雨で私は遅れた。	Tôi bị trễ vì trời mưa.	beginner useful	tatoeba:189645:small_snow
+お父さんのお名前は？	Bố bạn tên là gì?	beginner useful	tatoeba:11563425:small_snow
+正確には何時ですか。	Chính xác là mấy giờ rồi?	beginner useful	tatoeba:142966:KK_kaku_
+コーヒーでもどう？	Uống cà phê không?	beginner useful	tatoeba:11563311:small_snow
+昼食の準備をしよう。	Chuẩn bị bữa trưa thôi.	beginner useful	tatoeba:8596167:small_snow
+あとどれぐらいかかるのかな？	Còn mất bao lâu nữa nhỉ?	beginner useful	tatoeba:11572907:small_snow
+じゃあまた。	Hẹn gặp lại nhé.	beginner useful	tatoeba:3506690:arnab
+母にプレゼントを探しています。	Tôi đang tìm quà cho mẹ.	beginner useful	tatoeba:83133:bunbuku
+結婚式はいつ？	Đám cưới khi nào?	beginner useful	tatoeba:10043162:small_snow
+書くものがいるわね。	Cần có cái gì để viết nhỉ.	beginner useful	tatoeba:10661659:small_snow
+で、どうしたいの？	Thế bạn muốn thế nào?	beginner useful	tatoeba:11030940:small_snow
+知らないわ。	Tôi không biết đâu.	beginner useful	tatoeba:127089:bunbuku
+何時に来れる？	Mấy giờ bạn đến được?	beginner useful	tatoeba:8585719:bunbuku
+買ったもの見せて。	Cho tôi xem đồ bạn mua đi.	beginner useful	tatoeba:10059135:bunbuku
+ホテルはここから遠いの？	Khách sạn có xa đây không?	beginner useful	tatoeba:8826498:bunbuku
+パソコンは使える？	Bạn dùng được máy tính không?	beginner useful	tatoeba:1158892:bunbuku
+デザートにしましょう。	Mình ăn tráng miệng đi.	beginner useful	tatoeba:9972343:small_snow
+晴れています。	Trời đang nắng.	beginner useful	tatoeba:143013:bunbuku
+やめちゃダメ。	Không được bỏ cuộc.	beginner useful	tatoeba:2737333:e4zh1nmcz
+火事！	Cháy!	beginner useful	tatoeba:5955874:tatoebane
+パンを買いに行こっか。	Mình đi mua bánh mì nhé.	beginner useful	tatoeba:8655984:mochico
+クラブに入りませんか。	Bạn có muốn tham gia câu lạc bộ không?	beginner useful	tatoeba:225551:bunbuku
+気に入ってる？	Bạn thích chứ?	beginner useful	tatoeba:183263:small_snow
+説明してくれる？	Giải thích cho tôi được không?	beginner useful	tatoeba:4216062:bunbuku
+二人って、知り合いなの？	Hai người quen nhau à?	beginner useful	tatoeba:12590779:small_snow
+成功して本当に良かったね。	Thành công rồi, thật là mừng nhỉ.	beginner useful	tatoeba:10172422:small_snow
+仕事はどう？	Công việc thế nào?	beginner useful	tatoeba:3488321:arnab
+着いたばっかりよ。	Mình vừa mới đến thôi.	beginner useful	tatoeba:11545590:small_snow
+これを読んで。	Đọc cái này đi.	beginner useful	tatoeba:7421991:Ninja
+今夜は何をするつもり？	Tối nay bạn định làm gì?	beginner useful	tatoeba:232037:bunbuku
+早起きだねえ。	Bạn dậy sớm thế.	beginner useful	tatoeba:10327338:bunbuku
+見てるだけです。	Tôi chỉ xem thôi.	beginner useful	tatoeba:2413229:tommy_san
+返してよ。	Trả đây cho tôi.	beginner useful	tatoeba:11578541:bunbuku
+頭がいいね。	Bạn thông minh đấy.	beginner useful	tatoeba:11217758:small_snow
+授業に遅れるよ。	Muộn học bây giờ.	beginner useful	tatoeba:148343:small_snow
+イランから来ました。	Tôi đến từ Iran.	beginner useful	tatoeba:3373645:tommy_san
+森の中を散歩するのが好きなんです。	Tôi thích đi dạo trong rừng.	beginner useful	tatoeba:155700:bunbuku
+風邪を引いたみたい。	Hình như tôi bị cảm rồi.	beginner useful	tatoeba:10498063:small_snow
+駅まで歩いていきます。	Tôi sẽ đi bộ đến ga.	beginner useful	tatoeba:10983063:small_snow
+皆さんこんにちは。	Xin chào mọi người.	beginner useful	tatoeba:9107204:tontonton
+手を動かさないで。	Đừng cử động tay.	beginner useful	tatoeba:148614:small_snow
+遊びにこいよ。	Đến nhà tôi chơi đi.	beginner useful	tatoeba:79202:bunbuku
+無理だよ！	Không thể nào!	beginner useful	tatoeba:9107200:tontonton
+やってみなよ。	Cứ làm thử đi.	beginner useful	tatoeba:9057363:bunbuku
+すぐに慣れるわ。	Bạn sẽ quen nhanh thôi.	beginner useful	tatoeba:214935:small_snow
+ええ、でもそれは重要ではありません。	Ừ, nhưng điều đó không quan trọng.	beginner useful	tatoeba:10939560:small_snow
+朝からずっとお腹が空いてるの。	Tôi đói từ sáng đến giờ.	beginner useful	tatoeba:11994068:small_snow
+写真を撮ってもらおう。	Nhờ người chụp ảnh giúp đi.	beginner useful	tatoeba:149249:small_snow
+ちょっといい？	Cho mình hỏi chút được không?	beginner useful	tatoeba:12296519:small_snow
+かぜをひいたらこの薬を飲むんだよ。	Bị cảm thì uống thuốc này nhé.	beginner useful	tatoeba:226387:arnab
+はじめまして。	Rất hân hạnh được gặp bạn.	beginner useful	tatoeba:9699149:Sim5634
+今お風呂に入っているところなんだ。	Tôi đang tắm.	beginner useful	tatoeba:1229042:bunbuku
+こっちの本とあっちのだったら、どっちが読みやすいかな？	Giữa sách này và sách kia thì cuốn nào dễ đọc hơn nhỉ?	beginner useful	tatoeba:10151264:bunbuku
+山に登ったことある？	Bạn leo núi bao giờ chưa?	beginner useful	tatoeba:11571054:small_snow
+犬を飼ってるの？	Bạn có nuôi chó à?	beginner useful	tatoeba:9959784:small_snow
+正直に話してくれてありがとう。	Cảm ơn bạn đã nói thật.	beginner useful	tatoeba:3401009:arnab
+財布を落とされましたよ。	Bạn đánh rơi ví kìa.	beginner useful	tatoeba:9641238:small_snow
+台風が来てるって。	Nghe nói bão đang đến.	beginner useful	tatoeba:10227780:small_snow
+ドイツ語は全く話せません。	Tôi hoàn toàn không nói được tiếng Đức.	beginner useful	tatoeba:9695980:small_snow
+だから、なに？	Thì sao?	beginner useful	tatoeba:10635020:small_snow
+私たちの助けが必要？	Bạn cần chúng tôi giúp không?	beginner useful	tatoeba:10917236:SomeHungryBois
+私についてきて。	Đi theo tôi.	beginner useful	tatoeba:164374:bunbuku
+聞こえますか。	Bạn nghe thấy không?	beginner useful	tatoeba:83624:tommy_san
+プリンターが死んでる。	Máy in chết rồi.	beginner useful	tatoeba:12574506:small_snow
+寝る時間ですよ。	Đến giờ đi ngủ rồi.	beginner useful	tatoeba:145664:arnab
+まさにその通りだ。	Đúng là như thế.	beginner useful	tatoeba:9926770:small_snow
+メッセージを残しておきました。	Tôi đã để lại lời nhắn.	beginner useful	tatoeba:2040993:bunbuku
+待って！	Đợi đã!	beginner useful	tatoeba:1507521:bunbuku
+そこに置いといて。	Cứ để ở đó.	beginner useful	tatoeba:9859328:bunbuku
+髪を切ってもらわなくっちゃ。	Phải đi cắt tóc thôi.	beginner useful	tatoeba:8702717:small_snow
+わかりました。	Tôi hiểu rồi.	beginner useful	tatoeba:5955914:tatoebane
+もちろん、どうぞ。	Tất nhiên, xin mời.	beginner useful	tatoeba:11114982:bunbuku
+秘密にしとくよ。	Tôi sẽ giữ bí mật.	beginner useful	tatoeba:9573305:bunbuku
+ゆっくりでいいよ。	Cứ từ từ cũng được.	beginner useful	tatoeba:10162895:bunbuku
+辞書はあそこの本棚にあります。	Từ điển ở trên kệ sách đằng kia.	beginner useful	tatoeba:10987705:small_snow
+好きなもの何でも食べて。	Thích gì cứ ăn đi.	beginner useful	tatoeba:9028995:bunbuku
+とても楽しい時を過ごした。	Tôi đã có khoảng thời gian rất vui.	beginner useful	tatoeba:200633:bunbuku
+ご飯はあるの？	Có cơm không?	beginner useful	tatoeba:10049463:small_snow
+もっと時間が必要だ。	Cần thêm thời gian.	beginner useful	tatoeba:5230:bunbuku
+直してみるよ。	Để tôi sửa thử.	beginner useful	tatoeba:9752027:small_snow
+叔父の家に滞在する予定です。	Tôi định ở lại nhà chú.	beginner useful	tatoeba:147930:bunbuku
+壁にもたれるな。	Đừng dựa vào tường.	beginner useful	tatoeba:83468:small_snow
+話しがしたいだけ。	Tôi chỉ muốn nói chuyện thôi.	beginner useful	tatoeba:11563443:small_snow
+来たければ、いつでもおいで。	Muốn đến thì cứ đến bất cứ lúc nào.	beginner useful	tatoeba:8531383:small_snow
+途中であきらめるな。	Đừng bỏ cuộc giữa chừng.	beginner useful	tatoeba:124585:bunbuku
+スープはいかが？	Bạn dùng súp không?	beginner useful	tatoeba:8729105:small_snow
+一番好きなスポーツは何？	Môn thể thao bạn thích nhất là gì?	beginner useful	tatoeba:9294925:bunbuku
+よく分かんないや。	Tôi chẳng hiểu lắm.	beginner useful	tatoeba:10588283:Sonata
+会えてうれしいよ。	Gặp được bạn vui quá.	beginner useful	tatoeba:10191349:bunbuku
+道に迷ったようだ。	Hình như bị lạc đường rồi.	beginner useful	tatoeba:123615:bunbuku
+すごいじゃん。	Giỏi đấy chứ.	beginner useful	tatoeba:214729:bunbuku
+明かりを消して。	Tắt đèn đi.	beginner useful	tatoeba:80732:bunbuku
+水をください。	Cho tôi xin nước.	beginner useful	tatoeba:143718:bunbuku
+電車は、時間通りに着くの？	Tàu có đến đúng giờ không?	beginner useful	tatoeba:12696536:small_snow
+まだ、時間はたっぷりあるよ。	Vẫn còn nhiều thời gian mà.	beginner useful	tatoeba:11052227:small_snow
+ここは私の席です。	Đây là chỗ của tôi.	beginner useful	tatoeba:12817099:small_snow
+行くよ。	Tôi đi đây.	beginner useful	tatoeba:4739:bunbuku
+何か言った？	Bạn vừa nói gì à?	beginner useful	tatoeba:10176373:small_snow
+何もする必要はない。	Không cần làm gì cả.	beginner useful	tatoeba:10497075:Kojimano
+はい、そこまで。	Rồi, dừng ở đó.	beginner useful	tatoeba:3491507:arnab
+話があるんだが。	Tôi có chuyện muốn nói.	beginner useful	tatoeba:3597464:arnab
+私も行きたい。	Tôi cũng muốn đi.	beginner useful	tatoeba:8651354:bunbuku
+理解できたの？	Bạn hiểu chưa?	beginner useful	tatoeba:12393580:bunbuku
+このドレスは私には大きすぎる。	Chiếc váy này rộng quá so với tôi.	beginner useful	tatoeba:223440:bunbuku
+出発する時間だ。	Đến giờ xuất phát rồi.	beginner useful	tatoeba:147706:KK_kaku_
+ドアに鍵をかけて。	Khóa cửa lại đi.	beginner useful	tatoeba:3496838:arnab
+テニスはするの？	Bạn có chơi quần vợt không?	beginner useful	tatoeba:9471582:bunbuku
+ドライヤーは持ってきた？	Bạn có mang máy sấy tóc không?	beginner useful	tatoeba:11682810:small_snow
+黒いのが私のよ。	Cái màu đen là của tôi.	beginner useful	tatoeba:9043986:small_snow
+夏休みはどうだった？	Kỳ nghỉ hè thế nào?	beginner useful	tatoeba:187172:small_snow
+機械は動いてる？	Máy có đang chạy không?	beginner useful	tatoeba:11982501:small_snow
+どういう意味？	Ý bạn là sao?	beginner useful	tatoeba:2492791:tommy_san
+ベルが鳴ってるよ。	Chuông đang reo kìa.	beginner useful	tatoeba:196705:small_snow
+怪我をするよ。	Bạn sẽ bị thương đấy.	beginner useful	tatoeba:185158:wat
+考えすぎだよ。	Bạn nghĩ nhiều quá rồi.	beginner useful	tatoeba:173476:tommy_san
+完全に忘れてたよ。	Tôi quên béng mất.	beginner useful	tatoeba:9764357:bunbuku
+外は寒いですか。	Bên ngoài có lạnh không?	beginner useful	tatoeba:10910329:small_snow
+バッグはトランクに入れて。	Bỏ túi vào cốp xe đi.	beginner useful	tatoeba:11287465:small_snow
+良い考えだね！	Ý hay đấy!	beginner useful	tatoeba:4974:bunbuku
+どの手のチーズが好き？	Bạn thích loại phô mai nào?	beginner useful	tatoeba:11609711:small_snow
+頑張ってはみたんだ。	Tôi đã cố gắng rồi đấy.	beginner useful	tatoeba:3492790:arnab
+疲れてるんでしょ。	Bạn đang mệt đúng không.	beginner useful	tatoeba:8667821:small_snow
+開けてみよう。	Mở ra xem nào.	beginner useful	tatoeba:3496835:arnab
+お昼ごはんは食べたの？	Bạn ăn trưa chưa?	beginner useful	tatoeba:553919:Namikaze
+給料はいくら？	Lương bao nhiêu?	beginner useful	tatoeba:11878994:small_snow
+雨が降るかな？	Liệu trời có mưa không nhỉ?	beginner useful	tatoeba:12057977:small_snow
+天気はどんな感じ？	Thời tiết thế nào?	beginner useful	tatoeba:8583514:bunbuku
+食べた。	Ăn rồi.	beginner useful	tatoeba:5254848:daichan
+変なこと聞いてもいい？	Tôi hỏi một câu hơi lạ được không?	beginner useful	tatoeba:3559173:tommy_san
+彼に任せよう。	Giao cho anh ấy đi.	beginner useful	tatoeba:118499:bunbuku
+ほら、ここにあるよ。	Này, ở đây này.	beginner useful	tatoeba:3488304:arnab
+高いところが苦手で。	Tôi vốn sợ độ cao.	beginner useful	tatoeba:13885278:small_snow
+音を下げてくれないか。	Phiền bạn vặn nhỏ tiếng giúp.	beginner useful	tatoeba:188309:small_snow
+もとの場所に戻して下さい。	Xin hãy trả lại chỗ cũ.	beginner useful	tatoeba:193190:bunbuku
+なるほどね。	Ra là vậy.	beginner useful	tatoeba:5955908:tatoebane
+どなた？	Ai đấy?	beginner useful	tatoeba:3488192:arnab
+オレンジジュースって、好き？	Bạn thích nước cam không?	beginner useful	tatoeba:10267616:small_snow
+あしたの天気予報はどうなってますか。	Cho hỏi dự báo thời tiết ngày mai thế nào?	beginner useful	tatoeba:234470:bunbuku
+私の本はどこ？	Sách của tôi đâu?	beginner useful	tatoeba:162630:small_snow
+地図が欲しいから、ちょっと本屋に寄っていい？	Tôi muốn mua bản đồ, ghé hiệu sách một chút được không?	beginner useful	tatoeba:10762878:small_snow
+何しているの？	Bạn đang làm gì vậy?	beginner useful	tatoeba:12221481:small_snow
+怒らないでよ。	Đừng giận mà.	beginner useful	tatoeba:8596758:bunbuku
+オーストラリアでの生活はどう？	Cuộc sống ở Úc thế nào?	beginner useful	tatoeba:8459458:nihonjin
+誰が勝ったの？	Ai thắng thế?	beginner useful	tatoeba:3480410:arnab
+タクシーを捕まえて。	Gọi taxi đi.	beginner useful	tatoeba:11535696:small_snow
+遅れてごめん。	Xin lỗi mình đến muộn.	beginner useful	tatoeba:126714:tommy_san
+まあ、いいけど。	Ờ, cũng được thôi.	beginner useful	tatoeba:195847:small_snow
+必要なら私は来ます。	Nếu cần thì tôi sẽ đến.	beginner useful	tatoeba:85446:bunbuku
+ナイフを貸してくれませんか。	Cho tôi mượn con dao được không?	beginner useful	tatoeba:199335:small_snow
+それは違う。	Cái đó sai rồi.	beginner useful	tatoeba:11041691:small_snow
+今度は何があった？	Lần này lại có chuyện gì thế?	beginner useful	tatoeba:10917166:SomeHungryBois
+薬は飲んだの？	Bạn uống thuốc chưa?	beginner useful	tatoeba:10473145:small_snow
+窓を閉めた方がいい。	Nên đóng cửa sổ thì hơn.	beginner useful	tatoeba:140338:bunbuku
+ペンで書いてください。	Xin hãy viết bằng bút mực.	beginner useful	tatoeba:11851954:small_snow
+新しい家に引っ越したんだ。	Tôi chuyển đến nhà mới rồi.	beginner useful	tatoeba:11700399:bunbuku
+喉がかわいた。	Khát nước quá.	beginner useful	tatoeba:3488406:arnab
+手伝っていい？	Tôi giúp được không?	beginner useful	tatoeba:11464831:bunbuku
+数学のテストはどうでしたか。	Cho hỏi bài kiểm tra toán thế nào?	beginner useful	tatoeba:143568:bunbuku
+申し訳ないですが。	Thật ngại quá, nhưng mà.	intermediate useful	wikivoyage
+ほっといてくれ。	Để tôi yên.	intermediate useful	wikivoyage
+緊急です。	Đây là trường hợp khẩn cấp.	intermediate useful	wikivoyage
+電話を使わせていただけますか？	Tôi có thể dùng nhờ điện thoại được không?	intermediate useful	wikivoyage
+医者に見てもらいたいです。	Tôi muốn được bác sĩ khám.	intermediate useful	wikivoyage
+救急車を呼んで下さい。	Xin hãy gọi xe cấp cứu.	intermediate useful	wikivoyage
+応急手当をして下さい。	Xin hãy sơ cứu giúp.	intermediate useful	wikivoyage
+救急室に行かなければなりません。	Tôi phải đến phòng cấp cứu.	intermediate useful	wikivoyage
+治るのにどの位かかりますか？	Mất khoảng bao lâu thì khỏi?	intermediate useful	wikivoyage
+私はピーナッツアレルギーです。	Tôi bị dị ứng đậu phộng.	intermediate useful	wikivoyage
+体がだるい。	Người tôi rã rời.	intermediate useful	wikivoyage
+吐き気がします。	Tôi buồn nôn.	intermediate useful	wikivoyage
+めまいがします。	Tôi bị chóng mặt.	intermediate useful	wikivoyage
+寒気がします。	Tôi thấy ớn lạnh.	intermediate useful	wikivoyage
+何かを呑んでしまいました。	Tôi lỡ nuốt phải thứ gì đó.	intermediate useful	wikivoyage
+出血です。	Đang bị chảy máu.	intermediate useful	wikivoyage
+骨折です。	Bị gãy xương rồi.	intermediate useful	wikivoyage
+火傷です。	Bị bỏng rồi.	intermediate useful	wikivoyage
+心臓発作です。	Bị lên cơn đau tim.	intermediate useful	wikivoyage
+視力が落ちました。	Thị lực của tôi bị giảm.	intermediate useful	wikivoyage
+鼻血がよくでます。	Tôi hay bị chảy máu cam.	intermediate useful	wikivoyage
+ユースホステルはどちらですか？	Nhà nghỉ thanh niên ở hướng nào?	intermediate useful	wikivoyage
+アメリカ大使館はどちらですか？	Đại sứ quán Mỹ ở hướng nào?	intermediate useful	wikivoyage
+宿が多い所はどこですか？	Chỗ nào có nhiều nhà trọ?	intermediate useful	wikivoyage
+コンビニが目印です。	Cửa hàng tiện lợi là điểm để nhận ra.	intermediate useful	wikivoyage
+和室ですか？	Đây có phải phòng kiểu Nhật không?	intermediate useful	wikivoyage
+他の宿はご存知ですか?	Bạn có biết nhà trọ nào khác không?	intermediate useful	wikivoyage
+金庫ありますか？	Có két sắt không?	intermediate useful	wikivoyage
+戸棚ありますか？	Có tủ không?	intermediate useful	wikivoyage
+イギリスポンドは使えますか？	Tôi dùng bảng Anh được không?	intermediate useful	wikivoyage
+お金両替できますか？	Có thể đổi tiền được không?	intermediate useful	wikivoyage
+お勧めはありますか？	Có món nào bạn giới thiệu không?	intermediate useful	wikivoyage
+この辺の名物はありますか？	Vùng này có đặc sản gì không?	intermediate useful	wikivoyage
+お任せします。	Tùy bạn chọn giúp.	intermediate useful	wikivoyage
+油を控えて下さい。	Xin cho ít dầu thôi.	intermediate useful	wikivoyage
+お皿を下げてください。	Xin hãy dọn đĩa đi.	intermediate useful	wikivoyage
+田中さんはいらっしゃいますか？	Anh Tanaka có ở đó không ạ?	intermediate useful	wikivoyage
+話し中です。	Máy đang bận.	intermediate useful	wikivoyage
+テーブルサービスありますか?	Có phục vụ tại bàn không?	intermediate useful	wikivoyage
+ジョッキ下さい。	Cho tôi một vại.	intermediate useful	wikivoyage
+みんなに同じものを一杯ずつください。	Cho mỗi người một ly giống nhau.	intermediate useful	wikivoyage
+騙してるでしょう？	Bạn đang lừa tôi đúng không?	intermediate useful	wikivoyage
+独身です。	Tôi còn độc thân.	intermediate useful	wikivoyage
+保険入れますか?	Tôi mua bảo hiểm được không?	intermediate useful	wikivoyage
+免許証を持っていますか?	Bạn có bằng lái không?	intermediate useful	wikivoyage
+誤解でした。	Đó là hiểu lầm.	intermediate useful	wikivoyage
+私は逮捕されてるのですか？	Tôi đang bị bắt à?	intermediate useful	wikivoyage
+アメリカの国民です。	Tôi là công dân Mỹ.	intermediate useful	wikivoyage
+アメリカ大使館と会わせて下さい。	Xin cho tôi gặp đại sứ quán Mỹ.	intermediate useful	wikivoyage
+弁護士と会わせて下さい。	Xin cho tôi gặp luật sư.	intermediate useful	wikivoyage
+失礼しました。	Tôi thật thất lễ.	intermediate useful	wikivoyage
+ガスがきちんと閉まっているか確認しなさい。	Hãy kiểm tra xem ga đã khóa kỹ chưa.	intermediate useful	tatoeba:226412:arnab
+人を外見で判断すべきではない。	Không nên đánh giá người qua vẻ bề ngoài.	intermediate useful	tatoeba:144406:tommy_san
+申し訳ありませんが、この企画には反対です。	Xin lỗi, nhưng tôi phản đối kế hoạch này.	intermediate useful	tatoeba:10276712:small_snow
+スピーキングの練習をもっとしないとな。	Phải luyện nói nhiều hơn mới được.	intermediate useful	tatoeba:10175913:small_snow
+明後日の夕方には戻ります。	Chiều tối ngày kia tôi sẽ về.	intermediate useful	tatoeba:9044267:bunbuku
+運転免許証を拝見してもよろしいですか？	Cho tôi xem bằng lái xe được không?	intermediate useful	tatoeba:10140570:bunbuku
+ピンとこないな。	Tôi chưa thấy rõ lắm nhỉ.	intermediate useful	tatoeba:10367348:small_snow
+実は、この辺りの出なんです。	Thật ra tôi là người vùng này.	intermediate useful	tatoeba:10219196:small_snow
+まだ熱が下がったばかりなんだから、無理してはダメだよ。	Bạn vừa mới hạ sốt, đừng gắng sức quá.	intermediate useful	tatoeba:988069:bunbuku
+入院中の祖母のお見舞いに行くんです。	Tôi đi thăm bà đang nằm viện.	intermediate useful	tatoeba:1555126:bunbuku
+ガソリンのお金はどこで払えばいいの？	Tiền xăng thì trả ở đâu vậy?	intermediate useful	tatoeba:9714238:bunbuku
+悪く思わないでね。	Đừng giận nhé.	intermediate useful	tatoeba:11797166:bunbuku
+後はよろしく。	Phần còn lại nhờ bạn nhé.	intermediate useful	tatoeba:12700844:small_snow
+冷蔵庫に残り物があります。	Trong tủ lạnh còn đồ ăn thừa.	intermediate useful	tatoeba:3386441:e4zh1nmcz
+あなたとは気が合うわ。	Tôi với bạn hợp nhau đấy.	intermediate useful	tatoeba:233858:small_snow
+人生とはそんなものさ。	Đời là thế mà.	intermediate useful	tatoeba:144038:small_snow
+修理する価値がある？	Có đáng để sửa không?	intermediate useful	tatoeba:8619682:small_snow
+会議は次の月曜日に開かれます。	Cuộc họp sẽ được tổ chức vào thứ Hai tới.	intermediate useful	tatoeba:9106892:bunbuku
+博物館にいるんだ。	Tôi đang ở bảo tàng.	intermediate useful	tatoeba:11314698:bunbuku
+何か欲しいものがあれば、遠慮なく言ってくださいね。	Nếu cần gì thì đừng ngại, cứ nói nhé.	intermediate useful	tatoeba:1200177:bunbuku
+症状が悪くなったら医者に診てもらった方がいいよ。	Nếu triệu chứng nặng thêm thì bạn nên đi bác sĩ.	intermediate useful	tatoeba:1143516:bunbuku
+お仕事大変そうだけど、体調崩さないようにね。	Công việc có vẻ vất vả, bạn nhớ giữ sức khỏe nhé.	intermediate useful	tatoeba:3241570:tommy_san
+次の角を右に曲がると、目的地に到着します。	Rẽ phải ở góc tiếp theo là đến nơi.	intermediate useful	tatoeba:13065885:Gardenia
+人の悪口を言うな。	Đừng nói xấu người khác.	intermediate useful	tatoeba:144633:small_snow
+お返事を待っているのですが、まだ受け取っていません。	Tôi đang chờ hồi âm nhưng vẫn chưa nhận được.	intermediate useful	tatoeba:226659:tommy__san
+きっと努力が実を結びますよ。	Chắc chắn nỗ lực sẽ được đền đáp.	intermediate useful	tatoeba:226007:small_snow
+東京駅で乗り換えるんだよ。	Bạn đổi tàu ở ga Tokyo nhé.	intermediate useful	tatoeba:10669727:bunbuku
+待つしかない。	Chỉ còn cách chờ thôi.	intermediate useful	tatoeba:4849:bunbuku
+うちのクーラーが故障してしまった。	Máy lạnh nhà tôi hỏng mất rồi.	intermediate useful	tatoeba:228239:small_snow
+緊急の場合は、このボタンを押しなさい。	Trong trường hợp khẩn cấp, hãy bấm nút này.	intermediate useful	tatoeba:179941:bunbuku
+当たり前だろ。	Đương nhiên rồi còn gì.	intermediate useful	tatoeba:124116:tommy_san
+変わりはないかい。	Dạo này vẫn ổn chứ.	intermediate useful	tatoeba:83378:arnab
+目標を達成するために懸命に頑張っています。	Tôi đang nỗ lực hết mình để đạt mục tiêu.	intermediate useful	tatoeba:9640671:small_snow
+では、ご自身のことをお話しください。	Vậy xin mời bạn nói về bản thân mình.	intermediate useful	tatoeba:11502287:bunbuku
+空港まで迎えの車を出すように手配した。	Tôi đã sắp xếp cho xe ra đón ở sân bay.	intermediate useful	tatoeba:179329:bunbuku
+気のせいだよ。	Bạn tưởng tượng thôi.	intermediate useful	tatoeba:183261:bunbuku
+浮かない顔してるけど、何かあったの？	Trông bạn ủ rũ thế, có chuyện gì à?	intermediate useful	tatoeba:1213973:bunbuku
+誰かこの単語を発音できる人はいますか。	Có ai phát âm được từ này không?	intermediate useful	tatoeba:137025:bunbuku
+留守の間、誰が猫の世話をしてくれるの？	Lúc tôi đi vắng thì ai chăm mèo giúp?	intermediate useful	tatoeba:10485499:bunbuku
+しょうがないなぁ。	Đành chịu vậy.	intermediate useful	tatoeba:10914928:small_snow
+答案を出す前にもう一度読み返しなさい。	Hãy đọc lại một lần nữa trước khi nộp bài.	intermediate useful	tatoeba:123928:bunbuku
+その店は月曜から土曜まで開いている。	Cửa hàng đó mở cửa từ thứ Hai đến thứ Bảy.	intermediate useful	tatoeba:207629:small_snow
+町の中心部にあるアパートを探しているの。	Tôi đang tìm căn hộ ở trung tâm thành phố.	intermediate useful	tatoeba:8537508:small_snow
+目覚し時計が鳴らなかったので寝過ごしてしまった。	Đồng hồ báo thức không kêu nên tôi ngủ quên.	intermediate useful	tatoeba:79916:bunbuku
+どちらさまでしょうか？	Xin hỏi ai đấy ạ?	intermediate useful	tatoeba:889673:bunbuku
+お時間があるようなら、ご一緒にランチはいかがですか？	Nếu bạn rảnh, cùng đi ăn trưa được không?	intermediate useful	tatoeba:10066659:small_snow
+口で言うのは簡単だ。	Nói thì dễ.	intermediate useful	tatoeba:173949:tommy__san
+傘を貸してくださってたいへん有り難うございました。	Rất cảm ơn anh chị đã cho tôi mượn ô.	intermediate useful	tatoeba:169461:bunbuku
+まだ自分のチケット代を払っていない。	Tôi vẫn chưa trả tiền vé của mình.	intermediate useful	tatoeba:8576156:small_snow
+近いうちにお会いしたいですね。	Mong sớm được gặp bạn.	intermediate useful	tatoeba:179924:bunbuku
+背筋を伸ばして、肩の力を抜いてください。	Hãy thẳng lưng và thả lỏng vai.	intermediate useful	tatoeba:3147332:tommy_san
+二つの中から一つを選びなさい。	Hãy chọn một trong hai.	intermediate useful	tatoeba:123162:small_snow
+信号は赤だったのに、あの車が突っ込んできたんです。	Đèn đỏ mà chiếc xe đó vẫn lao vào.	intermediate useful	tatoeba:1834344:bunbuku
+行き先を決める前に、天気予報を確認しておいたほうがいい。	Trước khi quyết định điểm đến, nên xem dự báo thời tiết.	intermediate useful	tatoeba:13070352:Gardenia
+体の調子がいまいちだ。	Người tôi không được khỏe lắm.	intermediate useful	tatoeba:9850330:KK_kaku_
+トイレの水が止まりません。	Nước trong nhà vệ sinh cứ chảy mãi không ngừng.	intermediate useful	tatoeba:201731:bunbuku
+すでにあなたの名前はリストから外しました。	Tên bạn đã được xóa khỏi danh sách rồi.	intermediate useful	tatoeba:11652308:bunbuku
+ミルクをもう一杯いただけませんか。	Phiền cho tôi xin thêm một cốc sữa nữa?	intermediate useful	tatoeba:195036:tommy__san
+言われたことをしたまでです。	Tôi chỉ làm những gì được bảo thôi.	intermediate useful	tatoeba:12700646:small_snow
+大阪から京都まではどれくらいの距離がありますか。	Từ Osaka đến Kyoto xa bao nhiêu?	intermediate useful	tatoeba:1160669:bunbuku
+このネクタイはあのシャツにとても似合うと思うよ。	Tôi nghĩ cà vạt này rất hợp với chiếc sơ mi kia đấy.	intermediate useful	tatoeba:1525397:bunbuku
+玄関に鍵が掛かってて、家に入れなかったんだ。	Cửa trước khóa nên tôi không vào nhà được.	intermediate useful	tatoeba:9042104:small_snow
+こんなのいつものことさ。	Chuyện này lúc nào chẳng thế.	intermediate useful	tatoeba:11795547:small_snow
+もう遅いので、今日はこの辺で失礼します。	Đã muộn rồi, hôm nay tôi xin phép dừng ở đây.	intermediate useful	tatoeba:13060782:Gardenia
+感謝の気持ちを伝えたかったです。	Tôi đã muốn bày tỏ lòng biết ơn.	intermediate useful	tatoeba:10369221:small_snow
+痛みが強かったので、寝れなかった。	Đau quá nên tôi không ngủ được.	intermediate useful	tatoeba:11165518:small_snow
+はしごを登るときには注意しなさい。	Khi leo thang thì hãy cẩn thận.	intermediate useful	tatoeba:198272:small_snow
+良い知らせと悪い知らせがあるんだけど、どっちから聞きたい？	Có tin tốt và tin xấu, bạn muốn nghe tin nào trước?	intermediate useful	tatoeba:10800068:small_snow
+駅へはどう行ったらいいか教えていただけませんか。	Làm ơn chỉ giúp tôi đường đến nhà ga được không?	intermediate useful	tatoeba:188879:bunbuku
+そのソフトは半年前にリリースされたよ。	Phần mềm đó được phát hành nửa năm trước rồi.	intermediate useful	tatoeba:11009569:small_snow
+サイズはこれで全部ですか？	Chỉ có từng này cỡ thôi à?	intermediate useful	tatoeba:10679869:bunbuku
+シングルを予約したいんですが。	Tôi muốn đặt một phòng đơn.	intermediate useful	tatoeba:11637487:small_snow
+別の問題が発生した。	Đã phát sinh một vấn đề khác.	intermediate useful	tatoeba:11117869:bunbuku
+事故を起こしかねませんよ。	Coi chừng gây tai nạn đấy.	intermediate useful	tatoeba:150813:bunbuku
+インフルエンザにかかってしまった。	Tôi bị cúm mất rồi.	intermediate useful	tatoeba:228360:bunbuku
+簡単に直せる方法があるといいんだけど。	Giá mà có cách sửa đơn giản thì tốt.	intermediate useful	tatoeba:12453415:small_snow
+この雨はどのくらい続くのでしょうか。	Cơn mưa này sẽ kéo dài bao lâu nhỉ?	intermediate useful	tatoeba:222933:bunbuku
+カビが生えたパンって、食べても大丈夫？	Bánh mì mốc ăn có sao không?	intermediate useful	tatoeba:11623788:small_snow
+ご都合の良いときにご連絡ください。	Xin hãy liên lạc khi nào bạn tiện.	intermediate useful	tatoeba:217044:KK_kaku_
+お互いに連絡を取りましょう。	Mình giữ liên lạc với nhau nhé.	intermediate useful	tatoeba:227168:small_snow
+君の提案には同意できないな。	Tôi không thể đồng ý với đề xuất của bạn.	intermediate useful	tatoeba:178126:small_snow
+病み上がりなんだから、無理しちゃだめだよ。	Bạn mới ốm dậy, đừng gắng sức quá.	intermediate useful	tatoeba:2036372:bunbuku
+許可なく部屋には入らないでください。	Đừng vào phòng khi chưa được phép.	intermediate useful	tatoeba:9728995:bunbuku
+キャンパスを案内してもらえますか。	Bạn dẫn tôi tham quan khuôn viên trường được không?	intermediate useful	tatoeba:225808:bunbuku
+特にアレルギーはありません。	Tôi không bị dị ứng gì đặc biệt.	intermediate useful	tatoeba:2073821:bunbuku
+しばらくお待ちいただけますか？	Bạn vui lòng chờ một lát được không?	intermediate useful	tatoeba:8881126:bunbuku
+最寄りの地下鉄の駅はどこにありますか。	Ga tàu điện ngầm gần nhất ở đâu?	intermediate useful	tatoeba:170756:bunbuku
+少し早めに帰ってもかまいませんか。	Tôi về sớm một chút được không?	intermediate useful	tatoeba:146802:tommy__san
+人のことをじろじろ見るのは失礼だよ。	Nhìn chằm chằm vào người khác là bất lịch sự.	intermediate useful	tatoeba:11200743:bunbuku
+カタログを送ってください。	Xin hãy gửi catalogue cho tôi.	intermediate useful	tatoeba:226361:arnab
+信号が青に変わるまで待ちなさい。	Hãy đợi đến khi đèn chuyển sang xanh.	intermediate useful	tatoeba:145719:small_snow
+ご自宅の電話番号は何番ですか。	Số điện thoại nhà của quý khách là số mấy?	intermediate useful	tatoeba:217154:bunbuku
+今週末までには届くはずです。	Chậm nhất cuối tuần này là sẽ đến nơi.	intermediate useful	tatoeba:148142:tommy_san
+ものは試しだよ。	Cứ thử mới biết.	intermediate useful	tatoeba:193176:bunbuku
+彼の意見に賛成です。	Tôi tán thành ý kiến của anh ấy.	intermediate useful	tatoeba:118174:small_snow
+この建物には犬を連れて入れません。	Tòa nhà này không được dắt chó vào.	intermediate useful	tatoeba:222126:bunbuku
+あそこの喫茶店でコーヒーでも飲もう。	Vào quán đằng kia uống cà phê đi.	intermediate useful	tatoeba:234389:small_snow
+気が進まなかったら、見なかったことにしてください。	Nếu bạn không muốn thì cứ coi như chưa thấy.	intermediate useful	tatoeba:9930431:small_snow
+階段を上がって左手にある水色のドアが事務所の入り口になります。	Lên cầu thang, cánh cửa xanh nhạt bên trái là lối vào văn phòng.	intermediate useful	tatoeba:13440771:Gardenia
+円からドルへの両替はどこでできますか？	Đổi yên sang đô la ở đâu được?	intermediate useful	tatoeba:10675375:bunbuku
+価格に関して話し合いたいのですが。	Tôi muốn trao đổi về giá cả.	intermediate useful	tatoeba:187292:bunbuku
+サーバーが落ちてる。	Máy chủ bị sập rồi.	intermediate useful	tatoeba:11460063:small_snow
+金の持ち合わせがない。	Tôi không mang tiền theo.	intermediate useful	tatoeba:179748:small_snow
+私はこの点であなたと意見が合わない。	Tôi không đồng ý với bạn ở điểm này.	intermediate useful	tatoeba:160819:bunbuku
+クレジットカードで支払います。	Tôi trả bằng thẻ tín dụng.	intermediate useful	tatoeba:8575824:small_snow
+誤解しないでくれ。	Đừng hiểu lầm nhé.	intermediate useful	tatoeba:174213:bunbuku
+差し上げます。	Xin biếu bạn.	intermediate useful	tatoeba:10744723:small_snow
+何処でも好きなところに座って良いよ。	Bạn cứ ngồi chỗ nào tùy thích.	intermediate useful	tatoeba:187401:small_snow
+残念ながらそのようです。	Tiếc là có vẻ đúng như vậy.	intermediate useful	tatoeba:169232:arnab
+あっちのより、こっちの方があなたには合ってると思う。	Tôi nghĩ cái này hợp với bạn hơn cái kia.	intermediate useful	tatoeba:11700352:small_snow
+女性の看護師に検査してもらう方がいいですか？	Để y tá nữ kiểm tra thì tốt hơn phải không ạ?	intermediate useful	tatoeba:10085457:small_snow
+急な変更があったら、できるだけ早く知らせて下さい。	Nếu có thay đổi đột xuất, xin báo càng sớm càng tốt.	intermediate useful	tatoeba:13178763:Gardenia
+他人のことに首を突っ込むな。	Đừng xen vào chuyện người khác.	intermediate useful	tatoeba:138531:small_snow
+でかしたぞ。	Làm tốt lắm.	intermediate useful	tatoeba:10768338:bunbuku
+やあ、こんな所で会うとはね。	Chà, không ngờ lại gặp bạn ở đây.	intermediate useful	tatoeba:193150:small_snow
+意識不明です。	Đã bất tỉnh.	advanced useful	wikivoyage
+呼吸困難です。	Đang bị khó thở.	advanced useful	wikivoyage
+トラベラーズチェックを両替できますか？	Có thể đổi séc du lịch được không?	advanced useful	wikivoyage
+為替レートはいくらですか？	Tỷ giá hối đoái là bao nhiêu?	advanced useful	wikivoyage
+海外へ発送出来ますか？	Có thể gửi ra nước ngoài được không?	advanced useful	wikivoyage
+罰金で済みますか？	Nộp phạt là xong được không?	advanced useful	wikivoyage
+次回の会議では、このプロジェクトの進捗状況について報告します。	Ở cuộc họp tới, tôi sẽ báo cáo tiến độ của dự án này.	advanced useful	tatoeba:13065908:Gardenia
+ビザを取得するには、どのような手続きをすればいいのですか？	Để xin visa thì phải làm thủ tục thế nào?	advanced useful	tatoeba:9279750:bunbuku
+提案書の内容についてフィードバックをいただければ幸いです。	Nếu nhận được phản hồi về nội dung bản đề xuất thì tôi rất biết ơn.	advanced useful	tatoeba:13060599:Gardenia
+早急にこの件の調査をお願いします。	Xin hãy điều tra gấp vụ này.	advanced useful	tatoeba:11256023:bunbuku
+なぜその職業を選んだのか、理由を聞かせていただけますか。	Xin cho tôi biết lý do bạn chọn nghề đó.	advanced useful	tatoeba:13492245:Gardenia
+どれでもお好きなものを、ご自由にお召し上がりください。	Xin cứ tự nhiên dùng bất cứ món nào bạn thích.	advanced useful	tatoeba:9711762:bunbuku
+コメントをいただけると助かります。	Được bạn góp ý thì tôi rất cảm kích.	advanced useful	tatoeba:8862415:small_snow
+お帰りの際には傘をお持ちになるのを忘れないでください。	Khi ra về, xin đừng quên mang theo ô.	advanced useful	tatoeba:227339:KK_kaku_
+今後の計画について、関係者と調整を行っております。	Chúng tôi đang trao đổi với các bên liên quan về kế hoạch sắp tới.	advanced useful	tatoeba:13060884:Gardenia
+ご注文がお決まりになりましたら、お呼びください。	Khi nào chọn được món, xin hãy gọi chúng tôi.	advanced useful	tatoeba:217067:bunbuku
+本件に関しまして、ご対応いただきありがとうございました。	Cảm ơn anh chị đã hỗ trợ giải quyết việc này.	advanced useful	tatoeba:13178799:Gardenia
+ご不明な点がございましたら、いつでもお気軽にお問い合わせください。	Nếu có điểm nào chưa rõ, xin cứ liên hệ bất cứ lúc nào.	advanced useful	tatoeba:10515945:small_snow
+長い間お待たせして申し訳ございません。	Thành thật xin lỗi vì để quý khách chờ lâu.	advanced useful	tatoeba:125984:bunbuku
+そう言ったことが二度と起こらない様にいたします。	Chúng tôi sẽ bảo đảm chuyện như vậy không tái diễn.	advanced useful	tatoeba:213796:bunbuku
+ただいま話し中ですので、電話を切らずにお待ち下さい。	Hiện máy đang bận, xin giữ máy chờ.	advanced useful	tatoeba:203652:arnab
+ストロベリーアイスは、取り扱っておりません。	Chúng tôi không bán kem dâu.	advanced useful	tatoeba:11623846:small_snow
+そろそろおいとましなければなりません。	Đã đến lúc tôi phải xin phép ra về.	advanced useful	tatoeba:2278067:tommy_san
+牛肉はだめです。	Tôi không ăn được thịt bò.	beginner	wikivoyage
+そんなにお金を持っていません。	Tôi không mang nhiều tiền đến thế.	beginner	wikivoyage
+ロンドンにいました。	Tôi đã ở Luân Đôn.	beginner	tatoeba:11015535:small_snow
+友人は少ししかいない。	Tôi chỉ có ít bạn thôi.	beginner	tatoeba:79351:KK_kaku_
+近所の人よ。	Là người hàng xóm đấy.	beginner	tatoeba:12383642:small_snow
+そばにいたいな。	Muốn được ở bên bạn ghê.	beginner	tatoeba:8508435:small_snow
+売りものです。	Đây là hàng để bán.	beginner	tatoeba:3496766:arnab
+あの人がお母さん？	Người kia là mẹ bạn à?	beginner	tatoeba:11527161:small_snow
+きのう私は学校を休んだ。	Hôm qua tôi nghỉ học.	beginner	tatoeba:225955:bunbuku
+シャワーを浴びました。	Tôi đã tắm vòi sen.	beginner	tatoeba:8534157:e4zh1nmcz
+空港には非常に多くの人がいた。	Ở sân bay có rất nhiều người.	beginner	tatoeba:179354:bunbuku
+外国に行く気？	Định đi nước ngoài à?	beginner	tatoeba:11753166:small_snow
+鳥は歌います。	Chim hót.	beginner	tatoeba:125799:bunbuku
+ときどき、私は彼が分からない。	Đôi khi tôi không hiểu nổi anh ấy.	beginner	tatoeba:467304:Namikaze
+猫が大好きよ。	Mình thích mèo lắm.	beginner	tatoeba:9365816:small_snow
+誰か私の質問に答えられますか。	Có ai trả lời được câu hỏi của tôi không?	beginner	tatoeba:136903:bunbuku
+一人でするのは嫌だな。	Làm một mình thì chán lắm.	beginner	tatoeba:10303822:small_snow
+友達には、ベスと呼ばれてます。	Bạn bè gọi tôi là Beth.	beginner	tatoeba:11180654:small_snow
+あれは、バナナ。	Cái kia là quả chuối.	beginner	tatoeba:11193540:small_snow
+様子を見て来て。	Đi xem tình hình rồi quay lại đây.	beginner	tatoeba:11258038:sh5555
+ロシア語は読めるよ。	Tiếng Nga thì tôi đọc được.	beginner	tatoeba:11483534:small_snow
+じっとしてて。	Đứng yên đấy.	beginner	tatoeba:3480421:arnab
+彼はいつも一生懸命働く。	Anh ấy lúc nào cũng làm việc chăm chỉ.	beginner	tatoeba:114584:bunbuku
+俺に近づくな。	Đừng lại gần tao.	beginner	tatoeba:188396:bunbuku
+文を変えたよ。	Tôi đã sửa câu rồi.	beginner	tatoeba:9520393:small_snow
+風の音がする。	Có tiếng gió.	beginner	tatoeba:11483540:small_snow
+先日彼女から手紙がきた。	Hôm trước tôi nhận được thư của cô ấy.	beginner	tatoeba:141447:bunbuku
+医者は好きじゃない。	Tôi không thích bác sĩ.	beginner	tatoeba:5886952:rocky6959
+私の妹は音楽が好きだ。	Em gái tôi thích âm nhạc.	beginner	tatoeba:162608:bunbuku
+ボールはフェンスに当たった。	Quả bóng trúng vào hàng rào.	beginner	tatoeba:11331933:small_snow
+美味しいと思う。	Tôi nghĩ là ngon.	beginner	tatoeba:8635926:small_snow
+お金を持って行けよ。	Mang tiền đi đấy.	beginner	tatoeba:11858031:small_snow
+ネクタイはしません。	Tôi không đeo cà vạt.	beginner	tatoeba:10177604:small_snow
+彼らはもうその仕事を終えた。	Họ đã làm xong công việc đó rồi.	beginner	tatoeba:3474652:arnab
+お姉さんのことよ。	Đang nói về chị của bạn đấy.	beginner	tatoeba:10880199:small_snow
+幸せにするよ。	Anh sẽ làm em hạnh phúc.	beginner	tatoeba:10614511:small_snow
+お店では買えないよ。	Cái đó không mua được ở cửa hàng đâu.	beginner	tatoeba:11455311:small_snow
+昔はこの教会に通ってたよ。	Ngày xưa tôi từng đi nhà thờ này.	beginner	tatoeba:10181266:small_snow
+午後にそれをよくやる。	Buổi chiều tôi hay làm việc đó.	beginner	tatoeba:7610676:Ninja
+私だけが残った。	Chỉ còn mình tôi ở lại.	beginner	tatoeba:167347:bunbuku
+家へ帰ったら、掃除をしようと思います。	Về đến nhà, tôi định dọn dẹp.	beginner	tatoeba:11021404:small_snow
+やりたいことがたくさんある。	Tôi có rất nhiều việc muốn làm.	beginner	tatoeba:10098175:small_snow
+楽しくいこう。	Cứ vui vẻ lên nào.	beginner	tatoeba:9564592:small_snow
+夜になる。	Trời sắp tối.	beginner	tatoeba:12098501:small_snow
+きれいな子だ。	Đứa bé xinh quá.	beginner	tatoeba:12309357:small_snow
+チューリップが好きです。	Tôi thích hoa tulip.	beginner	tatoeba:8623890:small_snow
+昨日はラジオを聴いてたの？	Hôm qua bạn nghe đài à?	beginner	tatoeba:8727157:small_snow
+外で遊んできたら？	Ra ngoài chơi đi?	beginner	tatoeba:3014638:tommy_san
+魚は泳ぐことはできる。	Cá thì biết bơi.	beginner	tatoeba:182107:small_snow
+子供が欲しい？	Bạn muốn có con không?	beginner	tatoeba:2040863:bunbuku
+彼が自分でやった。	Anh ấy tự làm đấy.	beginner	tatoeba:2426539:bunbuku
+試合に負けた。	Thua trận rồi.	beginner	tatoeba:12696375:small_snow
+運動は健康にいい。	Vận động tốt cho sức khỏe.	beginner	tatoeba:189404:bunbuku
+俺は、昔のままだ。	Tôi vẫn như ngày xưa.	beginner	tatoeba:11065648:small_snow
+彼は道路を横断した。	Anh ấy đã băng qua đường.	beginner	tatoeba:2252795:bunbuku
+台所を片付けなさい。	Dọn bếp đi.	beginner	tatoeba:9041513:small_snow
+二度と言うな。	Đừng nói thế lần nữa.	beginner	tatoeba:10006824:small_snow
+野球はどうかな？	Bóng chày thì sao?	beginner	tatoeba:10282165:bunbuku
+濡れちゃった。	Ướt mất rồi.	beginner	tatoeba:10171381:small_snow
+富士山は美しい。	Núi Phú Sĩ đẹp.	beginner	tatoeba:8768433:small_snow
+携帯電話は小さくて、とても便利です。	Điện thoại di động nhỏ và rất tiện lợi.	beginner	tatoeba:10996491:small_snow
+日本語を覚えなきゃ。	Phải học thuộc tiếng Nhật thôi.	beginner	tatoeba:13238246:small_snow
+読むのを止めなさい。	Đừng đọc nữa.	beginner	tatoeba:7422065:Ninja
+素晴らしい日です。	Thật là một ngày tuyệt vời.	beginner	tatoeba:2213971:bunbuku
+僕はいい気分だ。	Tôi đang thấy vui.	beginner	tatoeba:82128:bunbuku
+当時私は学生だった。	Lúc đó tôi là sinh viên.	beginner	tatoeba:2228514:tommy_san
+いつここを出るの？	Khi nào bạn rời khỏi đây?	beginner	tatoeba:9034869:bunbuku
+フランス語を教えてたよ。	Tôi từng dạy tiếng Pháp đấy.	beginner	tatoeba:9749173:small_snow
+ピザは私の大好きな食べ物です。	Pizza là món tôi rất thích.	beginner	tatoeba:197607:bunbuku
+タバコはやめたの？	Bạn bỏ thuốc lá rồi à?	beginner	tatoeba:12206879:small_snow
+雪のため私は外出できなかった。	Vì tuyết nên tôi không ra ngoài được.	beginner	tatoeba:141995:bunbuku
+メキシコに行くのが夢です。	Ước mơ của tôi là được đến Mexico.	beginner	tatoeba:10465739:small_snow
+素敵な話だったわ。	Câu chuyện hay thật.	beginner	tatoeba:9974609:small_snow
+君が行くのだ。	Bạn là người sẽ đi.	beginner	tatoeba:179006:bunbuku
+彼は映画の切符をなくしてしまった。	Anh ấy đã làm mất vé xem phim.	beginner	tatoeba:109778:bunbuku
+ここにいようよ。	Mình ở lại đây đi.	beginner	tatoeba:10624299:small_snow
+出かけたいな。	Muốn ra ngoài quá.	beginner	tatoeba:9149419:small_snow
+ハムスターって可愛いです。	Chuột hamster dễ thương lắm.	beginner	tatoeba:9740687:small_snow
+父がいつ戻るか知りません。	Tôi không biết khi nào bố về.	beginner	tatoeba:84884:bunbuku
+走り続けて。	Cứ chạy tiếp đi.	beginner	tatoeba:3506591:arnab
+宿題を提出しなさい。	Hãy nộp bài tập về nhà.	beginner	tatoeba:147841:bunbuku
+高校生ですか？	Bạn là học sinh cấp ba à?	beginner	tatoeba:232071:KK_kaku_
+普段は歩きなんだ。	Bình thường tôi đi bộ.	beginner	tatoeba:9343456:bunbuku
+テレビを見るときに使うんだ。	Cái này dùng khi xem tivi.	beginner	tatoeba:201949:small_snow
+カレンダーはある？	Có lịch không?	beginner	tatoeba:11348430:small_snow
+カナダでは、英語が話される。	Ở Canada, người ta nói tiếng Anh.	beginner	tatoeba:226312:arnab
+駅から学校まで遠いので、バスに乗ります。	Từ ga đến trường xa nên tôi đi xe buýt.	beginner	tatoeba:11021424:small_snow
+外には出たくない。	Tôi không muốn ra ngoài.	beginner	tatoeba:12143118:manjar
+彼は車で会社に行く。	Anh ấy đi làm bằng ô tô.	beginner	tatoeba:1034626:bunbuku
+注意深く見なさい。	Hãy xem cho kỹ.	beginner	tatoeba:7558349:Ninja
+役に立ちたいんだ。	Tôi muốn giúp ích.	beginner	tatoeba:3552062:arnab
+抱きしめたい。	Muốn ôm bạn quá.	beginner	tatoeba:9944532:small_snow
+学校は家の近くです。	Trường học ở gần nhà.	beginner	tatoeba:10901747:small_snow
+足を洗いなさい。	Rửa chân đi.	beginner	tatoeba:139852:small_snow
+彼は早く寝た。	Anh ấy đã đi ngủ sớm.	beginner	tatoeba:102865:bunbuku
+ネットがなくてもバレーはできるよ。	Không có lưới vẫn chơi bóng chuyền được.	beginner	tatoeba:11973432:small_snow
+花子と太郎はお寿司を食べに行ったよ。	Hanako và Taro đi ăn sushi rồi.	beginner	tatoeba:9979536:small_snow
+彼の夢を見た。	Tôi mơ thấy anh ấy.	beginner	tatoeba:8980664:small_snow
+日記をつける。	Viết nhật ký.	beginner	tatoeba:8532793:small_snow
+ショックでした。	Tôi đã bị sốc.	beginner	tatoeba:11310784:small_snow
+傘をさしました。	Tôi đã che ô.	beginner	tatoeba:169469:small_snow
+都会で暮らしてます。	Tôi đang sống ở thành phố.	beginner	tatoeba:10189076:small_snow
+今日は日曜日だ。	Hôm nay là Chủ nhật.	beginner	tatoeba:171522:bunbuku
+公園のブランコで遊ぶのが好きなのよ。	Tôi thích chơi xích đu ở công viên lắm.	beginner	tatoeba:10367107:small_snow
+きょうこの店は肉が安いです。	Hôm nay cửa hàng này bán thịt rẻ.	beginner	tatoeba:10901862:small_snow
+おかしかった？	Buồn cười à?	beginner	tatoeba:8689690:small_snow
+私達は彼らに食べ物と着る物を与えた。	Chúng tôi đã cho họ đồ ăn và quần áo.	beginner	tatoeba:1034600:bunbuku
+男がその部屋に入るのが見えた。	Tôi thấy một người đàn ông đi vào phòng đó.	beginner	tatoeba:127280:bunbuku
+ベッドの下に何かあるよ。	Có cái gì đó dưới gầm giường kìa.	beginner	tatoeba:2499660:tommy_san
+帰ってこい。	Về đây.	beginner	tatoeba:1516321:bunbuku
+言葉を学ぶのは面白い。	Học ngôn ngữ rất thú vị.	beginner	tatoeba:7554241:Ninja
+歌を書きます。	Tôi viết bài hát.	beginner	tatoeba:13894077:small_snow
+キスされたの？	Bạn bị hôn à?	beginner	tatoeba:11455795:small_snow
+映画を見ました。	Tôi đã xem phim.	beginner	tatoeba:10901497:small_snow
+そんな大声で話すな！	Đừng có nói to như thế!	beginner	tatoeba:204070:KK_kaku_
+君を信じているからね。	Vì tôi tin bạn đấy.	beginner	tatoeba:176764:bunbuku
+若いのはどっち？	Ai là người trẻ hơn?	beginner	tatoeba:10224912:small_snow
+毎朝、学校に行く前に朝ごはんをしっかり食べている。	Sáng nào tôi cũng ăn sáng đầy đủ trước khi đến trường.	beginner	tatoeba:13179933:Gardenia
+もしかすると彼が来るかも。	Có khi anh ấy sẽ đến.	beginner	tatoeba:541935:bunbuku
+図書館で本を借りてきたよ。	Tôi mượn sách ở thư viện về rồi.	beginner	tatoeba:11505810:small_snow
+息子に家を建ててやったんだ。	Tôi đã xây nhà cho con trai đấy.	beginner	tatoeba:9254985:bunbuku
+病院に行った。	Tôi đã đi bệnh viện.	beginner	tatoeba:2661778:e4zh1nmcz
+僕も気付いてたよ。	Tôi cũng nhận ra rồi.	beginner	tatoeba:11672592:bunbuku
+私は夜遅くまで働いた。	Tôi đã làm việc đến khuya.	beginner	tatoeba:152552:small_snow
+全ては終わった。	Mọi thứ đã kết thúc.	beginner	tatoeba:140844:KK_kaku_
+毎日ここで食べる。	Ngày nào tôi cũng ăn ở đây.	beginner	tatoeba:7928629:Ninja
+席にもどりなさい。	Về chỗ ngồi đi.	beginner	tatoeba:142472:bunbuku
+テーブルの上に本を置きなさい。	Hãy đặt sách lên bàn.	beginner	tatoeba:202388:bunbuku
+英語って、つまらなさそう。	Tiếng Anh nghe có vẻ chán nhỉ.	beginner	tatoeba:11851897:small_snow
+彼らに知らせる。	Thông báo cho họ.	beginner	tatoeba:10917136:SomeHungryBois
+私が聞くべきだよね？	Tôi nên hỏi, đúng không?	beginner	tatoeba:10301829:bunbuku
+太って見えるよ。	Trông bạn béo đấy.	beginner	tatoeba:8603486:small_snow
+車があればなあ。	Ước gì có ô tô.	beginner	tatoeba:1202184:bunbuku
+手は小さいんだ。	Tay tôi nhỏ lắm.	beginner	tatoeba:11325452:small_snow
+スペイン語も話しますよ。	Tôi cũng nói tiếng Tây Ban Nha đấy.	beginner	tatoeba:10573600:small_snow
+バスの前の方に座ったよ。	Tôi đã ngồi phía trước xe buýt.	beginner	tatoeba:9483850:small_snow
+兄はスケートが上手だ。	Anh trai tôi trượt băng giỏi.	beginner	tatoeba:176606:bunbuku
+チェスをやろうよ。	Chơi cờ vua đi.	beginner	tatoeba:8924436:bunbuku
+先週のことでした。	Đó là chuyện tuần trước.	beginner	tatoeba:11052293:small_snow
+勝てるさ。	Thắng được mà.	beginner	tatoeba:10466909:small_snow
+何でまだいるの？	Sao vẫn còn ở đây?	beginner	tatoeba:2499667:tommy_san
+家族には感謝してるよ。	Tôi biết ơn gia đình mình lắm.	beginner	tatoeba:11047880:small_snow
+イタリアはヨーロッパにある。	Ý nằm ở châu Âu.	beginner	tatoeba:1615593:Meow
+ウサギはニンジンが好きなんですよ。	Thỏ thích cà rốt đấy.	beginner	tatoeba:228277:bunbuku
+かっこいいな。	Ngầu quá.	beginner	tatoeba:3506558:arnab
+話はそれだけ？	Chuyện chỉ có thế thôi à?	beginner	tatoeba:3507406:arnab
+旅行はいつから？	Bạn đi du lịch từ khi nào?	beginner	tatoeba:11340616:small_snow
+はっきり言ってよ。	Nói rõ ra đi.	beginner	tatoeba:10362694:bunbuku
+面白くなりそうね。	Sắp thú vị đây.	beginner	tatoeba:11320544:small_snow
+部屋は静かだった。	Căn phòng yên tĩnh.	beginner	tatoeba:9553709:small_snow
+星が出てきた。	Sao mọc rồi.	beginner	tatoeba:143043:tommy__san
+お酒は飲まないって、親に約束したんだよ。	Tôi đã hứa với bố mẹ là không uống rượu.	beginner	tatoeba:8885073:bunbuku
+僕のお願いは一つだけだよ。	Tôi chỉ xin bạn một điều thôi.	beginner	tatoeba:10964207:bunbuku
+私と一緒にいてほしいの。	Tôi muốn bạn ở bên tôi.	beginner	tatoeba:9838008:bunbuku
+その少年は親切だ。	Cậu bé đó tốt bụng.	beginner	tatoeba:209066:bunbuku
+甘いもの食べたら、気分がよくなった。	Ăn đồ ngọt xong tâm trạng tôi khá hơn.	beginner	tatoeba:9272094:small_snow
+彼氏はいません。	Tôi không có bạn trai.	beginner	tatoeba:10349022:small_snow
+ママがね、今日アップルパイを焼いたんだ。	Mẹ ấy, hôm nay mẹ nướng bánh táo đấy.	beginner	tatoeba:12952405:small_snow
+元気な男の子ですよ。	Là một bé trai khỏe mạnh ạ.	beginner	tatoeba:10633459:small_snow
+夫は料理がとても上手なのよ。	Chồng tôi nấu ăn rất giỏi.	beginner	tatoeba:8689713:small_snow
+母は夕食を作ってた。	Mẹ đang nấu bữa tối.	beginner	tatoeba:10357308:small_snow
+もう、私のバカ！	Trời ơi, mình ngốc quá!	beginner	tatoeba:9015623:bunbuku
+僕がこの犬の面倒を見るよ。	Tôi sẽ chăm con chó này.	beginner	tatoeba:10764044:bunbuku
+ソファーの後ろに隠れて。	Trốn sau ghế sofa đi.	beginner	tatoeba:12076787:small_snow
+サングラスしよっと。	Đeo kính râm thôi.	beginner	tatoeba:10914866:small_snow
+ラッキーだったと思う。	Tôi nghĩ là mình đã gặp may.	beginner	tatoeba:11394451:small_snow
+寝てると思った？	Bạn tưởng tôi đang ngủ à?	beginner	tatoeba:13681800:small_snow
+でも、これは良くない。	Nhưng thế này không ổn.	beginner	tatoeba:10952578:small_snow
+切手を集めていた。	Tôi từng sưu tầm tem.	beginner	tatoeba:13028941:small_snow
+彼はその赤い上着を着た。	Anh ấy đã mặc chiếc áo khoác đỏ đó.	beginner	tatoeba:112588:bunbuku
+私を愛してる？	Bạn có yêu tôi không?	beginner	tatoeba:152153:bunbuku
+ロボットだよ。	Là rô bốt đấy.	beginner	tatoeba:10724013:small_snow
+弟は私と同じくらい速く走れる。	Em trai tôi chạy nhanh ngang tôi.	beginner	tatoeba:162986:bunbuku
+ピクニックの日がやってきた。	Ngày đi dã ngoại đã đến.	beginner	tatoeba:197624:KK_kaku_
+見られてるぞ。	Bạn đang bị nhìn đấy.	beginner	tatoeba:11792768:small_snow
+今朝はとても寒かった。	Sáng nay trời rất lạnh.	beginner	tatoeba:172291:small_snow
+今晩は雨になると思う。	Tôi nghĩ tối nay trời sẽ mưa.	beginner	tatoeba:171241:Kaede
+猫を抱き上げてはだめよ。	Không được bế mèo lên đâu.	beginner	tatoeba:121919:bunbuku
+モンゴルに住んでたよ。	Tôi từng sống ở Mông Cổ đấy.	beginner	tatoeba:9106932:small_snow
+悪いのはきみのほうだ。	Người có lỗi là bạn đấy.	beginner	tatoeba:191488:arnab
+誰でもできるよ。	Ai cũng làm được.	beginner	tatoeba:10787133:bunbuku
+一緒には行かなかったよ。	Tôi đã không đi cùng.	beginner	tatoeba:10496328:small_snow
+私は目が悪い。	Mắt tôi kém.	beginner	tatoeba:8582303:small_snow
+妻が家で待ってるので。	Vì vợ đang đợi ở nhà.	beginner	tatoeba:12037987:small_snow
+どうやって私の両親を知ったの？	Làm sao bạn biết bố mẹ tôi?	beginner	tatoeba:9885218:small_snow
+悲しくなんかない。	Tôi chẳng buồn gì cả.	beginner	tatoeba:3507379:arnab
+父は中国へ行ってしまった。	Bố tôi đi Trung Quốc mất rồi.	beginner	tatoeba:84418:bunbuku
+赤ちゃんは、しゃべれないのよ。	Em bé thì chưa biết nói đâu.	beginner	tatoeba:11016619:small_snow
+サッカーならできるよ。	Bóng đá thì tôi chơi được.	beginner	tatoeba:9165894:bunbuku
+おとつい彼に会ったよ。	Hôm kia tôi gặp anh ấy rồi.	beginner	tatoeba:9314756:small_snow
+君は明らかに忙しいよ。	Rõ ràng là bạn đang bận.	beginner	tatoeba:10124182:Ninja
+しかし彼は約束を守らなかった。	Nhưng anh ấy đã không giữ lời hứa.	beginner	tatoeba:216211:KK_kaku_
+忘れたって言うの？	Bạn bảo là quên rồi à?	beginner	tatoeba:8751792:bunbuku
+とにかく行くな。	Dù sao cũng đừng đi.	beginner	tatoeba:3496802:arnab
+次郎は今日学校へ行く必要がない。	Hôm nay Jiro không cần đi học.	beginner	tatoeba:150189:bunbuku
+明日はクリスマスだ。	Mai là Giáng sinh.	beginner	tatoeba:80472:bunbuku
+あの絵を描いたのって誰なの？	Ai vẽ bức tranh đó vậy?	beginner	tatoeba:9776550:small_snow
+彼女はピーマンが大嫌いだ。	Cô ấy rất ghét ớt chuông.	beginner	tatoeba:91661:bunbuku
+彼を呼んだのは誰？	Ai gọi anh ấy đến vậy?	beginner	tatoeba:8904977:small_snow
+中には難しそうなのもあるし。	Trong đó cũng có mấy cái trông khó.	beginner	tatoeba:126590:bunbuku
+なぜ、あなたの目はそんなに大きいの？	Sao mắt bạn to thế?	beginner	tatoeba:199294:bunbuku
+お兄ちゃんに自転車を直してって頼んだんだ。	Tôi đã nhờ anh trai sửa xe đạp.	beginner	tatoeba:11320551:small_snow
+ゲームをして楽しんだ。	Tôi chơi game rất vui.	beginner	tatoeba:225281:bunbuku
+犬は庭にはいないよ。	Con chó không có ở ngoài sân.	beginner	tatoeba:9703373:small_snow
+プールの水は冷たいです。	Nước hồ bơi lạnh.	beginner	tatoeba:10901803:small_snow
+一年には四つの季節がある。	Một năm có bốn mùa.	beginner	tatoeba:190235:bunbuku
+誕生日には自転車をあげるよ。	Sinh nhật tôi sẽ tặng bạn xe đạp.	beginner	tatoeba:127345:bunbuku
+おおきに。	Cảm ơn nhiều nha.	intermediate	wikivoyage
+動くな！泥棒！	Đứng yên! Đồ ăn trộm!	intermediate	wikivoyage
+救急室に行かないと。	Không đến phòng cấp cứu là không được.	intermediate	wikivoyage
+洋室ですか？	Đây có phải phòng kiểu Tây không?	intermediate	wikivoyage
+ビールのジョッキ下さい。	Cho tôi một vại bia.	intermediate	wikivoyage
+空気読めない	Chẳng biết ý tứ gì cả	intermediate	wikivoyage
+騙してるんだ。	Mày đang lừa tao mà.	intermediate	wikivoyage
+天気が良かったので、洗濯物を外に干したらすぐに乾いた。	Vì trời đẹp nên quần áo giặt phơi ngoài trời khô ngay.	intermediate	tatoeba:13059205:Gardenia
+手の中のモノを見せなさい。	Cho tôi xem thứ trong tay bạn.	intermediate	tatoeba:11572929:small_snow
+彼の振る舞いにこれ以上我慢できない。	Tôi không thể chịu nổi thái độ của anh ta thêm nữa.	intermediate	tatoeba:116863:tommy__san
+彼が英語に堪能であるなら、彼を雇いましょう。	Nếu anh ấy giỏi tiếng Anh thì chúng ta hãy thuê anh ấy.	intermediate	tatoeba:1170905:bunbuku
+腰を痛めてるから、ピアノを動かすの手伝ってあげられないんだ。	Tôi đang đau lưng nên không giúp bạn khiêng đàn piano được.	intermediate	tatoeba:8864191:bunbuku
+鉛筆を買っとけばよかったのに。	Giá mà mua bút chì sẵn thì tốt.	intermediate	tatoeba:10668690:small_snow
+愛すること、そして愛されることは、最大の幸福である。	Yêu và được yêu là hạnh phúc lớn nhất.	intermediate	tatoeba:3362232:arnab
+リサイクルショップで買ったんです。	Tôi mua ở cửa hàng đồ cũ đấy.	intermediate	tatoeba:12957291:small_snow
+ジェット機は東京に着陸した。	Máy bay phản lực đã hạ cánh xuống Tokyo.	intermediate	tatoeba:216393:wakatyann630
+彼の性格はまさに君が言った通りだよ。	Tính cách của anh ấy đúng y như bạn nói.	intermediate	tatoeba:1177862:bunbuku
+佐藤さんは週末にアーチェリーをします。	Chị Sato chơi bắn cung vào cuối tuần.	intermediate	tatoeba:519977:bunbuku
+私は医者になろうと決心した。	Tôi đã quyết tâm trở thành bác sĩ.	intermediate	tatoeba:158504:bunbuku
+答えを見つけようと必死になって考えた。	Tôi cố sức suy nghĩ để tìm ra câu trả lời.	intermediate	tatoeba:9559288:bunbuku
+我が国を誇りに思っています。	Tôi tự hào về đất nước mình.	intermediate	tatoeba:9989212:small_snow
+一日中働いていたのでとても疲れていた。	Làm việc cả ngày nên tôi đã rất mệt.	intermediate	tatoeba:8572267:small_snow
+仲間になって。	Gia nhập nhóm với bọn mình đi.	intermediate	tatoeba:3480378:arnab
+それがどう機能するのか私にはさっぱり分からない。	Tôi hoàn toàn không hiểu nó hoạt động thế nào.	intermediate	tatoeba:2141980:bunbuku
+窓の外から大きな音が聞こえてきたんだ。	Tôi nghe thấy tiếng động lớn từ ngoài cửa sổ.	intermediate	tatoeba:12286949:bunbuku
+放っておいてください、さもないと警察を呼びますよ。	Để tôi yên, nếu không tôi gọi cảnh sát đấy.	intermediate	tatoeba:2107009:bunbuku
+洋子はバレーボールチームのキャプテンです。	Yoko là đội trưởng đội bóng chuyền.	intermediate	tatoeba:1180356:bunbuku
+むかしむかしあるところに、おじいさんとおばあさんがいました。	Ngày xửa ngày xưa, ở một nơi nọ có một ông lão và một bà lão.	intermediate	tatoeba:2901121:tommy_san
+彼の英語を聞いたら、きっとネイティブだと勘違いするよ。	Nghe tiếng Anh của anh ấy, chắc bạn sẽ tưởng là người bản xứ.	intermediate	tatoeba:2244305:tommy__san
+ガキの頃は、よく泳ぎに行ったよ。	Hồi nhóc con, tôi hay đi bơi lắm.	intermediate	tatoeba:10989487:small_snow
+茶色の靴を履いてる男の子を見ました。	Tôi đã thấy một cậu bé đi giày màu nâu.	intermediate	tatoeba:11664635:bunbuku
+彼はかっとなりやすい。	Anh ấy rất dễ nổi nóng.	intermediate	tatoeba:114124:bunbuku
+本気でそう言ってんのか。	Mày nói thật đấy à?	intermediate	tatoeba:81588:bunbuku
+危うく車にひかれそうになった。	Suýt nữa thì tôi bị xe tông.	intermediate	tatoeba:183599:bunbuku
+どうすれば、もっと効率的に仕事ができるのだろうか。	Không biết làm thế nào để làm việc hiệu quả hơn nhỉ?	intermediate	tatoeba:13066190:Gardenia
+金持ちは必ずしも幸せではない。	Người giàu chưa chắc đã hạnh phúc.	intermediate	tatoeba:236780:e4zh1nmcz
+私が同じ立場でも、同じ事をするでしょう。	Dù tôi ở vào vị trí đó thì cũng sẽ làm như vậy.	intermediate	tatoeba:167530:bunbuku
+勝手にすれば？	Muốn làm gì thì cứ làm đi?	intermediate	tatoeba:147178:bunbuku
+パイロットはその光景を詳細に述べた。	Phi công đã kể lại chi tiết cảnh tượng đó.	intermediate	tatoeba:198324:bunbuku
+何をしなければならないかは明白です。	Phải làm gì thì đã rõ ràng.	intermediate	tatoeba:187608:bunbuku
+夜はまだこれからだ。	Đêm vẫn còn dài mà.	intermediate	tatoeba:10727160:small_snow
+我々は確実に席が取れるように早く出かけた。	Chúng tôi đi sớm để chắc chắn có chỗ ngồi.	intermediate	tatoeba:185935:bunbuku
+私はハンバーガーがほしかったが、我慢した。	Tôi muốn ăn hamburger nhưng đã nhịn.	intermediate	tatoeba:159082:wakatyann630
+離婚しようか。	Hay là ly hôn nhỉ?	intermediate	tatoeba:8954588:bunbuku
+気を使いすぎず、リラックスして接する。	Tiếp xúc thoải mái, đừng quá giữ ý.	intermediate	tatoeba:13146563:Gardenia
+彼はもっと一生懸命働かないと職を失う危険がある。	Nếu không làm việc chăm chỉ hơn, anh ấy có nguy cơ mất việc.	intermediate	tatoeba:110550:bunbuku
+先ほど手を挙げていたもう一人の学生は誰でしょうか。	Xin hỏi bạn sinh viên còn lại vừa giơ tay lúc nãy là ai?	intermediate	tatoeba:13434006:Gardenia
+向こうに見える人は有名な作家です。	Người đằng kia là một nhà văn nổi tiếng.	intermediate	tatoeba:173855:bunbuku
+目が覚めてみると私は床の上で寝ていた。	Khi tỉnh dậy, tôi thấy mình đang ngủ trên sàn.	intermediate	tatoeba:80004:bunbuku
+彼は報告書にざっと目を通した。	Anh ấy đã xem lướt qua bản báo cáo.	intermediate	tatoeba:100059:bunbuku
+このグループの中で、フランス語が喋れないのは僕だけだ。	Trong nhóm này chỉ có mỗi mình tôi không nói được tiếng Pháp.	intermediate	tatoeba:3594939:arnab
+だけど、知った顔は見当たらない。	Nhưng chẳng thấy gương mặt quen nào cả.	intermediate	tatoeba:11001351:KK_kaku_
+少女はその危険に気づいていた。	Cô bé đã nhận ra mối nguy hiểm đó.	intermediate	tatoeba:146718:bunbuku
+遅刻して先生にしかられた。	Tôi đi muộn nên bị thầy mắng.	intermediate	tatoeba:126651:small_snow
+頭の中がいっぱいだよ。	Đầu óc tôi đang đầy ắp mọi thứ.	intermediate	tatoeba:123847:bunbuku
+ああいう話し方する人って、大っ嫌い。	Tôi cực ghét những người nói năng kiểu đó.	intermediate	tatoeba:9125070:bunbuku
+ビートルズの曲を歌ってくれない？	Hát cho tôi một bài của The Beatles được không?	intermediate	tatoeba:9959022:bunbuku
+袋の中のイチジクはまだ洗ってないよ。	Mấy quả sung trong túi vẫn chưa rửa đâu.	intermediate	tatoeba:10134071:small_snow
+ただ、この恐ろしいところから出られたらと思うだけです。	Tôi chỉ mong thoát được khỏi nơi đáng sợ này.	intermediate	tatoeba:203664:bunbuku
+最近は彼から何の便りもない。	Gần đây anh ấy chẳng có tin tức gì.	intermediate	tatoeba:170656:small_snow
+居心地が悪かったから、出た。	Vì thấy không thoải mái nên tôi đã ra về.	intermediate	tatoeba:12829856:small_snow
+エベレストは世界で最も高い山です。	Everest là ngọn núi cao nhất thế giới.	intermediate	tatoeba:227948:tommy__san
+私はその手紙を何度も何度も読んだ。	Tôi đã đọc đi đọc lại bức thư đó.	intermediate	tatoeba:160050:bunbuku
+私って動物にたとえると何だと思う？	Nếu ví tôi với một con vật thì bạn nghĩ là con gì?	intermediate	tatoeba:3162643:tommy_san
+ロブスターは特別な時にだけ食べるんだ。	Tôm hùm thì chỉ ăn vào dịp đặc biệt thôi.	intermediate	tatoeba:10573567:bunbuku
+くすぐったいよ。	Nhột quá.	intermediate	tatoeba:9681621:small_snow
+小学校の前を通ると子供のころを思いだす。	Đi ngang qua trường tiểu học là tôi nhớ lại thời thơ ấu.	intermediate	tatoeba:11023190:small_snow
+うん、私はただのんびり過ごすつもりよ。	Ừ, tôi chỉ định nghỉ ngơi thong thả thôi.	intermediate	tatoeba:189481:small_snow
+ほんとだってば。	Đã bảo là thật mà.	intermediate	tatoeba:3488376:arnab
+大金だろうが人の命にはかえられないよ。	Dù là bao nhiêu tiền cũng không đổi được mạng người.	intermediate	tatoeba:10932900:bunbuku
+もし、世界が今日で終わるとしたら、何を食べたいですか？	Nếu hôm nay là ngày tận thế, bạn muốn ăn gì?	intermediate	tatoeba:7930661:Ninja
+新学期が始まってからというもの、とっても忙しいの。	Từ khi học kỳ mới bắt đầu, tôi bận lắm.	intermediate	tatoeba:145301:bunbuku
+放課後はすぐに部活動に参加した。	Sau giờ học là tôi tham gia ngay hoạt động câu lạc bộ.	intermediate	tatoeba:13491956:Gardenia
+警察に電話したのは、お前か？	Người gọi cảnh sát là mày à?	intermediate	tatoeba:11841658:small_snow
+駅の近くの文房具店で、新しいシャープペンシルを買った。	Tôi mua một cây bút chì bấm mới ở hiệu văn phòng phẩm gần ga.	intermediate	tatoeba:13491991:Gardenia
+独立して自分の力を試したらどうですか。	Bạn thử tự lập và thử sức mình xem.	intermediate	tatoeba:123418:small_snow
+公園では子どもから目を離さないように。	Ở công viên thì đừng rời mắt khỏi trẻ nhỏ nhé.	intermediate	tatoeba:11021586:bunbuku
+日本のほかのどの都市も東京ほど大きくありません。	Không thành phố nào khác ở Nhật lớn bằng Tokyo.	intermediate	tatoeba:122672:arnab
+台湾料理はインド料理よりマイルドだよ。	Món Đài Loan dịu hơn món Ấn Độ đấy.	intermediate	tatoeba:9634531:small_snow
+デザートをあんなに注文してもまだ足りないなんて、欲張りな奴だ。	Gọi tráng miệng nhiều thế mà vẫn chưa đủ, đúng là đồ tham lam.	intermediate	tatoeba:9606297:Sim5634
+空き部屋は三つありますが、どれも使用できません。	Có ba phòng trống nhưng không phòng nào dùng được.	intermediate	tatoeba:1568240:bunbuku
+緊張してたの？	Lúc nãy bạn căng thẳng à?	intermediate	tatoeba:8706054:small_snow
+下にスクロールして。	Kéo xuống dưới đi.	intermediate	tatoeba:11571594:small_snow
+ハワイには船で行くつもりなんだ。	Tôi định đi Hawaii bằng tàu thủy.	intermediate	tatoeba:9799511:bunbuku
+こいつ、いつも親に金をせびってるんだ。	Thằng này lúc nào cũng vòi tiền bố mẹ.	intermediate	tatoeba:12703161:small_snow
+体が弱いので、スポーツができません。	Vì người yếu nên tôi không chơi thể thao được.	intermediate	tatoeba:10993925:small_snow
+朝、登校すると友達が笑顔で迎えてくれた。	Buổi sáng đến trường, bạn bè tươi cười đón tôi.	intermediate	tatoeba:13176060:Gardenia
+ポケットの中は空にしてね。	Nhớ lấy hết đồ trong túi ra nhé.	intermediate	tatoeba:12631959:bunbuku
+その女の子は母親にとても似ている。	Cô bé đó rất giống mẹ.	intermediate	tatoeba:209365:bunbuku
+お寺がたくさんある有名な地域は台南です。	Khu vực nổi tiếng có nhiều chùa là Đài Nam.	intermediate	tatoeba:8888428:mochico
+彼の乗った自動車が電車に衝突した。	Chiếc ô tô chở anh ấy đã đâm vào tàu điện.	intermediate	tatoeba:116911:bunbuku
+私は終電にぎりぎりのところで間に合った。	Tôi vừa kịp chuyến tàu cuối trong gang tấc.	intermediate	tatoeba:156038:bunbuku
+ママはその事については触れなかった。	Mẹ đã không đả động đến chuyện đó.	intermediate	tatoeba:195315:small_snow
+歳を重ねると見えてくるものがある。	Có những điều phải thêm tuổi mới nhận ra.	intermediate	tatoeba:10188191:small_snow
+やれただろうけど、あえてやらなかった。	Chắc là làm được, nhưng tôi cố tình không làm.	intermediate	tatoeba:12361260:YumaSalty
+彼女に自己紹介する機会がなかった。	Tôi không có cơ hội tự giới thiệu với cô ấy.	intermediate	tatoeba:94820:bunbuku
+最後まで彼は最善を尽くした。	Anh ấy đã cố gắng hết sức đến cùng.	intermediate	tatoeba:170544:wakatyann630
+この小説を日本語から英語に翻訳しました。	Tôi đã dịch cuốn tiểu thuyết này từ tiếng Nhật sang tiếng Anh.	intermediate	tatoeba:11195044:small_snow
+彼がもっと熱心に勉強していたら試験にパスしただろう。	Nếu anh ấy học chăm hơn thì đã đỗ kỳ thi rồi.	intermediate	tatoeba:120704:bunbuku
+思った通りに上手くできないから、いつも苦労するんじゃないか。	Chẳng phải vì không làm tốt được như ý nên mới luôn vất vả sao?	intermediate	tatoeba:896970:bunbuku
+この猫はネズミを追いかけないんだ。	Con mèo này không đuổi chuột đâu.	intermediate	tatoeba:220220:bunbuku
+親に向かってその口の利き方は何だ！	Ăn nói với bố mẹ kiểu gì thế hả!	intermediate	tatoeba:3321684:tommy_san
+誰だって人前でからかわれるのは嫌だろ。	Ai mà chẳng ghét bị trêu trước mặt người khác.	intermediate	tatoeba:10079619:bunbuku
+去年の今日、何が起こったか覚えてる？	Bạn có nhớ ngày này năm ngoái đã xảy ra chuyện gì không?	intermediate	tatoeba:8851013:bunbuku
+フローズン・ヨーグルトが食べたくてしょうがないんだよ。	Tôi thèm ăn sữa chua đông lạnh quá không chịu được.	intermediate	tatoeba:9035481:bunbuku
+恋愛なんて時間の無駄でしかないと思う。	Tôi nghĩ yêu đương chỉ tổ phí thời gian.	intermediate	tatoeba:3480158:tommy_san
+智子が貸してくれた漫画はちっとも面白くなかった。	Truyện tranh Tomoko cho tôi mượn chẳng hay chút nào.	intermediate	tatoeba:3467026:arnab
+わざと間違えたの？	Bạn cố tình làm sai à?	intermediate	tatoeba:13681747:small_snow
+聴衆は退屈してあくびをし始めた。	Khán giả chán và bắt đầu ngáp.	intermediate	tatoeba:126052:tommy__san
+ヘリコプターを操縦するのは、今回が初めてですか？	Đây là lần đầu bạn lái trực thăng à?	intermediate	tatoeba:8810258:bunbuku
+余りにも疲れていて、仕事を続けることができなかった。	Vì quá mệt nên tôi không thể làm việc tiếp.	intermediate	tatoeba:1172755:bunbuku
+相談できる友達なら、たくさんいるよ。	Bạn bè để tâm sự thì tôi có nhiều.	intermediate	tatoeba:10680370:small_snow
+どんな方法でやっても、結果は同じだろう。	Dù làm cách nào thì kết quả có lẽ cũng như nhau.	intermediate	tatoeba:199375:bunbuku
+僕は髪の毛を短く刈ってもらいたかった。	Tôi đã muốn được cắt tóc ngắn.	intermediate	tatoeba:81804:bunbuku
+お気に入りのプレイリストを作って毎日聞いている。	Tôi tạo danh sách nhạc yêu thích và nghe mỗi ngày.	intermediate	tatoeba:13179915:Gardenia
+言うまでもなく、彼が正しい。	Khỏi phải nói, anh ấy đúng.	intermediate	tatoeba:174764:small_snow
+春は京都を訪れる最もよい季節です。	Mùa xuân là mùa đẹp nhất để đến thăm Kyoto.	intermediate	tatoeba:147603:bunbuku
+ギリシャ語を習得するのは大変ですか？	Học tiếng Hy Lạp có khó không?	intermediate	tatoeba:8823094:bunbuku
+自力でこの問題を解くのは無理だよ。	Tự mình giải bài này là không thể đâu.	intermediate	tatoeba:10852668:bunbuku
+私はついにその問題の解答を見出した。	Cuối cùng tôi đã tìm ra lời giải cho vấn đề đó.	intermediate	tatoeba:166308:bunbuku
+指導者たちは会議のためにパリに集まった。	Các nhà lãnh đạo đã tập trung tại Paris để họp.	intermediate	tatoeba:168230:tommy__san
+絵の中の誰もが幸せそうに微笑んでいる。	Ai trong bức tranh cũng mỉm cười hạnh phúc.	intermediate	tatoeba:1076196:bunbuku
+かろうじて車にはねられずにすんだ。	Suýt soát thì tránh được bị xe đâm.	intermediate	tatoeba:3467738:arnab
+俺だったら、彼の忠告に従うけどなあ。	Nếu là tôi thì tôi sẽ nghe lời khuyên của anh ấy.	intermediate	tatoeba:8727183:small_snow
+妻はいつも私に文句ばかり言っている。	Vợ tôi lúc nào cũng chỉ toàn cằn nhằn tôi.	intermediate	tatoeba:163610:bunbuku
+眠りかけてた。	Tôi suýt ngủ quên.	intermediate	tatoeba:11637399:small_snow
+もし今日店が閉まっていたら、明日また行くことにするよ。	Nếu hôm nay cửa hàng đóng cửa thì mai tôi lại đi.	intermediate	tatoeba:1585237:bunbuku
+日本ではゴルフがとても人気だそうだ。	Nghe nói golf rất được ưa chuộng ở Nhật.	intermediate	tatoeba:3465083:arnab
+月は地球の周りを回っている。	Mặt Trăng quay quanh Trái Đất.	intermediate	tatoeba:175631:arnab
+徒歩で通学する生徒もいれば、バスで通学する生徒もいる。	Có học sinh đi bộ đến trường, có học sinh đi xe buýt.	intermediate	tatoeba:124612:tommy__san
+彼は宇宙飛行士になることを夢に描いている。	Anh ấy mơ ước trở thành phi hành gia.	intermediate	tatoeba:109828:arnab
+靴の底にガムが付いてしまった。	Kẹo cao su dính vào đế giày mất rồi.	intermediate	tatoeba:179252:bunbuku
+私の英語では話が通じないのではないかと思います。	Tôi e rằng với vốn tiếng Anh của mình thì người ta sẽ không hiểu.	intermediate	tatoeba:158341:bunbuku
+兵士たちはその川を泳いで渡りました。	Các binh sĩ đã bơi qua con sông đó.	intermediate	tatoeba:10550238:Ninja
+彼にあんな口のきき方をしては駄目だよ。	Không được nói năng với anh ấy như thế.	intermediate	tatoeba:9092276:bunbuku
+両親とも死んでしまってあの子達はどうなるんだろう。	Bố mẹ đều mất cả rồi, mấy đứa trẻ đó sẽ ra sao đây.	intermediate	tatoeba:78053:small_snow
+そのりんごの半分は腐っていた。	Một nửa quả táo đó đã bị thối.	intermediate	tatoeba:212449:bunbuku
+始発列車に間に合うように私はいつもより早く起きた。	Tôi dậy sớm hơn mọi khi để kịp chuyến tàu đầu tiên.	intermediate	tatoeba:168940:bunbuku
+自分の感情をコントロールするのは、時として難しい。	Đôi khi kiểm soát cảm xúc của mình thật khó.	intermediate	tatoeba:11275669:bunbuku
+刑務所の食事よりまずそう。	Trông còn khó nuốt hơn cơm tù.	intermediate	tatoeba:11027730:KK_kaku_
+私は彼に運転しないように助言した。	Tôi khuyên anh ấy không nên lái xe.	intermediate	tatoeba:154200:bunbuku
+下がっていろ！	Lùi lại!	intermediate	tatoeba:3480414:arnab
+愛のない人生など全く無意味だ。	Cuộc đời không có tình yêu thì hoàn toàn vô nghĩa.	intermediate	tatoeba:5015:bunbuku
+知るもんか。	Ai mà biết.	intermediate	tatoeba:127070:arnab
+大勢の人が助けを必要としています。	Rất nhiều người đang cần được giúp đỡ.	intermediate	tatoeba:9671255:small_snow
+いざという時のために備えておかないとね。	Phải chuẩn bị sẵn phòng khi cần đến chứ nhỉ.	intermediate	tatoeba:11686336:bunbuku
+見かけは当てにならない。	Vẻ bề ngoài không đáng tin đâu.	intermediate	tatoeba:10907952:SomeHungryBois
+あんたには関係ないでしょ。	Liên quan gì đến mày.	intermediate	tatoeba:9307945:bunbuku
+両足をしっかりと地面につけていなさい。	Hãy đứng vững cả hai chân trên mặt đất.	intermediate	tatoeba:77983:KK_kaku_
+かつては私は毎朝ジョギングしていたものだ。	Ngày trước sáng nào tôi cũng chạy bộ.	intermediate	tatoeba:226331:arnab
+彼は何事もお金という点から考える。	Anh ấy việc gì cũng nghĩ theo góc độ tiền bạc.	intermediate	tatoeba:109349:bunbuku
+濡れた服が彼女の体にまとわりついた。	Quần áo ướt dính sát vào người cô ấy.	intermediate	tatoeba:10105093:small_snow
+何百人もの人々がこの工場で働いている。	Hàng trăm người đang làm việc ở nhà máy này.	intermediate	tatoeba:187308:bunbuku
+もし水がなければ、誰も地球上に住む事はできないだろう。	Nếu không có nước, chẳng ai sống được trên Trái Đất.	intermediate	tatoeba:193582:bunbuku
+荷物を受けとってから帰ります。	Tôi nhận hành lý xong rồi mới về.	intermediate	tatoeba:11013928:small_snow
+おじいさんが木陰で休憩していました。	Ông cụ đang nghỉ dưới bóng cây.	intermediate	tatoeba:1116429:bunbuku
+魚が水面から飛び上がった。	Con cá nhảy lên khỏi mặt nước.	intermediate	tatoeba:182120:tommy__san
+手に持っているものを私に渡しなさい。	Đưa cho tôi thứ bạn đang cầm trên tay.	intermediate	tatoeba:148652:bunbuku
+エスペラント語は便利な言語ですよ。	Quốc tế ngữ là một ngôn ngữ tiện lợi đấy.	intermediate	tatoeba:9740220:small_snow
+応援してくれるからもっとがんばれる。	Có người cổ vũ nên tôi càng cố gắng được hơn.	intermediate	tatoeba:11054285:small_snow
+勤務中はタバコを吸わない方がいいよ。	Trong giờ làm thì không nên hút thuốc.	intermediate	tatoeba:177353:small_snow
+ここに車停めてたら、罰金取られてただろうね。	Nếu đỗ xe ở đây thì chắc đã bị phạt rồi.	intermediate	tatoeba:9084838:bunbuku
+日本経済は急速に成長した。	Kinh tế Nhật Bản đã tăng trưởng nhanh chóng.	intermediate	tatoeba:122371:wakatyann630
+あの店員さんはいつも笑顔で、ちょっとだけ話すのが楽しみだ。	Cô nhân viên đó lúc nào cũng tươi cười, tôi mong được trò chuyện đôi chút.	intermediate	tatoeba:13146953:Gardenia
+誰も彼が町を去った理由を知らない。	Không ai biết lý do anh ấy rời thị trấn.	intermediate	tatoeba:203107:KK_kaku_
+新鮮な空気を吸いに、私たちは外へ出た。	Chúng tôi ra ngoài để hít thở không khí trong lành.	intermediate	tatoeba:9870702:bunbuku
+人に頼り過ぎてはいけない。	Không nên dựa dẫm quá vào người khác.	intermediate	tatoeba:1037870:bunbuku
+今年の冬は雪が少ないだろう。	Mùa đông năm nay chắc ít tuyết.	intermediate	tatoeba:171364:bunbuku
+傷つけられた人は人を傷つけるものだ。	Người bị tổn thương thường làm tổn thương người khác.	intermediate	tatoeba:5751854:verbum
+逃げようとしても無駄だ。	Có định chạy trốn cũng vô ích.	intermediate	tatoeba:123890:bunbuku
+彼が去ったとき、彼女は泣いたふりをした。	Khi anh ấy đi, cô ấy giả vờ khóc.	intermediate	tatoeba:2230444:e4zh1nmcz
+彼女があんなに夜遅く帰宅したとは不思議だ。	Lạ thật, cô ấy lại về nhà muộn như thế.	intermediate	tatoeba:95722:bunbuku
+リンゴの木が美しい花を咲かせている。	Cây táo đang nở những bông hoa đẹp.	intermediate	tatoeba:192459:arnab
+私は古本屋で偶然珍しい本を見つけた。	Tôi tình cờ tìm được một cuốn sách hiếm ở hiệu sách cũ.	intermediate	tatoeba:157226:bunbuku
+アルバイトを見つけなくては。	Phải tìm việc làm thêm thôi.	intermediate	tatoeba:229932:bunbuku
+学生の中には車で通学する者もいる。	Một số sinh viên đi học bằng ô tô.	intermediate	tatoeba:184269:bunbuku
+ピアノを弾くことが彼女の一番の楽しみです。	Chơi đàn piano là niềm vui lớn nhất của cô ấy.	intermediate	tatoeba:1172794:bunbuku
+私はにわか雨にあって、ずぶぬれになった。	Tôi gặp mưa rào và bị ướt sũng.	intermediate	tatoeba:159179:bunbuku
+涼しいうちに買い物をすませておく。	Tôi mua sắm cho xong lúc trời còn mát.	intermediate	tatoeba:11023214:small_snow
+医者の言うことを聞いていたら死ななかったろうに。	Giá mà nghe lời bác sĩ thì đã không chết.	intermediate	tatoeba:190872:KK_kaku_
+この犬小屋を作るのに五時間かかった。	Làm cái chuồng chó này mất năm tiếng.	intermediate	tatoeba:222091:KK_kaku_
+バルコニーからの眺めが最高なんだ。	Cảnh nhìn từ ban công là tuyệt nhất đấy.	intermediate	tatoeba:9495652:small_snow
+光が音より速いということがどうやって分かるのですか。	Làm sao biết được ánh sáng nhanh hơn âm thanh?	intermediate	tatoeba:174092:bunbuku
+先生の冗談に、クラスのみんなが笑った。	Cả lớp cười vì câu nói đùa của thầy.	intermediate	tatoeba:13176219:Gardenia
+つまり、君はこのことをずっと前から知っていたんだね？	Tức là bạn đã biết chuyện này từ lâu rồi phải không?	intermediate	tatoeba:12401101:YumaSalty
+どうしてそんなに日本の歴史に詳しいの？	Sao bạn rành lịch sử Nhật Bản thế?	intermediate	tatoeba:6039:bunbuku
+実際あなたを助けることは私には何もできないんです。	Thật ra tôi không thể làm gì để giúp bạn.	intermediate	tatoeba:5018836:huizi99
+彼には素晴らしいユーモアのセンスがある。	Anh ấy có khiếu hài hước tuyệt vời.	intermediate	tatoeba:118797:bunbuku
+漢字を勉強することにした。	Tôi đã quyết định học chữ Hán.	intermediate	tatoeba:8808582:small_snow
+夫と息子と私は、それぞれがアパートの鍵を持ってます。	Chồng, con trai và tôi mỗi người giữ một chìa khóa căn hộ.	intermediate	tatoeba:11548151:small_snow
+悪い習慣を断ち切るのって、簡単にはいかないんだよ。	Bỏ thói quen xấu không dễ đâu.	intermediate	tatoeba:9202284:bunbuku
+急用ができて、彼は音楽会にいくことができなかった。	Có việc gấp nên anh ấy không đi nghe hòa nhạc được.	intermediate	tatoeba:182428:arnab
+心理学を勉強すればするほど面白いと思えてきたんだ。	Càng học tâm lý học tôi càng thấy thú vị.	intermediate	tatoeba:10047178:bunbuku
+その申し出を断った。	Tôi đã từ chối lời đề nghị đó.	intermediate	tatoeba:208803:bunbuku
+人助けは絶対に時間を無駄にすることにはならないよ。	Giúp người không bao giờ là phí thời gian đâu.	intermediate	tatoeba:9834917:Sim5634
+お前が怒るのも当然だよな。	Cậu giận cũng phải thôi.	intermediate	tatoeba:9089092:bunbuku
+金がものを言う。	Đồng tiền có tiếng nói.	intermediate	tatoeba:179772:arnab
+窓は開けっ放しにしないでちょうだい。	Đừng để cửa sổ mở toang nhé.	intermediate	tatoeba:12039964:bunbuku
+涙が彼女の頬を流れ落ちた。	Nước mắt lăn dài trên má cô ấy.	intermediate	tatoeba:77735:KK_kaku_
+問題はだれが彼に真実を告げるかだ。	Vấn đề là ai sẽ nói sự thật với anh ấy.	intermediate	tatoeba:79844:small_snow
+人間は笑うことのできる唯一の動物だ。	Con người là loài động vật duy nhất biết cười.	intermediate	tatoeba:144270:bunbuku
+そうとも言えるね。	Nói thế cũng được.	intermediate	tatoeba:213826:bunbuku
+すべての鳥が歌えるとは限らない。	Không phải con chim nào cũng biết hót.	intermediate	tatoeba:214409:bunbuku
+彼は彼女の言ったことに腹を立てた。	Anh ấy nổi giận vì lời cô ấy nói.	intermediate	tatoeba:100918:huizi99
+泳ぎかたは知っているが、その川では泳ぎたくないんだ。	Tôi biết bơi nhưng không muốn bơi ở con sông đó.	intermediate	tatoeba:158362:bunbuku
+少ない収入でなんとか生活しているんです。	Thu nhập ít ỏi nhưng tôi vẫn xoay xở sống qua ngày.	intermediate	tatoeba:10810196:bunbuku
+月までどれくらいの距離があるんだろう？	Từ đây đến Mặt Trăng xa bao nhiêu nhỉ?	intermediate	tatoeba:8634786:small_snow
+暇なら読書でもしたらいいよ。	Rảnh thì đọc sách cũng hay đấy.	intermediate	tatoeba:11256194:sh5555
+雨があと数時間降らないでいてくれるだけでいいんだ。	Chỉ cần trời đừng mưa thêm vài tiếng nữa là được.	intermediate	tatoeba:11848395:bunbuku
+彼はネイティブのように英語を話す。	Anh ấy nói tiếng Anh như người bản xứ.	intermediate	tatoeba:2256949:e4zh1nmcz
+彼は自動車を運転できる年齢だ。	Anh ấy đã đến tuổi được lái ô tô.	intermediate	tatoeba:105196:bunbuku
+彼が他の女の子に話しかけると、彼女はやきもちを焼いた。	Khi anh ấy bắt chuyện với cô gái khác, cô ấy đã ghen.	intermediate	tatoeba:1179160:bunbuku
+できることから始めよう！	Hãy bắt đầu từ những gì làm được!	intermediate	tatoeba:8470688:small_snow
+時として、一人の時間も必要です。	Đôi khi cũng cần thời gian ở một mình.	intermediate	tatoeba:12508753:small_snow
+この会合がいかに重要かを彼は全然わかっていない。	Anh ấy hoàn toàn không hiểu cuộc họp này quan trọng thế nào.	intermediate	tatoeba:222684:bunbuku
+せっけんだらけの手で私にさわらないで。	Đừng chạm vào tôi bằng tay đầy xà phòng.	intermediate	tatoeba:214032:bunbuku
+暗かったので彼女はランプをつけた。	Vì tối nên cô ấy bật đèn.	intermediate	tatoeba:191300:small_snow
+オムレツを作るには卵を割らなくてはならない。	Muốn làm trứng ốp lết thì phải đập trứng.	intermediate	tatoeba:3033479:tommy_san
+バラの香りほど私が好きな物はない。	Không có gì tôi thích bằng hương hoa hồng.	intermediate	tatoeba:197890:bunbuku
+私は留学した学生たちがうらやましかった。	Tôi ghen tị với những sinh viên đi du học.	intermediate	tatoeba:152352:small_snow
+私は仕事であらゆる種類の人と接触する。	Trong công việc, tôi tiếp xúc với đủ loại người.	intermediate	tatoeba:156641:arnab
+交通事故で足の骨折ったんだ。	Tôi bị tai nạn giao thông gãy chân.	intermediate	tatoeba:9600517:bunbuku
+私の知る限り、彼は優秀な生徒だった。	Theo tôi biết thì anh ấy là một học sinh giỏi.	intermediate	tatoeba:545849:tsukimori
+彼ならすぐに解決策を思いつくから、任せて大丈夫だよ。	Anh ấy sẽ nghĩ ra cách giải quyết ngay, cứ giao cho anh ấy là được.	intermediate	tatoeba:13056400:Gardenia
+祖父は年を取ってきたので引退した。	Ông tôi đã già nên nghỉ hưu rồi.	intermediate	tatoeba:140689:bunbuku
+モーツァルトはどこの国で生まれたでしょう？	Đố bạn Mozart sinh ra ở nước nào?	intermediate	tatoeba:12121040:small_snow
+植物の成長を観察するのはとても楽しい。	Quan sát cây lớn lên rất thú vị.	intermediate	tatoeba:13179810:Gardenia
+無視しといた。	Tôi lơ luôn rồi.	intermediate	tatoeba:10723758:small_snow
+そのねずみはどんなに痛い思いをしようと、サボテンをかじっていた。	Con chuột đó dù đau đến mấy vẫn cứ gặm xương rồng.	intermediate	tatoeba:8560455:small_snow
+彼の姉は私の一番上の兄より年上である。	Chị của anh ấy lớn tuổi hơn anh cả của tôi.	intermediate	tatoeba:117218:bunbuku
+山の中でクマを見たことはありますか？	Bạn đã bao giờ thấy gấu trong núi chưa?	intermediate	tatoeba:169419:Sim5634
+大切なのは経験です。	Điều quan trọng là kinh nghiệm.	intermediate	tatoeba:10125545:small_snow
+もういいよ、この話はこれ以上しても意味がないから、次の話題に移ろう。	Thôi được rồi, nói thêm cũng vô ích, chuyển sang chủ đề tiếp theo đi.	intermediate	tatoeba:13060592:Gardenia
+窓をしめるという考えは君には浮かばなかったのか。	Bạn không hề nghĩ đến chuyện đóng cửa sổ à?	intermediate	tatoeba:140373:bunbuku
+彼は突然私たちの会話に割り込んできた。	Anh ấy đột nhiên chen vào cuộc trò chuyện của chúng tôi.	intermediate	tatoeba:101574:KK_kaku_
+島にはほとんど人が住んでいません。	Trên đảo hầu như không có người ở.	intermediate	tatoeba:10876253:bunbuku
+ポルトガル語は、私の母語です。	Tiếng Bồ Đào Nha là tiếng mẹ đẻ của tôi.	intermediate	tatoeba:10838428:small_snow
+誰にしたらいいかしら？	Nên chọn ai bây giờ nhỉ?	intermediate	tatoeba:10159867:small_snow
+その時、私は一握りのお金しか持っていませんでした。	Lúc đó tôi chỉ có một ít tiền.	intermediate	tatoeba:10609091:small_snow
+彼はマッチをすった。	Anh ấy đã quẹt diêm.	intermediate	tatoeba:110768:bunbuku
+休暇はあっという間に過ぎた。	Kỳ nghỉ trôi qua trong chớp mắt.	intermediate	tatoeba:182680:small_snow
+間違ったからといって彼のことを笑うな。	Đừng cười anh ấy chỉ vì anh ấy sai.	intermediate	tatoeba:183726:bunbuku
+今のところ、彼がうちのチームで一番いいバッターだ。	Hiện giờ anh ấy là tay đánh bóng giỏi nhất đội chúng tôi.	intermediate	tatoeba:1309470:bunbuku
+その猫は魚が好きなんだけど、足が濡れるのが嫌なのよ。	Con mèo đó thích cá nhưng lại ghét bị ướt chân.	intermediate	tatoeba:10091796:small_snow
+切手はどの郵便局でも買うことができる。	Tem thì bưu điện nào cũng mua được.	intermediate	tatoeba:1076168:bunbuku
+君といるとほっとするよ。	Ở bên bạn tôi thấy nhẹ lòng.	intermediate	tatoeba:9818973:small_snow
+全然変だと思わないと言ってました。	Người ta nói là không thấy có gì lạ cả.	intermediate	tatoeba:518599:nihonjin
+最初のころを思い出す。	Tôi nhớ lại thuở ban đầu.	intermediate	tatoeba:170469:bunbuku
+トラックが道の真ん中に止まっていた。	Chiếc xe tải đang đỗ giữa đường.	intermediate	tatoeba:199745:tommy_san
+家は海に面してるよ。	Nhà tôi nhìn ra biển đấy.	intermediate	tatoeba:10128985:small_snow
+くたくたなの？	Bạn mệt lử rồi à?	intermediate	tatoeba:8734199:bunbuku
+私のフランス語の教授なんだけど、私と同い年なのよ。	Giáo sư tiếng Pháp của tôi ấy, bằng tuổi tôi luôn.	intermediate	tatoeba:10191518:small_snow
+その文庫本にはカバーがしてあってなんの本なのかは分からない。	Cuốn sách bỏ túi đó được bọc bìa nên không biết là sách gì.	intermediate	tatoeba:10587956:Sonata
+人はほめられると、自信を持つものだ。	Người ta hễ được khen là có thêm tự tin.	intermediate	tatoeba:144542:bunbuku
+この世で愛する者を失うことほどつらいことはない。	Trên đời không gì đau bằng mất người mình yêu.	intermediate	tatoeba:220953:tommy__san
+一週間前に歯を抜きました。	Tôi đã nhổ răng một tuần trước.	intermediate	tatoeba:11870736:small_snow
+ダブリンはアイルランドにあります。	Dublin nằm ở Ireland.	intermediate	tatoeba:8935231:small_snow
+一時間ではそこへたどり着けないよ。	Một tiếng thì không thể đến đó được đâu.	intermediate	tatoeba:1171698:bunbuku
+知ってるはずだ。	Chắc là bạn biết mà.	intermediate	tatoeba:8579878:small_snow
+ご存じのように、ベルリンはドイツの首都です。	Như bạn đã biết, Berlin là thủ đô của Đức.	intermediate	tatoeba:10796467:small_snow
+田中くんが、私のことを好きだなんて思ってもみなかった。	Tôi không ngờ là cậu Tanaka lại thích tôi.	intermediate	tatoeba:10634832:small_snow
+天候が悪くて私は釣りに行けなかった。	Thời tiết xấu nên tôi không đi câu được.	intermediate	tatoeba:125066:bunbuku
+寝坊して、学校に遅刻しちゃったんだ。	Tôi ngủ quên nên đi học muộn.	intermediate	tatoeba:10677269:bunbuku
+深い霧のせいで道路が見えにくかった。	Do sương mù dày nên khó nhìn thấy đường.	intermediate	tatoeba:1123590:bunbuku
+誰もが自分の行動に対しての責任がある。	Ai cũng phải chịu trách nhiệm về hành động của mình.	intermediate	tatoeba:10305996:bunbuku
+ずっと気になってたんだけど、なんでそんなしゃべり方なの？	Tôi thắc mắc mãi, sao bạn lại nói năng kiểu đó?	intermediate	tatoeba:3391790:tommy_san
+前の晩はよく眠れたかと彼は私に尋ねた。	Anh ấy hỏi tôi đêm trước có ngủ ngon không.	intermediate	tatoeba:1131286:bunbuku
+寒くてここには座っとけないから、うちで食べましょう。	Lạnh thế này không ngồi ở đây được, mình về nhà ăn đi.	intermediate	tatoeba:11572974:small_snow
+背の高い男が私のほうへやってきた。	Một người đàn ông cao lớn đi về phía tôi.	intermediate	tatoeba:121558:bunbuku
+オリーブオイルはオリーブからとれるんだ。	Dầu ô liu được làm từ quả ô liu đấy.	intermediate	tatoeba:10038551:small_snow
+二十人もの学生が欠席した。	Có tới hai mươi sinh viên vắng mặt.	intermediate	tatoeba:123134:arnab
+一昨日から、雨が降ったりやんだりしている。	Từ hôm kia, trời cứ mưa rồi lại tạnh.	intermediate	tatoeba:190604:bunbuku
+ダンスができないとは残念だ。	Tiếc là bạn không biết nhảy.	intermediate	tatoeba:203084:small_snow
+解決するには困難な問題です。	Đây là vấn đề khó giải quyết.	intermediate	tatoeba:10303118:bunbuku
+自分が子供を産んではじめて母親の愛がどんなものかわかりました。	Đến khi tự mình sinh con, tôi mới hiểu tình mẹ là thế nào.	intermediate	tatoeba:149999:bunbuku
+君たち三人でそのケーキを分けなさい。	Ba đứa chia nhau cái bánh đó đi.	intermediate	tatoeba:178775:bunbuku
+漏れたらどうするんだろう？	Nếu bị lộ ra thì sao nhỉ?	intermediate	tatoeba:8587014:small_snow
+彼は目がさめてみると公園のベンチに横になっていた。	Khi tỉnh dậy, anh ấy thấy mình nằm trên ghế đá công viên.	intermediate	tatoeba:99528:bunbuku
+手元にはこれだけしかお金がありません。	Tôi chỉ có từng này tiền trong tay.	intermediate	tatoeba:148598:bunbuku
+君にはうんざりしたよ。	Tôi chán ngấy bạn rồi.	intermediate	tatoeba:178687:bunbuku
+月に生物はいない。	Trên Mặt Trăng không có sinh vật.	intermediate	tatoeba:175657:arnab
+昔々ある小さな島に年老いた王様が住んでいました。	Ngày xửa ngày xưa, trên một hòn đảo nhỏ có một ông vua già.	intermediate	tatoeba:142373:bunbuku
+赤ん坊はおなかがすくと泣く。	Em bé đói là khóc.	intermediate	tatoeba:142198:Kaede
+遅かったから、友達んちに泊まったんだ。	Vì muộn quá nên tôi ngủ lại nhà bạn.	intermediate	tatoeba:10623188:small_snow
+大したものじゃないけど、アントワープのお土産だよ。	Không có gì to tát, chỉ là quà từ Antwerp thôi.	intermediate	tatoeba:11906769:small_snow
+本当の科学者ならそういう風には考えない。	Nhà khoa học chân chính thì không nghĩ theo kiểu đó.	intermediate	tatoeba:81495:KK_kaku_
+食料を探すのに苦労したよ。	Tôi đã vất vả đi tìm đồ ăn.	intermediate	tatoeba:12747250:bunbuku
+私の故郷には美しい美術館があります。	Quê tôi có một bảo tàng mỹ thuật đẹp.	intermediate	tatoeba:9968894:Kojimano
+赤ワインを好む人もいれば、白ワインを好む人もいる。	Có người thích vang đỏ, có người thích vang trắng.	intermediate	tatoeba:142216:tommy__san
+クラスの生徒は全員、その詩を暗記しなければならない。	Toàn bộ học sinh trong lớp phải học thuộc bài thơ đó.	intermediate	tatoeba:225577:bunbuku
+私が大学を卒業できたのは両親のおかげだ。	Tôi tốt nghiệp được đại học là nhờ bố mẹ.	intermediate	tatoeba:167589:tommy__san
+魚釣りはな、わしの趣味のひとつなんだ。	Câu cá ấy à, là một trong những thú vui của lão.	intermediate	tatoeba:10467153:small_snow
+明日の朝早いのに、つい夜更かししてしまう。	Mai phải dậy sớm mà tôi cứ lỡ thức khuya.	intermediate	tatoeba:13055908:Gardenia
+これって、何年もの？	Cái này được bao nhiêu năm rồi?	intermediate	tatoeba:10283937:small_snow
+試験に合格しますように。	Cầu mong thi đỗ.	intermediate	tatoeba:10682593:small_snow
+野菜や果物はいくら食べても太らないって本当ですか？	Rau và trái cây ăn bao nhiêu cũng không béo, có thật không?	intermediate	tatoeba:2724922:tommy_san
+何と言ったらいいのか分からないので、私は黙ったままでいた。	Vì không biết nói gì nên tôi cứ im lặng.	intermediate	tatoeba:187753:tommy__san
+お姉ちゃんは料理が得意じゃないし、私もそうなんだ。	Chị tôi không giỏi nấu ăn, tôi cũng vậy.	intermediate	tatoeba:10147681:bunbuku
+体を壊して初めて、その大切さがわかるんだよ。	Phải đến khi đổ bệnh mới hiểu sức khỏe quý thế nào.	intermediate	tatoeba:9194908:bunbuku
+これは教育に関する本です。	Đây là cuốn sách về giáo dục.	intermediate	tatoeba:12068427:bunbuku
+ダイエットして以来、彼女はずいぶん体重が減った。	Từ khi ăn kiêng, cô ấy giảm cân khá nhiều.	intermediate	tatoeba:203996:bunbuku
+それには興味が無くなった。	Tôi hết hứng thú với cái đó rồi.	intermediate	tatoeba:205660:small_snow
+個人的な経験から言ってるんですか？	Bạn nói điều đó từ kinh nghiệm cá nhân à?	intermediate	tatoeba:8791908:bunbuku
+そのヘッドフォンをすると、耳が痛くなる。	Đeo tai nghe đó vào là đau tai.	intermediate	tatoeba:12143098:small_snow
+その質問にどう答えればいいのか、誰にも分からなかった。	Không ai biết phải trả lời câu hỏi đó thế nào.	intermediate	tatoeba:10083204:bunbuku
+ついに彼らは仕事を辞めた。	Cuối cùng họ cũng nghỉ việc.	intermediate	tatoeba:202621:arnab
+汚れた手で目をこすってはいけません。	Không được dụi mắt bằng tay bẩn.	intermediate	tatoeba:188570:small_snow
+彼は安心してホッとため息をもらした。	Anh ấy nhẹ nhõm thở phào.	intermediate	tatoeba:110190:tommy__san
+台風で飛行機が飛ばないかもしれない。	Có thể máy bay không bay được vì bão.	intermediate	tatoeba:137802:small_snow
+この暑さでは上着を着ていられない。	Nóng thế này thì không mặc nổi áo khoác.	intermediate	tatoeba:221220:small_snow
+彼女はビートルズを聞くのに夢中で、彼とのデートに行きそびれた。	Cô ấy mải nghe The Beatles nên lỡ mất buổi hẹn với anh ấy.	intermediate	tatoeba:1749490:bunbuku
+この湖には様々な種類の魚がいます。	Hồ này có nhiều loại cá.	intermediate	tatoeba:222035:small_snow
+あいつは俺たちの味方だよ。	Cậu ta là người phe mình mà.	intermediate	tatoeba:11561399:small_snow
+確かめてくれよ。	Xác nhận lại giúp đi.	intermediate	tatoeba:184554:small_snow
+井上さんがあのホテルに滞在していると聞きました。	Tôi nghe nói ông Inoue đang ở khách sạn đó.	intermediate	tatoeba:1143457:bunbuku
+痛くて我慢しきれなくなった。	Đau đến mức tôi không chịu nổi nữa.	intermediate	tatoeba:125693:small_snow
+チャイムが鳴ると同時に、授業が始まった。	Chuông vừa reo là tiết học bắt đầu.	intermediate	tatoeba:13492169:Gardenia
+その本を読み終えると、私は本をぎゅっと抱きしめた。	Đọc xong cuốn sách đó, tôi ôm chặt nó vào lòng.	intermediate	tatoeba:12418107:small_snow
+もし雨ならば、私たちはハイキングにいかないつもりです。	Nếu trời mưa, chúng tôi sẽ không đi dã ngoại.	intermediate	tatoeba:193760:bunbuku
+お湯が沸くまで時間がかかるから、その間に洗い物を済ませちゃいましょう！	Đun nước mất một lúc, trong lúc đó mình rửa bát cho xong đi!	intermediate	tatoeba:10603233:small_snow
+来週から新しい教科書を使います。	Từ tuần sau chúng ta sẽ dùng sách giáo khoa mới.	intermediate	tatoeba:3892823:tommy_san
+深く考えないでその仕事を引き受けてしまったんだ。	Tôi lỡ nhận công việc đó mà không suy nghĩ kỹ.	intermediate	tatoeba:145060:bunbuku
+フランス語を話そうとすると、頭が真っ白になっちゃう。	Cứ định nói tiếng Pháp là đầu óc tôi trống rỗng.	intermediate	tatoeba:10586023:small_snow
+新聞はそのニュースを報道しなかった。	Báo chí đã không đưa tin đó.	intermediate	tatoeba:145142:bunbuku
+私は幼い頃から、いつか世界一周の旅に出ることを夢見ていた。	Từ nhỏ tôi đã mơ một ngày nào đó được đi du lịch vòng quanh thế giới.	intermediate	tatoeba:13065837:Gardenia
+君の好きなヘヴィメタルのギタリストは誰？	Tay guitar heavy metal bạn thích là ai?	intermediate	tatoeba:4445453:chihiro
+コーヒー好きの私は、朝食にコーヒーは欠かせません。	Là người mê cà phê, bữa sáng của tôi không thể thiếu cà phê.	intermediate	tatoeba:10492418:small_snow
+私の彼は、ジャーナリストです。	Bạn trai tôi là nhà báo.	intermediate	tatoeba:162925:bunbuku
+完璧な人なんていやしない。	Làm gì có ai hoàn hảo.	intermediate	tatoeba:12593252:small_snow
+私はビジネスメールに絵文字は使いません。	Tôi không dùng biểu tượng cảm xúc trong thư công việc.	intermediate	tatoeba:9737701:small_snow
+私はあなたがそんな事をするのを許すわけにはいきません。	Tôi không thể cho phép bạn làm chuyện như vậy.	intermediate	tatoeba:161845:bunbuku
+車のフロントガラスが割れてしまった。	Kính chắn gió ô tô bị vỡ mất rồi.	intermediate	tatoeba:11298644:small_snow
+すばらしい考えがふと心に浮かんだ。	Một ý tưởng tuyệt vời chợt nảy ra trong đầu tôi.	intermediate	tatoeba:214561:bunbuku
+アルジェリアのカビリーにあるとても静かな村で暮らしてるんだ。	Tôi sống ở một ngôi làng rất yên tĩnh ở Kabylie, Algeria.	intermediate	tatoeba:9066144:small_snow
+最終電車に乗り遅れてしまったので、家までずっと歩かなければいけなかった。	Vì lỡ chuyến tàu cuối nên tôi phải đi bộ suốt về nhà.	intermediate	tatoeba:1137889:bunbuku
+たしかにどこかで会った人だが、だれだか思い出せない。	Đúng là đã gặp ở đâu rồi, nhưng tôi không nhớ ra là ai.	intermediate	tatoeba:203673:arnab
+怒りっぽい人は嫌いです。	Tôi ghét người hay cáu.	intermediate	tatoeba:10970697:small_snow
+おじを見送りに駅に行ってきたところだ。	Tôi vừa ra ga tiễn chú về.	intermediate	tatoeba:227690:bunbuku
+私たちは太平洋の上空を飛んでいます。	Chúng ta đang bay trên Thái Bình Dương.	intermediate	tatoeba:165477:bunbuku
+中国語上達のために、中国に留学したいと思っています。	Tôi muốn đi du học Trung Quốc để nâng cao tiếng Trung.	intermediate	tatoeba:2412192:tommy_san
+久しぶりに友達に会えて嬉しかった。	Tôi vui vì được gặp lại bạn bè sau bao lâu.	intermediate	tatoeba:13059148:Gardenia
+彼の新しい小説はいつ出版されますか？	Tiểu thuyết mới của anh ấy bao giờ được xuất bản?	intermediate	tatoeba:116845:small_snow
+景色は言葉では表せないほど美しかった。	Phong cảnh đẹp không lời nào tả xiết.	intermediate	tatoeba:176508:bunbuku
+東京では、タクシーの運転手でも道に迷うことがよくあるそうです。	Nghe nói ở Tokyo, ngay cả tài xế taxi cũng hay bị lạc đường.	intermediate	tatoeba:124276:bunbuku
+彼に愛されてるかどうか自信がないの。	Tôi không chắc anh ấy có yêu mình không.	intermediate	tatoeba:10516156:small_snow
+約束を破る人は決して信用されない。	Người thất hứa không bao giờ được tin tưởng.	intermediate	tatoeba:79508:KK_kaku_
+将来の夢は野球選手になることです。	Ước mơ sau này của tôi là trở thành cầu thủ bóng chày.	intermediate	tatoeba:889752:bunbuku
+ばかばかしい。	Vớ vẩn.	intermediate	tatoeba:10336682:small_snow
+待たされるのが嫌なんです。	Tôi ghét bị bắt chờ.	intermediate	tatoeba:12039577:small_snow
+奥さんが反対するとは意外だな。	Không ngờ vợ anh lại phản đối.	intermediate	tatoeba:12779108:bunbuku
+使わないものは買わないに限る！	Tốt nhất là không mua thứ không dùng đến!	intermediate	tatoeba:10357520:small_snow
+彼なら、よくそこで朝ご飯を食べてるわよ。	Anh ấy thì hay ăn sáng ở đó lắm.	intermediate	tatoeba:10037221:small_snow
+彼と私には共通点が何もない。	Anh ấy và tôi không có điểm chung nào.	intermediate	tatoeba:119197:bunbuku
+ちゃう！	Không phải!	intermediate	tatoeba:9458039:small_snow
+今はこれといってすることがないです。	Bây giờ tôi không có việc gì đáng kể để làm.	intermediate	tatoeba:172678:KK_kaku_
+ひどい目にあった。	Tôi đã gặp chuyện khốn khổ.	intermediate	tatoeba:197520:small_snow
+諦めるぐらいなら死んだ方がましだ。	Thà chết còn hơn bỏ cuộc.	intermediate	tatoeba:11970312:small_snow
+この国ではフランス語とアラビア語が使われている。	Nước này dùng tiếng Pháp và tiếng Ả Rập.	intermediate	tatoeba:2263577:tommy_san
+さっさとしろ！	Nhanh lên mà làm!	intermediate	tatoeba:10651826:small_snow
+僕たちは公園に集合したんだ。	Chúng tôi đã tập trung ở công viên.	intermediate	tatoeba:10139904:bunbuku
+たまには頭を使えよ。	Thỉnh thoảng cũng phải động não đi chứ.	intermediate	tatoeba:203283:bunbuku
+好き嫌い言ったところで、今すぐやらなきゃ駄目だろ。	Có kêu thích hay không thích thì vẫn phải làm ngay chứ.	intermediate	tatoeba:10068230:bunbuku
+もうお菓子をねだりに行く年じゃなくない？	Lớn thế này rồi đâu còn là tuổi đi xin kẹo nữa nhỉ?	intermediate	tatoeba:9229684:small_snow
+過去のことを振り返るのはやめろよ。	Đừng ngoái nhìn chuyện quá khứ nữa.	intermediate	tatoeba:9124655:bunbuku
+太陽が昇ってきたところだよ。	Mặt trời vừa mọc đấy.	intermediate	tatoeba:11846413:bunbuku
+今の自分に私は満足していない。	Tôi không hài lòng với bản thân hiện tại.	intermediate	tatoeba:172703:small_snow
+屋内にいるのがもったいないぐらいよい天気だった。	Trời đẹp đến mức ở trong nhà thì thật phí.	intermediate	tatoeba:188421:small_snow
+お宅のワンちゃん、のどが渇いてるみたいね。	Cún nhà bạn có vẻ khát nước rồi đấy.	intermediate	tatoeba:12593186:small_snow
+最近では、海外旅行する日本人が増えてきた。	Gần đây, người Nhật đi du lịch nước ngoài ngày càng nhiều.	intermediate	tatoeba:170717:bunbuku
+玄関の呼び鈴が鳴った時、私はちょうど昼食を食べ終えたところでした。	Khi chuông cửa reo, tôi vừa mới ăn trưa xong.	intermediate	tatoeba:2055077:bunbuku
+計画をたてることと実行することとはまったく別だ。	Lập kế hoạch và thực hiện là hai chuyện hoàn toàn khác nhau.	intermediate	tatoeba:176424:small_snow
+警官は笛を吹いて車に止まるよう合図した。	Cảnh sát thổi còi ra hiệu cho xe dừng lại.	intermediate	tatoeba:176345:bunbuku
+お母さんが、ベッドにきれいなシーツを敷いてくれました。	Mẹ đã trải ga giường sạch cho tôi.	intermediate	tatoeba:11263467:small_snow
+暗記するんじゃなく理解する。	Không phải học vẹt mà là hiểu.	intermediate	tatoeba:11027784:KK_kaku_
+少年は両親を喜ばすために嘘を付いたかもしれない。	Có lẽ cậu bé đã nói dối để làm bố mẹ vui.	intermediate	tatoeba:146506:bunbuku
+旦那さんって、めっちゃ幸せもんですね。	Chồng chị đúng là người cực kỳ hạnh phúc.	intermediate	tatoeba:11049541:small_snow
+なんでみんな私のことシカトするの？	Sao mọi người đều lơ tôi vậy?	intermediate	tatoeba:10183780:small_snow
+空から見ると、その島はとても美しかった。	Nhìn từ trên trời, hòn đảo đó rất đẹp.	intermediate	tatoeba:179490:bunbuku
+隣の家に泥棒が入ったのを耳にしましたか。	Bạn có nghe chuyện nhà bên bị trộm không?	intermediate	tatoeba:1120565:bunbuku
+子供は犬に石を投げつけた。	Đứa trẻ đã ném đá vào con chó.	intermediate	tatoeba:168540:bunbuku
+村の人はみな彼のことを尊敬している。	Cả làng ai cũng kính trọng anh ấy.	intermediate	tatoeba:139201:small_snow
+胃の痛みの原因を調べるために病院へ行った。	Tôi đã đi bệnh viện để kiểm tra nguyên nhân đau dạ dày.	intermediate	tatoeba:13492021:Gardenia
+今は良い友達だけど、最初はお互いに好きじゃなかったんだ。	Giờ là bạn thân, nhưng lúc đầu chúng tôi không ưa nhau.	intermediate	tatoeba:1058316:bunbuku
+ご結婚なさっているのですか、それとも独身ですか。	Anh chị đã kết hôn hay còn độc thân?	intermediate	tatoeba:217169:bunbuku
+毎週火曜日と金曜日は燃えるゴミの日です。	Thứ Ba và thứ Sáu hằng tuần là ngày đổ rác cháy được.	intermediate	tatoeba:9453514:small_snow
+失敗を恐れずに、挑戦し続けたい。	Tôi muốn tiếp tục thử thách mà không sợ thất bại.	intermediate	tatoeba:13065992:Gardenia
+睡眠をとるよう心がけなさい。	Hãy chú ý ngủ cho đủ.	intermediate	tatoeba:7560848:Sonata
+そのコンサートは来年の夏に開催される。	Buổi hòa nhạc đó sẽ được tổ chức vào mùa hè năm sau.	intermediate	tatoeba:213077:bunbuku
+カメラにフィルムを入れるのを忘れた。	Tôi quên lắp phim vào máy ảnh.	intermediate	tatoeba:226226:small_snow
+その列車は定刻に到着した。	Chuyến tàu đó đã đến đúng giờ.	intermediate	tatoeba:206176:small_snow
+幼い子どもは、耳にした言葉をすぐに覚えてしまうのです。	Trẻ nhỏ nghe từ nào là nhớ ngay từ đó.	intermediate	tatoeba:10087526:small_snow
+自分なりに考えて行動したが、間違えていたらしく怒られた。	Tôi tự suy nghĩ rồi làm, nhưng hình như sai nên bị mắng.	intermediate	tatoeba:12324647:HeliumNeon_
+その果物は形がオレンジに似ていて、味はパイナップルに似ている。	Loại quả đó hình dáng giống cam, vị giống dứa.	intermediate	tatoeba:1144749:bunbuku
+列車は静かにトンネルを走り抜けていく。	Đoàn tàu lặng lẽ chạy xuyên qua đường hầm.	intermediate	tatoeba:13492310:Gardenia
+来月、新しいカフェがオープンするので、ぜひ行ってみようと計画しています。	Tháng sau có quán cà phê mới khai trương nên tôi định đến thử.	intermediate	tatoeba:13060922:Gardenia
+彼が先日私たちが話題にした少年です。	Cậu ấy là cậu bé hôm trước chúng ta nhắc đến.	intermediate	tatoeba:1107889:bunbuku
+この森には、幽霊がいると信じられている。	Người ta tin rằng khu rừng này có ma.	intermediate	tatoeba:221020:tommy__san
+クモがクモの巣を張るところを見たことがありますか。	Bạn đã thấy nhện giăng tơ bao giờ chưa?	intermediate	tatoeba:225632:bunbuku
+貧しいことは恥ずかしいことではない、と私は思います。	Tôi nghĩ nghèo không có gì đáng xấu hổ.	intermediate	tatoeba:85205:bunbuku
+家から近いから様子でも見にいってくる。	Gần nhà nên tôi đi xem tình hình thế nào.	intermediate	tatoeba:11045402:KK_kaku_
+もし仮に地震が来たとしたら私たちの町はどうなるのだろうか。	Giả sử có động đất thì thành phố chúng ta sẽ ra sao?	intermediate	tatoeba:193753:KK_kaku_
+見知らぬ人が、いきなり私の腕をつかんだ。	Một người lạ đột nhiên túm lấy tay tôi.	intermediate	tatoeba:9811945:bunbuku
+多くの植物は春に花が咲きます。	Nhiều loài cây nở hoa vào mùa xuân.	intermediate	tatoeba:10157824:bunbuku
+時計を盗まれた。	Tôi bị trộm mất đồng hồ.	intermediate	tatoeba:150479:KK_kaku_
+子どもの頃、私は推理小説にはまっていた。	Hồi nhỏ tôi mê truyện trinh thám.	intermediate	tatoeba:2261608:tommy_san
+彼はおもしろい話で私達を楽しませた。	Anh ấy làm chúng tôi vui bằng câu chuyện thú vị.	intermediate	tatoeba:114234:bunbuku
+人は嘘つきだ。	Con người là những kẻ nói dối.	intermediate	tatoeba:10798010:small_snow
+またいたずらしたな！	Lại nghịch phá nữa rồi!	intermediate	tatoeba:11411973:small_snow
+我々の計画は失敗した。	Kế hoạch của chúng tôi đã thất bại.	intermediate	tatoeba:186285:KK_kaku_
+音楽を聴くのが好きで、特にクラシック音楽は心を落ち着かせてくれる。	Tôi thích nghe nhạc, nhất là nhạc cổ điển giúp tôi tĩnh tâm.	intermediate	tatoeba:13065979:Gardenia
+夏の間、私たちは田舎で生活する。	Vào mùa hè, chúng tôi sống ở nông thôn.	intermediate	tatoeba:187229:bunbuku
+私が驚いたのは、彼が少しも失敗から学ばないことだ。	Điều làm tôi ngạc nhiên là anh ta chẳng hề học được gì từ thất bại.	intermediate	tatoeba:1623890:bunbuku
+心を開くんだ。	Hãy mở lòng ra.	intermediate	tatoeba:11741485:small_snow
+一体何が問題なのか、彼は私に言わなかった。	Anh ấy không nói cho tôi biết rốt cuộc vấn đề là gì.	intermediate	tatoeba:3447502:arnab
+ここら辺は、狐が多いらしいけど、ほとんど見たことはないよ。	Nghe nói vùng này nhiều cáo, nhưng tôi hầu như chưa thấy bao giờ.	intermediate	tatoeba:11632761:small_snow
+気分が晴れないから、美味しいものでも食べにいこっと。	Tâm trạng không khá lên, đi ăn gì ngon thôi.	intermediate	tatoeba:8435554:small_snow
+聞いたことないメーカーだけど、とにかく安くて買うか迷う。	Hãng này chưa nghe bao giờ, nhưng rẻ quá nên tôi phân vân có mua không.	intermediate	tatoeba:11024774:small_snow
+古い家具を手放さないといけないんです。	Tôi buộc phải bỏ mấy món đồ nội thất cũ.	intermediate	tatoeba:10671744:bunbuku
+お前の話には驚いたよ。	Chuyện của mày làm tao ngạc nhiên đấy.	intermediate	tatoeba:9254932:bunbuku
+前はヘビースモーカーだったんだけど、今はやめたよ。	Trước tôi hút thuốc rất nhiều, nhưng giờ bỏ rồi.	intermediate	tatoeba:12146664:small_snow
+廊下の壁には、生徒たちの描いた絵が飾られている。	Trên tường hành lang treo tranh do học sinh vẽ.	intermediate	tatoeba:13492355:Gardenia
+僕は少年の頃よく草の上に寝転んで白い雲を眺めたものだった。	Hồi nhỏ tôi hay nằm trên cỏ ngắm mây trắng.	intermediate	tatoeba:81847:arnab
+ったく。	Thật tình.	intermediate	tatoeba:3508007:arnab
+可能性を考えて。	Hãy nghĩ đến khả năng đó.	intermediate	tatoeba:10917156:SomeHungryBois
+俺の夢は世界中を旅して、いろんな文化に触れることだ。	Ước mơ của tôi là du lịch khắp thế giới và tiếp xúc nhiều nền văn hóa.	intermediate	tatoeba:13070476:Gardenia
+今まで何人の人と付き合った？	Từ trước đến giờ bạn đã hẹn hò với mấy người?	intermediate	tatoeba:11825700:small_snow
+僕の言うことが信じれないんだったら、自分で見てきなよ。	Nếu không tin lời tôi thì tự đi mà xem.	intermediate	tatoeba:11724489:small_snow
+フットボールの試合でけがをしたのかい？	Bạn bị thương trong trận bóng à?	intermediate	tatoeba:197154:bunbuku
+兄弟がいるとどんなだろうといつも思う。	Tôi luôn tự hỏi có anh chị em thì sẽ thế nào.	intermediate	tatoeba:4769:bunbuku
+ミステリーファンなの？	Bạn mê truyện trinh thám à?	intermediate	tatoeba:8748292:bunbuku
+教室では帽子を脱ぎなさい。	Trong lớp hãy bỏ mũ ra.	intermediate	tatoeba:2858327:tommy_san
+観客は彼のホームランに興奮した。	Khán giả phấn khích trước cú home run của anh ấy.	intermediate	tatoeba:183812:huizi99
+何が彼女をそうさせたのか。	Điều gì đã khiến cô ấy như vậy?	intermediate	tatoeba:187900:bunbuku
+一般に男子の方が女子より背が高い。	Nhìn chung con trai cao hơn con gái.	intermediate	tatoeba:190198:huizi99
+自分の間違いを認めろよ。	Nhận lỗi của mình đi.	intermediate	tatoeba:10557858:small_snow
+楽観的な人は長生きします。	Người lạc quan thì sống lâu.	intermediate	tatoeba:8751062:small_snow
+暑い日が続いていて外に出るのが嫌だ。	Trời nóng mấy ngày liền nên tôi ngại ra ngoài.	intermediate	tatoeba:13059112:Gardenia
+こちらは日本製のカメラです。	Đây là máy ảnh do Nhật sản xuất.	intermediate	tatoeba:11771632:bunbuku
+友人達は私を夕食に招待してくれた。	Bạn bè đã mời tôi ăn tối.	intermediate	tatoeba:79334:bunbuku
+一度悪い習慣がついてしまうと、それを取り除くのは難しい。	Một khi đã nhiễm thói quen xấu thì rất khó bỏ.	intermediate	tatoeba:1046145:bunbuku
+暖かくなってきたと思ったが、夜はひんやりとしている。	Cứ tưởng trời ấm lên rồi, nhưng ban đêm vẫn se lạnh.	intermediate	tatoeba:10991763:bunbuku
+体力的にも精神的にももっと強くなりたい。	Tôi muốn mạnh mẽ hơn cả về thể lực lẫn tinh thần.	intermediate	tatoeba:3132087:tommy_san
+チョークを手に取った。	Anh ấy đã cầm viên phấn lên.	intermediate	tatoeba:11252703:small_snow
+スカイダイビングって、したことある？	Bạn đã nhảy dù bao giờ chưa?	intermediate	tatoeba:12662573:small_snow
+直美は一等賞をとったことを、とても喜んでいる。	Naomi rất vui vì giành được giải nhất.	intermediate	tatoeba:125737:bunbuku
+君は指示に従ってさえいればいいのです。	Bạn chỉ cần làm theo chỉ dẫn là được.	intermediate	tatoeba:177250:bunbuku
+ナポリは絵のように美しい都市です。	Napoli là thành phố đẹp như tranh.	intermediate	tatoeba:199082:tommy__san
+オペレーターは電話を切って少し待つよう私に言った。	Tổng đài viên bảo tôi gác máy và chờ một lát.	intermediate	tatoeba:1808313:bunbuku
+私の料理の味付けに文句があるなら、明日からあなたが作ればいいでしょ。	Chê tôi nêm nếm thì từ mai bạn tự nấu đi.	intermediate	tatoeba:1130840:bunbuku
+他に誰も来ないんだっけ？	Không còn ai khác đến nữa nhỉ?	intermediate	tatoeba:2518548:tommy_san
+ペットがいない生活なんて、想像もつかないわ。	Cuộc sống không có thú cưng thì mình không tưởng tượng nổi.	intermediate	tatoeba:11724891:bunbuku
+強風は嵐が近づいていることを示している。	Gió mạnh cho thấy bão đang đến gần.	intermediate	tatoeba:180450:bunbuku
+お茶を飲みにいらっしゃい。	Đến uống trà nhé.	intermediate	tatoeba:226843:bunbuku
+タイヤに空気をいれなくちゃ。	Phải bơm lốp thôi.	intermediate	tatoeba:203881:bunbuku
+大変な仕事が終わって、心からほっとした。	Xong công việc vất vả, tôi thở phào nhẹ nhõm.	intermediate	tatoeba:13066319:Gardenia
+私達の先生はめったに笑わない。	Thầy của chúng tôi hiếm khi cười.	intermediate	tatoeba:151946:arnab
+水を入れたバケツを持ち上げると、思ったよりも重く感じた。	Khi xách xô nước lên, tôi thấy nặng hơn mình tưởng.	intermediate	tatoeba:13066440:Gardenia
+生活費を稼ぐだけでいっぱいいっぱいです！	Chỉ kiếm đủ tiền sinh hoạt thôi đã hết hơi rồi!	intermediate	tatoeba:11573024:small_snow
+文法はとても大事だ。	Ngữ pháp rất quan trọng.	intermediate	tatoeba:11885835:small_snow
+勉強が好きになる方法とかあったら教えてください。	Nếu có cách nào để thích học thì chỉ cho tôi với.	intermediate	tatoeba:4892678:tommy_san
+休み時間に友達とけんかしたけど、その後すぐに仲直りした。	Giờ ra chơi tôi cãi nhau với bạn, nhưng ngay sau đó đã làm hòa.	intermediate	tatoeba:13176249:Gardenia
+彼には、才能があるので、きっと素晴らしい作品を生み出すだろう。	Anh ấy có tài nên chắc chắn sẽ tạo ra tác phẩm tuyệt vời.	intermediate	tatoeba:13060686:Gardenia
+アメリカ合衆国は大きな国だ。	Hợp chủng quốc Hoa Kỳ là một nước lớn.	intermediate	tatoeba:230132:bunbuku
+集中してないと。	Phải tập trung mới được.	intermediate	tatoeba:13810911:Sh12
+この絵はピカソの作品だと考えられている。	Bức tranh này được cho là tác phẩm của Picasso.	intermediate	tatoeba:222646:KK_kaku_
+何より大事なことは、自分の頭で考えることだ。	Điều quan trọng hơn cả là tự suy nghĩ bằng cái đầu của mình.	intermediate	tatoeba:187638:KK_kaku_
+大学に入ったら、フランス語の授業を取るよ。	Vào đại học rồi, tôi sẽ học môn tiếng Pháp.	intermediate	tatoeba:10007435:Sim5634
+一体全体どうして新築した家を売ってしまったんですか。	Rốt cuộc vì sao bạn lại bán ngôi nhà mới xây đi vậy trời?	intermediate	tatoeba:190349:bunbuku
+ここのウインナーは本格的なのに安くてよく売り切れる。	Xúc xích ở đây chuẩn vị mà rẻ nên hay bán hết.	intermediate	tatoeba:10979760:small_snow
+笑い事ではない。	Không phải chuyện đùa đâu.	intermediate	tatoeba:3506553:arnab
+ファイルを整理するのに役立ちます。	Nó giúp ích cho việc sắp xếp tệp.	intermediate	tatoeba:10984962:small_snow
+彼がパチンコするなんて絶対にないよ。	Chuyện anh ấy chơi pachinko thì tuyệt đối không có đâu.	intermediate	tatoeba:120743:bunbuku
+シチューを作ろうと思ったけど、気が変わってカレーに変更。	Định nấu món hầm, nhưng đổi ý chuyển sang cà ri.	intermediate	tatoeba:11029838:small_snow
+彼は紅茶に砂糖とミルクを少し加えた。	Ông ấy cho thêm một ít đường và sữa vào trà.	intermediate	tatoeba:107353:bunbuku
+休日は部屋の掃除をして気分をリフレッシュしている。	Ngày nghỉ tôi dọn phòng để làm mới tinh thần.	intermediate	tatoeba:13179828:Gardenia
+私は手が震えるのを感じた。	Tôi cảm thấy tay mình run.	intermediate	tatoeba:156088:bunbuku
+新居を構えるためにお金を貯めてるんだ。	Tôi đang để dành tiền để có nhà mới.	intermediate	tatoeba:13550210:small_snow
+彼女の日本語と英語力にはいつも感心させられるよ。	Tôi luôn khâm phục khả năng tiếng Nhật và tiếng Anh của cô ấy.	intermediate	tatoeba:10064776:small_snow
+正門のすぐ近くには小さな公園がある。	Ngay gần cổng chính có một công viên nhỏ.	intermediate	tatoeba:13492207:Gardenia
+ここ数年間英語で日記を付けてきたの。	Mấy năm nay tôi viết nhật ký bằng tiếng Anh.	intermediate	tatoeba:9934047:small_snow
+他の人たちに追いついた。	Tôi đã đuổi kịp những người khác.	intermediate	tatoeba:196425:small_snow
+昨夜、彼のお父さんが病院で亡くなった。	Tối qua bố anh ấy đã qua đời ở bệnh viện.	intermediate	tatoeba:192979:bunbuku
+私が犬と散歩しているのではなくて、犬が私をつれて散歩しているのだ。	Không phải tôi dắt chó đi dạo, mà là chó dắt tôi đi.	intermediate	tatoeba:8555374:e4zh1nmcz
+理由は知っているけど、君に教えることはできないよ。	Tôi biết lý do nhưng không thể nói cho bạn.	intermediate	tatoeba:1529507:bunbuku
+友達と協力して、文化祭の準備を進めた。	Tôi đã cùng bạn bè chuẩn bị cho lễ hội văn hóa của trường.	intermediate	tatoeba:13065920:Gardenia
+子猫のしっぽを引っ張るなんて、おまえはなんていたずらな子だ。	Kéo đuôi mèo con, mày đúng là đứa nghịch ngợm quá.	intermediate	tatoeba:168393:bunbuku
+こないだ彼女に出会ったとき、両親は元気かと聞かれた。	Hôm trước gặp cô ấy, tôi được hỏi thăm bố mẹ có khỏe không.	intermediate	tatoeba:1107938:bunbuku
+彼は偉大な画家として知られている。	Ông ấy được biết đến là một họa sĩ vĩ đại.	intermediate	tatoeba:110135:KK_kaku_
+義理の父は、実の父より良くしてくれます。	Bố chồng đối xử với tôi tốt hơn cả bố đẻ.	intermediate	tatoeba:11044995:small_snow
+うわさは事実だとわかった。	Hóa ra tin đồn là thật.	intermediate	tatoeba:228075:small_snow
+食事がまずいと気がめいるよね。	Đồ ăn dở thì chán đời thật.	intermediate	tatoeba:145866:bunbuku
+いずれ、そうなるだろうなって思ってたよ。	Tôi đã nghĩ sớm muộn gì cũng thành ra thế.	intermediate	tatoeba:11065589:small_snow
+母に朝食の用意ができているか聞いた。	Tôi hỏi mẹ bữa sáng đã xong chưa.	intermediate	tatoeba:1177433:bunbuku
+川で泳いでいるその人は私の友達です。	Người đang bơi dưới sông là bạn tôi.	intermediate	tatoeba:141399:bunbuku
+彼よりすごいやつがいたとは驚きだ。	Không ngờ lại có người giỏi hơn cả anh ấy.	intermediate	tatoeba:10989287:small_snow
+この部屋用に新しいじゅうたんを買わなきゃいけない。	Tôi phải mua tấm thảm mới cho phòng này.	intermediate	tatoeba:1048282:bunbuku
+空いた時間を有効に使うようにしてごらん。	Hãy thử tận dụng thời gian rảnh cho hiệu quả.	intermediate	tatoeba:10849974:bunbuku
+あなたは考えてることがすぐ顔に出るから、隠し事なんて無理なのよ。	Bạn nghĩ gì là hiện ngay lên mặt, nên chẳng giấu được đâu.	intermediate	tatoeba:957546:bunbuku
+家でごろごろするのをやめて、何かすることを見つけなさい。	Đừng nằm ườn ở nhà nữa, tìm việc gì mà làm đi.	intermediate	tatoeba:187134:bunbuku
+具体的にはわからないけど、あの人が言うから間違いない。	Tôi không biết cụ thể, nhưng người đó đã nói thì chắc chắn đúng.	intermediate	tatoeba:11001632:KK_kaku_
+なんだよその言い方は。	Ăn nói kiểu gì thế.	intermediate	tatoeba:11029760:small_snow
+彼が成功するか否かは、彼の努力次第である。	Anh ấy thành công hay không là tùy vào nỗ lực của anh ấy.	advanced	tatoeba:119892:bunbuku
+家に着くやいなや、彼は床に倒れ込んだ。	Vừa về đến nhà là anh ấy ngã gục xuống sàn.	advanced	tatoeba:187065:tommy__san
+質問をすることは彼のプライドが許さない。	Lòng tự trọng không cho phép anh ấy đặt câu hỏi.	advanced	tatoeba:1177415:bunbuku
+誤った選択は時に取り返しのつかない結果を招くことがある。	Lựa chọn sai lầm đôi khi dẫn đến hậu quả không thể cứu vãn.	advanced	tatoeba:13492170:Gardenia
+記者はひどく狼狽していたので善悪の区別ができなかった。	Phóng viên hoảng loạn đến mức không phân biệt được đúng sai.	advanced	tatoeba:183073:KK_kaku_
+パナマ運河は大西洋と太平洋をつないでいる。	Kênh đào Panama nối Đại Tây Dương với Thái Bình Dương.	advanced	tatoeba:197933:bunbuku
+第二次世界大戦が勃発したのはいつでしょうか？	Chiến tranh thế giới thứ hai bùng nổ khi nào nhỉ?	advanced	tatoeba:10127609:bunbuku
+暴力犯罪の被害に遭ったことはありますか？	Bạn đã từng là nạn nhân của tội phạm bạo lực chưa?	advanced	tatoeba:11667977:bunbuku
+リアクションを大きめにして会話を盛り上げる。	Phản ứng mạnh hơn một chút để cuộc trò chuyện thêm sôi nổi.	advanced	tatoeba:13146823:Gardenia
+若いけれども彼はこれまでに例のないほどの偉大な数学者である。	Tuy còn trẻ nhưng anh ấy là một nhà toán học vĩ đại chưa từng có.	advanced	tatoeba:148859:tommy__san
+書き言葉と話し言葉の違いを意識する。	Ý thức được sự khác nhau giữa văn viết và văn nói.	advanced	tatoeba:13146744:Gardenia
+授業をサボっていたのが先生にばれて、こってり油をしぼられた。	Trốn học bị thầy phát hiện, tôi đã bị mắng một trận nên thân.	advanced	tatoeba:917473:bunbuku
+高台に立つと、心地よい風が吹き抜けていった。	Đứng trên đồi cao, một cơn gió dễ chịu thổi qua.	advanced	tatoeba:13146759:Gardenia
+病人は悲観的になりがちだ。	Người bệnh thường hay bi quan.	advanced	tatoeba:85227:bunbuku
+北海道の大地震は大きな被害をもたらした。	Trận động đất lớn ở Hokkaido đã gây thiệt hại nặng nề.	advanced	tatoeba:82438:small_snow
+英語をうまく使いこなせなくて、もどかしい思いをすることが度々ある。	Nhiều lúc tôi thấy bứt rứt vì không sử dụng thành thạo được tiếng Anh.	advanced	tatoeba:8576626:small_snow
+壁の花になってちゃ駄目よ。	Đừng có đứng nép một góc như thế.	advanced	tatoeba:9584973:bunbuku
+私は彼の葉巻から煙の輪が空中に漂っていくのをじっと見つめていた。	Tôi chăm chú nhìn những vòng khói từ điếu xì gà của ông ấy bay lơ lửng.	advanced	tatoeba:153774:bunbuku
+限られた時間をどう使うかは人生において重要な課題だ。	Sử dụng thời gian có hạn thế nào là một bài toán quan trọng trong đời.	advanced	tatoeba:13492108:Gardenia
+遅かれ早かれ、君は困った立場に追い込まれるだろう。	Sớm muộn gì bạn cũng sẽ bị đẩy vào thế khó.	advanced	tatoeba:3467003:arnab
+火を囲みながら、昔話に花を咲かせるのは、至福のひとときだ。	Quây quần bên bếp lửa ôn chuyện xưa là khoảnh khắc hạnh phúc tột cùng.	advanced	tatoeba:13066381:Gardenia
+言語学者はその方言のことをかなり良く知っている。	Nhà ngôn ngữ học biết khá rõ về phương ngữ đó.	advanced	tatoeba:174721:bunbuku
+あまりにおどおどして返事ができないまま、彼は床を見つめた。	Quá rụt rè không trả lời nổi, anh ấy cứ nhìn chằm chằm xuống sàn.	advanced	tatoeba:230362:bunbuku
+過程を知らずして、口を挟むのは恥ずべき行為です。	Chưa biết quá trình mà đã chen vào là hành vi đáng xấu hổ.	advanced	tatoeba:9665517:small_snow
+忍耐は成功への鍵であるとよく言われている。	Người ta thường nói kiên nhẫn là chìa khóa của thành công.	advanced	tatoeba:122023:bunbuku
+入学式から帰ると、私はランドセルを放り投げた。	Đi dự lễ khai giảng về, tôi quẳng cái cặp đi học.	advanced	tatoeba:11044513:bunbuku
+もう諦めようかと思った時、彼の励ましの言葉に勇気づけられた。	Đúng lúc định bỏ cuộc, tôi được tiếp thêm can đảm nhờ lời động viên của anh ấy.	advanced	tatoeba:13060769:Gardenia
+わが社は新しい化学工場をロシアに建設することを計画している。	Công ty chúng tôi đang lên kế hoạch xây nhà máy hóa chất mới ở Nga.	advanced	tatoeba:192004:KK_kaku_
+彼は話しかけられない限り、決して自分からは口をきかない。	Trừ khi được bắt chuyện, anh ấy không bao giờ tự mở miệng.	advanced	tatoeba:98854:bunbuku
+もし太陽が消滅したら、あらゆる生き物が死ぬだろう。	Nếu Mặt Trời biến mất, mọi sinh vật sẽ chết.	advanced	tatoeba:81140:bunbuku
+ひなたぼっこをしていると、あまりの気持ちよさに、ウトウトしてしまった。	Đang sưởi nắng thì dễ chịu quá, tôi ngủ gật lúc nào không hay.	advanced	tatoeba:197461:bunbuku
+プラスドライバーとマイナスドライバー、どちらですか？	Tua vít bốn cạnh hay tua vít dẹt?	advanced	tatoeba:10674595:small_snow
+窓の外では桜の花びらがひらひらと舞っている。	Ngoài cửa sổ, cánh hoa anh đào bay lả tả.	advanced	tatoeba:13479088:Gardenia
+火星へ旅行できる日も遠くはあるまい。	Ngày có thể du hành lên sao Hỏa chắc không còn xa.	advanced	tatoeba:186651:bunbuku
+その双子はそっくりで、どっちがどっちなのか区別するのはほとんど不可能だ。	Cặp song sinh giống hệt nhau, gần như không thể phân biệt ai là ai.	advanced	tatoeba:1227361:bunbuku
+チームメンバーは道具とユニフォームが支給されます。	Thành viên trong đội được cấp dụng cụ và đồng phục.	advanced	tatoeba:2485563:bunbuku
+二人の考えには微妙な違いがあった。	Suy nghĩ của hai người có sự khác biệt tinh tế.	advanced	tatoeba:123107:arnab
+父方の祖父の米寿のお祝いにマフラーを贈った。	Tôi tặng khăn quàng mừng thọ 88 tuổi của ông nội.	advanced	tatoeba:2239904:tommy_san
+口が裂けてもそのことは口外しません。	Có chết tôi cũng không tiết lộ chuyện đó.	advanced	tatoeba:173953:KK_kaku_
+音楽は気持ちを切り替えるスイッチになる。	Âm nhạc là công tắc giúp chuyển đổi tâm trạng.	advanced	tatoeba:13179913:Gardenia
+スキル向上は個人の成長に直結します。	Nâng cao kỹ năng gắn trực tiếp với sự trưởng thành của cá nhân.	advanced	tatoeba:13479185:Gardenia
+政策について聞かれたところ、その候補者はあいまいな返答しかできなかった。	Khi được hỏi về chính sách, ứng viên đó chỉ trả lời được một cách mập mờ.	advanced	tatoeba:143211:bunbuku
+大変お世話になった先生に、心からのお礼の手紙を書いた。	Tôi đã viết thư cảm ơn chân thành gửi người thầy đã giúp đỡ mình rất nhiều.	advanced	tatoeba:13492036:Gardenia
+手帳に書かれたスケジュール通りにやらないと気がすまない。	Tôi phải làm đúng như lịch ghi trong sổ thì mới yên tâm.	advanced	tatoeba:11001641:KK_kaku_
+幸福には健康が不可欠です。	Sức khỏe là điều không thể thiếu đối với hạnh phúc.	advanced	tatoeba:173648:KK_kaku_
+私は自分の気持ちをどう表してよいか途方に暮れた。	Tôi lúng túng không biết bày tỏ cảm xúc của mình thế nào.	advanced	tatoeba:156264:bunbuku
+歯科医は歯を検査するためにレントゲンを撮ります。	Nha sĩ chụp X-quang để kiểm tra răng.	advanced	tatoeba:1148654:bunbuku
+この時計は祖父から受け継いだもので、私にとって非常に大切な宝物だ。	Chiếc đồng hồ này được ông truyền lại, là báu vật rất quý đối với tôi.	advanced	tatoeba:13070278:Gardenia
+あの狭い部屋を最大限に利用するしかないな。	Đành phải tận dụng tối đa căn phòng chật hẹp đó thôi.	advanced	tatoeba:11317500:bunbuku
+私にはこんな高級レストランで食事をする余裕はない。	Tôi không đủ tiền để ăn ở nhà hàng sang trọng thế này.	advanced	tatoeba:164712:bunbuku
+どんな困難な状況でも、最後まで諦めずに自分自身を信じることが大切だ。	Dù khó khăn đến đâu, điều quan trọng là không bỏ cuộc và tin vào bản thân.	advanced	tatoeba:13066321:Gardenia
+彼らの同僚は海外の支店に転勤になった。	Đồng nghiệp của họ bị điều chuyển ra chi nhánh ở nước ngoài.	advanced	tatoeba:98421:bunbuku
+彼はある程度までは信用出来るが、全面的には信用出来ない。	Anh ta tin được đến một mức nào đó, nhưng không thể tin hoàn toàn.	advanced	tatoeba:114758:wakatyann630
+この難局を乗り切らないといけないんだぞ。	Phải vượt qua được tình thế khó khăn này đấy.	advanced	tatoeba:10656586:bunbuku
+怖そうだけど実はいい人、と思わせるのに失敗してる。	Định tạo cảm giác trông đáng sợ mà thực ra tốt bụng, nhưng không thành.	advanced	tatoeba:11028033:KK_kaku_
+適度な運動をして、体力を維持する。	Vận động vừa phải để duy trì thể lực.	advanced	tatoeba:13065836:Gardenia
+人は自分の選択した結果に責任を持たなければならない。	Con người phải chịu trách nhiệm về kết quả lựa chọn của mình.	advanced	tatoeba:13492202:Gardenia
+一度失われた時間は決して取り戻せないと言っても過言ではない。	Không quá lời khi nói rằng thời gian đã mất thì không bao giờ lấy lại được.	advanced	tatoeba:190301:tommy__san
+袋はとうもろこしではちきれそうだった。	Cái bao đầy ngô như sắp bung ra.	advanced	tatoeba:137890:KK_kaku_
+コンピューターは我々から多くの時間と手間を省いてくれる。	Máy tính giúp chúng ta tiết kiệm rất nhiều thời gian và công sức.	advanced	tatoeba:217253:bunbuku
+毎月の支出を減らす必要があります。	Cần phải giảm chi tiêu hằng tháng.	advanced	tatoeba:10345070:bunbuku
+お客さんの顔と名前が一致しなくて、なかなか覚えられないんだ。	Tôi không khớp được mặt với tên khách nên mãi không nhớ nổi.	advanced	tatoeba:941185:bunbuku
+発展途上国では優れた技術者が不足している。	Các nước đang phát triển đang thiếu kỹ sư giỏi.	advanced	tatoeba:121312:KK_kaku_
+当社はお客さまのご要望にお応えすることを第一に考えております。	Công ty chúng tôi đặt việc đáp ứng yêu cầu của khách hàng lên hàng đầu.	advanced	tatoeba:124031:KK_kaku_
+その理論は私にはちんぷんかんぷんだ。	Lý thuyết đó tôi nghe mà chẳng hiểu mô tê gì.	advanced	tatoeba:206243:bunbuku
+厳しい労働が彼の体にこたえ始めていた。	Công việc nặng nhọc đã bắt đầu làm anh ấy kiệt sức.	advanced	tatoeba:174978:tommy__san
+武器の輸出は禁止されていた。	Việc xuất khẩu vũ khí đã bị cấm.	advanced	tatoeba:2944646:tommy_san
+雨が小降りになってから、私達は車に向って全速力で走った。	Sau khi mưa ngớt, chúng tôi chạy hết tốc lực về phía xe.	advanced	tatoeba:189676:bunbuku
+不幸にも、その大惨事で生き残った乗客はほとんどいなかった。	Không may là trong thảm họa đó hầu như không có hành khách nào sống sót.	advanced	tatoeba:85102:arnab
+無理矢理サインさせられたのなら、その契約は無効ですよ。	Nếu bạn bị ép ký thì hợp đồng đó vô hiệu.	advanced	tatoeba:194886:bunbuku
+担任の先生から将来の進路についてアドバイスを受けた。	Tôi được thầy chủ nhiệm khuyên về hướng đi tương lai.	advanced	tatoeba:13491966:Gardenia
+思想は言葉によって表現される。	Tư tưởng được thể hiện bằng ngôn từ.	advanced	tatoeba:168258:KK_kaku_
+重要書類をシュレッダーにかけました。	Tôi đã cho tài liệu quan trọng vào máy hủy giấy.	advanced	tatoeba:9665659:Sim5634
+かいつまんで話せば、彼は初恋の人と結婚したのだ。	Nói tóm lại, anh ấy đã cưới mối tình đầu.	advanced	tatoeba:226453:bunbuku
+暑さで頭が回らないというのは、単なる言い訳に過ぎません。	Nói nóng quá không nghĩ được gì chỉ là cái cớ thôi.	advanced	tatoeba:11031662:small_snow
+その出来事は今でも私の記憶に生々しく残っている。	Sự việc đó đến giờ vẫn còn in đậm trong ký ức tôi.	advanced	tatoeba:209415:tommy__san
+彼女は婦人解放運動で積極的な役割をした。	Cô ấy đã đóng vai trò tích cực trong phong trào giải phóng phụ nữ.	advanced	tatoeba:86926:bunbuku
+喧嘩をしていた二人の子供は、お互いにしかめっ面をして座っていた。	Hai đứa trẻ vừa cãi nhau ngồi nhăn mặt với nhau.	advanced	tatoeba:175415:ITA
+甘やかすからつけあがるんだ。	Tại được nuông chiều nên mới được đằng chân lân đằng đầu.	advanced	tatoeba:10640436:small_snow
+陸上競技会は大雨のため中止になった。	Đại hội điền kinh bị hủy do mưa lớn.	advanced	tatoeba:206241:KK_kaku_
+その証拠から彼が無実であることが証明された。	Bằng chứng đó đã chứng minh anh ấy vô tội.	advanced	tatoeba:208999:small_snow
+アカウントを乗っ取られたと言い張ってごまかした。	Hắn khăng khăng là tài khoản bị chiếm đoạt để chối cho qua.	advanced	tatoeba:11023246:small_snow
+政府の経済政策について勉強しました。	Tôi đã học về chính sách kinh tế của chính phủ.	advanced	tatoeba:10987899:bunbuku
+われわれは人ごみのなかでその男を見失った。	Chúng tôi mất dấu người đàn ông đó trong đám đông.	advanced	tatoeba:191623:bunbuku
+過度のストレスが原因だったらしい。	Nghe đâu nguyên nhân là do căng thẳng quá mức.	advanced	tatoeba:11045331:KK_kaku_
+他の惑星には生命が存在するのですか。	Trên các hành tinh khác có sự sống không?	advanced	tatoeba:138574:bunbuku
+彼が失業していたせいで、彼らの結婚生活は破綻した。	Vì anh ấy thất nghiệp mà cuộc hôn nhân của họ đổ vỡ.	advanced	tatoeba:3450226:arnab
+これは私が尊敬する作家のサインが入った、世界に一冊しかない貴重な本です。	Đây là cuốn sách quý độc nhất có chữ ký của nhà văn tôi kính trọng.	advanced	tatoeba:13070309:Gardenia
+猛烈な暑さのため、私たちは外で遊ぶことができなかった。	Vì nóng dữ dội nên chúng tôi không ra ngoài chơi được.	advanced	tatoeba:1652608:bunbuku
+厳密に言うと、この文は文法的に正しくない。	Nói một cách chính xác thì câu này không đúng ngữ pháp.	advanced	tatoeba:174972:small_snow
+たいていの日本人は米を主食にしている。	Hầu hết người Nhật lấy gạo làm lương thực chính.	advanced	tatoeba:203926:tommy__san
+その返事は我が意を得たものだった。	Câu trả lời đó đúng ý tôi.	advanced	tatoeba:206824:tommy__san
+スキルを磨くことはキャリアアップにつながります。	Trau dồi kỹ năng giúp thăng tiến trong sự nghiệp.	advanced	tatoeba:13479135:Gardenia
+母は、日が暮れてから私が外出するべきではないと言って譲らない。	Mẹ tôi khăng khăng là tôi không được ra ngoài sau khi trời tối.	advanced	tatoeba:1869125:bunbuku
+世界は石油のかわりの新しいエネルギー源を開発する必要がある。	Thế giới cần phát triển nguồn năng lượng mới thay thế dầu mỏ.	advanced	tatoeba:143409:bunbuku
+実際に使ってみて、この製品の良さを実感した。	Dùng thử rồi tôi mới cảm nhận được sản phẩm này tốt thế nào.	advanced	tatoeba:13066382:Gardenia
+十中八九、彼は議長に選ばれるであろう。	Mười phần thì đến tám chín phần anh ấy sẽ được bầu làm chủ tịch.	advanced	tatoeba:148060:small_snow
+良くも悪くも、あれは一生忘れられない出来事だと思う。	Dù tốt hay xấu, tôi nghĩ đó là chuyện cả đời không quên.	advanced	tatoeba:1207256:bunbuku
+私の主たる関心事はあなたの身の安全なのです。	Mối quan tâm chính của tôi là sự an toàn của bạn.	advanced	tatoeba:163409:arnab
+彼は、どんな困難にも負けない強い意志を持っている。	Anh ấy có ý chí mạnh mẽ, không khuất phục trước bất cứ khó khăn nào.	advanced	tatoeba:13065860:Gardenia
+意を決して海の中に飛び込んだ。	Tôi lấy hết quyết tâm nhảy xuống biển.	advanced	tatoeba:158522:KK_kaku_
+彼は常に時間を守る人として、皆から信頼されている。	Anh ấy được mọi người tin tưởng vì lúc nào cũng đúng giờ.	advanced	tatoeba:13491993:Gardenia
+彼女はジュリエットの役を演じるのに適任だ。	Cô ấy rất hợp để đóng vai Juliet.	advanced	tatoeba:92790:bunbuku
+科学者たちは、目を見張るような発見をした。	Các nhà khoa học đã có những khám phá đáng kinh ngạc.	advanced	tatoeba:12701079:small_snow
+疑いの余地はない。	Không còn gì để nghi ngờ.	advanced	tatoeba:182925:bunbuku
+彼は彼女と結婚できるという希望を捨て切れなかった。	Anh ấy không thể từ bỏ hy vọng cưới được cô ấy.	advanced	tatoeba:101072:bunbuku
+労働者は労働条件に不平をこぼしている。	Người lao động đang phàn nàn về điều kiện làm việc.	advanced	tatoeba:77363:arnab
+これがゴキブリを一掃する唯一の方法だと思います。	Tôi nghĩ đây là cách duy nhất để diệt sạch gián.	advanced	tatoeba:2055080:bunbuku
+新しいノートパソコンが買いたいんだけど、先立つものがなくて。	Tôi muốn mua laptop mới nhưng kẹt nỗi chưa có tiền.	advanced	tatoeba:12346242:small_snow
+あの歌のメロディーが頭から離れない。	Giai điệu bài hát đó cứ văng vẳng trong đầu tôi.	advanced	tatoeba:11001409:KK_kaku_
+私の方ばかり見ていないで、自分の仕事に精をだしなさい。	Đừng cứ nhìn tôi mãi, hãy chăm lo công việc của mình đi.	advanced	tatoeba:162642:KK_kaku_
+家が揺れるのを感じたとたんに、彼は庭に飛び出した。	Vừa cảm thấy nhà rung là anh ấy lao ra sân.	advanced	tatoeba:187138:tommy__san
+知識は力なりというのは私の信念だ。	Tôi tin rằng tri thức là sức mạnh.	advanced	tatoeba:127043:bunbuku
+委員会での彼の影響力は弱まっていった。	Ảnh hưởng của ông ấy trong ủy ban đã yếu dần.	advanced	tatoeba:191117:KK_kaku_
+思いもよらない展開になってきて、ますます面白くなってきたな。	Diễn biến bất ngờ quá, càng lúc càng thú vị rồi đây.	advanced	tatoeba:13060813:Gardenia
+彼らはコンサートホールの最前列に座ってオーケストラを聞いた。	Họ ngồi hàng đầu ở phòng hòa nhạc để nghe dàn nhạc.	advanced	tatoeba:98068:tommy__san
+彼はずっと自分の主義に忠実であった。	Ông ấy luôn trung thành với nguyên tắc của mình.	advanced	tatoeba:10372440:KK_kaku_
+彼女は物理学の研究に一生を捧げた。	Cô ấy đã cống hiến cả đời cho nghiên cứu vật lý.	advanced	tatoeba:86827:tommy__san
+タラのフィッシュケーキには飽き飽きしてんだ。	Tôi ngán món chả cá tuyết lắm rồi.	advanced	tatoeba:9628624:small_snow
+僕は新しい環境に順応するのが遅い。	Tôi thích nghi với môi trường mới rất chậm.	advanced	tatoeba:81840:bunbuku
+そいつは自分のことしか考えていない、自己中心的な人間だ。	Hắn là kẻ ích kỷ, chỉ biết nghĩ cho bản thân.	advanced	tatoeba:13070459:Gardenia
+騒音にかき消されて私の声は人に届かなかった。	Giọng tôi bị tiếng ồn át đi, không đến được tai ai.	advanced	tatoeba:140246:bunbuku
+怪しいったらありゃしない。	Đáng ngờ hết chỗ nói.	advanced	tatoeba:11285951:small_snow
+若い頃って、誰でもろくでもない事をやらかすものよ。	Hồi trẻ thì ai chẳng làm mấy chuyện dại dột.	advanced	tatoeba:10335052:small_snow
+迷子の子が交番でしくしく泣いていた。	Đứa trẻ đi lạc đang khóc thút thít ở đồn cảnh sát.	advanced	tatoeba:80229:small_snow
+彼は努力を重ね、ついに目標としていた大学に合格した。	Sau nhiều nỗ lực, cuối cùng anh ấy đã đỗ trường đại học mục tiêu.	advanced	tatoeba:13070478:Gardenia
+冷たい飲み物を控えて体を冷やさないようにしている。	Tôi hạn chế đồ uống lạnh để không bị nhiễm lạnh cơ thể.	advanced	tatoeba:13179898:Gardenia
+最近、英語のニュース記事を読むことで、語彙力を増やそうと努力している。	Gần đây tôi cố tăng vốn từ bằng cách đọc tin tức tiếng Anh.	advanced	tatoeba:13066166:Gardenia
+私はだまされていたのだという結論に達した。	Tôi đi đến kết luận rằng mình đã bị lừa.	advanced	tatoeba:159544:bunbuku
+古典文学を読むと、その時代の人々の考え方がよくわかる。	Đọc văn học cổ điển sẽ hiểu rõ cách nghĩ của con người thời đó.	advanced	tatoeba:13179908:Gardenia
+初めてお目にかかった時から、随分変わられましたわね。	Từ lần đầu gặp đến giờ, anh đã thay đổi nhiều quá.	advanced	tatoeba:11992256:small_snow
+私は受験勉強に専念するつもりです。	Tôi định tập trung ôn thi.	advanced	tatoeba:156053:bunbuku
+なけなしの金を彼にあげた。	Tôi đã đưa anh ấy số tiền ít ỏi còn lại.	advanced	tatoeba:162319:Kaede
+彼が回復する見込みはあるのだろうか。	Liệu anh ấy có khả năng hồi phục không nhỉ?	advanced	tatoeba:120535:bunbuku
+激しくドアをノックする音で彼は目覚めた。	Tiếng đập cửa dữ dội làm anh ấy tỉnh giấc.	advanced	tatoeba:175965:tommy__san
+エネルギー問題は、私たちの生活に深く関わっている。	Vấn đề năng lượng liên quan sâu sắc đến đời sống chúng ta.	advanced	tatoeba:13066464:Gardenia
+彼はこの広い部屋を独り占めしている。	Anh ấy chiếm trọn căn phòng rộng này một mình.	advanced	tatoeba:113779:bunbuku
+この出来事には疑問が多い。	Vụ việc này có nhiều điểm đáng ngờ.	advanced	tatoeba:11256157:sh5555
+子犬たちは母親にぴったり寄り添っていた。	Đàn chó con nằm nép sát vào mẹ.	advanced	tatoeba:168399:bunbuku
+彼は商用でしばしば日本にやってくる。	Anh ấy thường đến Nhật vì công việc làm ăn.	advanced	tatoeba:115475:bunbuku
+彼は休養するどころか、かえっていつもより仕事に励んだ。	Anh ấy chẳng những không nghỉ ngơi mà còn làm việc hăng hơn mọi khi.	advanced	tatoeba:182622:bunbuku
+購入した本のレシートをくれたまえ。	Đưa cho ta hóa đơn cuốn sách đã mua.	advanced	tatoeba:11455401:small_snow
+直射日光の当たる場所は避けて保管してください。	Vui lòng bảo quản tránh nơi có ánh nắng trực tiếp.	advanced	tatoeba:3055345:tommy_san
+星の輝きは、どこか懐かしい記憶を呼び覚ました。	Ánh sao lấp lánh gợi lại một ký ức thân thương nào đó.	advanced	tatoeba:13146627:Gardenia
+警察官はその事件について調査することを約束した。	Cảnh sát đã hứa sẽ điều tra vụ việc đó.	advanced	tatoeba:176080:bunbuku
+事故の後、彼は夢を諦めざるを得なかったんです。	Sau tai nạn, anh ấy buộc phải từ bỏ ước mơ.	advanced	tatoeba:12003636:small_snow
+事態が手に負えなくなったら、昨日教えた私の番号に電話してきなさい。	Nếu tình hình vượt tầm kiểm soát, hãy gọi số tôi cho hôm qua.	advanced	tatoeba:150787:bunbuku
+ウイスキーには重税が課せられていた。	Rượu whisky bị đánh thuế nặng.	advanced	tatoeba:228341:KK_kaku_
+私は次から次へと面倒なことに巻き込まれる。	Tôi cứ hết chuyện phiền này đến chuyện phiền khác.	advanced	tatoeba:156360:bunbuku
+王はその囚人を解放するように命じた。	Nhà vua ra lệnh thả người tù đó.	advanced	tatoeba:188500:bunbuku
+その患者は午前中に手術を受けたんだ。	Bệnh nhân đó đã được phẫu thuật trong buổi sáng.	advanced	tatoeba:9550148:small_snow
+彼の事業は破産しそうだといううわさだ。	Nghe đồn việc kinh doanh của anh ấy sắp phá sản.	advanced	tatoeba:117145:bunbuku
+全体として国民は政治改革に賛成である。	Nhìn chung người dân tán thành cải cách chính trị.	advanced	tatoeba:140776:bunbuku
+私は何としてでも自分の目的を成し遂げます。	Bằng mọi giá tôi sẽ đạt được mục đích của mình.	advanced	tatoeba:152663:bunbuku
+ゆくゆくは自分の会社を立ち上げようと思っています。	Sau này tôi định thành lập công ty riêng.	advanced	tatoeba:10091760:tommy_san
+彼は短気な性格なので、仕事を長く続けるのは難しいかもしれません。	Anh ấy nóng tính nên có lẽ khó làm một công việc lâu dài.	advanced	tatoeba:13479244:Gardenia
+自由とはたいてい、やりたいことを何でもやることと同一視される。	Tự do thường được đánh đồng với việc muốn làm gì thì làm.	advanced	tatoeba:149707:KK_kaku_
+聞きなれないカタカナでごまかさないでくれ。	Đừng dùng mấy từ ngoại lai lạ tai để lấp liếm.	advanced	tatoeba:11015511:bunbuku
+著者の真意を知るためには、行間を読まなければいけません。	Muốn hiểu ý thật của tác giả thì phải đọc giữa các dòng chữ.	advanced	tatoeba:10793386:bunbuku
+同じことをまたやったら承知しませんよ。	Còn làm thế lần nữa thì tôi không tha đâu.	advanced	tatoeba:123718:KK_kaku_
+先だって彼にあったときには、彼はとても元気だった。	Hôm trước khi tôi gặp, anh ấy rất khỏe.	advanced	tatoeba:141913:bunbuku
+道端の草花を愛でるとき、そこには平和がある。	Khi ngắm cỏ hoa bên đường, ta thấy sự bình yên.	advanced	tatoeba:11256129:sh5555
+言論の自由が制限されている国もある。	Cũng có nước hạn chế tự do ngôn luận.	advanced	tatoeba:174673:bunbuku
+統計によれば世界の人口は増加している。	Theo thống kê, dân số thế giới đang tăng.	advanced	tatoeba:123918:bunbuku
+だぼっとしたジャケットが最新の流行なんだよ。	Áo khoác rộng thùng thình đang là mốt mới nhất đấy.	advanced	tatoeba:10783914:bunbuku
+私たちの先生は、たびたび名簿にある名前を見落とした。	Thầy giáo chúng tôi nhiều lần bỏ sót tên trong danh sách.	advanced	tatoeba:1010606:e4zh1nmcz
+若者たちは祖国を守るために戦った。	Thanh niên đã chiến đấu để bảo vệ tổ quốc.	advanced	tatoeba:148760:tommy__san
+生クリームの代わりに、リコッタやマスカルポーネを使ってもいいよ。	Bạn có thể dùng ricotta hay mascarpone thay cho kem tươi.	advanced	tatoeba:11548187:small_snow
+いまだに疑わしいことが一つある。	Đến giờ vẫn còn một điều đáng ngờ.	advanced	tatoeba:228543:KK_kaku_
+水と魚の関係は、空気と人間の関係に等しい。	Quan hệ giữa nước và cá cũng như giữa không khí và con người.	advanced	tatoeba:143808:bunbuku
+コーヒーとチョコレートって相性抜群よ。	Cà phê và sô-cô-la cực kỳ hợp nhau đấy.	advanced	tatoeba:9524696:small_snow
+台所からゴキブリを駆除しなければならない。	Phải diệt gián trong bếp.	advanced	tatoeba:137839:bunbuku
+その事故で両親を亡くした少女に同情せずにはいられなかった。	Tôi không thể không thương cô bé mất cả bố mẹ trong tai nạn đó.	advanced	tatoeba:209900:KK_kaku_
+数年前までは四六時中仕事のことばかり考えていました。	Cho đến vài năm trước, lúc nào tôi cũng chỉ nghĩ đến công việc.	advanced	tatoeba:3338260:tommy_san
+行方不明の子供を捜索しています。	Chúng tôi đang tìm kiếm đứa trẻ mất tích.	advanced	tatoeba:11643054:small_snow
+道が塞がれても、人は別の道を見つけて進んでいく。	Dù đường bị chặn, con người vẫn tìm ra con đường khác mà đi tiếp.	advanced	tatoeba:13492076:Gardenia
+たとえ、太陽が西から昇ったとしても、彼女は決心を変えないだろう。	Dù mặt trời có mọc đằng tây, cô ấy cũng sẽ không đổi ý.	advanced	tatoeba:203570:arnab
+時がたつにつれ彼女の悲しみは薄れていった。	Thời gian trôi qua, nỗi buồn của cô ấy dần phai nhạt.	advanced	tatoeba:150699:KK_kaku_
+科学は今世紀になって急速な進歩を遂げた。	Khoa học đã tiến bộ nhanh chóng trong thế kỷ này.	advanced	tatoeba:186869:tommy__san
+彼は、私達が彼を侮辱したかのような振る舞いをした。	Anh ấy cư xử như thể chúng tôi đã xúc phạm anh ấy.	advanced	tatoeba:115507:wakatyann630
+ロマンティックなディナーにはうってつけの場所だ。	Đây là nơi lý tưởng cho một bữa tối lãng mạn.	advanced	tatoeba:12382207:YumaSalty
+辞書の見出し語は、アルファベット順に並んでいます。	Các mục từ trong từ điển được xếp theo thứ tự bảng chữ cái.	advanced	tatoeba:12486147:small_snow
+彼らはその旅行者をあたたかく歓迎した。	Họ nồng nhiệt chào đón người lữ khách đó.	advanced	tatoeba:97836:bunbuku
+弁護士と相談した後で、決定をお知らせします。	Sau khi bàn với luật sư, tôi sẽ thông báo quyết định.	advanced	tatoeba:83279:Kaede
+この情景を目にした時、私の目には涙が浮かんでいた。	Khi nhìn thấy cảnh tượng đó, mắt tôi đã ngấn lệ.	advanced	tatoeba:1615329:Meow
+損害は保険でカバーされた。	Thiệt hại đã được bảo hiểm chi trả.	advanced	tatoeba:11362743:bunbuku
+性能のよさに惹かれて、このスマホにしました。	Bị thu hút bởi tính năng tốt, tôi đã chọn chiếc điện thoại này.	advanced	tatoeba:8867377:mochico
+残していたプリンが食べられたことを根に持っている。	Tôi vẫn còn hậm hực vì bánh pudding để dành bị ăn mất.	advanced	tatoeba:11053918:small_snow
+私たちにはチャンスをものにするだけの金銭的余裕がない。	Chúng tôi không đủ tiềm lực tài chính để nắm lấy cơ hội.	advanced	tatoeba:4898349:huizi99
+否が応でも君はそれをしなくてはいけない。	Dù muốn hay không bạn cũng phải làm việc đó.	advanced	tatoeba:1230893:e4zh1nmcz
+ばつが悪くて、彼女の目をまともに見ることなどできなかった。	Ngượng quá nên tôi không thể nhìn thẳng vào mắt cô ấy.	advanced	tatoeba:1137805:bunbuku
+正当な理由なく学校を欠席しないこと。	Không được nghỉ học nếu không có lý do chính đáng.	advanced	tatoeba:11239514:bunbuku
+民主主義国家では、すべての国民が平等な権利を持つ。	Ở quốc gia dân chủ, mọi công dân đều có quyền bình đẳng.	advanced	tatoeba:2461445:tommy_san
+一行は、彼が到着するとまもなく出発した。	Anh ấy đến không lâu thì cả đoàn lên đường.	advanced	tatoeba:190631:bunbuku
+現代の科学技術のおかげで、私たちの生活は快適になった。	Nhờ khoa học kỹ thuật hiện đại, cuộc sống của chúng ta trở nên tiện nghi.	advanced	tatoeba:174850:bunbuku
+老人はしばしば若いころのことを回顧する。	Người già hay hồi tưởng về thời trẻ.	advanced	tatoeba:77286:arnab
+寿退社して、後悔したという人の話をよく聞く。	Tôi hay nghe chuyện người nghỉ việc để lấy chồng rồi hối hận.	advanced	tatoeba:12508875:small_snow
+男の子たちはケイドロをして遊んだ。	Mấy cậu bé chơi trò cảnh sát bắt cướp.	advanced	tatoeba:8613802:small_snow
+常識のある人ならば、このようなことは決してしないだろう。	Người có hiểu biết thì chắc chắn không làm chuyện như thế này.	advanced	tatoeba:146070:tommy__san
+彼は父親の死のショックから立ち直った。	Anh ấy đã vượt qua cú sốc sau cái chết của cha.	advanced	tatoeba:100344:bunbuku
+美しい自然の中で過ごす時間は、心を穏やかにしてくれる。	Thời gian giữa thiên nhiên tươi đẹp làm lòng ta thanh thản.	advanced	tatoeba:13178738:Gardenia
+ビニールハウスでトマトを栽培しています。	Tôi trồng cà chua trong nhà kính.	advanced	tatoeba:197458:KK_kaku_
+彼の記憶力は、年齢と共に衰えています。	Trí nhớ của ông ấy đang giảm dần theo tuổi tác.	advanced	tatoeba:4275511:small_snow
+社会は個人から成り立っている。	Xã hội được hình thành từ các cá nhân.	advanced	tatoeba:185253:tommy__san
+私に言い訳は通用しないぞ。	Với tôi thì viện cớ không ăn thua đâu.	advanced	tatoeba:3360133:arnab
+ジャグリングは実際のところ、その見た目よりはるかに簡単である。	Tung hứng thực ra dễ hơn nhiều so với vẻ ngoài của nó.	advanced	tatoeba:2090944:bunbuku
+最近、運動不足で階段を上るだけで息切れする。	Gần đây do thiếu vận động, chỉ leo cầu thang thôi tôi cũng hụt hơi.	advanced	tatoeba:13055885:Gardenia
+いくつかの点で、前者は後者よりも劣っていると彼は指摘した。	Ông ấy chỉ ra rằng cái trước kém hơn cái sau ở vài điểm.	advanced	tatoeba:229192:arnab
+期末試験の結果は決して満足のいくものではなかった。	Kết quả thi cuối kỳ hoàn toàn không đạt yêu cầu.	advanced	tatoeba:183380:bunbuku
+日ごとに寒さが増しております。	Trời mỗi ngày một lạnh hơn.	advanced	tatoeba:8918874:small_snow
+彼は辞職するだろうという噂がある。	Có tin đồn là anh ấy sẽ từ chức.	advanced	tatoeba:3450218:arnab
+何度も、同じようなやり方で人に嫌がらせするのは止めて欲しい。	Tôi muốn bạn thôi quấy rầy người khác hết lần này đến lần khác theo kiểu đó.	advanced	tatoeba:10075874:small_snow
+静かな部屋に、時計の音だけが響いている。	Trong căn phòng yên ắng chỉ vang lên tiếng đồng hồ.	advanced	tatoeba:13178755:Gardenia
+生命の起源については数多くの学説がある。	Có rất nhiều học thuyết về nguồn gốc sự sống.	advanced	tatoeba:142691:tommy__san
+諺にもある通り、過ぎ去ったことはくよくよしても仕方がない。	Như tục ngữ nói, chuyện đã qua có day dứt cũng vô ích.	advanced	tatoeba:174665:bunbuku
+馬鹿なことをしたと、いまさら後悔していた。	Đến giờ mới hối hận vì đã làm chuyện dại dột.	advanced	tatoeba:11005459:bunbuku
+負けるが勝ち。	Thua mà lại là thắng.	advanced	tatoeba:84282:small_snow
+同社は私の兄が経営している。	Công ty đó do anh trai tôi điều hành.	advanced	tatoeba:123657:bunbuku
+一人は彼女だとして、もう一人はどんな人物なんだろう。	Cứ cho một người là cô ấy, thì người còn lại là người thế nào nhỉ.	advanced	tatoeba:13434020:Gardenia
+大統領は平和を望んでいる。	Tổng thống mong muốn hòa bình.	advanced	tatoeba:137321:tommy__san
+昨日の夜から頭がずきずきするし、気持ち悪いし、もう最悪。	Từ tối qua đầu tôi nhức nhối, lại buồn nôn, tệ hết chỗ nói.	advanced	tatoeba:867793:bunbuku
+アフリカは大陸であるが、グリーンランドはそうではない。	Châu Phi là lục địa, còn Greenland thì không.	advanced	tatoeba:230381:bunbuku
+台風が接近していて、今夜はかなり強い風が吹くと予想されている。	Bão đang đến gần, dự báo đêm nay sẽ có gió khá mạnh.	advanced	tatoeba:13070462:Gardenia
+学んだことを人に説明すると理解が深まる。	Giải thích cho người khác điều mình học giúp hiểu sâu hơn.	advanced	tatoeba:13146643:Gardenia
+昨晩彼はひょっこり私を訪ねてきた。	Tối qua anh ấy bất ngờ ghé thăm tôi.	advanced	tatoeba:169719:bunbuku
+彼は中へ入るのをためらって、ドアの前を行ったり来たりした。	Anh ấy ngần ngại không dám vào, cứ đi qua đi lại trước cửa.	advanced	tatoeba:102170:KK_kaku_
+うまくいけば、それまでに完成させることができるでしょう。	Nếu suôn sẻ thì đến lúc đó có thể hoàn thành.	advanced	tatoeba:11027383:bunbuku
+その湖の美しさはとても言葉では言い表せなかった。	Vẻ đẹp của cái hồ đó thật không lời nào tả xiết.	advanced	tatoeba:210861:bunbuku
+健康にはいくら注意しても注意し過ぎることはない。	Đối với sức khỏe, cẩn thận bao nhiêu cũng không thừa.	advanced	tatoeba:175511:tommy__san
+ネット上の不確かな情報を鵜呑みにしてはいけない。	Không được tin ngay những thông tin chưa kiểm chứng trên mạng.	advanced	tatoeba:2929328:tommy_san
+システム障害の復旧作業は、夜を徹する作業となりました。	Việc khắc phục sự cố hệ thống đã phải làm thâu đêm.	advanced	tatoeba:8492308:small_snow
+うっすらと空が明るんできた。	Bầu trời bắt đầu hửng sáng.	advanced	tatoeba:13178727:Gardenia
+こんなくだらないことに多額の金を支払うとはけしからん。	Trả số tiền lớn cho chuyện vớ vẩn thế này thật không thể chấp nhận.	advanced	tatoeba:217488:KK_kaku_
+女性は男性より長生きする傾向がある。	Phụ nữ có xu hướng sống lâu hơn nam giới.	advanced	tatoeba:147243:bunbuku
+おそらくそれはもっともネックになっている課題の一つだろう。	Có lẽ đó là một trong những vấn đề gây tắc nghẽn nhất.	advanced	tatoeba:6850067:Sonata
+死ぬことより苦痛に耐えることの方がもっと勇気がいる。	Chịu đựng đau khổ cần nhiều can đảm hơn là chết.	advanced	tatoeba:168169:huizi99
+勝利を確信している。	Tôi tin chắc sẽ chiến thắng.	advanced	tatoeba:147158:small_snow
+禁煙するのが早ければ早いほど、そのメリットは大きくなる。	Bỏ thuốc càng sớm thì lợi ích càng lớn.	advanced	tatoeba:179960:KK_kaku_
+かわいそうにその男は、二度と妻にあえない運命だった。	Tội nghiệp, người đàn ông đó định mệnh không bao giờ được gặp lại vợ.	advanced	tatoeba:226103:arnab
+会社での彼の今後の展望はあまり明るくない。	Triển vọng sắp tới của anh ấy ở công ty không sáng sủa lắm.	advanced	tatoeba:185288:KK_kaku_
+締め切りまでにやらないといけないことが山のようにある。	Có cả núi việc phải làm trước hạn chót.	advanced	tatoeba:11570950:small_snow
+老婦人は子供たちに愛情のこもった手を差し伸べた。	Bà cụ dang rộng vòng tay yêu thương với lũ trẻ.	advanced	tatoeba:77250:arnab
+管理職にはマネジメント能力が求められます。	Vị trí quản lý đòi hỏi năng lực điều hành.	advanced	tatoeba:13479272:Gardenia
+人間の価値はその人の財産にあるのではなく、その人の人柄にある。	Giá trị con người không nằm ở tài sản mà ở nhân cách.	advanced	tatoeba:144356:bunbuku
+酸が金属に触れると化学反応が起こる。	Axit tiếp xúc với kim loại thì xảy ra phản ứng hóa học.	advanced	tatoeba:4919674:huizi99
+時代の流れについていくのは容易ではない。	Theo kịp dòng chảy thời đại không hề dễ.	advanced	tatoeba:150406:tommy__san

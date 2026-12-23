@@ -97,3 +97,10 @@ The notices below are those of Pronunciada's NOTICE file, which this use require
 
   The scorer binary contains ONNX Runtime (MIT, (C) Microsoft Corporation) and
   kaldi-native-fbank (Apache-2.0), which bundles KISS FFT (BSD-3-Clause, (C) Mark Borgerding).
+
+practice/lists/ has the phrase lists of the practice game. The lists take sentences from Tatoeba
+(https://tatoeba.org, CC BY 2.0 FR, https://creativecommons.org/licenses/by/2.0/fr/) and from the phrasebooks of
+Wikivoyage (https://www.wikivoyage.org, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/), selected and
+translated into Vietnamese by AI. practice/lists/*.tsv in the source repository give the origin of every sentence
+(for Tatoeba its number and author: https://tatoeba.org/sentences/show/<number>). The phrases from Wikivoyage and
+their translations stay under CC BY-SA 4.0.

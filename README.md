@@ -22,7 +22,7 @@
 
 > **👉 [Open the web app](https://fonospeak.github.io/fono/)**
 >
-> Type or paste text (or drop a `.txt` file), pick a language, and get the Vietnamese-style spelling. Works on phone and desktop. Nothing is uploaded: everything runs locally in your browser.
+> Type or paste text (or drop a `.txt` file), pick a language, and get the Vietnamese-style spelling. Works on phone and desktop. Conversion and scoring run locally in your browser. Your text is sent out only when a browser voice reads it aloud (the browser may send it to make the voice) and when you switch translation on, which is off by default: it then goes to Google, or to Microsoft when Google fails.
 
 Supports 🇬🇧🇺🇸 **English (UK/US)**, 🇫🇷 **French**, 🇩🇪 **German**, 🇪🇸🇲🇽 **Spanish (Spain/Latin America)**, 🇷🇺 **Russian**, 🇮🇹 **Italian**, 🇵🇹🇧🇷 **Portuguese (Portugal/Brazil)**, 🇮🇳 **Hindi** (Devanagari), 🇨🇳 **Mandarin** (Chinese characters or pinyin), 🇯🇵 **Japanese** (kanji, kana or Hepburn), 🇰🇷 **Korean** (Hangul) and raw **IPA** input. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
 
@@ -128,6 +128,18 @@ npm run vendor:assets  # fetch the 18 MB Japanese dictionary, the 13 MB pronunci
 npm run build:guide  # userGuide/phoneme_mapping/*.md + ../vietify decisions -> public/guide/
 npm run lint:guide   # sounds of the decision examples and the corpus that no record covers
 ```
+
+**Phrase lists that come with the site.** Add a file `practice/lists/<name>.tsv` (the site has one list per language: `en.tsv`, `ja.tsv`…) (name of `a-z`, `0-9` and `-`, not starting with `my-`, not `new`), UTF-8, with these lines on top and then one `phrase<TAB>meaning` per line:
+
+```
+#language:en-us
+#title:Câu tiếng Anh hằng ngày
+#source:Fono
+#tags column:3
+How are you today?	Hôm nay bạn thế nào?	beginner useful
+```
+
+`#language:` is a language that can be scored (`en-us`, `en-gb`, `fr`, `de`, `it`, `ru`, `ko`, `es-es`, `es-419`, `pt-br`, `ch`, `ja`); `#source:` is optional and shown on the list page. `#tags column:3` is optional too: the third column holds tags separated by spaces, which learners filter by before a round. The known tags are in `public/js/practice/tags.js` (one level, `beginner`, `intermediate` or `advanced`, and `useful` when it applies); their names are the `tag_…` texts in `public/js/ui/i18n.js`. From Anki: File > Export > Notes in Plain Text (.txt) with "Include HTML and media references" unchecked, add the `#language:` and `#title:` lines on top and save it under the `.tsv` name; the first two text columns are the phrase and the meaning (later ones, such as the Tatoeba sentence number and author, are not shown). Then run `PRONUNCIADA_PYTHON=~/.venvs/pronunciada/bin/python npm run build:targets -- --lists` and commit the `.tsv` together with `public/practice/lists/` (`-- --lists --check` tells whether they differ). The build stops with the file and line of a mistake. The repository and the site are public: add only text you may publish, not sentences copied from a textbook or from someone else's deck.
 
 **The guide.** Each language page is written in Vietnamese in `userGuide/phoneme_mapping/<lang>.md`: one `## FR-103 · title {#fr-103}` section per decision record with a one-line `**Tóm tắt:**` (shown in the hover card). What the build adds from the Python repo: the examples under each section (from the record's `Examples`), the summary table (from the rule tables), and which sounds a record explains (its `Covers:` line, GEN-019). After a decision changes: edit the record (and its `Covers:` line) in `../vietify/decision/`, the section here, then `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
 

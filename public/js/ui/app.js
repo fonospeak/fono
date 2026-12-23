@@ -10,6 +10,8 @@ import { dictionarySize, hasOriginalScript, stripMarks, isLoaded as scriptLoaded
 import { decodeHash, encodeHash } from "./url.js";
 import { DEFAULT_COMPARE_ORDER, DEFAULT_MAIN_ORDER, moveMode, normalizeOrder, normalizeShown, toggleShown } from "./order.js";
 import { interleaveRows } from "./interleave.js";
+import { splitSentences } from "./sentences.js";
+import { canTranslate, translateTexts } from "../translate.js";
 import { DEFAULT_UI_LANGUAGE, LANGUAGE_FLAGS, LANGUAGE_NAMES, MODE_EMOJI, OPTION_LABELS, UI_LANGUAGES, translate } from "./i18n.js";
 import { getLanguage } from "../core/languages.js";
 import { InputError, PhonemizerError } from "../core/errors.js";
@@ -29,6 +31,7 @@ const els = {
   langOptions: $("lang-options"), optionsBox: $("lang-options-box"), optionsSummary: $("lang-options-summary"),
   drop: $("drop"), flags: $("flags"), intro: $("intro"), introTry: $("intro-try"), introClose: $("intro-close"),
   install: $("install"), installHint: $("install-hint"), feedbackFoot: $("feedback-foot"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
+  translate: $("translate"), translateNote: $("translate-note"), translateHint: $("translate-hint"),
   tabs: $("tabs"), tabPractice: $("tab-practice"), tabMap: $("tab-map"),
 };
 
@@ -67,6 +70,9 @@ const state = {
   errorDetail: null, // the technical detail of the status error, shown in the notes box
   ilPlaying: null, // position of the sentence being read with its own button
   tab: "map", // "practice" or "map"
+  translate: store.get("vietify.translate") === "1", // show the meaning under the results
+  meaning: null, // the translation request of the conversion, shared by both views
+  meaningDelay: 0, // how long a new request waits
   ilSelected: new Map(), // sentence number → the part of its source selected in the comparison (kept when a button click drops the selection)
 };
 
@@ -283,6 +289,9 @@ const practice = createPractice(els.tabPractice, {
   languageName: (code) => LANGUAGE_NAMES[state.ui][code],
   modeLabel: (mode) => modeLabel(mode),
   async mapFor(text, language) {
+    if (needsDictionary(language, text) && !scriptLoaded(language) && store.get(DICT_CONSENT) !== "1") {
+      return { dictionary: { mb: await dictionaryMB(), agree: () => store.set(DICT_CONSENT, "1") } };
+    }
     // Chinese and Japanese lessons are written in characters (the scorer reads those); the converter reads their romanization
     const source = (await romanize(text, language, { useDictionary: store.get(DICT_CONSENT) === "1" }))?.text ?? text;
     await ensureEngine(language, source);
@@ -444,8 +453,87 @@ function drawNotes() {
   }
 }
 
+// ---- translation: the meaning under the results, filled in after they are drawn ---------------------
+const TYPING_PAUSE = 1000; // after a conversion made while typing
+
+const meaningTarget = () => (state.ui === "en" ? "en" : "vi");
+const originalText = (source) => source.original ?? source.text;
+
+/** Translation is on and the conversion is a typed text that can be translated into another language. */
+function meaningWanted() {
+  const source = state.lastSource;
+  return state.translate && Boolean(source) && !source.file && source.language.split("-")[0] !== meaningTarget() && canTranslate(source.language, originalText(source));
+}
+
+/** One request for the sentences of a conversion and a target: switching the view asks nothing new. */
+function meaningJob() {
+  const source = state.lastSource;
+  const target = meaningTarget();
+  if (state.meaning?.source === source && state.meaning.target === target) return state.meaning;
+  dropMeaning();
+  const job = { source, target, sentences: splitSentences(originalText(source), source.language) };
+  job.answer = new Promise((resolve, reject) => {
+    job.ask = () => {
+      job.timer = null;
+      translateTexts(job.sentences.map((sentence) => stripMarkers(sentence).trim()), { language: source.language, target }).then(resolve, reject);
+    };
+  });
+  job.answer.catch((error) => console.warn(error));
+  job.timer = setTimeout(job.ask, state.meaningDelay);
+  state.meaning = job;
+  return job;
+}
+
+function dropMeaning() {
+  clearTimeout(state.meaning?.timer);
+  state.meaning = null;
+}
+
+/** A request not sent yet waits again: the user is still typing. */
+function postponeMeaning() {
+  if (!state.meaning?.timer) return;
+  clearTimeout(state.meaning.timer);
+  state.meaning.timer = setTimeout(state.meaning.ask, TYPING_PAUSE);
+}
+
+/** The "Meaning" row; `read(meanings, sentences)` gives its text once the translation is there. */
+function meaningRow(textTag, read) {
+  const job = meaningJob();
+  const row = document.createElement("div");
+  row.className = "line meaning";
+  const out = Object.assign(document.createElement(textTag), { className: "text", lang: job.target, textContent: "…" });
+  row.append(Object.assign(document.createElement("span"), { className: "tag meaning", textContent: t("tag_meaning") }), out);
+  job.answer.then(
+    (meanings) => { out.textContent = read(meanings, job.sentences); },
+    () => { out.textContent = t("translate_failed"); row.classList.add("failed"); },
+  );
+  return row;
+}
+
+/** The translated sentences joined again, with the line breaks and blank lines of the input between them. */
+function joinMeanings(text, sentences, meanings) {
+  const source = text.replace(/\r\n?/g, "\n");
+  let end = 0;
+  return sentences.map((sentence, i) => {
+    const at = source.indexOf(sentence, end);
+    const breaks = source.slice(end, at).split("\n").length - 1;
+    end = at + sentence.length;
+    const gap = i === 0 ? "" : breaks ? "\n".repeat(Math.min(breaks, 2)) : " ";
+    return gap + meanings[i];
+  }).join("");
+}
+
+/** The note about where the text goes, and the hint when only the original script can be translated. */
+function updateTranslateUi() {
+  els.translateNote.hidden = !state.translate;
+  const source = state.lastSource;
+  els.translateHint.hidden = !(state.translate && source && !source.file
+    && (source.language === "ch" || source.language === "ja") && !canTranslate(source.language, originalText(source)));
+}
+
 /** The view switch and the link button show once there is a result. */
 function updateViewSwitch() {
+  updateTranslateUi();
   const has = Boolean(state.lastSource);
   els.viewSwitch.hidden = !has;
   els.viewSwitch.querySelectorAll("button").forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.view === state.view)));
@@ -530,6 +618,8 @@ function renderSingle(single) {
     card.append(row);
   }
   card.insertBefore(ladderStrip(card), card.querySelector(".line:not(.print-only)"));
+  const written = originalText(state.lastSource); // read now: the answer may come after another conversion
+  if (meaningWanted()) card.append(meaningRow("output", (meanings, sentences) => joinMeanings(written, sentences, meanings)));
   const all = [original ?? state.lastSource.text, romanized?.display, values.ipa, values.native, values.close].filter((line) => line != null).join("\n");
   card.append(Object.assign(document.createElement("div"), { className: "card-foot" }));
   const report = Object.assign(document.createElement("a"), {
@@ -644,6 +734,7 @@ function rerenderResults() {
 
 function clearResults() {
   state.lastSource = state.lastSingle = state.lastBatch = state.ilCache = null;
+  dropMeaning();
   els.results.replaceChildren();
   els.results.classList.remove("stale");
   renderNotes({});
@@ -665,11 +756,17 @@ function showError(error) {
 // ---- the Japanese dictionary: asked for before the download ----------------------
 const DICT_CONSENT = "vietify.jaDict";
 
+async function dictionaryMB() {
+  const bytes = await dictionarySize();
+  return bytes ? Math.round(bytes / 1e6) : 18;
+}
+
 /** In place of a result: what the dictionary is, how big, and the button that downloads it (remembered). */
 async function askForDictionary() {
   state.lastSource = state.lastSingle = state.lastBatch = state.ilCache = null;
+  dropMeaning();
   updateViewSwitch();
-  const bytes = await dictionarySize();
+  const mb = await dictionaryMB();
   const box = document.createElement("article");
   box.className = "result dict-ask";
   const download = Object.assign(document.createElement("button"), { type: "button", className: "btn primary", textContent: t("dict_download") });
@@ -678,7 +775,7 @@ async function askForDictionary() {
   later.addEventListener("click", () => { clearResults(); els.text.focus(); });
   box.append(
     Object.assign(document.createElement("h3"), { textContent: t("dict_title") }),
-    Object.assign(document.createElement("p"), { textContent: t("dict_text", { mb: bytes ? Math.round(bytes / 1e6) : 18 }) }),
+    Object.assign(document.createElement("p"), { textContent: t("dict_text", { mb }) }),
     Object.assign(document.createElement("div"), { className: "row-buttons" }),
   );
   box.lastChild.append(download, later);
@@ -694,6 +791,7 @@ let liveTimer = 0;
 
 /** `silent`: a conversion made while typing, with no "working" message and no disabled button. */
 async function convert({ silent = false } = {}) {
+  if (!silent) clearTimeout(liveTimer); // or the text just typed converts again and its meaning waits again
   const run = ++state.convertRun;
   const language = currentLanguage();
   const source = state.file ? state.file.text : els.text.value;
@@ -729,7 +827,9 @@ async function convert({ silent = false } = {}) {
     state.batchLimit = BATCH_PAGE;
     els.results.classList.remove("stale");
     state.errorDetail = null;
+    state.meaningDelay = silent ? TYPING_PAUSE : 0;
     rerenderResults();
+    state.meaningDelay = 0;
     if (!state.lastSource) return;
     if (state.errorDetail) return; // rerenderResults reported an error
     syncHash();
@@ -831,6 +931,7 @@ function renderSentences() {
   };
   const card = document.createElement("article");
   card.className = "result sentences";
+  const translatable = meaningWanted();
   card.append(...rows.map((r, n) => {
     const pair = document.createElement("div");
     pair.className = "pair";
@@ -851,6 +952,8 @@ function renderSentences() {
     } else {
       pair.append(lineEl("src", r.src, null, n), ...visible(state.orderCompare).map((mode) => lineEl(mode, r[mode], r.trace)));
     }
+    // a very long Japanese text has no sentences in its original script, only in rōmaji
+    if (translatable && (romanized || !state.lastSource.original)) pair.append(meaningRow("span", (meanings) => meanings[n]));
     return pair;
   }));
   els.results.replaceChildren(card);
@@ -877,6 +980,7 @@ function selectedSource(range) {
   const probe = document.createRange();
   for (const pair of els.results.querySelectorAll(".pair")) {
     if (!range.intersectsNode(pair)) continue;
+    if (pair.querySelector(".line.meaning")?.contains(range.commonAncestorContainer)) continue; // a selected meaning is not read aloud
     const source = pair.querySelector(".line.src .text");
     let piece = "";
     if (range.intersectsNode(source)) {
@@ -1168,6 +1272,7 @@ els.text.addEventListener("input", () => {
   renderInputHelp();
   if (state.file) return;
   clearTimeout(liveTimer);
+  postponeMeaning();
   const text = els.text.value;
   if (!text.trim()) { clearResults(); return; }
   if (text.length > LIVE_LIMIT) { els.results.classList.toggle("stale", Boolean(state.lastSource)); return; }
@@ -1185,6 +1290,14 @@ els.viewSwitch.addEventListener("click", (event) => {
   state.view = view;
   store.set("vietify.view", view);
   renderModeChips();
+  rerenderResults();
+});
+els.translate.checked = state.translate;
+els.translate.addEventListener("change", () => {
+  state.translate = els.translate.checked;
+  store.set("vietify.translate", state.translate ? "1" : "0");
+  dropMeaning(); // switching it off and on asks again after a failure
+  updateTranslateUi();
   rerenderResults();
 });
 els.copyLink.addEventListener("click", async () => {
