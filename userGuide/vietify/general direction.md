@@ -4,13 +4,13 @@ Last updated: 2026-11-28. Status: implemented for all 8 languages; open points a
 
 ## Brief (owner)
 
-Explain, in Vietnamese and very concisely, how the phonemes of each language map into Vietify's spelling (`userGuide/phoneme_mapping/`, built from `../vietify/decision` and `devDoc/reference`). Two uses: a detailed, not-only-for-developers reference; and a hover on the IPA line of the web page that links each sound to its part of the guide. The hover works between the IPA line and the spelling lines, never the original input (`hier` → `yêc`: hovering the final `ʁ` says how to say it and why `c` approximates it; `moi`: `wa` → `oa` is a matched case).
+Explain, in Vietnamese and very concisely, how the phonemes of each language map into Vietify's spelling (`userGuide/vietify/`, built from `../vietify/decision` and `devDoc/reference`). Two uses: a detailed, not-only-for-developers reference; and a hover on the IPA line of the web page that links each sound to its part of the guide. The hover works between the IPA line and the spelling lines, never the original input (`hier` → `yêc`: hovering the final `ʁ` says how to say it and why `c` approximates it; `moi`: `wa` → `oa` is a matched case).
 
 ## Decisions made (owner, 2026-11-28) and where they live
 
 | Decision | Done as |
 |---|---|
-| Source format: Markdown, built into HTML + a JSON index | `userGuide/phoneme_mapping/*.md` → `tools/build_guide.py` → `public/guide/*.html` + `index.json` (`npm run build:guide`) |
+| Source format: Markdown, built into HTML + a JSON index | `userGuide/vietify/*.md` → `tools/build_guide.py` → `public/guide/*.html` + `index.json` (`npm run build:guide`) |
 | Files: `chung` (how it works) + one page per language; `tieng-viet` (target side) only as a reference page, **never shown in the hover** (no spelling rules in the card) | `chung.md`, `fr en de es ru zh ja ko .md`, `tieng-viet.md` |
 | Page skeleton; adapted sections say "Tiếng Việt không có âm hay cách ghép tương đương." once, then compare the real sound with **several** Vietnamese options | one overview + summary table (generated from the rule tables) + one section per record; the sentence is added by the build to every `xx-1nn` section and card |
 | Anchors and tooltip text: ID anchor `{#fr-103}`; first line `**Tóm tắt:**`; class from the ID; examples | `build_guide.py`: class from `xx-0nn`/`xx-1nn`; examples copied from each record's `Examples` (tested in Python), so the guide cannot show a wrong output |

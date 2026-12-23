@@ -192,7 +192,7 @@ Toàn bộ là các file tĩnh thuần túy: không cần server, không bước
 | `public/espeak/` | eSpeak NG 1.51 dạng WebAssembly cùng dữ liệu theo từng nhóm ngôn ngữ (`wasm/data-groups.json`). Mỗi lần truy cập chỉ tải engine, bảng cơ sở, tiếng Anh và ngôn ngữ đang dùng; không tải gì cho tiếng Trung, Nhật hay Hàn. |
 | `public/vendor/` | Các thư viện chép từ `node_modules` qua `npm run vendor`, đặt trong thư mục kèm số phiên bản (không dùng bundler). |
 | `practice/` | Nguồn các bài học (`lessons/*.json`) và bộ câu (`lists/*.tsv`). |
-| `userGuide/phoneme_mapping/` | Nguồn hướng dẫn (Markdown tiếng Việt, mỗi ngôn ngữ một trang). |
+| `userGuide/vietify/` | Nguồn hướng dẫn (Markdown tiếng Việt, mỗi ngôn ngữ một trang). |
 | `wasm/` | Script build và mã C kết nối cho eSpeak engine. |
 | `tools/` | Các công cụ sinh dữ liệu (bảng luật, tập tham chiếu, dữ liệu đích chấm điểm, hướng dẫn), vendoring, kiểm thử trình duyệt. |
 | `test/` | Kiểm thử độ khớp với bản Python, chuyển âm, hướng dẫn và logic luyện nói. |
@@ -215,7 +215,7 @@ npm run serve          # http://localhost:8080  (cần chạy qua http, không m
 | `npm run test:browser` | Chạy thử giao diện trên headless Chrome (đặt `CHROME_PATH` nếu không tự tìm thấy). |
 | `npm run vendor` | Chép thư viện từ `node_modules` vào `public/vendor/`. |
 | `npm run build:targets` | Tạo lại dữ liệu đích chấm điểm cho bài học và bộ câu (cần gói Python `pronunciada`). |
-| `npm run build:guide` | `userGuide/phoneme_mapping/*.md` + các quyết định từ `../vietify` → `public/guide/`. |
+| `npm run build:guide` | `userGuide/vietify/*.md` + các quyết định từ `../vietify` → `public/guide/`. |
 | `npm run lint:guide` | Liệt kê các âm trong ví dụ quyết định và tập tham chiếu chưa có mục hướng dẫn nào bao phủ. |
 | `npm run build:wasm` | Build lại eSpeak engine (emsdk, autotools, dữ liệu espeak-ng 1.51). |
 | `npm run pack:assets` | Đóng gói các file release để `vendor:assets` tải về. |
@@ -234,7 +234,7 @@ How are you today?	Hôm nay bạn thế nào?	beginner useful
 
 `#language:` là ngôn ngữ hỗ trợ chấm điểm (`en-us`, `en-gb`, `fr`, `de`, `it`, `ru`, `ko`, `es-es`, `es-419`, `pt-br`, `ch`, `ja`); `#source:` không bắt buộc và sẽ hiển thị trên trang bộ câu. `#tags column:3` cũng không bắt buộc: cột thứ ba chứa các thẻ cách nhau bằng dấu cách để người học lọc trước khi luyện. Các thẻ hợp lệ nằm trong `public/js/practice/tags.js` (một cấp độ: `beginner`, `intermediate` hoặc `advanced`, và `useful` khi phù hợp); tên hiển thị là các chuỗi `tag_…` trong `public/js/ui/i18n.js`. Nếu xuất từ Anki: chọn File > Export > Notes in Plain Text (.txt), bỏ chọn "Include HTML and media references", thêm dòng `#language:` và `#title:` lên đầu rồi lưu dưới đuôi `.tsv`; hai cột văn bản đầu là câu và nghĩa (các cột sau như mã câu và tác giả Tatoeba sẽ không hiển thị). Sau đó chạy `PRONUNCIADA_PYTHON=~/.venvs/pronunciada/bin/python npm run build:targets -- --lists` và commit file `.tsv` cùng `public/practice/lists/` (dùng `-- --lists --check` để kiểm tra xem hai bên có khác nhau không). Quá trình build sẽ dừng lại và báo rõ file, dòng bị lỗi. Kho mã và trang web đều công khai: chỉ thêm nội dung bạn có quyền công bố, không chép từ giáo trình hay bộ thẻ của người khác.
 
-**Hướng dẫn.** Mỗi trang ngôn ngữ được viết bằng tiếng Việt trong `userGuide/phoneme_mapping/<lang>.md`: mỗi bản ghi quyết định là một mục `## FR-103 · tiêu đề {#fr-103}` có một dòng `**Tóm tắt:**` (hiển thị trong thẻ giải thích khi di chuột). Phần build tự động bổ sung từ repo Python: ví dụ dưới mỗi mục (lấy từ `Examples` của bản ghi), bảng tóm tắt (lấy từ bảng luật) và các âm mà bản ghi đó giải thích (từ dòng `Covers:`, GEN-019). Sau khi sửa một quyết định: cập nhật bản ghi (và dòng `Covers:`) trong `../vietify/decision/`, sửa mục tương ứng tại đây, rồi chạy `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
+**Hướng dẫn.** Mỗi trang ngôn ngữ được viết bằng tiếng Việt trong `userGuide/vietify/<lang>.md`: mỗi bản ghi quyết định là một mục `## FR-103 · tiêu đề {#fr-103}` có một dòng `**Tóm tắt:**` (hiển thị trong thẻ giải thích khi di chuột). Phần build tự động bổ sung từ repo Python: ví dụ dưới mỗi mục (lấy từ `Examples` của bản ghi), bảng tóm tắt (lấy từ bảng luật) và các âm mà bản ghi đó giải thích (từ dòng `Covers:`, GEN-019). Sau khi sửa một quyết định: cập nhật bản ghi (và dòng `Covers:`) trong `../vietify/decision/`, sửa mục tương ứng tại đây, rồi chạy `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
 
 ---
 

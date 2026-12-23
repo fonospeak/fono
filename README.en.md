@@ -192,7 +192,7 @@ Everything is plain static files: no server, no build step, no framework. The so
 | `public/espeak/` | eSpeak NG 1.51 as WebAssembly and its data, one group per language (`wasm/data-groups.json`). A visit loads the engine, the base tables, English and the language in use, and nothing for Mandarin, Japanese or Korean. |
 | `public/vendor/` | Libraries copied from `node_modules` by `npm run vendor`, in folders named with their version (no bundler). |
 | `practice/` | Sources of the lessons (`lessons/*.json`) and the phrase lists (`lists/*.tsv`). |
-| `userGuide/phoneme_mapping/` | The guide sources (Vietnamese Markdown, one page per language). |
+| `userGuide/vietify/` | The guide sources (Vietnamese Markdown, one page per language). |
 | `userGuide/anglify/` | The guide for English speakers and the rules of their respelling (`npm run build:guide:en`). |
 | `wasm/` | Build script and C glue for the eSpeak engine. |
 | `tools/` | Generators (rule tables, reference corpus, scoring targets, guide), vendoring, browser test. |
@@ -216,7 +216,7 @@ npm run serve          # http://localhost:8080  (needs http, not file://)
 | `npm run test:browser` | Drives the page in headless Chrome (set `CHROME_PATH` if it is not found). |
 | `npm run vendor` | Copies the libraries from `node_modules` to `public/vendor/`. |
 | `npm run build:targets` | Rebuilds the scoring targets of the lessons and phrase lists (needs the Python package `pronunciada`). |
-| `npm run build:guide` | `userGuide/phoneme_mapping/*.md` + `../vietify` decisions → `public/guide/`. |
+| `npm run build:guide` | `userGuide/vietify/*.md` + `../vietify` decisions → `public/guide/`. |
 | `npm run lint:guide` | Lists the sounds of the decision examples and the corpus that no record covers. |
 | `npm run build:wasm` | Rebuilds the eSpeak engine (emsdk, autotools, espeak-ng 1.51 data). |
 | `npm run pack:assets` | Makes the release files that `vendor:assets` downloads. |
@@ -235,7 +235,7 @@ How are you today?	Hôm nay bạn thế nào?	beginner useful
 
 `#language:` is a language that can be scored (`en-us`, `en-gb`, `fr`, `de`, `it`, `ru`, `ko`, `es-es`, `es-419`, `pt-br`, `ch`, `ja`); `#source:` is optional and shown on the list page. `#tags column:3` is optional too: the third column holds tags separated by spaces, which learners filter by before a round. The known tags are in `public/js/practice/tags.js` (one level, `beginner`, `intermediate` or `advanced`, and `useful` when it applies); their names are the `tag_…` texts in `public/js/ui/i18n.js`. From Anki: File > Export > Notes in Plain Text (.txt) with "Include HTML and media references" unchecked, add the `#language:` and `#title:` lines on top and save it under the `.tsv` name; the first two text columns are the phrase and the meaning (later ones, such as the Tatoeba sentence number and author, are not shown). Then run `PRONUNCIADA_PYTHON=~/.venvs/pronunciada/bin/python npm run build:targets -- --lists` and commit the `.tsv` together with `public/practice/lists/` (`-- --lists --check` tells whether they differ). The build stops with the file and line of a mistake. The repository and the site are public: add only text you may publish, not sentences copied from a textbook or from someone else's deck.
 
-**The guide.** Each language page is written in Vietnamese in `userGuide/phoneme_mapping/<lang>.md`: one `## FR-103 · title {#fr-103}` section per decision record with a one-line `**Tóm tắt:**` (shown in the hover card). What the build adds from the Python repo: the examples under each section (from the record's `Examples`), the summary table (from the rule tables), and which sounds a record explains (its `Covers:` line, GEN-019). After a decision changes: edit the record (and its `Covers:` line) in `../vietify/decision/`, the section here, then `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
+**The guide.** Each language page is written in Vietnamese in `userGuide/vietify/<lang>.md`: one `## FR-103 · title {#fr-103}` section per decision record with a one-line `**Tóm tắt:**` (shown in the hover card). What the build adds from the Python repo: the examples under each section (from the record's `Examples`), the summary table (from the rule tables), and which sounds a record explains (its `Covers:` line, GEN-019). After a decision changes: edit the record (and its `Covers:` line) in `../vietify/decision/`, the section here, then `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
 
 ---
 

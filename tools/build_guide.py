@@ -1,4 +1,4 @@
-"""Build the phoneme guide: userGuide/phoneme_mapping/*.md  ->  public/guide/*.html + index.json.
+"""Build the phoneme guide: userGuide/vietify/*.md  ->  public/guide/*.html + index.json.
 
     python tools/build_guide.py [path/to/vietify]
 
@@ -30,7 +30,7 @@ sys.path.insert(0, str(repo / "src"))
 
 from vietify.rules import get_rules  # noqa: E402
 
-SRC = root / "userGuide" / "phoneme_mapping"
+SRC = root / "userGuide" / "vietify"
 OUT = root / "public" / "guide"
 DECISIONS = repo / "decision"
 

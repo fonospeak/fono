@@ -1,4 +1,4 @@
-// Explanations for the units of a trace: which records of the guide (userGuide/phoneme_mapping,
+// Explanations for the units of a trace: which records of the guide (userGuide/vietify,
 // built into public/guide/) say why a piece of IPA is written the way it is.
 //
 // The build (tools/build_guide.py) joins the `Covers:` lines of the decision records with the
