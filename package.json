@@ -16,6 +16,7 @@
     "port:check": "python3 tools/port_check.py",
     "port:copy": "python3 tools/port_check.py --copy",
     "build:guide": "python3 tools/build_guide.py",
+    "build:guide:en": "node tools/build_guide_en.mjs",
     "lint:guide": "node tools/guide_coverage.mjs",
     "test:browser": "node tools/smoke.mjs",
     "og:image": "node tools/og-image.mjs",

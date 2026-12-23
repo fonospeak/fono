@@ -137,6 +137,8 @@ kbd { font: inherit; font-size: 0.75rem; opacity: 0.8; margin-left: 4px; }
 .foot a { color: inherit; }
 
 .ui-lang select { width: auto; padding: 6px 10px; }
+.ask-native { margin-top: 16px; padding-block: 14px; border-radius: 12px; background: var(--accent-soft); }
+.ask-native p { margin: 0 0 10px; }
 
 @media (max-width: 640px) {
   .options { grid-template-columns: 1fr; }

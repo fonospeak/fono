@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spanish · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html" aria-current="page">Spanish</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#aes-001">AES-001 · Consonants English has</a></li><li><a href="#aes-002">AES-002 · th in Spain, s in Latin America</a></li><li><a href="#aes-003">AES-003 · Stress</a></li><li><a href="#aes-101">AES-101 · The j of jamón</a></li><li><a href="#aes-102">AES-102 · Soft b, d, g</a></li><li><a href="#aes-103">AES-103 · r and rr</a></li><li><a href="#aes-104">AES-104 · Five pure vowels</a></li></ul>
+<h1 id="es">Spanish</h1>
+<p>Spanish spelling is very regular, so once you learn a few sounds you can read almost any word. Most of them are close to English. The ones below are where American speakers usually give themselves away, with notes for both Spain and Latin America.</p>
+<h2 id="aes-001">AES-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>p t k</code> have no puff of air, otherwise <code>p b t d k g f s m n l ch y w</code> are close to English.</p>
+<p>Spanish <em>p</em>, <em>t</em> and <em>k</em> come out without the burst of breath you use in English <em>pin</em>, <em>top</em> or <em>cat</em>. You already make this kind of sound after s, in <em>spin</em>, <em>stop</em> and <em>skin</em>: say <em>stop</em>, then drop the s and keep the t the same. For <em>t</em> and <em>d</em>, touch the tip of your tongue to the back of your upper teeth, not the ridge behind them.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Adding a puff of air to <em>p</em>, <em>t</em> and <em>k</em>, so <em>papá</em> and <em>tapa</em> sound heavy and English. <strong>Fix:</strong> Hold a slip of paper at your lips and say <em>papá</em> so it barely moves.</p>
+<h2 id="aes-002">AES-002 · th in Spain, s in Latin America <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> In most of Spain z, ce and ci are the th of <em>thin</em>; in Latin America they are s.</p>
+<p><strong>How to say it:</strong> In most of Spain, put the tip of your tongue lightly between your teeth and blow, as at the start of <em>thin</em>. In Latin America, say a plain s as in <em>see</em>. So <em>gracias</em> is <code>GRAH-thyahss</code> in Spain and <code>GRAH-syahss</code> in Latin America, and either one is correct Spanish.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Buzzing the <em>z</em> as in English <em>zoo</em>, in words like <em>zapato</em> or <em>azul</em>. Spanish <em>z</em> never buzzes like that. <strong>Fix:</strong> Say s (Latin America) or the th of <em>thin</em> (Spain).</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-es"><em class="ex-word">gracias</em> <small>/ɡɾˈaθjas/</small> → Close <code>GRAH-thyahss</code> · Easy <code>GRAH-thyahss</code></li><li data-lang="es-es"><em class="ex-word">cerveza</em> <small>/θeɾβˈeθa/</small> → Close <code>thair-BHEH-thah</code> · Easy <code>thair-BEH-thah</code></li></ul></div>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-419"><em class="ex-word">gracias</em> <small>/ɡɾˈasjas/</small> → Close <code>GRAH-syahss</code> · Easy <code>GRAH-syahss</code></li><li data-lang="es-419"><em class="ex-word">cerveza</em> <small>/seɾβˈesa/</small> → Close <code>sair-BHEH-sah</code> · Easy <code>sair-BEH-sah</code></li></ul></div>
+<h2 id="aes-003">AES-003 · Stress <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> The syllable in capitals carries the stress; the vowels of the others stay full, never a weak <code>uh</code>.</p>
+<p>Make the syllable in capitals a little louder and longer. Give every other vowel its full, clear shape too: <em>teléfono</em> is <code>teh-LEH-foh-noh</code>, with a real <code>oh</code> at the end. Stress can change the meaning: <em>hablo</em> (<code>AH-bloh</code>) is "I speak", while <em>habló</em> (<code>ah-BLOH</code>) is "he or she spoke".</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Turning unstressed vowels into a weak <code>uh</code>, so <em>teléfono</em> sounds like "tuh-LEF-uh-no". <strong>Fix:</strong> Say each syllable slowly with its full vowel, then speed up.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-es"><em class="ex-word">teléfono</em> <small>/telˈefono/</small> → Close <code>teh-LEH-foh-noh</code> · Easy <code>teh-LEH-foh-noh</code></li><li data-lang="es-es"><em class="ex-word">hablo</em> <small>/ˈaβlo/</small> → Close <code>AH-bhloh</code> · Easy <code>AH-bloh</code></li><li data-lang="es-es"><em class="ex-word">habló</em> <small>/aβlˈo/</small> → Close <code>ah-BHLOH</code> · Easy <code>ah-BLOH</code></li></ul></div>
+<h2 id="aes-101">AES-101 · The j of jamón <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A strong h made at the back of the tongue, as in <em>loch</em>. Close writes <code>kh</code>, Easy <code>h</code>, or <code>k</code> at the end of a syllable, where English has no h.</p>
+<p><strong>How to say it:</strong> Raise the back of your tongue close to the soft roof of your mouth, where you make a k, but leave a narrow gap. Push air through it so you hear friction, like the <em>ch</em> in Scottish <em>loch</em>. In many Latin American accents it is much softer, close to an English h, so <em>jamón</em> as <code>hah-MOHN</code> is fine.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>j</em>, or <em>g</em> before e and i, like the j in English <em>jam</em>, as in <em>jamón</em> or <em>gente</em>. <strong>Fix:</strong> Start these with a breathy h: <code>HEN-teh</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-es"><em class="ex-word">jamón</em> <small>/xamˈon/</small> → Close <code>khah-MOHN</code> · Easy <code>hah-MOHN</code></li><li data-lang="es-es"><em class="ex-word">gente</em> <small>/xˈɛnte/</small> → Close <code>KHEN-teh</code> · Easy <code>HEN-teh</code></li><li data-lang="es-es"><em class="ex-word">reloj</em> <small>/relˈox/</small> → Close <code>rreh-LOHKH</code> · Easy <code>reh-LOHK</code></li></ul></div>
+<h2 id="aes-102">AES-102 · Soft b, d, g <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Between vowels b/v, d and g are loose: the lips or tongue come close without shutting. Close writes <code>bh dh gh</code>, Easy <code>b d g</code>.</p>
+<p><strong>How to say it:</strong> Start to say b, d or g, but stop just short of closing, so air keeps flowing. For <em>b</em> and <em>v</em>, bring both lips near each other; your teeth do not touch your lip. For <em>d</em>, rest your tongue tip lightly at your upper teeth, a lot like the th in <em>this</em> but softer, and for <em>g</em> let the back of your tongue come near the roof without sealing it.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Closing hard on the <em>d</em> of <em>nada</em> or the <em>g</em> of <em>lago</em>, or using an English v in <em>uva</em>. <strong>Fix:</strong> Keep the air moving: <em>nada</em> is close to <code>NAH-dhah</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-es"><em class="ex-word">uva</em> <small>/ˈuβa/</small> → Close <code>OO-bhah</code> · Easy <code>OO-bah</code></li><li data-lang="es-es"><em class="ex-word">nada</em> <small>/nˈaða/</small> → Close <code>NAH-dhah</code> · Easy <code>NAH-dah</code></li><li data-lang="es-es"><em class="ex-word">lago</em> <small>/lˈaɣo/</small> → Close <code>LAH-ghoh</code> · Easy <code>LAH-goh</code></li></ul></div>
+<h2 id="aes-103">AES-103 · r and rr <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> One tap of the tongue is <code>r</code> (the tt of American <em>water</em>); the long roll is <code>rr</code> in Close. Easy writes <code>r</code> for both.</p>
+<p><strong>How to say it:</strong> For the single <em>r</em>, flick the tip of your tongue once against the ridge behind your upper teeth, like the quick middle sound in American <em>water</em>. For <em>rr</em>, hold the tongue tip loosely at that spot and blow hard enough that it flutters several times. The long roll is used for <em>rr</em> (<em>perro</em>) and for <em>r</em> at the start of a word (<em>rojo</em>). Easy writes <em>pero</em> and <em>perro</em> the same way, so check Close: <code>PEH-roh</code> and <code>PEH-rroh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Using the English r, with the tongue pulled back and lips rounded, in <em>pero</em>, <em>perro</em> or <em>rojo</em>. <strong>Fix:</strong> Say "pot of" fast, like "potta", and use that tap in <em>para</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-es"><em class="ex-word">pero</em> <small>/pˈeɾo/</small> → Close <code>PEH-roh</code> · Easy <code>PEH-roh</code></li><li data-lang="es-es"><em class="ex-word">perro</em> <small>/pˈero/</small> → Close <code>PEH-rroh</code> · Easy <code>PEH-roh</code></li><li data-lang="es-es"><em class="ex-word">rojo</em> <small>/rˈoxo/</small> → Close <code>RROH-khoh</code> · Easy <code>ROH-hoh</code></li></ul></div>
+<h2 id="aes-104">AES-104 · Five pure vowels <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <code>ah eh ee oh oo</code>: short and steady, with no glide at the end. <code>oh</code> is not the English <em>oh-oo</em>.</p>
+<p><strong>How to say it:</strong> Set your mouth for the vowel and hold it still until the next sound. For <code>eh</code> and <code>oh</code>, do not let your tongue or lips slide toward <em>ee</em> or <em>oo</em> at the end. When two vowels meet, as in <em>Europa</em> or <em>hoy</em>, move quickly from one to the other within one beat.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Gliding at the end of a vowel, so <em>no</em> sounds like English <em>no</em> and <em>sé</em> like <em>say</em>. <strong>Fix:</strong> Cut the vowel short and keep your jaw and lips frozen.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-es"><em class="ex-word">mesa</em> <small>/mˈesa/</small> → Close <code>MEH-sah</code> · Easy <code>MEH-sah</code></li><li data-lang="es-es"><em class="ex-word">noche</em> <small>/nˈotʃe/</small> → Close <code>NOH-cheh</code> · Easy <code>NOH-cheh</code></li><li data-lang="es-es"><em class="ex-word">Europa</em> <small>/eʊɾˈopa/</small> → Close <code>eh-oo-ROH-pah</code> · Easy <code>eh-oo-ROH-pah</code></li></ul></div>
+</main>
+</body>
+</html>

@@ -7,6 +7,7 @@ import { PHRASES_KEY, countsOf, failRate, phraseKey, phrasePassed, pickItems, re
 import { boxText, deleteList, newListId, parseList, readLists, saveList } from "./lists.js";
 import { backupOf, mergeBackup } from "./backup.js";
 import { canTranslate, translateTexts } from "../translate.js";
+import { speaker } from "../ui/speaker.js";
 import { openShipped, shippedLists } from "./shipped.js";
 import { filterItems, hasChosen, readChosen, saveChosen, tagCounts } from "./tags.js";
 
@@ -343,7 +344,7 @@ export function createGame({ host, el, fold, go, panel, targetFor, ownLists }) {
   }
 
   function meaning(vi) {
-    const text = el("span", { lang: "vi", textContent: vi });
+    const text = el("span", { lang: speaker.code, textContent: vi });
     const toggle = button("", () => { store.set(MEANING_KEY, text.hidden ? "1" : "0"); draw(); }, "linkish");
     const draw = () => {
       text.hidden = store.get(MEANING_KEY) !== "1";
@@ -422,7 +423,7 @@ export function createGame({ host, el, fold, go, panel, targetFor, ownLists }) {
         node.disabled = true;
         failed.hidden = true;
         try {
-          const out = await translateTexts(bare.map((item) => item.text), { language: list?.language ?? language, target: "vi" });
+          const out = await translateTexts(bare.map((item) => item.text), { language: list?.language ?? language, target: speaker.code });
           if (changed()) return; // the answer is for a text that is gone
           const meanings = new Map(bare.map((item, i) => [item.text, phraseKey(out[i])]));
           title.value ||= found.slice(0, 60); // the rewritten box has no title line

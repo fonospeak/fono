@@ -14,10 +14,12 @@ import { resolveOptions } from "./options.js";
  * engine (espeak/engine.js) or a function (texts, language) -> IPA strings (a test's own).
  */
 export function makeContext(language, { mode = "close", options = {}, phonemizer = null } = {}) {
+  const { target = "vi", ...userOptions } = options;
   const ctx = {
     language,
     mode,
-    options: resolveOptions(options),
+    target, // whose letters the spelling uses: "vi" (Vietnamese) or "en" (anglify/, English speakers)
+    options: resolveOptions(userOptions),
     uppercaseStress: getLanguage(language).uppercaseStress, // Russian shows the stressed syllable in capitals (RU-108)
     vowelEpenthesis: {}, // { replacement, skipAll, skipLast }: the epenthetic vowel of native mode
     repair: {}, // per-call override of the repair policy {rule id: policy} (GEN-006)

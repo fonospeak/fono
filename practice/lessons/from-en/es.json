@@ -1,0 +1,12 @@
+{
+  "lang": "es-419",
+  "lessons": [
+    {"id": "AES-104", "record": "AES-104", "title": {"vi": "Five pure vowels: mesa, noche", "en": "Five pure vowels: mesa, noche"}, "items": ["mesa", "noche", "uno", "sí", "Mi mamá come una manzana."]},
+    {"id": "AES-003", "record": "AES-003", "title": {"vi": "Stress: hablo, habló", "en": "Stress: hablo, habló"}, "items": ["hablo", "habló", "papá", "teléfono", "Mi papá habló por teléfono."]},
+    {"id": "AES-103", "record": "AES-103", "title": {"vi": "r and rr: pero, perro", "en": "r and rr: pero, perro"}, "items": ["pero", "perro", "caro", "carro", "El perro corre por la tierra."]},
+    {"id": "AES-102", "record": "AES-102", "title": {"vi": "Soft b, d, g: nada, lago", "en": "Soft b, d, g: nada, lago"}, "items": ["nada", "lago", "dedo", "uva", "Mi abuelo bebe agua todo el día."]},
+    {"id": "AES-101", "record": "AES-101", "title": {"vi": "The j sound: jamón, gente", "en": "The j sound: jamón, gente"}, "items": ["jamón", "gente", "rojo", "ojo", "El jefe trajo jugo de naranja."]},
+    {"id": "AES-001", "record": "AES-001", "title": {"vi": "p, t, k with no puff: pato, taco", "en": "p, t, k with no puff: pato, taco"}, "items": ["pato", "taco", "casa", "poco", "Paco toca el piano por la tarde."]},
+    {"id": "AES-002", "record": "AES-002", "title": {"vi": "z, ce, ci: said s in Latin America", "en": "z, ce, ci: said s in Latin America"}, "items": ["zapato", "cinco", "cerveza", "azul", "El zapato azul está en la cocina."]}
+  ]
+}

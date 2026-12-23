@@ -34,6 +34,8 @@
 > **👉 [Mở ứng dụng web](https://fonospeak.github.io/fono/)**
 >
 > Dùng được trên cả điện thoại và máy tính, có thể thêm vào màn hình chính. Giao diện hỗ trợ 🇻🇳 **Tiếng Việt** và **English**.
+>
+> Người nói tiếng Anh có thể chọn "English (US)" khi trang hỏi tiếng mẹ đẻ (hoặc đổi ở cuối trang) để xem cách đọc bằng chữ tiếng Anh, ví dụ *gracias* → `GRAH-syahss`. Hiện có tiếng Tây Ban Nha, Pháp và Anh.
 
 | Ngôn ngữ | 🗺️ Tra âm | 🎙️ Chấm điểm |
 | --- | :---: | :---: |
@@ -179,6 +181,7 @@ Toàn bộ là các file tĩnh thuần túy: không cần server, không bước
 | `public/js/engines/` | Các engine đi từ văn bản đến cách đọc: `base` (IPA, văn bản qua eSpeak), `french`, `russian`, `written` (bính âm, Hepburn, Hangul). |
 | `public/js/inputs/` | `ipa/`, `pinyin/`, `hepburn/`, `hangul/`: bộ phân tích, slot và front end của từng loại đầu vào. |
 | `public/js/rules/` | Bảng luật theo từng chế độ và ngôn ngữ, phần dọn dẹp IPA và các hook; `generated.js` chứa các bảng sinh từ Python. |
+| `public/js/anglify/` | Cách ghi âm bằng chữ tiếng Anh cho người nói tiếng Anh (IPA → `HOR-muzz`). Chỉ có bản JavaScript; các quy tắc nằm trong `userGuide/anglify/`. |
 | `public/js/espeak/` | Wrapper cho eSpeak WASM (chỉ tải dữ liệu từng ngôn ngữ khi cần) và lớp thay thế `phonemizer`. |
 | `public/js/script/` | Bước tiền xử lý cho chữ viết gốc: chữ Hán → bính âm (`opencc-js` cho Phồn thể, `jieba-wasm` để tách từ, `pinyin-pro` để lấy âm đọc), kanji và kana → Hepburn (`kuromoji` chạy trong Web Worker + bảng kana riêng). Thư viện chỉ tải khi dùng lần đầu. |
 | `public/js/practice/` | Tab Luyện câu và Luyện âm: ghi âm, chấm điểm, kết quả, bài học, luyện tập, ôn lại, bộ câu và sao lưu. `text/` chuyển văn bản tự nhập thành chuỗi âm kỳ vọng (chuyển thể từ các text front end Python của Pronunciada). |

@@ -399,6 +399,7 @@ def write_sitemap():
     """public/sitemap.xml: the front page and every guide page of PAGES."""
     today = date.today().isoformat()
     urls = [SITE] + [f"{SITE}guide/{code}.html" for code in PAGES]
+    urls += [f"{SITE}guide/en/{page.name}" for page in sorted((OUT / "en").glob("*.html"))]  # tools/build_guide_en.mjs
     entries = "".join(f"  <url><loc>{url}</loc><lastmod>{today}</lastmod></url>\n" for url in urls)
     (root / "public" / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'

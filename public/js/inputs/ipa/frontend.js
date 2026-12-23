@@ -7,6 +7,7 @@ import { STRESS_SIGN } from "../../rules/stress.js";
 import { parseWithDiagnostics } from "./parser.js";
 import { spellWord } from "../../core/pipeline.js";
 import { warn } from "../../core/context.js";
+import { convertItem as anglify } from "../../anglify/index.js";
 import { addPiece, alignMap, current } from "../../core/trace.js";
 
 const cleanIpaItem = (item) => item.replaceAll("ɝˈ", "əˈɹ").replaceAll("ɝ", "əɹ");
@@ -80,6 +81,8 @@ export function convertIpaItem(item, ctx) {
   let cleaned = cleanIpaItem(item);
   // keep numbers unchanged
   if (/^\p{Nd}+(?:[.,]\p{Nd}+)*$/u.test(cleaned)) return { source: item, vie: item, slots: [], violations: [], unknown: [] };
+
+  if (ctx.target === "en") return anglify(item, ctx);
 
   const stressed = stressedNucleus(cleaned);
   cleaned = cleaned.replaceAll(STRESS_SIGN, "");

@@ -6,6 +6,8 @@
 //   { fr: { title, file, records: { "FR-103": { title, cls, summary, anchor } }, covers: { "onset ʁ": ["FR-103"] } },
 //     chung: { ..., special: { epen: "VI-004", ... } } }
 
+import { speaker } from "./speaker.js";
+
 const GUIDE_OF = {
   "en-us": "en", "en-gb": "en", fr: "fr", de: "de", "es-es": "es", "es-419": "es",
   ru: "ru", ch: "zh", ja: "ja", ko: "ko", it: "it", "pt-pt": "pt", "pt-br": "pt", hi: "hi",
@@ -36,7 +38,7 @@ export function unitKeys(unit) {
 let loading = null;
 
 /** Fetch the guide index once. Resolves to null when it cannot be read (the hover then shows the bare mapping). */
-export function loadGuide(url = "guide/index.json") {
+export function loadGuide(url = speaker.guide) {
   loading ??= fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   return loading;
 }

@@ -15,12 +15,13 @@ import { drillHint, drillsFor } from "./drills.js";
 import { createGame, isGameRoute } from "./game.js";
 import { markOf, syllablesOf, unitProbs } from "./align.js";
 import { guideOf, loadGuide } from "../ui/explain.js";
+import { speaker } from "../ui/speaker.js";
 import { LANGUAGE_FLAGS } from "../ui/i18n.js";
 import { recordHtml } from "../ui/explain-ui.js";
 
 // the prebuilt targets of each language (tools/make_targets.py); en-GB is judged as US English (D7-A),
 // Spain's Spanish as Latin American (Pronunciada's Spanish says s for z and ce, ci)
-const LESSON_FILES = {
+const LESSON_FILES = speaker.lessons ?? {
   "en-us": "practice/en.json", "en-gb": "practice/en.json", fr: "practice/fr.json", de: "practice/de.json",
   "es-419": "practice/es.json", "es-es": "practice/es.json", it: "practice/it.json", "pt-br": "practice/pt.json",
   ru: "practice/ru.json", ko: "practice/ko.json", ch: "practice/zh.json", ja: "practice/ja.json",

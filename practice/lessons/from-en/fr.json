@@ -1,0 +1,14 @@
+{
+  "lang": "fr",
+  "lessons": [
+    {"id": "AFR-101", "record": "AFR-101", "title": {"vi": "The nose vowels: bon, vin, blanc", "en": "The nose vowels: bon, vin, blanc"}, "items": ["bon", "blanc", "vin", "pain", "Un bon vin blanc."]},
+    {"id": "AFR-102", "record": "AFR-102", "title": {"vi": "Linking words: les enfants", "en": "Linking words: les enfants"}, "items": ["les enfants", "un ami", "il est", "nous avons", "Les enfants ont des amis."]},
+    {"id": "AFR-103", "record": "AFR-103", "title": {"vi": "The French r: rue, rouge", "en": "The French r: rue, rouge"}, "items": ["rue", "rouge", "père", "trois", "Ma mère rentre très tard."]},
+    {"id": "AFR-104", "record": "AFR-104", "title": {"vi": "The French u: tu, rue", "en": "The French u: tu, rue"}, "items": ["tu", "rue", "lune", "huit", "Tu as vu la lune ?"]},
+    {"id": "AFR-105", "record": "AFR-105", "title": {"vi": "Rounded eu: deux, sœur", "en": "Rounded eu: deux, sœur"}, "items": ["deux", "bleu", "sœur", "neuf", "Ma sœur a les yeux bleus."]},
+    {"id": "AFR-106", "record": "AFR-106", "title": {"vi": "é, è and e: café, très, le", "en": "é, è and e: café, très, le"}, "items": ["été", "café", "très", "le", "Le bébé préfère le lait."]},
+    {"id": "AFR-107", "record": "AFR-107", "title": {"vi": "Endings with a y sound: travail, fille", "en": "Endings with a y sound: travail, fille"}, "items": ["travail", "soleil", "fille", "feuille", "La fille travaille au soleil."]},
+    {"id": "AFR-108", "record": "AFR-108", "title": {"vi": "Endings with r or l: table, livre", "en": "Endings with r or l: table, livre"}, "items": ["table", "livre", "quatre", "sucre", "Quatre livres sont sur la table."]},
+    {"id": "AFR-109", "record": "AFR-109", "title": {"vi": "The open o: homme, porte", "en": "The open o: homme, porte"}, "items": ["homme", "porte", "pomme", "bonne", "L'homme porte une pomme."]}
+  ]
+}

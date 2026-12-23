@@ -1,0 +1,858 @@
+{
+ "chung": {
+  "title": "How the spelling works",
+  "file": "en/general.html",
+  "records": {
+   "ANG-001": {
+    "title": "ANG-001 · Two spellings: Easy and Close",
+    "cls": "general",
+    "summary": "Easy uses only plain English letters and sounds, as newspapers do. Close keeps the foreign sounds English lacks, with marks such as <code>ü ö kh rh ⁿ</code>.",
+    "anchor": "ang-001"
+   },
+   "ANG-002": {
+    "title": "ANG-002 · Where a word is cut",
+    "cls": "general",
+    "summary": "Hyphens cut a word into syllables. A syllable takes all the consonants English can begin a word with; a short vowel (<code>a e i o u</code>) pulls the next consonant to itself, so it stays short.",
+    "anchor": "ang-002"
+   },
+   "ANG-003": {
+    "title": "ANG-003 · CAPITALS are the stressed syllable",
+    "cls": "general",
+    "summary": "The syllable in capitals is said louder and longer. Words of one syllable have no capitals, and French has none at all.",
+    "anchor": "ang-003"
+   },
+   "ANG-101": {
+    "title": "ANG-101 · eye, y and y…e",
+    "cls": "general",
+    "summary": "The vowel of <em>my</em> is written <code>eye</code> at the start of a syllable, <code>y</code> after a consonant, with a silent <code>e</code> when one consonant follows: <code>eyess</code>, <code>my</code>, <code>tyte</code> (but <code>pryss</code>, where the <code>ss</code> ends the word).",
+    "anchor": "ang-101"
+   },
+   "ANG-102": {
+    "title": "ANG-102 · ss, zz, gh and tch",
+    "cls": "general",
+    "summary": "Doubled letters stop a misreading: final <code>ss</code> is never z, <code>zz</code> is always z, <code>gh</code> is the hard g of <em>get</em>, <code>tch</code> is the ch of <em>church</em>.",
+    "anchor": "ang-102"
+   },
+   "ANG-103": {
+    "title": "ANG-103 · Syllables that look like another word",
+    "cls": "general",
+    "summary": "<code>ow</code> rhymes with <em>cow</em>. Where the eye would read another word (<code>low</code>, <code>row</code>, <code>mow</code>), it is written <code>aow</code>: <em>loud</em> is <code>laowd</code>. In the same way <code>good</code> for <em>gooed</em> becomes <code>goohd</code>.",
+    "anchor": "ang-103"
+   },
+   "ANG-104": {
+    "title": "ANG-104 · A vowel and its r",
+    "cls": "general",
+    "summary": "A vowel and the r after it are written together: <code>ar air eer or oor ur ire our</code>, as in <em>car, hair, deer, for, poor, fur, fire, hour</em>.",
+    "anchor": "ang-104"
+   },
+   "ANG-105": {
+    "title": "ANG-105 · ny",
+    "cls": "general",
+    "summary": "<code>ny</code> is one sound, the middle of <em>canyon</em>, not <code>nee</code>.",
+    "anchor": "ang-105"
+   },
+   "ANG-106": {
+    "title": "ANG-106 · An added uh",
+    "cls": "general",
+    "summary": "This <code>uh</code> is not in the foreign word: Easy adds it where English cannot end a syllable that way (French <em>table</em>: <code>tah-bluh</code>). Say it as lightly as you can.",
+    "anchor": "ang-106"
+   }
+  },
+  "covers": {
+   "nucleus aɪ": [
+    "ANG-101"
+   ],
+   "nucleus aɪɚ": [
+    "ANG-101"
+   ],
+   "nucleus aʊ": [
+    "ANG-103"
+   ],
+   "nucleus aʊɚ": [
+    "ANG-103"
+   ],
+   "onset ɲ": [
+    "ANG-105"
+   ],
+   "coda ɲ": [
+    "ANG-105"
+   ]
+  },
+  "special": {
+   "epen": "ANG-106"
+  }
+ },
+ "fr": {
+  "title": "French",
+  "file": "en/fr.html",
+  "records": {
+   "AFR-001": {
+    "title": "AFR-001 · Consonants English has",
+    "cls": "matched",
+    "summary": "<code>p t k</code> have no puff of air, otherwise <code>p b t d k g f v s z m n l sh zh y w</code> are close to English.",
+    "anchor": "afr-001"
+   },
+   "AFR-002": {
+    "title": "AFR-002 · Vowels close to English",
+    "cls": "matched",
+    "summary": "<code>ah ee oo oh</code> for a, i, ou, au: short, tense and steady, without the glide of English <em>oh</em> and <em>ay</em>.",
+    "anchor": "afr-002"
+   },
+   "AFR-003": {
+    "title": "AFR-003 · No capitals",
+    "cls": "matched",
+    "summary": "French stresses the end of a phrase, not one syllable of each word, so no syllable is in capitals: give each the same weight and lengthen the last one of the phrase.",
+    "anchor": "afr-003"
+   },
+   "AFR-101": {
+    "title": "AFR-101 · Nasal vowels",
+    "cls": "adapted",
+    "summary": "Air goes through the nose and no n is said. Close writes a small <code>ⁿ</code>; Easy writes a full <code>n</code> (<code>m</code> before p, b): <code>ahn</code> (<em>blanc</em>), <code>ohn</code> (<em>bon</em>), <code>an</code> (<em>vin, un</em>).",
+    "anchor": "afr-101",
+    "pitfall_kind": "sound",
+    "pitfall": "Saying a full n after the vowel, so that <em>bon</em> (<code>bohn</code>) sounds like <em>bonne</em> (<code>bawn</code>) and the listener hears another word."
+   },
+   "AFR-102": {
+    "title": "AFR-102 · Linking words",
+    "cls": "adapted",
+    "summary": "A final consonant opens the next word when that begins with a vowel: <em>les enfants</em> is <code>lay zahn-fahn</code>.",
+    "anchor": "afr-102",
+    "pitfall_kind": "letter",
+    "pitfall": "Treating the last letter of <em>les</em> as always silent, so <em>les enfants</em> comes out as <code>lay</code> then <code>ahn-fahn</code>, with a break."
+   },
+   "AFR-103": {
+    "title": "AFR-103 · The French r",
+    "cls": "adapted",
+    "summary": "A soft scrape at the back of the throat, where <em>loch</em> ends, with the tongue tip down. Close writes <code>rh</code>, Easy <code>r</code>.",
+    "anchor": "afr-103",
+    "pitfall_kind": "sound",
+    "pitfall": "Using the American r in <em>rouge</em>, with the tongue pulled back or curled and the lips pushed out."
+   },
+   "AFR-104": {
+    "title": "AFR-104 · u and ui: tu, huit",
+    "cls": "adapted",
+    "summary": "Say <em>ee</em> and round your lips as for <em>oo</em>. Close writes <code>ü</code>, Easy <code>ew</code> (<em>tu</em>: <code>tew</code>). Before a vowel (<em>huit</em>) Easy writes <code>w</code>.",
+    "anchor": "afr-104",
+    "pitfall_kind": "sound",
+    "pitfall": "Saying <em>tu</em> (<code>tew</code>) like English <em>too</em>, which makes it sound like French <em>tout</em>, meaning \"all\"."
+   },
+   "AFR-105": {
+    "title": "AFR-105 · eu: deux, sœur",
+    "cls": "adapted",
+    "summary": "Say <em>ay</em> (or <em>eh</em>) with rounded lips. Close writes <code>ö</code>, Easy <code>uh</code>, and <code>ur</code> before r.",
+    "anchor": "afr-105",
+    "pitfall_kind": "sound",
+    "pitfall": "Saying <em>deux</em> like English <em>do</em>, with the tongue pulled back, so it sounds close to French <em>doux</em>."
+   },
+   "AFR-106": {
+    "title": "AFR-106 · é, è and e",
+    "cls": "adapted",
+    "summary": "é is <code>ay</code> without its glide; è is <code>eh</code> (<code>e</code> before a consonant); the weak e of <em>le</em> is <code>uh</code> (<code>ə</code> in Close).",
+    "anchor": "afr-106",
+    "pitfall_kind": "sound",
+    "pitfall": "Letting <em>café</em> end in the English glide, with the tongue rising toward <em>ee</em> as in <em>say</em>."
+   },
+   "AFR-107": {
+    "title": "AFR-107 · -ail, -eil, -ille",
+    "cls": "adapted",
+    "summary": "<em>travail</em> and <em>soleil</em> end like English <em>my</em> and <em>day</em>. After other vowels the final y sound gets a syllable of its own in Easy: <em>fille</em> is <code>fee-yuh</code>.",
+    "anchor": "afr-107",
+    "pitfall_kind": "letter",
+    "pitfall": "Reading the double l as an English l, so <em>fille</em> sounds like <em>fill</em> and <em>travail</em> ends in an l."
+   },
+   "AFR-108": {
+    "title": "AFR-108 · Endings with r or l: table, livre",
+    "cls": "adapted",
+    "summary": "English cannot end a word in <em>bl</em> or <em>vr</em> without a vowel; Easy adds a light <code>uh</code> (<em>table</em>: <code>tah-bluh</code>), Close does not.",
+    "anchor": "afr-108",
+    "pitfall_kind": "letter",
+    "pitfall": "Reading <em>table</em> like the English word, with <em>tay</em> at the start and a dark <em>ul</em> at the end."
+   },
+   "AFR-109": {
+    "title": "AFR-109 · Open o: homme, porte",
+    "cls": "adapted",
+    "summary": "The o of <em>homme</em> is open, near the vowel of <em>law</em> said short: <code>aw</code>, and <code>or</code> before r. The o of <em>beau</em> is closed: <code>oh</code>.",
+    "anchor": "afr-109",
+    "pitfall_kind": "letter",
+    "pitfall": "Reading <em>homme</em> like English <em>home</em>, with an h and a gliding <em>oh</em>."
+   }
+  },
+  "covers": {
+   "onset p": [
+    "AFR-001"
+   ],
+   "onset b": [
+    "AFR-001"
+   ],
+   "onset t": [
+    "AFR-001"
+   ],
+   "onset d": [
+    "AFR-001"
+   ],
+   "onset k": [
+    "AFR-001"
+   ],
+   "onset ɡ": [
+    "AFR-001"
+   ],
+   "onset f": [
+    "AFR-001"
+   ],
+   "onset v": [
+    "AFR-001"
+   ],
+   "onset s": [
+    "AFR-001"
+   ],
+   "onset z": [
+    "AFR-001"
+   ],
+   "onset m": [
+    "AFR-001"
+   ],
+   "onset n": [
+    "AFR-001"
+   ],
+   "onset l": [
+    "AFR-001"
+   ],
+   "onset ʃ": [
+    "AFR-001"
+   ],
+   "onset ʒ": [
+    "AFR-001"
+   ],
+   "onset j": [
+    "AFR-001"
+   ],
+   "onset w": [
+    "AFR-001"
+   ],
+   "onset tʃ": [
+    "AFR-001"
+   ],
+   "onset dʒ": [
+    "AFR-001"
+   ],
+   "onset h": [
+    "AFR-001"
+   ],
+   "coda p": [
+    "AFR-001"
+   ],
+   "coda b": [
+    "AFR-001"
+   ],
+   "coda t": [
+    "AFR-001"
+   ],
+   "coda d": [
+    "AFR-001"
+   ],
+   "coda k": [
+    "AFR-001"
+   ],
+   "coda ɡ": [
+    "AFR-001"
+   ],
+   "coda f": [
+    "AFR-001"
+   ],
+   "coda v": [
+    "AFR-001"
+   ],
+   "coda s": [
+    "AFR-001"
+   ],
+   "coda z": [
+    "AFR-001"
+   ],
+   "coda m": [
+    "AFR-001"
+   ],
+   "coda n": [
+    "AFR-001"
+   ],
+   "coda ŋ": [
+    "AFR-001"
+   ],
+   "coda l": [
+    "AFR-001"
+   ],
+   "coda ʃ": [
+    "AFR-001"
+   ],
+   "coda ʒ": [
+    "AFR-001"
+   ],
+   "coda j": [
+    "AFR-001"
+   ],
+   "coda tʃ": [
+    "AFR-001"
+   ],
+   "coda dʒ": [
+    "AFR-001"
+   ],
+   "nucleus a": [
+    "AFR-002"
+   ],
+   "nucleus i": [
+    "AFR-002"
+   ],
+   "nucleus u": [
+    "AFR-002"
+   ],
+   "nucleus o": [
+    "AFR-002"
+   ],
+   "nucleus ɑ̃": [
+    "AFR-101"
+   ],
+   "nucleus ɔ̃": [
+    "AFR-101"
+   ],
+   "nucleus ɛ̃": [
+    "AFR-101"
+   ],
+   "nucleus œ̃": [
+    "AFR-101"
+   ],
+   "onset ʁ": [
+    "AFR-103"
+   ],
+   "coda ʁ": [
+    "AFR-103"
+   ],
+   "nucleus y": [
+    "AFR-104"
+   ],
+   "onset ɥ": [
+    "AFR-104"
+   ],
+   "nucleus ø": [
+    "AFR-105"
+   ],
+   "nucleus œ": [
+    "AFR-105"
+   ],
+   "nucleus e": [
+    "AFR-106"
+   ],
+   "nucleus ɛ": [
+    "AFR-106"
+   ],
+   "nucleus ə": [
+    "AFR-106"
+   ],
+   "nucleus aɪ": [
+    "AFR-107"
+   ],
+   "nucleus eɪ": [
+    "AFR-107"
+   ],
+   "nucleus ɔɪ": [
+    "AFR-107"
+   ],
+   "nucleus ɔ": [
+    "AFR-109"
+   ]
+  }
+ },
+ "es": {
+  "title": "Spanish",
+  "file": "en/es.html",
+  "records": {
+   "AES-001": {
+    "title": "AES-001 · Consonants English has",
+    "cls": "matched",
+    "summary": "<code>p t k</code> have no puff of air, otherwise <code>p b t d k g f s m n l ch y w</code> are close to English.",
+    "anchor": "aes-001",
+    "pitfall_kind": "sound",
+    "pitfall": "Adding a puff of air to <em>p</em>, <em>t</em> and <em>k</em>, so <em>papá</em> and <em>tapa</em> sound heavy and English."
+   },
+   "AES-002": {
+    "title": "AES-002 · th in Spain, s in Latin America",
+    "cls": "matched",
+    "summary": "In most of Spain z, ce and ci are the th of <em>thin</em>; in Latin America they are s.",
+    "anchor": "aes-002",
+    "pitfall_kind": "letter",
+    "pitfall": "Buzzing the <em>z</em> as in English <em>zoo</em>, in words like <em>zapato</em> or <em>azul</em>. Spanish <em>z</em> never buzzes like that."
+   },
+   "AES-003": {
+    "title": "AES-003 · Stress",
+    "cls": "matched",
+    "summary": "The syllable in capitals carries the stress; the vowels of the others stay full, never a weak <code>uh</code>.",
+    "anchor": "aes-003",
+    "pitfall_kind": "sound",
+    "pitfall": "Turning unstressed vowels into a weak <code>uh</code>, so <em>teléfono</em> sounds like \"tuh-LEF-uh-no\"."
+   },
+   "AES-101": {
+    "title": "AES-101 · The j of jamón",
+    "cls": "adapted",
+    "summary": "A strong h made at the back of the tongue, as in <em>loch</em>. Close writes <code>kh</code>, Easy <code>h</code>, or <code>k</code> at the end of a syllable, where English has no h.",
+    "anchor": "aes-101",
+    "pitfall_kind": "letter",
+    "pitfall": "Reading <em>j</em>, or <em>g</em> before e and i, like the j in English <em>jam</em>, as in <em>jamón</em> or <em>gente</em>."
+   },
+   "AES-102": {
+    "title": "AES-102 · Soft b, d, g",
+    "cls": "adapted",
+    "summary": "Between vowels b/v, d and g are loose: the lips or tongue come close without shutting. Close writes <code>bh dh gh</code>, Easy <code>b d g</code>.",
+    "anchor": "aes-102",
+    "pitfall_kind": "sound",
+    "pitfall": "Closing hard on the <em>d</em> of <em>nada</em> or the <em>g</em> of <em>lago</em>, or using an English v in <em>uva</em>."
+   },
+   "AES-103": {
+    "title": "AES-103 · r and rr",
+    "cls": "adapted",
+    "summary": "One tap of the tongue is <code>r</code> (the tt of American <em>water</em>); the long roll is <code>rr</code> in Close. Easy writes <code>r</code> for both.",
+    "anchor": "aes-103",
+    "pitfall_kind": "sound",
+    "pitfall": "Using the English r, with the tongue pulled back and lips rounded, in <em>pero</em>, <em>perro</em> or <em>rojo</em>."
+   },
+   "AES-104": {
+    "title": "AES-104 · Five pure vowels",
+    "cls": "adapted",
+    "summary": "<code>ah eh ee oh oo</code>: short and steady, with no glide at the end. <code>oh</code> is not the English <em>oh-oo</em>.",
+    "anchor": "aes-104",
+    "pitfall_kind": "sound",
+    "pitfall": "Gliding at the end of a vowel, so <em>no</em> sounds like English <em>no</em> and <em>sé</em> like <em>say</em>."
+   }
+  },
+  "covers": {
+   "onset p": [
+    "AES-001"
+   ],
+   "onset b": [
+    "AES-001"
+   ],
+   "onset t": [
+    "AES-001"
+   ],
+   "onset d": [
+    "AES-001"
+   ],
+   "onset k": [
+    "AES-001"
+   ],
+   "onset ɡ": [
+    "AES-001"
+   ],
+   "onset f": [
+    "AES-001"
+   ],
+   "onset s": [
+    "AES-001"
+   ],
+   "onset z": [
+    "AES-001"
+   ],
+   "onset m": [
+    "AES-001"
+   ],
+   "onset n": [
+    "AES-001"
+   ],
+   "onset l": [
+    "AES-001"
+   ],
+   "onset tʃ": [
+    "AES-001"
+   ],
+   "onset dʒ": [
+    "AES-001"
+   ],
+   "onset j": [
+    "AES-001"
+   ],
+   "onset w": [
+    "AES-001"
+   ],
+   "onset ʃ": [
+    "AES-001"
+   ],
+   "onset ʒ": [
+    "AES-001"
+   ],
+   "onset v": [
+    "AES-001"
+   ],
+   "onset h": [
+    "AES-001"
+   ],
+   "coda p": [
+    "AES-001"
+   ],
+   "coda b": [
+    "AES-001"
+   ],
+   "coda t": [
+    "AES-001"
+   ],
+   "coda d": [
+    "AES-001"
+   ],
+   "coda k": [
+    "AES-001"
+   ],
+   "coda ɡ": [
+    "AES-001"
+   ],
+   "coda f": [
+    "AES-001"
+   ],
+   "coda s": [
+    "AES-001"
+   ],
+   "coda z": [
+    "AES-001"
+   ],
+   "coda m": [
+    "AES-001"
+   ],
+   "coda n": [
+    "AES-001"
+   ],
+   "coda ŋ": [
+    "AES-001"
+   ],
+   "coda l": [
+    "AES-001"
+   ],
+   "coda tʃ": [
+    "AES-001"
+   ],
+   "coda j": [
+    "AES-001"
+   ],
+   "coda w": [
+    "AES-001"
+   ],
+   "onset θ": [
+    "AES-002"
+   ],
+   "coda θ": [
+    "AES-002"
+   ],
+   "onset x": [
+    "AES-101"
+   ],
+   "coda x": [
+    "AES-101"
+   ],
+   "onset β": [
+    "AES-102"
+   ],
+   "onset ð": [
+    "AES-102"
+   ],
+   "onset ɣ": [
+    "AES-102"
+   ],
+   "coda β": [
+    "AES-102"
+   ],
+   "coda ð": [
+    "AES-102"
+   ],
+   "coda ɣ": [
+    "AES-102"
+   ],
+   "onset ɾ": [
+    "AES-103"
+   ],
+   "onset r": [
+    "AES-103"
+   ],
+   "coda ɾ": [
+    "AES-103"
+   ],
+   "coda r": [
+    "AES-103"
+   ],
+   "nucleus a": [
+    "AES-104"
+   ],
+   "nucleus e": [
+    "AES-104"
+   ],
+   "nucleus i": [
+    "AES-104"
+   ],
+   "nucleus o": [
+    "AES-104"
+   ],
+   "nucleus u": [
+    "AES-104"
+   ],
+   "nucleus aɪ": [
+    "AES-104"
+   ],
+   "nucleus eɪ": [
+    "AES-104"
+   ],
+   "nucleus ɔɪ": [
+    "AES-104"
+   ],
+   "nucleus aʊ": [
+    "AES-104"
+   ],
+   "nucleus oʊ": [
+    "AES-104"
+   ]
+  },
+  "special": {
+   "stress": "AES-003"
+  }
+ },
+ "en": {
+  "title": "English",
+  "file": "en/en.html",
+  "records": {
+   "AEN-001": {
+    "title": "AEN-001 · Consonants written as usual",
+    "cls": "matched",
+    "summary": "<code>p b t d k g f v s z h m n l r w y</code>, and <code>ch j sh zh th ng</code> as in <em>church, judge, she, vision, thin, sing</em>.",
+    "anchor": "aen-001"
+   },
+   "AEN-002": {
+    "title": "AEN-002 · Vowels",
+    "cls": "matched",
+    "summary": "<code>a e i u</code> are the short vowels of <em>bat, bet, bit, but</em>; at the end of a syllable they are <code>eh ih uh</code>. <code>ay ee oh oo aw oy</code> are those of <em>day, see, go, too, law, boy</em>.",
+    "anchor": "aen-002"
+   },
+   "AEN-003": {
+    "title": "AEN-003 · Stress",
+    "cls": "matched",
+    "summary": "Only the main stress is in capitals: <em>pronunciation</em> is <code>pruh-nun-see-AY-shun</code>.",
+    "anchor": "aen-003"
+   },
+   "AEN-101": {
+    "title": "AEN-101 · th and dh",
+    "cls": "adapted",
+    "summary": "The voiced th of <em>this</em> is <code>dh</code> in Close; Easy writes both kinds <code>th</code>.",
+    "anchor": "aen-101"
+   },
+   "AEN-102": {
+    "title": "AEN-102 · The weak vowel: ə, uh, er",
+    "cls": "adapted",
+    "summary": "Close writes the weak vowel of <em>about</em> as <code>ə</code>; Easy writes <code>uh</code> at the end of a syllable and <code>u</code> inside one. With an r: <code>ər</code>, <code>er</code>.",
+    "anchor": "aen-102"
+   },
+   "AEN-103": {
+    "title": "AEN-103 · book and boot",
+    "cls": "adapted",
+    "summary": "Close tells the vowel of <em>book</em> (<code>uu</code>) from that of <em>boot</em> (<code>oo</code>); Easy writes <code>oo</code> for both, or <code>u</code> where <em>full</em> and <em>push</em> have it.",
+    "anchor": "aen-103"
+   },
+   "AEN-104": {
+    "title": "AEN-104 · few, music",
+    "cls": "adapted",
+    "summary": "y + oo after a consonant is <code>ew</code> in Close, <code>yoo</code> in Easy.",
+    "anchor": "aen-104"
+   },
+   "AEN-105": {
+    "title": "AEN-105 · ah in hot and father",
+    "cls": "adapted",
+    "summary": "Most Americans say <em>hot</em> and <em>father</em> with the same vowel, so both are <code>ah</code>. In British English <em>hot</em> has its own vowel, <code>o</code>.",
+    "anchor": "aen-105"
+   },
+   "AEN-106": {
+    "title": "AEN-106 · The American tap: t or d",
+    "cls": "adapted",
+    "summary": "Between vowels Americans say t and d alike (<em>latter, ladder</em>). The spelling follows the written letter.",
+    "anchor": "aen-106"
+   }
+  },
+  "covers": {
+   "onset p": [
+    "AEN-001"
+   ],
+   "onset b": [
+    "AEN-001"
+   ],
+   "onset t": [
+    "AEN-001"
+   ],
+   "onset d": [
+    "AEN-001"
+   ],
+   "onset k": [
+    "AEN-001"
+   ],
+   "onset ɡ": [
+    "AEN-001"
+   ],
+   "onset f": [
+    "AEN-001"
+   ],
+   "onset v": [
+    "AEN-001"
+   ],
+   "onset s": [
+    "AEN-001"
+   ],
+   "onset z": [
+    "AEN-001"
+   ],
+   "onset h": [
+    "AEN-001"
+   ],
+   "onset m": [
+    "AEN-001"
+   ],
+   "onset n": [
+    "AEN-001"
+   ],
+   "onset l": [
+    "AEN-001"
+   ],
+   "onset ɹ": [
+    "AEN-001"
+   ],
+   "onset w": [
+    "AEN-001"
+   ],
+   "onset j": [
+    "AEN-001"
+   ],
+   "onset tʃ": [
+    "AEN-001"
+   ],
+   "onset dʒ": [
+    "AEN-001"
+   ],
+   "onset ʃ": [
+    "AEN-001"
+   ],
+   "onset ʒ": [
+    "AEN-001"
+   ],
+   "onset θ": [
+    "AEN-001"
+   ],
+   "coda p": [
+    "AEN-001"
+   ],
+   "coda b": [
+    "AEN-001"
+   ],
+   "coda t": [
+    "AEN-001"
+   ],
+   "coda d": [
+    "AEN-001"
+   ],
+   "coda k": [
+    "AEN-001"
+   ],
+   "coda ɡ": [
+    "AEN-001"
+   ],
+   "coda f": [
+    "AEN-001"
+   ],
+   "coda v": [
+    "AEN-001"
+   ],
+   "coda s": [
+    "AEN-001"
+   ],
+   "coda z": [
+    "AEN-001"
+   ],
+   "coda m": [
+    "AEN-001"
+   ],
+   "coda n": [
+    "AEN-001"
+   ],
+   "coda ŋ": [
+    "AEN-001"
+   ],
+   "coda l": [
+    "AEN-001"
+   ],
+   "coda ɹ": [
+    "AEN-001"
+   ],
+   "coda tʃ": [
+    "AEN-001"
+   ],
+   "coda dʒ": [
+    "AEN-001"
+   ],
+   "coda ʃ": [
+    "AEN-001"
+   ],
+   "coda ʒ": [
+    "AEN-001"
+   ],
+   "coda θ": [
+    "AEN-001"
+   ],
+   "nucleus æ": [
+    "AEN-002"
+   ],
+   "nucleus ɛ": [
+    "AEN-002"
+   ],
+   "nucleus ɪ": [
+    "AEN-002"
+   ],
+   "nucleus ʌ": [
+    "AEN-002"
+   ],
+   "nucleus eɪ": [
+    "AEN-002"
+   ],
+   "nucleus i": [
+    "AEN-002"
+   ],
+   "nucleus oʊ": [
+    "AEN-002"
+   ],
+   "nucleus u": [
+    "AEN-002"
+   ],
+   "nucleus ɔ": [
+    "AEN-002"
+   ],
+   "nucleus ɔɪ": [
+    "AEN-002"
+   ],
+   "nucleus ɔɪɚ": [
+    "AEN-002"
+   ],
+   "nucleus ɒ": [
+    "AEN-002"
+   ],
+   "nucleus ɝ": [
+    "AEN-002"
+   ],
+   "onset ð": [
+    "AEN-101"
+   ],
+   "coda ð": [
+    "AEN-101"
+   ],
+   "nucleus ə": [
+    "AEN-102"
+   ],
+   "nucleus ɚ": [
+    "AEN-102"
+   ],
+   "nucleus ʊ": [
+    "AEN-103"
+   ],
+   "nucleus ɑ": [
+    "AEN-105"
+   ]
+  },
+  "special": {
+   "stress": "AEN-003"
+  }
+ }
+}

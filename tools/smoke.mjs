@@ -1360,6 +1360,52 @@ await scenario("the service worker registers", async (page) => {
   await page.waitForFunction(async () => Boolean(await navigator.serviceWorker.getRegistration()));
 });
 
+const asEnglishSpeaker = (page) => page.evaluateOnNewDocument(() => localStorage.setItem("vietify.native", "en"));
+
+await scenario("native language: asked on a first visit only, Vietnamese keeps the page", async (page) => {
+  assert.equal(await page.$eval("#ask-native", (el) => el.hidden), false);
+  await page.click('#ask-native [data-native="vi"]');
+  assert.equal(await page.$eval("#ask-native", (el) => el.hidden), true);
+  await page.reload();
+  assert.equal(await page.$eval("#ask-native", (el) => el.hidden), true);
+  assert.equal(await text(page, "#guide-open"), vi("guide"));
+}, base, { firstVisit: true });
+
+await scenario("native language: a returning visitor is not asked", async (page) => {
+  assert.equal(await page.$eval("#ask-native", (el) => el.hidden), true);
+  assert.equal(await page.$eval("#native-language", (el) => el.value), "vi");
+});
+
+await scenario("native language: English loads the page for English speakers", async (page) => {
+  await Promise.all([page.waitForNavigation(), page.click('#ask-native [data-native="en"]')]);
+  await page.waitForFunction(() => document.getElementById("status")?.textContent);
+  assert.equal(await text(page, "#guide-open"), en("guide"));
+  assert.equal(await page.$eval("#language", (el) => el.value), "es-419");
+  assert.equal(await count(page, "#language option"), 5);
+  await page.waitForSelector(".pr-hero h2");
+  assert.equal(await text(page, ".pr-hero h2"), "Spanish phrases");
+}, base, { firstVisit: true });
+
+await scenario("English speaker: respelling, hover card with the English guide, link without the target", async (page) => {
+  await setLanguage(page, "fr");
+  await typeText(page, "Tu veux du pain ?");
+  await rows(page);
+  assert.equal(await text(page, "#results .line.native output"), "tew vuh dew pan ?");
+  await page.hover("#results .line.ipa .u:nth-of-type(2)");
+  await page.waitForFunction(() => /AFR-104/u.test(document.querySelector(".tip")?.textContent ?? ""));
+  assert.ok(!(await page.evaluate(() => location.hash)).includes("target"));
+}, base, { before: asEnglishSpeaker });
+
+await scenario("English speaker: the sound lessons are English", async (page) => {
+  await page.waitForSelector(".pr-lesson");
+  assert.match(await page.evaluate(() => document.body.innerText), /The nose vowels/u);
+}, `${base}#luyen=fr`, { before: asEnglishSpeaker });
+
+await scenario("English speaker: phrase meanings are English", async (page) => {
+  await page.waitForFunction(() => /Bonjour\.Hello\./u.test(document.body.textContent));
+  assert.doesNotMatch(await page.evaluate(() => { document.querySelector("footer").remove(); return document.body.innerText; }), /[ạảấầẩậắằặẹẻẽếềểệỉịọỏốồổộớờởợụủứừửựỳỵỷỹ]/u);
+}, `${base}#luyen=fr/@fr`, { before: asEnglishSpeaker });
+
 await browser.close();
 server.close();
 if (!results.length) console.log(`\nno scenario matches SMOKE_SHARD=${process.env.SMOKE_SHARD ?? ""} SMOKE_ONLY=${process.env.SMOKE_ONLY ?? ""}`);

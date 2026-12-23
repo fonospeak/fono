@@ -7,6 +7,7 @@
 // - `planLiaisons`: find the real liaisons, by comparing every word said alone with the same word in
 //   context (eSpeak gives *deux* `dø` alone but `døz` before *amis*).
 
+import { cleanIpa as anglifyIpa } from "../anglify/index.js";
 import { INVENTORY } from "../rules/generated.js";
 import { cleanIpa } from "../rules/index.js";
 import { languageOf, warn, withLanguage } from "../core/context.js";
@@ -120,6 +121,8 @@ export class FrenchEngine extends EspeakEngine {
   separateWords = false;
 
   normalize(pronunciation, ctx) {
+    // an r next to p t k is devoiced to be written `kh`: Vietnamese letters only (FR-103)
+    if (ctx.target === "en") return normalize(pronunciation, { ...ctx.options, "fr.r": "plain" }, anglifyIpa);
     return normalize(pronunciation, ctx.options);
   }
 

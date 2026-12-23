@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>French · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html" aria-current="page">French</a> <a href="es.html">Spanish</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#afr-001">AFR-001 · Consonants English has</a></li><li><a href="#afr-002">AFR-002 · Vowels close to English</a></li><li><a href="#afr-003">AFR-003 · No capitals</a></li><li><a href="#afr-101">AFR-101 · Nasal vowels</a></li><li><a href="#afr-102">AFR-102 · Linking words</a></li><li><a href="#afr-103">AFR-103 · The French r</a></li><li><a href="#afr-104">AFR-104 · u and ui: tu, huit</a></li><li><a href="#afr-105">AFR-105 · eu: deux, sœur</a></li><li><a href="#afr-106">AFR-106 · é, è and e</a></li><li><a href="#afr-107">AFR-107 · -ail, -eil, -ille</a></li><li><a href="#afr-108">AFR-108 · Endings with r or l: table, livre</a></li><li><a href="#afr-109">AFR-109 · Open o: homme, porte</a></li></ul>
+<h1 id="fr">French</h1>
+<p>Most French consonants will feel familiar. The work is in the vowels, the nasal sounds, the r, and the way words join together. Read the respellings in an even rhythm, then listen and copy what you hear.</p>
+<h2 id="afr-001">AFR-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>p t k</code> have no puff of air, otherwise <code>p b t d k g f v s z m n l sh zh y w</code> are close to English.</p>
+<p>To lose the puff of air on <code>p t k</code>, say <em>spin</em>, <em>stop</em>, <em>skin</em>, then drop the s and keep the same crisp consonant. A hand in front of your lips should feel almost nothing.</p>
+<h2 id="afr-002">AFR-002 · Vowels close to English <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ah ee oo oh</code> for a, i, ou, au: short, tense and steady, without the glide of English <em>oh</em> and <em>ay</em>.</p>
+<p>Set your mouth for the vowel before you start, and do not let your lips or tongue move until it ends.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">mardi</em> <small>/maʁdi/</small> → Close <code>marh-dee</code> · Easy <code>mar-dee</code></li><li data-lang="fr"><em class="ex-word">vous</em> <small>/vu/</small> → Close <code>voo</code> · Easy <code>voo</code></li><li data-lang="fr"><em class="ex-word">beau</em> <small>/bo/</small> → Close <code>boh</code> · Easy <code>boh</code></li></ul></div>
+<h2 id="afr-003">AFR-003 · No capitals <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> French stresses the end of a phrase, not one syllable of each word, so no syllable is in capitals: give each the same weight and lengthen the last one of the phrase.</p>
+<p>English speakers tend to punch one syllable and blur the others. Keep every vowel clear, as in <code>ew-nee-vair-see-tay</code> (<em>université</em>).</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">université</em> <small>/ynivɛʁsite/</small> → Close <code>ü-nee-vairh-see-tay</code> · Easy <code>ew-nee-vair-see-tay</code></li><li data-lang="fr"><em class="ex-word">Bonjour tout le monde.</em> <small>/bɔ̃ʒuʁ tulmɔ̃d./</small> → Close <code>bohⁿ-zhoorh tool-mohⁿd.</code> · Easy <code>bohn-zhoor tool-mohnd.</code></li></ul></div>
+<h2 id="afr-101">AFR-101 · Nasal vowels <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Air goes through the nose and no n is said. Close writes a small <code>ⁿ</code>; Easy writes a full <code>n</code> (<code>m</code> before p, b): <code>ahn</code> (<em>blanc</em>), <code>ohn</code> (<em>bon</em>), <code>an</code> (<em>vin, un</em>).</p>
+<p><strong>How to say it:</strong> Lower the soft part at the back of your roof of the mouth so air flows through your nose and mouth together, as in the vowel of <em>song</em>. Hold the vowel and stop before your tongue touches anything: no <em>n</em> and no <em>ng</em> at the end.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Saying a full n after the vowel, so that <em>bon</em> (<code>bohn</code>) sounds like <em>bonne</em> (<code>bawn</code>) and the listener hears another word. <strong>Fix:</strong> Hold <em>bon</em> with your tongue tip resting low, behind your bottom teeth.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">blanc</em> <small>/blɑ̃/</small> → Close <code>blahⁿ</code> · Easy <code>blahn</code></li><li data-lang="fr"><em class="ex-word">bon</em> <small>/bɔ̃/</small> → Close <code>bohⁿ</code> · Easy <code>bohn</code></li><li data-lang="fr"><em class="ex-word">vin</em> <small>/vɛ̃/</small> → Close <code>vaⁿ</code> · Easy <code>van</code></li><li data-lang="fr"><em class="ex-word">chambre</em> <small>/ʃɑ̃bʁ/</small> → Close <code>shahⁿbrh</code> · Easy <code>shahm-bruh</code></li></ul></div>
+<h2 id="afr-102">AFR-102 · Linking words <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A final consonant opens the next word when that begins with a vowel: <em>les enfants</em> is <code>lay zahn-fahn</code>.</p>
+<p><strong>How to say it:</strong> Do not pause between the two words. Move the final consonant to the front of the next word and say <em>les enfants</em> as <code>lay zahn-fahn</code>; an s or x sounds like <em>z</em> here.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Treating the last letter of <em>les</em> as always silent, so <em>les enfants</em> comes out as <code>lay</code> then <code>ahn-fahn</code>, with a break. <strong>Fix:</strong> Practice the second word with the z attached: <code>zahn-fahn</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">les enfants</em> <small>/lez ɑ̃fɑ̃/</small> → Close <code>lay zahⁿ-fahⁿ</code> · Easy <code>lay zahn-fahn</code></li><li data-lang="fr"><em class="ex-word">un ami</em> <small>/œ̃n ami/</small> → Close <code>aⁿ nah-mee</code> · Easy <code>an nah-mee</code></li><li data-lang="fr"><em class="ex-word">il est</em> <small>/il ɛ/</small> → Close <code>ee leh</code> · Easy <code>ee leh</code></li></ul></div>
+<h2 id="afr-103">AFR-103 · The French r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A soft scrape at the back of the throat, where <em>loch</em> ends, with the tongue tip down. Close writes <code>rh</code>, Easy <code>r</code>.</p>
+<p><strong>How to say it:</strong> Rest your tongue tip behind your bottom teeth and raise the back of your tongue toward the soft back of the roof of your mouth. Let air pass through the narrow gap with a light, gentle scrape, much softer than clearing your throat.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Using the American r in <em>rouge</em>, with the tongue pulled back or curled and the lips pushed out. <strong>Fix:</strong> Pin your tongue tip to your bottom teeth and say <em>ah-rah</em> from the throat.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">rouge</em> <small>/ʁuʒ/</small> → Close <code>rhoozh</code> · Easy <code>roozh</code></li><li data-lang="fr"><em class="ex-word">trois</em> <small>/tʁwa/</small> → Close <code>trhwah</code> · Easy <code>trwah</code></li><li data-lang="fr"><em class="ex-word">père</em> <small>/pɛʁ/</small> → Close <code>pairh</code> · Easy <code>pair</code></li></ul></div>
+<h2 id="afr-104">AFR-104 · u and ui: tu, huit <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Say <em>ee</em> and round your lips as for <em>oo</em>. Close writes <code>ü</code>, Easy <code>ew</code> (<em>tu</em>: <code>tew</code>). Before a vowel (<em>huit</em>) Easy writes <code>w</code>.</p>
+<p><strong>How to say it:</strong> Say a long <em>ee</em> and keep your tongue exactly there, high and forward. Now round your lips tightly, as if to whistle. In <em>huit</em>, make that sound very quickly and slide straight into <em>ee</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Saying <em>tu</em> (<code>tew</code>) like English <em>too</em>, which makes it sound like French <em>tout</em>, meaning "all". <strong>Fix:</strong> Say <em>ee</em>, round your lips, and do not let your tongue slide back.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">tu</em> <small>/ty/</small> → Close <code>tü</code> · Easy <code>tew</code></li><li data-lang="fr"><em class="ex-word">rue</em> <small>/ʁy/</small> → Close <code>rhü</code> · Easy <code>rew</code></li><li data-lang="fr"><em class="ex-word">huit</em> <small>/yit/</small> → Close <code>üeet</code> · Easy <code>weet</code></li></ul></div>
+<h2 id="afr-105">AFR-105 · eu: deux, sœur <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Say <em>ay</em> (or <em>eh</em>) with rounded lips. Close writes <code>ö</code>, Easy <code>uh</code>, and <code>ur</code> before r.</p>
+<p><strong>How to say it:</strong> Say <em>ay</em> without the glide, then round your lips while your tongue stays put: that is <em>deux</em>. For <em>sœur</em> and <em>neuf</em>, start from <em>eh</em> instead, with the mouth a little more open and the lips rounded.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Saying <em>deux</em> like English <em>do</em>, with the tongue pulled back, so it sounds close to French <em>doux</em>. <strong>Fix:</strong> Keep the tongue tip against your bottom teeth and only round your lips.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">deux</em> <small>/dø/</small> → Close <code>dö</code> · Easy <code>duh</code></li><li data-lang="fr"><em class="ex-word">neuf</em> <small>/nœf/</small> → Close <code>nöf</code> · Easy <code>nuf</code></li><li data-lang="fr"><em class="ex-word">sœur</em> <small>/sœʁ/</small> → Close <code>sörh</code> · Easy <code>sur</code></li></ul></div>
+<h2 id="afr-106">AFR-106 · é, è and e <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> é is <code>ay</code> without its glide; è is <code>eh</code> (<code>e</code> before a consonant); the weak e of <em>le</em> is <code>uh</code> (<code>ə</code> in Close).</p>
+<p><strong>How to say it:</strong> For é, spread your lips a little and freeze your tongue partway through English <em>ay</em>. For è, open your jaw more, as in <em>bet</em>. For the e of <em>le</em>, relax and round your lips slightly.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practise</span> Letting <em>café</em> end in the English glide, with the tongue rising toward <em>ee</em> as in <em>say</em>. <strong>Fix:</strong> Hold the last vowel in a mirror and keep your jaw and tongue completely still.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">café</em> <small>/kafe/</small> → Close <code>kah-fay</code> · Easy <code>kah-fay</code></li><li data-lang="fr"><em class="ex-word">très</em> <small>/tʁɛ/</small> → Close <code>trheh</code> · Easy <code>treh</code></li><li data-lang="fr"><em class="ex-word">belle</em> <small>/bɛl/</small> → Close <code>bel</code> · Easy <code>bel</code></li><li data-lang="fr"><em class="ex-word">le</em> <small>/lə/</small> → Close <code>lə</code> · Easy <code>luh</code></li></ul></div>
+<h2 id="afr-107">AFR-107 · -ail, -eil, -ille <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>travail</em> and <em>soleil</em> end like English <em>my</em> and <em>day</em>. After other vowels the final y sound gets a syllable of its own in Easy: <em>fille</em> is <code>fee-yuh</code>.</p>
+<p><strong>How to say it:</strong> Start on the first vowel and slide your tongue up quickly to the <em>y</em> of <em>yes</em>. In <em>fille</em>, finish that <em>y</em> and add a very light <code>uh</code>, without stressing it. A few common words such as <em>ville</em> and <em>mille</em> keep a real <em>l</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading the double l as an English l, so <em>fille</em> sounds like <em>fill</em> and <em>travail</em> ends in an l. <strong>Fix:</strong> Think <em>y</em> when you see these endings: <code>fee-yuh</code>, <code>trah-vy</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">travail</em> <small>/tʁavaj/</small> → Close <code>trhah-vy</code> · Easy <code>trah-vy</code></li><li data-lang="fr"><em class="ex-word">soleil</em> <small>/solɛj/</small> → Close <code>soh-lay</code> · Easy <code>soh-lay</code></li><li data-lang="fr"><em class="ex-word">fille</em> <small>/fij/</small> → Close <code>feey</code> · Easy <code>fee-yuh</code></li><li data-lang="fr"><em class="ex-word">feuille</em> <small>/fœj/</small> → Close <code>föy</code> · Easy <code>fuh-yuh</code></li></ul></div>
+<h2 id="afr-108">AFR-108 · Endings with r or l: table, livre <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> English cannot end a word in <em>bl</em> or <em>vr</em> without a vowel; Easy adds a light <code>uh</code> (<em>table</em>: <code>tah-bluh</code>), Close does not.</p>
+<p><strong>How to say it:</strong> Say the consonants close together at the end: for <em>table</em>, touch your tongue tip behind your top teeth for a clear, short <em>l</em>. Any vowel after it stays faint and short, and many speakers leave it out.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>table</em> like the English word, with <em>tay</em> at the start and a dark <em>ul</em> at the end. <strong>Fix:</strong> Say <code>tah</code> first, then add <code>bluh</code> very softly.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">table</em> <small>/tabl/</small> → Close <code>tahbl</code> · Easy <code>tah-bluh</code></li><li data-lang="fr"><em class="ex-word">livre</em> <small>/livʁ/</small> → Close <code>leevrh</code> · Easy <code>lee-vruh</code></li><li data-lang="fr"><em class="ex-word">quatre</em> <small>/katʁ/</small> → Close <code>kahtrh</code> · Easy <code>kah-truh</code></li></ul></div>
+<h2 id="afr-109">AFR-109 · Open o: homme, porte <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> The o of <em>homme</em> is open, near the vowel of <em>law</em> said short: <code>aw</code>, and <code>or</code> before r. The o of <em>beau</em> is closed: <code>oh</code>.</p>
+<p><strong>How to say it:</strong> Drop your jaw and round your lips loosely, then say a short, steady vowel. Do not let your lips close toward <em>oo</em> at the end. The <em>h</em> of <em>homme</em> is silent.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>homme</em> like English <em>home</em>, with an h and a gliding <em>oh</em>. <strong>Fix:</strong> Start straight on the vowel with an open jaw and close your lips on the <em>m</em>: <code>awm</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">homme</em> <small>/ɔm/</small> → Close <code>awm</code> · Easy <code>awm</code></li><li data-lang="fr"><em class="ex-word">porte</em> <small>/pɔʁt/</small> → Close <code>porht</code> · Easy <code>port</code></li><li data-lang="fr"><em class="ex-word">beau</em> <small>/bo/</small> → Close <code>boh</code> · Easy <code>boh</code></li></ul></div>
+</main>
+</body>
+</html>

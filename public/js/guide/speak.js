@@ -19,7 +19,7 @@ if (speech.available) {
     button.type = "button";
     button.className = "ex-play";
     button.innerHTML = SPEAKER;
-    button.title = button.ariaLabel = "Nghe";
+    button.title = button.ariaLabel = document.documentElement.lang === "en" ? "Listen" : "Nghe";
     button.addEventListener("click", () => {
       if (active === button) { speech.stop(); done(button); return; }
       if (active) done(active);

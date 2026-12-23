@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the spelling works · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html" aria-current="page">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#ang-001">ANG-001 · Two spellings: Easy and Close</a></li><li><a href="#ang-002">ANG-002 · Where a word is cut</a></li><li><a href="#ang-003">ANG-003 · CAPITALS are the stressed syllable</a></li><li><a href="#ang-101">ANG-101 · eye, y and y…e</a></li><li><a href="#ang-102">ANG-102 · ss, zz, gh and tch</a></li><li><a href="#ang-103">ANG-103 · Syllables that look like another word</a></li><li><a href="#ang-104">ANG-104 · A vowel and its r</a></li><li><a href="#ang-105">ANG-105 · ny</a></li><li><a href="#ang-106">ANG-106 · An added uh</a></li></ul>
+<h1 id="general">How the spelling works</h1>
+<p>Fono writes a word the way you might see it in a newspaper: <em>Hormuz</em> becomes <code>HOR-muzz</code>. Read it as if it were English, one hyphenated chunk at a time, and stress the chunk in capitals.</p>
+<p>It is a reading aid, not a standard phonetic alphabet. It follows common newspaper practice and <a href="https://en.wikipedia.org/wiki/Help:Pronunciation_respelling_key">Wikipedia's respelling key</a>, with a few choices of its own that this guide explains.</p>
+<h2 id="ang-001">ANG-001 · Two spellings: Easy and Close</h2>
+<p><strong>Summary:</strong> Easy uses only plain English letters and sounds, as newspapers do. Close keeps the foreign sounds English lacks, with marks such as <code>ü ö kh rh ⁿ</code>.</p>
+<p>Start with Easy. You can read it aloud with no training. Switch to Close when you want to get nearer to the original, and are willing to learn a few new marks. A small raised <code>ⁿ</code> means: send the vowel through your nose and do not finish with a full n.</p>
+<table><thead><tr><th>Word</th><th>Language</th><th>Easy</th><th>Close</th></tr></thead><tbody><tr><td><em>rue</em></td><td>French</td><td><code>rew</code></td><td><code>rhü</code></td></tr><tr><td><em>pain</em></td><td>French</td><td><code>pan</code></td><td><code>paⁿ</code></td></tr><tr><td><em>jamón</em></td><td>Spanish (Spain)</td><td><code>hah-MOHN</code></td><td><code>khah-MOHN</code></td></tr><tr><td><em>lago</em></td><td>Spanish (Spain)</td><td><code>LAH-goh</code></td><td><code>LAH-ghoh</code></td></tr><tr><td><em>this</em></td><td>English</td><td><code>thiss</code></td><td><code>dhiss</code></td></tr><tr><td><em>book</em></td><td>English</td><td><code>book</code></td><td><code>buuk</code></td></tr></tbody></table>
+<h2 id="ang-002">ANG-002 · Where a word is cut</h2>
+<p><strong>Summary:</strong> Hyphens cut a word into syllables. A syllable takes all the consonants English can begin a word with; a short vowel (<code>a e i o u</code>) pulls the next consonant to itself, so it stays short.</p>
+<p>Read each chunk on its own, then run them together. A consonant at the end of a chunk keeps the vowel short: the <code>LET</code> in <code>LET-er</code> sounds like <em>let</em>. You do not need to say that consonant twice.</p>
+<p>Some cuts differ from the ones in a dictionary. <em>Mistake</em> is <code>mih-STAYK</code>, because English words can start with <em>st</em>, and keeping the two together gives the t its natural sound.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="en-us"><em class="ex-word">letter</em> <small>/lˈɛɾɚ/</small> → Close <code>LET-ər</code> · Easy <code>LET-er</code></li><li data-lang="en-us"><em class="ex-word">mistake</em> <small>/mɪstˈeɪk/</small> → Close <code>mih-STAYK</code> · Easy <code>mih-STAYK</code></li><li data-lang="en-us"><em class="ex-word">extra</em> <small>/ˈɛkstɹə/</small> → Close <code>EK-strə</code> · Easy <code>EK-struh</code></li><li data-lang="en-us"><em class="ex-word">tattoo</em> <small>/tætˈuː/</small> → Close <code>ta-TOO</code> · Easy <code>ta-TOO</code></li></ul></div>
+<h2 id="ang-003">ANG-003 · CAPITALS are the stressed syllable</h2>
+<p><strong>Summary:</strong> The syllable in capitals is said louder and longer. Words of one syllable have no capitals, and French has none at all.</p>
+<p>In <code>hoh-TEL</code>, the second chunk is the strong one. The other chunks are quicker and lighter, and their vowels often relax. In French, give every syllable about the same weight and lengthen the last one a little.</p>
+<h2 id="ang-101">ANG-101 · eye, y and y…e</h2>
+<p><strong>Summary:</strong> The vowel of <em>my</em> is written <code>eye</code> at the start of a syllable, <code>y</code> after a consonant, with a silent <code>e</code> when one consonant follows: <code>eyess</code>, <code>my</code>, <code>tyte</code> (but <code>pryss</code>, where the <code>ss</code> ends the word).</p>
+<p>Every one of these is the same vowel. <code>eye</code> is easy to spot at the start, as in <code>EYE-tum</code> for <em>item</em>. After a consonant, think of <em>my</em> or <em>type</em>: <code>tyte</code> rhymes with <em>kite</em>. The final <code>e</code> is silent.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="en-us"><em class="ex-word">ice</em> <small>/ˈaɪs/</small> → Close <code>eyess</code> · Easy <code>eyess</code></li><li data-lang="en-us"><em class="ex-word">my</em> <small>/mˈaɪ/</small> → Close <code>my</code> · Easy <code>my</code></li><li data-lang="en-us"><em class="ex-word">tight</em> <small>/tˈaɪt/</small> → Close <code>tyte</code> · Easy <code>tyte</code></li><li data-lang="en-us"><em class="ex-word">item</em> <small>/ˈaɪɾəm/</small> → Close <code>EYE-təm</code> · Easy <code>EYE-tum</code></li></ul></div>
+<h2 id="ang-102">ANG-102 · ss, zz, gh and tch</h2>
+<p><strong>Summary:</strong> Doubled letters stop a misreading: final <code>ss</code> is never z, <code>zz</code> is always z, <code>gh</code> is the hard g of <em>get</em>, <code>tch</code> is the ch of <em>church</em>.</p>
+<p>So <code>tenss</code> ends like <em>tense</em>, not like <em>tens</em>. The doubled letters and the added <code>h</code> or <code>t</code> never make the sound longer. They only tell your eye which sound to pick.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="en-us"><em class="ex-word">tense</em> <small>/tˈɛns/</small> → Close <code>tenss</code> · Easy <code>tenss</code></li><li data-lang="en-us"><em class="ex-word">buzz</em> <small>/bˈʌz/</small> → Close <code>buzz</code> · Easy <code>buzz</code></li><li data-lang="en-us"><em class="ex-word">guess</em> <small>/ɡˈɛs/</small> → Close <code>ghess</code> · Easy <code>ghess</code></li><li data-lang="en-us"><em class="ex-word">much</em> <small>/mˈʌtʃ/</small> → Close <code>mutch</code> · Easy <code>mutch</code></li></ul></div>
+<h2 id="ang-103">ANG-103 · Syllables that look like another word</h2>
+<p><strong>Summary:</strong> <code>ow</code> rhymes with <em>cow</em>. Where the eye would read another word (<code>low</code>, <code>row</code>, <code>mow</code>), it is written <code>aow</code>: <em>loud</em> is <code>laowd</code>. In the same way <code>good</code> for <em>gooed</em> becomes <code>goohd</code>.</p>
+<p>If you see <code>aow</code>, say the vowel of <em>cow</em>. <code>uh-LAOW</code> is just <em>allow</em>. An added <code>h</code>, as in <code>goohd</code>, tells you to hold the long <em>oo</em> of <em>goo</em>, so it does not sound like <em>good</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="en-us"><em class="ex-word">cow</em> <small>/kˈaʊ/</small> → Close <code>kow</code> · Easy <code>kow</code></li><li data-lang="en-us"><em class="ex-word">allow</em> <small>/ɐlˈaʊ/</small> → Close <code>ə-LAOW</code> · Easy <code>uh-LAOW</code></li><li data-lang="en-us"><em class="ex-word">loud</em> <small>/lˈaʊd/</small> → Close <code>laowd</code> · Easy <code>laowd</code></li><li data-lang="en-us"><em class="ex-word">round</em> <small>/ɹˈaʊnd/</small> → Close <code>rownd</code> · Easy <code>rownd</code></li></ul></div>
+<h2 id="ang-104">ANG-104 · A vowel and its r</h2>
+<p><strong>Summary:</strong> A vowel and the r after it are written together: <code>ar air eer or oor ur ire our</code>, as in <em>car, hair, deer, for, poor, fur, fire, hour</em>.</p>
+<p>Read the group as one unit. <code>ar</code> is in <em>car</em>, <code>air</code> in <em>hair</em>, <code>eer</code> in <em>deer</em>, <code>or</code> in <em>for</em>, <code>oor</code> in <em>poor</em>, <code>ur</code> in <em>fur</em>, <code>ire</code> in <em>fire</em> and <code>our</code> in <em>hour</em>. Where no English word is written that way, the <em>er</em> gets a chunk of its own: <em>power</em> is <code>POW-er</code>, <em>dryer</em> is <code>DRY-er</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="en-us"><em class="ex-word">guitar</em> <small>/ɡɪtˈɑːɹ/</small> → Close <code>ghih-TAR</code> · Easy <code>ghih-TAR</code></li><li data-lang="en-us"><em class="ex-word">bear</em> <small>/bˈɛɹ/</small> → Close <code>bair</code> · Easy <code>bair</code></li><li data-lang="en-us"><em class="ex-word">near</em> <small>/nˈɪɹ/</small> → Close <code>neer</code> · Easy <code>neer</code></li><li data-lang="en-us"><em class="ex-word">fire</em> <small>/fˈaɪɚ/</small> → Close <code>fire</code> · Easy <code>fire</code></li><li data-lang="en-us"><em class="ex-word">power</em> <small>/pˈaʊɚ/</small> → Close <code>POW-ər</code> · Easy <code>POW-er</code></li></ul></div>
+<h2 id="ang-105">ANG-105 · ny</h2>
+<p><strong>Summary:</strong> <code>ny</code> is one sound, the middle of <em>canyon</em>, not <code>nee</code>.</p>
+<p>Do not add a vowel between the n and the y. <em>Niño</em> is two syllables, <code>NEE-nyoh</code>, not three.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="es-es"><em class="ex-word">niño</em> <small>/nˈiɲo/</small> → Close <code>NEE-nyoh</code> · Easy <code>NEE-nyoh</code></li></ul></div>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">montagne</em> <small>/mɔ̃taɲ/</small> → Close <code>mohⁿ-tahny</code> · Easy <code>mohn-tah-nyuh</code></li></ul></div>
+<h2 id="ang-106">ANG-106 · An added uh</h2>
+<p><strong>Summary:</strong> This <code>uh</code> is not in the foreign word: Easy adds it where English cannot end a syllable that way (French <em>table</em>: <code>tah-bluh</code>). Say it as lightly as you can.</p>
+<p>French <em>table</em> ends in <em>bl</em> with no vowel after it. Easy writes <code>tah-bluh</code> so you can say it; Close writes <code>tahbl</code>. If you can stop cleanly after the l, do.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="fr"><em class="ex-word">table</em> <small>/tabl/</small> → Close <code>tahbl</code> · Easy <code>tah-bluh</code></li><li data-lang="fr"><em class="ex-word">montagne</em> <small>/mɔ̃taɲ/</small> → Close <code>mohⁿ-tahny</code> · Easy <code>mohn-tah-nyuh</code></li></ul></div>
+</main>
+</body>
+</html>

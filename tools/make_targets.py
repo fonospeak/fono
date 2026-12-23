@@ -224,8 +224,9 @@ def main():
                 out.unlink()
                 print(f"removed {out.relative_to(ROOT)}")
     else:
-        files = [SRC / f"{n}.json" for n in args.names] or sorted(SRC.glob("*.json"))
-        bad = emit({OUT / f.name: dump(build(f)) for f in files}, args.check)
+        # from-en/: the lessons of English speakers
+        files = [SRC / f"{n}.json" for n in args.names] or sorted([*SRC.glob("*.json"), *SRC.glob("from-en/*.json")])
+        bad = emit({OUT / f.relative_to(SRC): dump(build(f)) for f in files}, args.check)
     sys.exit(bad)
 
 

@@ -4,6 +4,7 @@
 // engines/index.js). `Engine` is the base; `IpaEngine` converts IPA word by word; `EspeakEngine`
 // first gets the IPA from the phonemizer.
 
+import { cleanIpa as anglifyIpa } from "../anglify/index.js";
 import { cleanIpa } from "../rules/index.js";
 import { ConversionError } from "../core/errors.js";
 import { languageOf, warn } from "../core/context.js";
@@ -74,7 +75,10 @@ export class Engine {
 
 /** Raw IPA typed by the user (`-l ipa`): cleaned up with every language's rules, then converted word by word. */
 export class IpaEngine extends Engine {
-  normalize(pronunciation, ctx) { return cleanIpa(pronunciation, languageOf(ctx).code); }
+  normalize(pronunciation, ctx) {
+    if (ctx.target === "en") return anglifyIpa(pronunciation, ctx.language);
+    return cleanIpa(pronunciation, languageOf(ctx).code);
+  }
 
   words(normalized, sources) { return splitWords(normalized); }
 

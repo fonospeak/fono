@@ -1,6 +1,6 @@
 import { groupsFor, loadEspeak, VOICES } from "../espeak/engine.js";
 import { createWebSpeech, stripMarkers } from "../speech/webspeech.js";
-import { LANGUAGES, PHONEMIZED_LANGUAGES, formatBatch, processLines, textToVietifyTrace } from "../api.js";
+import { PHONEMIZED_LANGUAGES, formatBatch, processLines, textToVietifyTrace } from "../api.js";
 import { columnContent, columnSlice, createExplainer, ipaContent, ipaSlice } from "./explain-ui.js";
 import { loadGuide, recordsFor, stressRecord, wordSpans } from "./explain.js";
 import { createPractice, parseRoute, practiceFor } from "../practice/view.js";
@@ -13,14 +13,17 @@ import { DEFAULT_COMPARE_ORDER, DEFAULT_MAIN_ORDER, moveMode, normalizeOrder, no
 import { interleaveRows } from "./interleave.js";
 import { splitSentences } from "./sentences.js";
 import { canTranslate, translateTexts } from "../translate.js";
-import { DEFAULT_UI_LANGUAGE, LANGUAGE_FLAGS, LANGUAGE_NAMES, MODE_EMOJI, OPTION_LABELS, UI_LANGUAGES, translate } from "./i18n.js";
+import { DEFAULT_UI_LANGUAGE, LANGUAGE_FLAGS, LANGUAGE_NAMES, MODE_EMOJI, NATIVE_LANGUAGES, OPTION_LABELS, UI_LANGUAGES, translate } from "./i18n.js";
+import { askNative, chooseNative, speaker } from "./speaker.js";
 import { getLanguage } from "../core/languages.js";
 import { InputError, PhonemizerError } from "../core/errors.js";
 import { CHOICES, DEFAULTS } from "../core/options.js";
 import { polyfillCountryFlagEmojis } from "../../vendor/country-flag-emoji-polyfill@0.1.10/index.mjs";
 
 // an option belongs to the languages of the family its name starts with (`fr.liaison` -> French)
-const optionApplies = (name, language) => getLanguage(language).family === name.split(".")[0];
+const optionApplies = (name, language) => getLanguage(language).family === name.split(".")[0] && !speaker.hiddenOptions.includes(name);
+
+const LANGUAGES = speaker.languages; // the input languages offered
 
 const $ = (id) => document.getElementById(id);
 const els = {
@@ -31,7 +34,7 @@ const els = {
   guide: $("guide-drawer"), guideFrame: $("guide-frame"), guideClose: $("guide-close"), guideOpen: $("guide-open"), guideLink: $("guide-link"),
   langOptions: $("lang-options"), optionsBox: $("lang-options-box"), optionsSummary: $("lang-options-summary"),
   drop: $("drop"), flags: $("flags"), intro: $("intro"), introTry: $("intro-try"), introClose: $("intro-close"),
-  install: $("install"), installHint: $("install-hint"), feedbackFoot: $("feedback-foot"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
+  install: $("install"), installHint: $("install-hint"), feedbackFoot: $("feedback-foot"), uiLanguage: $("ui-language"), nativeLanguage: $("native-language"), askNative: $("ask-native"), selSpeak: $("sel-speak"),
   translate: $("translate"), translateNote: $("translate-note"), translateHint: $("translate-hint"),
   tabs: $("tabs"), tabPractice: $("tab-practice"), tabMap: $("tab-map"), mapSetup: $("map-setup"),
 };
@@ -46,7 +49,7 @@ const store = {
 };
 
 const state = {
-  ui: store.get("vietify.ui") in UI_LANGUAGES ? store.get("vietify.ui") : DEFAULT_UI_LANGUAGE,
+  ui: speaker.ui ?? (store.get("vietify.ui") in UI_LANGUAGES ? store.get("vietify.ui") : DEFAULT_UI_LANGUAGE),
   engine: null,
   enginePromise: null,
   engineError: null,
@@ -81,7 +84,7 @@ const state = {
 const webSpeech = createWebSpeech();
 let speechRun = 0;
 
-const t = (key, values) => translate(state.ui, key, values);
+const t = (key, values) => translate(state.ui, key, values, speaker.strings);
 
 // ---- status --------------------------------------------------------------
 function setStatus(key, values = {}, isError = false) {
@@ -267,7 +270,7 @@ function renderStaticText() {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   els.text.placeholder = t("text_placeholder");
 
-  const language = currentLanguage() || "en-us";
+  const language = currentLanguage() || speaker.defaultLanguage;
   els.language.replaceChildren(
     ...LANGUAGES.map((code) => new Option(LANGUAGE_NAMES[state.ui][code], code, false, code === language)),
   );
@@ -297,7 +300,7 @@ const practice = createPractice(els.tabPractice, {
     // Chinese and Japanese lessons are written in characters (the scorer reads those); the converter reads their romanization
     const source = (await romanize(text, language, { useDictionary: store.get(DICT_CONSENT) === "1" }))?.text ?? text;
     await ensureEngine(language, source);
-    const trace = textToVietifyTrace(source, language, state.engine, {});
+    const trace = textToVietifyTrace(source, language, state.engine, speaker.options);
     return { ipa: trace.ipa.text, native: trace.native.text, close: trace.close.text, trace: { units: trace.ipa.units, native: trace.native, close: trace.close } };
   },
   speak: (text, language) => { stopSpeech(); speakText(text, language); },
@@ -335,16 +338,20 @@ function setTab(tab, route = null) {
     return;
   }
   const language = currentLanguage();
-  if (route) practice.show({ ...route, language: route.language in LANGUAGE_FLAGS ? route.language : language });
+  if (route) practice.show({ ...route, language: route.language in LANGUAGE_FLAGS && LANGUAGES.includes(route.language) ? route.language : language });
   else practice.show(lastRoute[tab]?.language === language ? lastRoute[tab] : { language, lesson: tab === "phrases" ? "@" : null });
 }
 
 const phoneFlags = matchMedia("(max-width: 640px)"); // only the chosen flag shows there, and opens the others
 
+// Vietnamese speakers: the order of the flags table; else the order of the speaker's languages
+const flagCodes = speaker.code === "vi" ? Object.keys(LANGUAGE_FLAGS) : LANGUAGES.filter((code) => code in LANGUAGE_FLAGS);
+
 function renderFlags() {
   const language = currentLanguage();
   const focused = els.flags.contains(document.activeElement);
-  els.flags.replaceChildren(...Object.entries(LANGUAGE_FLAGS).map(([code, flag]) => {
+  els.flags.replaceChildren(...flagCodes.map((code) => {
+    const flag = LANGUAGE_FLAGS[code];
     const button = document.createElement("button");
     button.type = "button";
     button.className = "flag";
@@ -854,7 +861,7 @@ async function convert({ silent = false } = {}) {
   }
   try {
     if (run !== state.convertRun) return;
-    state.lastSource = { text: romanized ? romanized.text : source, original: romanized ? source : null, romanized, language, options: currentOptions(), file: Boolean(state.file), name: state.file?.name };
+    state.lastSource = { text: romanized ? romanized.text : source, original: romanized ? source : null, romanized, language, options: { ...currentOptions(), ...speaker.options }, file: Boolean(state.file), name: state.file?.name };
     state.lastSingle = state.lastBatch = state.ilCache = null;
     state.batchLimit = BATCH_PAGE;
     els.results.classList.remove("stale");
@@ -896,7 +903,8 @@ function refreshResults() {
 function syncHash() {
   if (state.tab !== "map") return; // the practice tabs keep their own link
   const source = state.lastSource;
-  const hash = source && !source.file ? encodeHash({ language: source.language, text: source.original ?? source.text, options: source.options }) : "";
+  const { target, ...options } = source?.options ?? {}; // whoever opens the link has their own native language
+  const hash = source && !source.file ? encodeHash({ language: source.language, text: source.original ?? source.text, options }) : "";
   try { history.replaceState(null, "", hash || `${location.pathname}${location.search}`); } catch { /* not allowed here */ }
 }
 
@@ -1259,7 +1267,7 @@ async function speakText(text, language, { track = false } = {}) {
 // ---- the guide drawer -----------------------------------------------------
 const bindExplainer = createExplainer([els.results], openGuide, (node) => ilTraces[node.closest(".pair")?.dataset.i], t);
 
-function openGuide(file = "chung.html", anchor = "") {
+function openGuide(file = speaker.guideHome, anchor = "") {
   const url = `guide/${file}`;
   els.guideFrame.src = `${url}?embed=1${anchor ? `#${anchor}` : ""}`;
   els.guideLink.href = `${url}${anchor ? `#${anchor}` : ""}`;
@@ -1286,6 +1294,17 @@ els.uiLanguage.addEventListener("change", () => {
   store.set("vietify.ui", state.ui);
   renderStaticText();
 });
+els.uiLanguage.closest("label").hidden = speaker.ui !== null;
+els.nativeLanguage.replaceChildren(...Object.entries(NATIVE_LANGUAGES).map(([v, name]) => new Option(name, v, false, v === speaker.code)));
+els.nativeLanguage.addEventListener("change", () => chooseNative(els.nativeLanguage.value));
+els.askNative.hidden = !askNative;
+els.askNative.addEventListener("click", (event) => {
+  const code = event.target.closest("[data-native]")?.dataset.native;
+  if (!code) return;
+  els.askNative.hidden = true;
+  chooseNative(code);
+});
+if (speaker.title) document.title = speaker.title;
 els.convert.addEventListener("click", convert);
 els.tabs.addEventListener("click", (event) => {
   const tab = event.target.closest("[data-tab]")?.dataset.tab;

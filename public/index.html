@@ -44,6 +44,11 @@
       </div>
     </div>
   </header>
+  <section id="ask-native" class="wrap ask-native" hidden>
+    <p><b>Tiếng mẹ đẻ của bạn là gì?</b> <span lang="en">What is your native language?</span></p>
+    <button type="button" class="btn primary" data-native="vi">Tiếng Việt</button>
+    <button type="button" class="btn primary" data-native="en" lang="en">English (US)</button>
+  </section>
   <p id="install-hint" class="wrap install-hint muted" hidden data-i18n="install_ios_hint"></p>
 
   <main class="wrap">
@@ -126,6 +131,7 @@
   </main>
 
   <footer class="wrap foot">
+    <p><label class="ui-lang"><span data-i18n="native_language"></span> <select id="native-language"></select></label></p>
     <p data-i18n="about"></p>
     <p><a id="feedback-foot" href="#" target="_blank" rel="noopener" data-i18n="feedback_foot"></a></p>
     <p><a href="NOTICE.txt" data-i18n="source"></a></p>

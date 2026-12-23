@@ -3,6 +3,7 @@
 
 import { getLanguage } from "../core/languages.js";
 import { loadGuide, recordsFor, sliceIpa, sliceParts, specialRecord, stressRecord } from "./explain.js";
+import { speaker } from "./speaker.js";
 
 const OUTPUT_MODES = ["close", "native"]; // the spelling lines a card compares (IPA is the sound itself)
 // sounds whose letters northern speakers read as [z]: r (guide VI-007) and gi for ʒ dʒ (VI-009)
@@ -121,7 +122,7 @@ function cardHtml(trace, index, keys, epen, t) {
   if (stress) rows.push(`<div class="tip-unit"><strong>ABC</strong> <span class="muted">${t("u_stress")}</span></div>${recordHtml(stress, t)}`);
   if (epen) {
     const record = specialRecord(index, "epen");
-    rows.push(`<div class="tip-unit"><strong>ơ</strong> <span class="muted">${t("u_epen")}</span></div>`
+    rows.push(`<div class="tip-unit"><strong>${speaker.addedVowel}</strong> <span class="muted">${t("u_epen")}</span></div>`
       + (record ? recordHtml(record, t) : ""));
   }
   for (const key of keys.slice(0, 2)) {
@@ -136,7 +137,7 @@ function cardHtml(trace, index, keys, epen, t) {
     const shownRecords = records.slice(0, 2).map((r) => recordHtml(r, t)).join("");
     const more = records.length > 2 ? `<p class="muted">+${records.length - 2}</p>` : "";
     const none = records.length || !index ? "" : `<p class="muted">${t("u_no_record")}</p>`;
-    const note = DIALECT_NOTES.find((n) => n.sounds.has(shown) && OUTPUT_MODES.some((mode) => writtenFor(trace, mode, key).includes(n.letters)));
+    const note = speaker.code === "vi" && DIALECT_NOTES.find((n) => n.sounds.has(shown) && OUTPUT_MODES.some((mode) => writtenFor(trace, mode, key).includes(n.letters)));
     const dialect = note ? `<p class="tip-note">${t(note.key)}</p>` : "";
     rows.push(`<div class="tip-unit"><b class="c-ipa">${escapeHtml(shown)}</b> → ${outputs.join(" ")}</div>${dialect}${shownRecords}${more}${none}`);
   }

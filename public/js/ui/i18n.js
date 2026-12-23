@@ -1,6 +1,8 @@
 // Interface text in Vietnamese (default) and English. Mirrors the desktop GUI.
 
 export const DEFAULT_UI_LANGUAGE = "vi";
+/** The native languages a visitor can choose (speaker.js). */
+export const NATIVE_LANGUAGES = { vi: "Tiếng Việt", en: "English (US)" };
 export const UI_LANGUAGES = { vi: "Tiếng Việt", en: "English" };
 
 // the playful emoji of each result line, shown in its coloured tag
@@ -360,6 +362,7 @@ export const STRINGS = {
     u_epen: "inserted vowel, no IPA sound",
     u_stress: "stressed syllable (in capitals)",
     interface_language: "Interface language",
+    native_language: "Your native language",
     u_kind_letter: "Spelling trap · handled",
     u_kind_sound: "Sound Vietnamese lacks · practise",
     u_dialect_r: "Northern speakers read the letter r as z: here it is a real r, as in the southern accent.",
@@ -686,6 +689,7 @@ export const STRINGS = {
     u_epen: "thêm vào cho dễ đọc, không có trong IPA",
     u_stress: "tiếng được nhấn (viết HOA)",
     interface_language: "Ngôn ngữ giao diện",
+    native_language: "Tiếng mẹ đẻ của bạn (native language)",
     u_kind_letter: "Lỗi mặt chữ · khỏi lo",
     u_kind_sound: "Âm tiếng Việt không có · tập dần",
     u_dialect_r: "Giọng Bắc hay đọc chữ r thành z, nhưng ở đây phải là r thật, đọc như giọng Nam.",
@@ -707,8 +711,8 @@ export const STRINGS = {
   },
 };
 
-export function translate(uiLanguage, key, values = {}) {
+export function translate(uiLanguage, key, values = {}, overrides = {}) {
   const table = STRINGS[uiLanguage] ?? STRINGS[DEFAULT_UI_LANGUAGE];
-  const template = table[key] ?? STRINGS.en[key] ?? key;
+  const template = overrides[key] ?? table[key] ?? STRINGS.en[key] ?? key;
   return template.replace(/\{(\w+)\}/g, (_, name) => String(values[name] ?? ""));
 }
