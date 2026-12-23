@@ -1811,7 +1811,7 @@
    "ARU-101": {
     "title": "ARU-101 · Weak o and a",
     "cls": "adapted",
-    "summary": "Without stress, <em>o</em> and <em>a</em> fall together into a weak vowel, as in <em>sofa</em>: Close <code>ə</code>, Easy <code>uh</code>. <em>Молоко</em> is <code>muh-luh-KOH</code>.",
+    "summary": "Without stress, <em>o</em> and <em>a</em> sound alike. Right before the stress both are a short <code>ah</code>; elsewhere they are usually a weak vowel, as in <em>sofa</em>: Close <code>ə</code>, Easy <code>uh</code>. <em>Молоко</em> is <code>muh-lah-KOH</code>.",
     "anchor": "aru-101",
     "pitfall_kind": "letter",
     "pitfall": "Saying each written <em>о</em> as <code>oh</code>, so <em>хорошо</em> gets three full oh sounds."
@@ -2668,7 +2668,7 @@
    "AZH-108": {
     "title": "AZH-108 · The four tones",
     "cls": "adapted",
-    "summary": "A sign after each syllable gives its tone: <code>¯</code> high and flat, <code>ˊ</code> rising, <code>ˇ</code> low, <code>ˋ</code> falling. No sign: light and short.",
+    "summary": "A number after each syllable gives its tone: <code>1</code> high and flat, <code>2</code> rising, <code>3</code> low, <code>4</code> falling. No number: light and short.",
     "anchor": "azh-108",
     "pitfall_kind": "sound",
     "pitfall": "Letting English feelings set the pitch, such as rising at the end of a question, which changes the tone of the last word."
@@ -2714,7 +2714,7 @@
    "AZH-102": {
     "title": "AZH-102 · j q x and zh ch sh r",
     "cls": "adapted",
-    "summary": "Two sets that both sound like j, ch, sh. For <em>j q x</em> smile, tongue tip down: <code>j ch sh</code>. For <em>zh ch sh r</em> curl the tongue back: Close <code>jr chr shr r</code>, Easy <code>j ch sh r</code>.",
+    "summary": "Two sets that both sound like j, ch, sh. For <em>j q x</em> smile, tongue tip down: <code>j ch sh</code>. For <em>zh ch sh r</em> curl the tongue back: Close <code>j̣ cḥ sḥ r</code>, Easy <code>j ch sh r</code>.",
     "anchor": "azh-102",
     "pairs": [
      [
@@ -2738,7 +2738,7 @@
    "AZH-104": {
     "title": "AZH-104 · The buzzing vowel of shi and si",
     "cls": "adapted",
-    "summary": "After <em>zh ch sh r z c s</em>, the letter <em>i</em> is not <code>ee</code>: hold the consonant and let it buzz. Close writes <code>ɨ</code>; Easy <code>ur</code> after zh ch sh, <code>uh</code> after z c s and r.",
+    "summary": "After <em>zh ch sh r z c s</em>, the letter <em>i</em> is not <code>ee</code>: hold the consonant and let it buzz. Close writes <code>ɨ</code>; Easy <code>ur</code> after zh ch sh r, <code>zz</code> after z c s.",
     "anchor": "azh-104",
     "pitfall_kind": "letter",
     "pitfall": "Reading <em>shì</em> as \"shee\" or <em>sì</em> as \"see\", which gives the sound of <em>xī</em> instead."

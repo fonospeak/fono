@@ -3,16 +3,16 @@
 Type Mandarin in pinyin, with tone marks (*nǐ hǎo*) or tone numbers (*ni3 hao3*). Pinyin uses English letters, but many of them do not sound as they would in English, and that is the main trap. Read the respelling, not the pinyin.
 
 ## AZH-108 · The four tones {#azh-108}
-**Summary:** A sign after each syllable gives its tone: `¯` high and flat, `ˊ` rising, `ˇ` low, `ˋ` falling. No sign: light and short.
+**Summary:** A number after each syllable gives its tone: `1` high and flat, `2` rising, `3` low, `4` falling. No number: light and short.
 
-**How to say it:** Every syllable has a pitch pattern, and changing it changes the word. Hold the first tone like a sung note, raise the second as in a surprised "What?", keep the third low and a little creaky, and drop the fourth like a firm "No".
+**How to say it:** Every syllable has a pitch pattern, and changing it changes the word. The number is the tone, the same number as in typed pinyin (*ni3 hao3*). It is not something to say aloud. Hold the first tone like a sung note, raise the second as in a surprised "What?", keep the third low and a little creaky, and drop the fourth like a firm "No".
 
-| Tone | Sign | Sounds like | Example |
+| Tone | Number | Sounds like | Example |
 |---|---|---|---|
-| First | `¯` | a high sung note, held flat | *mā* `mah¯` (mother) |
-| Second | `ˊ` | asking "What?" | *má* `mahˊ` (hemp) |
-| Third | `ˇ` | a low, thoughtful "well..." | *mǎ* `mahˇ` (horse) |
-| Fourth | `ˋ` | a firm "No" | *mà* `mahˋ` (to scold) |
+| First | `1` | a high sung note, held flat | *mā* `mah1` (mother) |
+| Second | `2` | asking "What?" | *má* `mah2` (hemp) |
+| Third | `3` | a low, thoughtful "well..." | *mǎ* `mah3` (horse) |
+| Fourth | `4` | a firm "No" | *mà* `mah4` (to scold) |
 | Neutral | none | light and short | *ma* `mah` (makes a question) |
 
 **Common mistake:** {sound} Letting English feelings set the pitch, such as rising at the end of a question, which changes the tone of the last word. **Fix:** Keep each word's own tone, even in questions.
@@ -32,7 +32,7 @@ Examples: fàn | mén | néng | lán
 ## AZH-003 · Vowels English has {#azh-003}
 **Summary:** `ah eh ee oh oo ay oy y ow` keep one clear quality. Pinyin *ui* is `way`, *iu* is `yoh`, *ou* is `oh`, *ao* is `ow`, *ian* is `yen`.
 
-Read these from the respelling, because several pinyin spellings hide a sound. *Duì* is `dwayˋ`, *liù* is `lyohˋ`, *gǒu* is `gohˇ`, *hǎo* is `khowˇ` in Close and `howˇ` in Easy, and *tiān* is `tyen¯`. Keep each vowel clear, even in quick speech.
+Read these from the respelling, because several pinyin spellings hide a sound. *Duì* is `dway4`, *liù* is `lyoh4`, *gǒu* is `goh3`, *hǎo* is `khow3` in Close and `how3` in Easy, and *tiān* is `tyen1`. Keep each vowel clear, even in quick speech.
 
 **Common mistake:** {spelling} Reading the pinyin letters as English: *duì* as "doo-ee", *liù* as "lee-oo", or the *ian* of *tiān* as "ee-ahn". **Fix:** Say `way`, `yoh` and `yen`, each in one beat.
 
@@ -46,10 +46,10 @@ Some tones change because of the tone that follows. Pinyin usually keeps the ori
 
 | Written | Said | Why |
 |---|---|---|
-| *nǐ hǎo* | `neeˊ howˇ` | two low tones: the first rises |
-| *hěn hǎo* | `hunˊ howˇ` | two low tones: the first rises |
-| *bù duì* | `booˊ dwayˋ` | *bù* rises before a falling tone |
-| *yī tiān* | `yeeˋ tyen¯` | *yī* (one) falls before a first, second or third tone |
+| *nǐ hǎo* | `nee2 how3` | two low tones: the first rises |
+| *hěn hǎo* | `hun2 how3` | two low tones: the first rises |
+| *bù duì* | `boo2 dway4` | *bù* rises before a falling tone |
+| *yī tiān* | `yee4 tyen1` | *yī* (one) falls before a first, second or third tone |
 
 *Yī* also rises before a falling tone. When you count, it keeps its high flat tone.
 
@@ -66,9 +66,9 @@ Covers: onset p t k pʰ tʰ kʰ
 Examples: bà | pà | dà | tà | gē | kē
 
 ## AZH-102 · j q x and zh ch sh r {#azh-102}
-**Summary:** Two sets that both sound like j, ch, sh. For *j q x* smile, tongue tip down: `j ch sh`. For *zh ch sh r* curl the tongue back: Close `jr chr shr r`, Easy `j ch sh r`.
+**Summary:** Two sets that both sound like j, ch, sh. For *j q x* smile, tongue tip down: `j ch sh`. For *zh ch sh r* curl the tongue back: Close `j̣ cḥ sḥ r`, Easy `j ch sh r`.
 
-**How to say it:** For *j q x*, rest your tongue tip behind your bottom teeth, spread your lips as in a smile, and say `j`, `ch`, `sh` with the middle of your tongue raised. For *zh ch sh r*, lift the tip and curl it back toward the roof of your mouth. *q* and *ch* have a puff of air, *j* and *zh* have none, and *r* is a buzzing version of *sh*, between the English r and the s of *measure*.
+**How to say it:** For *j q x*, rest your tongue tip behind your bottom teeth, spread your lips as in a smile, and say `j`, `ch`, `sh` with the middle of your tongue raised. For *zh ch sh r*, lift the tip and curl it back toward the roof of your mouth. In Close, the dot in `j̣ cḥ sḥ` means that the tongue tip curls back, the same mark as in Hindi. It is not an extra sound. *q* and *ch* have a puff of air, *j* and *zh* have none, and *r* is a buzzing version of *sh*, between the English r and the s of *measure*.
 
 **Common mistake:** {spelling} {pair: tɕʰ>ʈʂʰ} Reading *q* as the kw of *queen*, or *x* as ks or z, as in *qī* and *xī*. **Fix:** Think `ch` for *q* and `sh` for *x*.
 
@@ -80,15 +80,15 @@ Examples: jī | qī | xī | zhōng | chī | shū | rén
 
 **How to say it:** Touch your tongue tip behind your teeth, stop the air, then let it hiss out as s. For *z*, do this gently with no puff, like the end of *adds* without much buzz. For *c*, add a strong burst of air, like the end of *cats* at the start of a word.
 
-**Common mistake:** {spelling} Reading *c* as k or s, so *cài* (food, vegetables) sounds like "kai" or "sigh". **Fix:** Say "cats eye" and start from the *ts*: `tsyˋ`.
+**Common mistake:** {spelling} Reading *c* as k or s, so *cài* (food, vegetables) sounds like "kai" or "sigh". **Fix:** Say "cats eye" and start from the *ts*: `tsy4`.
 
 Covers: onset ts tsʰ
 Examples: zuò | zài | cài | cóng
 
 ## AZH-104 · The buzzing vowel of shi and si {#azh-104}
-**Summary:** After *zh ch sh r z c s*, the letter *i* is not `ee`: hold the consonant and let it buzz. Close writes `ɨ`; Easy `ur` after zh ch sh, `uh` after z c s and r.
+**Summary:** After *zh ch sh r z c s*, the letter *i* is not `ee`: hold the consonant and let it buzz. Close writes `ɨ`; Easy `ur` after zh ch sh r, `zz` after z c s.
 
-**How to say it:** Say the consonant, then turn on your voice without moving your tongue or jaw. In *shì*, *zhī*, *chī* and *rì* the tongue stays curled back, and the sound is close to an American r. In *sì*, *zì* and *cí* the tongue stays near your teeth, and you hear a buzz, a bit like *zzz* with a touch of `uh`.
+**How to say it:** Say the consonant, then turn on your voice without moving your tongue or jaw. In *shì*, *zhī*, *chī* and *rì* the tongue stays curled back, and the sound is close to an American r. In *sì*, *zì* and *cí* the tongue stays near your teeth, and you hear a buzz like *zzz*. That is why Easy has no vowel letter there: *sì* (four) is `szz4`, an s that turns into a long z.
 
 **Common mistake:** {spelling} Reading *shì* as "shee" or *sì* as "see", which gives the sound of *xī* instead. **Fix:** Freeze your tongue after the consonant and just add your voice.
 
@@ -118,7 +118,7 @@ Examples: nǚ | lǜ | qù | yuè | xué
 
 **How to say it:** For *e*, say the `uh` of *duh* with your tongue pulled a little back and your lips relaxed. For *h*, raise the back of your tongue toward the spot where you make a k, leave a narrow gap, and breathe through it. It is lighter than the *ch* of Scottish *loch* and rougher than the h of *hat*.
 
-**Common mistake:** {spelling} Reading the *e* of *gē* or *hē* as in *get* or *he*. **Fix:** Think `uh`: *hē* (to drink) is `huh¯`.
+**Common mistake:** {spelling} Reading the *e* of *gē* or *hē* as in *get* or *he*. **Fix:** Think `uh`: *hē* (to drink) is `huh1`.
 
 Covers: onset x; nucleus ə ɤ
 Examples: gē | hē | hǎo | hěn

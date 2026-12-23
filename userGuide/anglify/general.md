@@ -26,9 +26,9 @@ Close uses the same marks in every language. The page of each language says how 
 | `bh dh gh` | b, d, g without closing | Spanish *nada*: `NAH-dhah` |
 | `ʰ` | a puff of air | Hindi *फल*: `pʰəl` |
 | `ʸ` | the consonant is said with a y | Russian *царь*: `tsarʸ` |
-| `ṭ ḍ ṛ` | the tongue tip curls back | Hindi *डाल*: `ḍahl` |
+| `ṭ ḍ ṛ j̣ cḥ sḥ` | the tongue tip curls back (Hindi, Mandarin) | Hindi *डाल*: `ḍahl` |
 | `:` | the vowel lasts twice as long | Japanese *Tōkyō*: `toh:-kyoh:` |
-| `¯ ˊ ˇ ˋ` | the tone of a Mandarin syllable, in both spellings | *mā*: `mah¯` |
+| `1 2 3 4` | the tone of a Mandarin syllable, in both spellings; not said aloud | *mā*: `mah1` |
 
 | Word | Language | Easy | Close |
 |---|---|---|---|

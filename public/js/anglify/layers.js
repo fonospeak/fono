@@ -64,7 +64,7 @@ export const LAYERS = {
   zh: {
     consonants: {
       p: "b", t: "d", k: "g", pʰ: "p", tʰ: "t", kʰ: "k", // AZH-101
-      tɕ: "j", tɕʰ: "ch", ɕ: "sh", ʈʂ: ["jr", "j"], ʈʂʰ: ["chr", "ch"], ʂ: ["shr", "sh"], ʐ: "r", // AZH-102
+      tɕ: "j", tɕʰ: "ch", ɕ: "sh", ʈʂ: ["j\u0323", "j"], ʈʂʰ: ["cḥ", "ch"], ʂ: ["sḥ", "sh"], ʐ: "r", // AZH-102
       ts: "dz", tsʰ: "ts", // AZH-103
     },
     vowels: { ʊ: ["oo", "oo"] },

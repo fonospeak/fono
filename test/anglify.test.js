@@ -70,7 +70,7 @@ const EXAMPLES = {
   },
   "pt-pt": { "APT-102 r": { rua: ["RHOO-ə", "ROO-uh"] }, "APT-103 di": { dia: ["DEE-ə", "DEE-uh"] } },
   ru: {
-    "ARU-101 weak o": { молоко: ["mə-lə-KOH", "muh-luh-KOH"] },
+    "ARU-101 weak o": { молоко: ["mə-lah-KOH", "muh-lah-KOH"], вода: ["vah-DAH", "vah-DAH"], огурец: ["ə-goo-RYETS", "uh-goo-RYETS"] },
     "ARU-102 ы": { ты: ["tɨ", "tih"] },
     "ARU-103 soft consonants": { нет: ["nyet", "nyet"], царь: ["tsarʸ", "tsar"] },
     "ARU-104 х": { хлеб: ["khlyep", "hlyep"] },
@@ -81,12 +81,12 @@ const EXAMPLES = {
     "AHI-105 nasal vowels": { हाँ: ["hahⁿ", "hahn"] },
   },
   ch: {
-    "AZH-108 tones": { mā: ["mah¯", "mah¯"], má: ["mahˊ", "mahˊ"], mǎ: ["mahˇ", "mahˇ"], mà: ["mahˋ", "mahˋ"], ma: ["mah", "mah"] },
-    "AZH-101 b, p": { bà: ["bahˋ", "bahˋ"], pà: ["pahˋ", "pahˋ"] },
-    "AZH-102 j, zh": { jī: ["jee¯", "jee¯"], zhōng: ["jroong¯", "joong¯"] },
-    "AZH-104 shi, si": { shì: ["shrɨˋ", "shurˋ"], sì: ["sɨˋ", "suhˋ"] },
-    "AZH-105 r at the end": { wánr: ["wahnrˊ", "wahrˊ"] },
-    "AZH-106 ü": { nǚ: ["nüˇ", "newˇ"], xué: ["shüehˊ", "shwehˊ"] },
+    "AZH-108 tones": { mā: ["mah1", "mah1"], má: ["mah2", "mah2"], mǎ: ["mah3", "mah3"], mà: ["mah4", "mah4"], ma: ["mah", "mah"] },
+    "AZH-101 b, p": { bà: ["bah4", "bah4"], pà: ["pah4", "pah4"] },
+    "AZH-102 j, zh": { jī: ["jee1", "jee1"], zhōng: ["j\u0323oong1", "joong1"] },
+    "AZH-104 shi, si": { shì: ["sḥɨ4", "shur4"], chī: ["cḥɨ1", "chur1"], sì: ["sɨ4", "szz4"], sè: ["sə4", "suh4"], zì: ["dzɨ4", "dzz4"], cì: ["tsɨ4", "tszz4"], rì: ["rɨ4", "rur4"], shìr: ["sḥɨr4", "shur4"] },
+    "AZH-105 r at the end": { wánr: ["wahnr2", "wahr2"] },
+    "AZH-106 ü": { nǚ: ["nü3", "new3"], xué: ["shüeh2", "shweh2"] },
   },
   ja: {
     "AJA-101 double consonants": { kitte: ["keet-teh", "kee-teh"], kite: ["kee-teh", "kee-teh"] },

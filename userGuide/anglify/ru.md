@@ -25,16 +25,16 @@ Examples: да | это | яблоко | ёлка
 ## ARU-003 · Stress {#aru-003}
 **Summary:** The syllable in capitals is much stronger and longer than the others. It can fall anywhere, and Russian spelling does not show it.
 
-Find the syllable in capitals and make it clearly longer and louder, then hurry through the rest. *Спасибо* (thank you) is `spah-SEE-buh`, *хорошо* (good) is `huh-ruh-SHOH` and *молоко* (milk) is `muh-luh-KOH`. Learn the stress together with each new word.
+Find the syllable in capitals and make it clearly longer and louder, then hurry through the rest. *Спасибо* (thank you) is `spah-SEE-buh`, *хорошо* (good) is `huh-rah-SHOH` and *молоко* (milk) is `muh-lah-KOH`. Learn the stress together with each new word.
 
 **Common mistake:** {sound} Giving every syllable the same weight, with every vowel said in full. **Fix:** Stretch the stressed vowel and shrink the others.
 
 Examples: спасибо | хорошо | молоко
 
 ## ARU-101 · Weak o and a {#aru-101}
-**Summary:** Without stress, *o* and *a* fall together into a weak vowel, as in *sofa*: Close `ə`, Easy `uh`. *Молоко* is `muh-luh-KOH`.
+**Summary:** Without stress, *o* and *a* sound alike. Right before the stress both are a short `ah`; elsewhere they are usually a weak vowel, as in *sofa*: Close `ə`, Easy `uh`. *Молоко* is `muh-lah-KOH`.
 
-**How to say it:** Relax your mouth and say a quick, dull vowel, like the end of *sofa*: *молоко* is `muh-luh-KOH`. Right before the stressed syllable it is more open, a short ah, though Fono writes `uh` there too, as in `vuh-DAH` (*вода*). Only the stressed syllable gets a full, long vowel.
+**How to say it:** Right before the stressed syllable, open your mouth and say a short `ah`, as in `vah-DAH` (*вода*, water). Farther from the stress, relax your mouth and say a quick, dull vowel, like the end of *sofa*: *молоко* is `muh-lah-KOH`. Only the stressed syllable gets a full, long vowel.
 
 **Common mistake:** {spelling} Saying each written *о* as `oh`, so *хорошо* gets three full oh sounds. **Fix:** Keep `oh` for the stressed syllable only.
 

@@ -56,9 +56,7 @@ function dropFinalU(syllables, mode) {
 }
 
 // the vowel of zhi chi shi ri and of zi ci si (AZH-104)
-const SYLLABIC = { ʈʂ: "ur", ʈʂʰ: "ur", ʂ: "ur", ʐ: "uh", ts: "uh", tsʰ: "uh", s: "uh" };
-/** Mandarin tones, as a sign after the syllable (AZH-108). */
-const TONE_SIGNS = { 1: "¯", 2: "ˊ", 3: "ˇ", 4: "ˋ" };
+const SYLLABIC = { ʈʂ: "ur", ʈʂʰ: "ur", ʂ: "ur", ʐ: "ur", ts: "z", tsʰ: "zz", s: "zz" };
 
 const HALF = { tʃ: "t", dʒ: "d", ts: "t", dz: "d" };
 
@@ -99,7 +97,7 @@ function spellSyllable(syllable, { family, mode, last, next, pieceOf }) {
       vowelTokens = [onset.at(-1), vowel];
       onset = onset.slice(0, -1);
     } else if (family === "zh" && s === "ə" && rhotic && !coda.length) letters = pick(WITH_R.ə, mode); // èr
-    else if (family === "zh" && s === "ɨ" && mode === "native") letters = SYLLABIC[lastOnset] ?? "uh"; // ng, hm
+    else if (family === "zh" && s === "ɨ" && mode === "native") letters = rhotic ? "u" : SYLLABIC[lastOnset] ?? "uh"; // shìr: shur; ng, hm
     else if (family === "zh" && s === "i" && coda[0]?.s === "ŋ") letters = "i"; // bing, not beeng
     else if (family === "zh" && s === "y" && !lastOnset && mode === "native") letters = "yew";
     else if (family === "ja" && s === "e" && vowel.long && mode === "native") letters = "ay"; // sensei
@@ -170,7 +168,7 @@ function spellSyllables(syllables, ctx, { family, stressed = null, register }) {
   const parts = syllables.map((syllable, i) => {
     let tagged = spellSyllable(syllable, { family, mode: ctx.mode, last: i === syllables.length - 1, next: syllables[i + 1], pieceOf });
     if (stressed && syllable.vowel?.a === stressed.a) tagged = tagged.map((text) => text.toUpperCase());
-    if (TONE_SIGNS[syllable.tone]) tagged = tagged.map((text) => text + TONE_SIGNS[syllable.tone]);
+    if ([1, 2, 3, 4].includes(syllable.tone)) tagged = tagged.map((text) => text + syllable.tone); // AZH-108
     if (trace) emit(tagged);
     return tagged.text;
   });

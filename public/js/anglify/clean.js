@@ -89,12 +89,15 @@ function cleanPt(ipa, language) {
 }
 
 const RU_BEFORE_VOWEL = /ʲ(?=[ˈˌ]?[aeouəɛ])/gu;
+// only consonants and signs may stand before the stress mark, never a space or another vowel
+const PRETONIC_A = new RegExp(`[ʌɐ](?=(?:(?![${VOWEL}ɨɵʉ])[\\p{L}\\p{M}])*ˈ)`, "gu");
 
 function cleanRu(ipa) {
   return joinDiphthongs(tenseVowels(ipa
     .replaceAll("ɪ^", "ʲ") // the soft sign: царь
     .replaceAll("ˈɑvstv", "ˈɑstv") // здравствуйте: the first в is silent
     .replace(/j([ˈˌ]?)j/gu, "$1j").replace(/ʲ([ˈˌ]?)j/gu, "$1j")
+    .replace(PRETONIC_A, "a") // вода: vah-DAH (ARU-101)
     .replaceAll("ʌ", "ə").replaceAll("ɐ", "ə").replaceAll("ɑ", "a").replaceAll("æ", "a").replaceAll("y", "ɨ")
     .replaceAll("ɵ", "o").replaceAll("ʉ", "u").replaceAll("ɭ", "l").replaceAll("ʑ", "zʲ").replaceAll("ː", "")
     .replace(/(tʃ|dʒ|ʃ|ʒ|ɕ|ts)ʲ/gu, "$1") // hard, or soft by themselves
