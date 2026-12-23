@@ -5,7 +5,8 @@
 //
 // A section `## AFR-101 · Title {#afr-101}` is one record. Its lines:
 //   **Summary:** one sentence, shown on hover (required, at most 240 characters)
-//   **Common mistake:** {sound} or {spelling}, then a sentence (shown on hover, up to **Fix:**)
+//   **Common mistake:** {sound} or {spelling}, then a sentence (shown on hover, up to **Fix:**);
+//                       {pair: y>u} after the tag backs the drills of js/practice/drills.js
 //   Covers: onset ʁ; coda ʁ        the sounds it explains, as anglify's parser reads them
 //   Examples: rouge | trois        their spelling is filled in by the converter, so it cannot go stale
 //   Examples [es-419]: cerveza     another language than the page's
@@ -21,10 +22,23 @@ const PAGES = {
   chung: ["general", "How the spelling works", "en-us"],
   fr: ["fr", "French", "fr"],
   es: ["es", "Spanish", "es-es"],
+  de: ["de", "German", "de"],
+  it: ["it", "Italian", "it"],
+  pt: ["pt", "Portuguese", "pt-br"],
+  ru: ["ru", "Russian", "ru"],
+  hi: ["hi", "Hindi", "hi"],
+  zh: ["zh", "Mandarin", "ch"],
+  ja: ["ja", "Japanese", "ja"],
+  ko: ["ko", "Korean", "ko"],
   en: ["en", "English", "en-us"],
 };
-const SPECIAL = { chung: { epen: "ANG-106" }, en: { stress: "AEN-003" }, es: { stress: "AES-003" } };
-const KINDS = { "{sound}": ["sound", "Sound English lacks · practise"], "{spelling}": ["letter", "Spelling trap · handled"] };
+const SPECIAL = {
+  chung: { epen: "ANG-106" },
+  ...Object.fromEntries(["en", "es", "de", "it", "pt", "ru"].map((code) => [code, { stress: `A${code.toUpperCase()}-003` }])),
+};
+const KINDS = { "{sound}": ["sound", "Sound English lacks · practice"], "{spelling}": ["letter", "Spelling trap · handled"] };
+
+const PAIR_TAG = / \{pair: ([^{}]*)\}/; // as in tools/build_guide.py: target>sub1,sub2; target2>sub
 
 const errors = [];
 const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -79,10 +93,10 @@ function buildPage(key) {
   const body = [];
   const toc = [];
   for (const { level, title: heading, anchor, lines } of sectionsOf(readFileSync(new URL(`${page}.md`, SRC), "utf8"))) {
-    const id = /^a(?:ng|en|es|fr)-\d{3}$/.test(anchor ?? "") ? anchor.toUpperCase() : null;
+    const id = /^a[a-z]{2}-\d{3}$/.test(anchor ?? "") ? anchor.toUpperCase() : null;
     const field = (name) => lines.find((line) => line.startsWith(name))?.slice(name.length).trim();
     const cls = !id || id.startsWith("ANG") ? "general" : Number(id.slice(4)) >= 100 ? "adapted" : "matched";
-    const prose = lines.filter((line) => !/^(Covers|Examples)( \[[\w-]+\])?:/.test(line));
+    const prose = lines.filter((line) => !/^(Covers|Examples)( \[[\w-]+\])?:/.test(line)).map((line) => line.replace(PAIR_TAG, ""));
     if (level === 2 && anchor) toc.push(`<li><a href="#${anchor}">${escape(heading)}</a></li>`);
     const badge = !id || cls === "general" ? "" : ` <span class="badge ${cls}">${cls === "adapted" ? "Adapted" : "Matches"}</span>`;
     body.push(`<h${level}${anchor ? ` id="${anchor}"` : ""}>${inline(heading)}${badge}</h${level}>`, blocks(prose));
@@ -91,19 +105,25 @@ function buildPage(key) {
       if (examples) body.push(examplesHtml(examples[1] ?? language, examples[2].split("|").map((w) => w.trim()).filter(Boolean)));
     }
     if (!id) continue;
+    if (lines.some((line) => line.startsWith("HINT"))) errors.push(`${page}: ${id} still has a HINT line`);
     const summary = field("**Summary:**");
     if (!summary) errors.push(`${page}: ${id} has no **Summary:** line`);
     else if (summary.length > 240) errors.push(`${page}: summary of ${id} is ${summary.length} characters (max 240)`);
     const record = (guide.records[id] = { title: heading, cls, summary: inline(summary ?? ""), anchor });
-    const mistake = field("**Common mistake:**");
-    if (mistake) {
+    const tagged = field("**Common mistake:**");
+    if (tagged) {
+      const pairs = PAIR_TAG.exec(tagged)?.[1].split(";").map((group) => group.split(">").map((x) => x.trim()));
+      if (pairs) record.pairs = pairs.map(([sound, others]) => [sound, others.split(",").map((x) => x.trim())]);
+      const mistake = tagged.replace(PAIR_TAG, "");
       const tag = Object.keys(KINDS).find((t) => mistake.startsWith(t));
       if (!tag) errors.push(`${page}: common mistake of ${id} must start with {sound} or {spelling}`);
       else Object.assign(record, { pitfall_kind: KINDS[tag][0], pitfall: inline(mistake.slice(tag.length).split("**Fix:**")[0].trim()) });
     }
-    for (const part of (field("Covers:") ?? "").split(";").map((p) => p.trim()).filter(Boolean)) {
+    // the parser writes a nasal vowel as vowel + combining tilde
+    const covers = (field("Covers:") ?? "").replace(/[ãẽĩõũ]/gu, (vowel) => vowel.normalize("NFD"));
+    for (const part of covers.split(";").map((p) => p.trim()).filter(Boolean)) {
       const [kind, ...symbols] = part.split(/\s+/);
-      if (!["onset", "nucleus", "coda"].includes(kind)) errors.push(`${page}: ${id} covers unknown kind ${kind}`);
+      if (!["onset", "medial", "nucleus", "coda"].includes(kind)) errors.push(`${page}: ${id} covers unknown kind ${kind}`);
       for (const symbol of symbols) (guide.covers[`${kind} ${symbol}`] ??= []).push(id);
     }
   }

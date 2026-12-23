@@ -9,6 +9,27 @@ It is a reading aid, not a standard phonetic alphabet. It follows common newspap
 
 Start with Easy. You can read it aloud with no training. Switch to Close when you want to get nearer to the original, and are willing to learn a few new marks. A small raised `ⁿ` means: send the vowel through your nose and do not finish with a full n.
 
+Close uses the same marks in every language. The page of each language says how to make them.
+
+| Mark | Read it as | Example |
+|---|---|---|
+| `ə` | the weak vowel of *sofa* | English *about*: `ə-BOWT` |
+| `ü` | ee with rounded lips | German *Tür*: `tür` |
+| `ö` | ay with rounded lips | French *deux*: `dö` |
+| `ɨ` | ih, with the tongue pulled back | Russian *ты*: `tɨ` |
+| `eu` | oo, with the lips spread flat | Korean *카드*: `kʰah-deu` |
+| `ⁿ` | the vowel goes through the nose | Portuguese *não*: `nowⁿ` |
+| `kh` | the ch of Scottish *loch* | German *Bach*: `bahkh` |
+| `ç` | the start of *huge* | German *ich*: `iç` |
+| `rh` | an r scraped at the back of the mouth | French *rouge*: `rhoozh` |
+| `rr` | a rolled r | Spanish *perro*: `PEH-rroh` |
+| `bh dh gh` | b, d, g without closing | Spanish *nada*: `NAH-dhah` |
+| `ʰ` | a puff of air | Hindi *फल*: `pʰəl` |
+| `ʸ` | the consonant is said with a y | Russian *царь*: `tsarʸ` |
+| `ṭ ḍ ṛ` | the tongue tip curls back | Hindi *डाल*: `ḍahl` |
+| `:` | the vowel lasts twice as long | Japanese *Tōkyō*: `toh:-kyoh:` |
+| `¯ ˊ ˇ ˋ` | the tone of a Mandarin syllable, in both spellings | *mā*: `mah¯` |
+
 | Word | Language | Easy | Close |
 |---|---|---|---|
 | *rue* | French | `rew` | `rhü` |
@@ -28,9 +49,9 @@ Some cuts differ from the ones in a dictionary. *Mistake* is `mih-STAYK`, becaus
 Examples: letter | mistake | extra | tattoo
 
 ## ANG-003 · CAPITALS are the stressed syllable {#ang-003}
-**Summary:** The syllable in capitals is said louder and longer. Words of one syllable have no capitals, and French has none at all.
+**Summary:** The syllable in capitals is said louder and longer. Words of one syllable have none. French, Hindi, Mandarin, Japanese and Korean have none at all.
 
-In `hoh-TEL`, the second chunk is the strong one. The other chunks are quicker and lighter, and their vowels often relax. In French, give every syllable about the same weight and lengthen the last one a little.
+In `hoh-TEL`, the second chunk is the strong one. The other chunks are quicker and lighter, and their vowels often relax. In French, give every syllable about the same weight and lengthen the last one a little. Hindi, Mandarin, Japanese and Korean do not have a strong syllable the way English does, so keep theirs even too.
 
 ## ANG-101 · eye, y and y…e {#ang-101}
 **Summary:** The vowel of *my* is written `eye` at the start of a syllable, `y` after a consonant, with a silent `e` when one consonant follows: `eyess`, `my`, `tyte` (but `pryss`, where the `ss` ends the word).

@@ -1,0 +1,13 @@
+{
+  "lang": "ch",
+  "lessons": [
+    {"id": "AZH-108", "record": "AZH-108", "title": {"vi": "The four tones: mā, má, mǎ, mà", "en": "The four tones: mā, má, mǎ, mà"}, "items": ["妈", "麻", "马", "骂", "妈妈骂马。"]},
+    {"id": "AZH-102", "record": "AZH-102", "title": {"vi": "j q x and zh ch sh r: qī, shū", "en": "j q x and zh ch sh r: qī, shū"}, "items": ["七", "西", "书", "热", "请喝热水。"]},
+    {"id": "AZH-104", "record": "AZH-104", "title": {"vi": "The vowel of shi and si: shì, sì", "en": "The vowel of shi and si: shì, sì"}, "items": ["是", "吃", "四", "字", "我喜欢吃米饭。"]},
+    {"id": "AZH-106", "record": "AZH-106", "title": {"vi": "The ü sound: nǚ, qù", "en": "The ü sound: nǚ, qù"}, "items": ["女", "绿", "鱼", "去", "我们去学校。"]},
+    {"id": "AZH-101", "record": "AZH-101", "title": {"vi": "b d g and p t k: bà, pà", "en": "b d g and p t k: bà, pà"}, "items": ["爸", "怕", "大", "他", "爸爸跑步。"]},
+    {"id": "AZH-103", "record": "AZH-103", "title": {"vi": "z and c: zuò, cài", "en": "z and c: zuò, cài"}, "items": ["坐", "在", "菜", "从", "我们在这儿吃早餐。"]},
+    {"id": "AZH-107", "record": "AZH-107", "title": {"vi": "e and h: gē, hē", "en": "e and h: gē, hē"}, "items": ["哥", "喝", "好", "很", "哥哥喝水。"]},
+    {"id": "AZH-105", "record": "AZH-105", "title": {"vi": "er and the r ending: èr, huār", "en": "er and the r ending: èr, huār"}, "items": ["二", "儿子", "哪儿", "花儿", "这儿有花儿。"]}
+  ]
+}

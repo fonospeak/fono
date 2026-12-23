@@ -35,7 +35,7 @@
 >
 > Dùng được trên cả điện thoại và máy tính, có thể thêm vào màn hình chính. Giao diện hỗ trợ 🇻🇳 **Tiếng Việt** và **English**.
 >
-> Người nói tiếng Anh có thể chọn "English (US)" khi trang hỏi tiếng mẹ đẻ (hoặc đổi ở cuối trang) để xem cách đọc bằng chữ tiếng Anh, ví dụ *gracias* → `GRAH-syahss`. Hiện có tiếng Tây Ban Nha, Pháp và Anh.
+> Người nói tiếng Anh có thể chọn "English (US)" khi trang hỏi tiếng mẹ đẻ (hoặc đổi ở cuối trang) để xem cách đọc bằng chữ tiếng Anh, ví dụ *gracias* → `GRAH-syahss`. Có đủ các ngôn ngữ trong bảng dưới, kèm hướng dẫn, bài luyện âm và nghĩa tiếng Anh của các danh sách câu.
 
 | Ngôn ngữ | 🗺️ Tra âm | 🎙️ Chấm điểm |
 | --- | :---: | :---: |

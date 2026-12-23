@@ -1,0 +1,4335 @@
+{
+ "format": 1,
+ "pronunciada": "1.4.1",
+ "npm": "1.4.0",
+ "lang": "ko",
+ "scorer": "ko",
+ "lessons": [
+  {
+   "id": "AKO-102",
+   "record": "AKO-102",
+   "title": {
+    "vi": "Soft, puffed and tight: 달, 탈",
+    "en": "Soft, puffed and tight: 달, 탈"
+   },
+   "items": [
+    {
+     "text": "달",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "달",
+      "warnings": [],
+      "words": [
+       {
+        "text": "달",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "달",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "d",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "탈",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "탈",
+      "warnings": [],
+      "words": [
+       {
+        "text": "탈",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "탈",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʰ",
+            "nucleus": false,
+            "alts": [
+             [
+              "t",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "딸",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "딸",
+      "warnings": [],
+      "words": [
+       {
+        "text": "딸",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "딸",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": true,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "뿔",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "뿔",
+      "warnings": [],
+      "words": [
+       {
+        "text": "뿔",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "뿔",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": true,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "딸이 달을 봐요.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "딸이 달을 봐요.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "딸이",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "딸",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": true,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "이",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "달을",
+        "char_span": [
+         3,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "달",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "d",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "을",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "봐요",
+        "char_span": [
+         6,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "봐",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AKO-101",
+   "record": "AKO-101",
+   "title": {
+    "vi": "Plain ㄱ ㄷ ㅂ ㅈ: 가다, 바다",
+    "en": "Plain ㄱ ㄷ ㅂ ㅈ: 가다, 바다"
+   },
+   "items": [
+    {
+     "text": "가다",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "가다",
+      "warnings": [],
+      "words": [
+       {
+        "text": "가다",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "가",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "다",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "d",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "바다",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "바다",
+      "warnings": [],
+      "words": [
+       {
+        "text": "바다",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "바",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "다",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "d",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "자다",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "자다",
+      "warnings": [],
+      "words": [
+       {
+        "text": "자다",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "자",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dʒ",
+              -0.3
+             ],
+             [
+              "ts",
+              -0.7
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "다",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "d",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "부산",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "부산",
+      "warnings": [],
+      "words": [
+       {
+        "text": "부산",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "부",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "산",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "아버지가 부산에 가요.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "아버지가 부산에 가요.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "아버지가",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "아",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "버",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [
+             [
+              "p",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "지",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dʒ",
+              -0.3
+             ],
+             [
+              "ts",
+              -0.7
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "가",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "부산에",
+        "char_span": [
+         5,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "부",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "산",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "에",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "가요",
+        "char_span": [
+         9,
+         11
+        ],
+        "syllables": [
+         {
+          "text": "가",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AKO-104",
+   "record": "AKO-104",
+   "title": {
+    "vi": "The vowel ㅓ: 서울, 어머니",
+    "en": "The vowel ㅓ: 서울, 어머니"
+   },
+   "items": [
+    {
+     "text": "서울",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "서울",
+      "warnings": [],
+      "words": [
+       {
+        "text": "서울",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "서",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "울",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "어머니",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "어머니",
+      "warnings": [],
+      "words": [
+       {
+        "text": "어머니",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "어",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "머",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "니",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "여자",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "여자",
+      "warnings": [],
+      "words": [
+       {
+        "text": "여자",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "여",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "자",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dʒ",
+              -0.3
+             ],
+             [
+              "ts",
+              -0.7
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "뭐",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "뭐",
+      "warnings": [],
+      "words": [
+       {
+        "text": "뭐",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "뭐",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "어머니는 어디에 계세요?",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "어머니는 어디에 계세요?",
+      "warnings": [],
+      "words": [
+       {
+        "text": "어머니는",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "어",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "머",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "니",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "는",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "어디에",
+        "char_span": [
+         5,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "어",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "디",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "d",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "에",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "계세요",
+        "char_span": [
+         9,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "계",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "세",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AKO-103",
+   "record": "AKO-103",
+   "title": {
+    "vi": "The vowel ㅡ: 음식, 은행",
+    "en": "The vowel ㅡ: 음식, 은행"
+   },
+   "items": [
+    {
+     "text": "음식",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "음식",
+      "warnings": [],
+      "words": [
+       {
+        "text": "음식",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "음",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "식",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [
+             [
+              "s",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "은행",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "은행",
+      "warnings": [],
+      "words": [
+       {
+        "text": "은행",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "은",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "행",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ŋ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "의사",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "의사",
+      "warnings": [],
+      "words": [
+       {
+        "text": "의사",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "의",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɯi",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "사",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "그릇",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "그릇",
+      "warnings": [],
+      "words": [
+       {
+        "text": "그릇",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "그",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ],
+             [
+              "e",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "릇",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "은행은 오늘 쉬어요.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "은행은 오늘 쉬어요.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "은행은",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "은",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "행",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ŋ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "은",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "오늘",
+        "char_span": [
+         4,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "오",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "늘",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ],
+             [
+              "ɯ",
+              -0.3
+             ],
+             [
+              "ə",
+              -0.3
+             ],
+             [
+              "u",
+              -0.7
+             ],
+             [
+              "ɨ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "쉬어요",
+        "char_span": [
+         7,
+         10
+        ],
+        "syllables": [
+         {
+          "text": "쉬",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [
+             [
+              "s",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "어",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AKO-105",
+   "record": "AKO-105",
+   "title": {
+    "vi": "Final stops: 밥, 꽃",
+    "en": "Final stops: 밥, 꽃"
+   },
+   "items": [
+    {
+     "text": "밥",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "밥",
+      "warnings": [],
+      "words": [
+       {
+        "text": "밥",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "밥",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "맛",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "맛",
+      "warnings": [],
+      "words": [
+       {
+        "text": "맛",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "맛",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "국",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "국",
+      "warnings": [],
+      "words": [
+       {
+        "text": "국",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "국",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "꽃",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "꽃",
+      "warnings": [],
+      "words": [
+       {
+        "text": "꽃",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "꽃",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": true,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "밥 먹었어요?",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "밥 먹었어요?",
+      "warnings": [],
+      "words": [
+       {
+        "text": "밥",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "밥",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "m",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "먹었어요",
+        "char_span": [
+         2,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "먹",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "었",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "어",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": true,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AKO-106",
+   "record": "AKO-106",
+   "title": {
+    "vi": "ㄹ as r or l: 사람, 물",
+    "en": "ㄹ as r or l: 사람, 물"
+   },
+   "items": [
+    {
+     "text": "라면",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "라면",
+      "warnings": [],
+      "words": [
+       {
+        "text": "라면",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "라",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "면",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "사람",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "사람",
+      "warnings": [],
+      "words": [
+       {
+        "text": "사람",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "사",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "람",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɾ",
+              -0.3
+             ],
+             [
+              "l",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "물",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "물",
+      "warnings": [],
+      "words": [
+       {
+        "text": "물",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "물",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "빨리",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "빨리",
+      "warnings": [],
+      "words": [
+       {
+        "text": "빨리",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "빨",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": true,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "리",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "물 빨리 주세요.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "물 빨리 주세요.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "물",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "물",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "빨리",
+        "char_span": [
+         2,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "빨",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": true,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "리",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "주세요",
+        "char_span": [
+         5,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "주",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dʒ",
+              -0.3
+             ],
+             [
+              "ts",
+              -0.7
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "세",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "e",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AKO-107",
+   "record": "AKO-107",
+   "title": {
+    "vi": "Sounds change at joins: 한국어, 같이",
+    "en": "Sounds change at joins: 한국어, 같이"
+   },
+   "items": [
+    {
+     "text": "한국어",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "한국어",
+      "warnings": [],
+      "words": [
+       {
+        "text": "한국어",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "한",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "국",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "어",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "감사합니다",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "감사합니다",
+      "warnings": [],
+      "words": [
+       {
+        "text": "감사합니다",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "감",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "사",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "합",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "h",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "니",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "다",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "d",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "같이",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "같이",
+      "warnings": [],
+      "words": [
+       {
+        "text": "같이",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "같",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "이",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃʰ",
+            "nucleus": false,
+            "alts": [
+             [
+              "tʃ",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "좋아요",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "좋아요",
+      "warnings": [],
+      "words": [
+       {
+        "text": "좋아요",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "좋",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dʒ",
+              -0.3
+             ],
+             [
+              "ts",
+              -0.7
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "아",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "같이 밥 먹어요.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ko",
+      "text": "같이 밥 먹어요.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "같이",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "같",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "이",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʃʰ",
+            "nucleus": false,
+            "alts": [
+             [
+              "tʃ",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "밥",
+        "char_span": [
+         3,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "밥",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [
+             [
+              "m",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "먹어요",
+        "char_span": [
+         5,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "먹",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [
+             [
+              "b",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "어",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [
+             [
+              "g",
+              -0.3
+             ]
+            ],
+            "tense": false,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.3
+             ],
+             [
+              "o",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "요",
+          "stress": null,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "u",
+              -0.3
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

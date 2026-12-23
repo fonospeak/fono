@@ -1,0 +1,13 @@
+{
+  "lang": "pt-br",
+  "lessons": [
+    {"id": "APT-101", "record": "APT-101", "title": {"vi": "Nasal vowels: não, pão", "en": "Nasal vowels: não, pão"}, "items": ["não", "pão", "bom", "sim", "Minha mãe não come pão."]},
+    {"id": "APT-102", "record": "APT-102", "title": {"vi": "The two r sounds: caro, carro", "en": "The two r sounds: caro, carro"}, "items": ["caro", "carro", "terra", "cachorro", "O carro é muito caro."]},
+    {"id": "APT-104", "record": "APT-104", "title": {"vi": "Closed and open vowels: avô, avó", "en": "Closed and open vowels: avô, avó"}, "items": ["avô", "avó", "você", "pé", "Meu avô toma café."]},
+    {"id": "APT-103", "record": "APT-103", "title": {"vi": "di and ti: dia, leite", "en": "di and ti: dia, leite"}, "items": ["dia", "tarde", "noite", "leite", "De noite eu bebo leite."]},
+    {"id": "APT-105", "record": "APT-105", "title": {"vi": "Weak final a: casa, mesa", "en": "Weak final a: casa, mesa"}, "items": ["casa", "mesa", "porta", "bola", "A casa tem uma porta amarela."]},
+    {"id": "APT-003", "record": "APT-003", "title": {"vi": "Stress: café, falar", "en": "Stress: café, falar"}, "items": ["café", "falar", "obrigado", "sábado", "Você quer falar português?"]},
+    {"id": "APT-107", "record": "APT-107", "title": {"vi": "Final s: dois, português", "en": "Final s: dois, português"}, "items": ["dois", "três", "mais", "português", "Nós falamos português."]},
+    {"id": "APT-106", "record": "APT-106", "title": {"vi": "nh, one sound: vinho, banho", "en": "nh, one sound: vinho, banho"}, "items": ["vinho", "banho", "amanhã", "sonho", "Amanhã eu bebo vinho."]}
+  ]
+}

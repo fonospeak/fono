@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korean · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html">German</a> <a href="it.html">Italian</a> <a href="pt.html">Portuguese</a> <a href="ru.html">Russian</a> <a href="hi.html">Hindi</a> <a href="zh.html">Mandarin</a> <a href="ja.html">Japanese</a> <a href="ko.html" aria-current="page">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#ako-001">AKO-001 · Consonants English has</a></li><li><a href="#ako-002">AKO-002 · Vowels English has</a></li><li><a href="#ako-101">AKO-101 · Plain ㄱ ㄷ ㅂ ㅈ</a></li><li><a href="#ako-102">AKO-102 · Tense and airy consonants</a></li><li><a href="#ako-103">AKO-103 · The vowel ㅡ</a></li><li><a href="#ako-104">AKO-104 · The vowel ㅓ</a></li><li><a href="#ako-105">AKO-105 · Final stops</a></li><li><a href="#ako-106">AKO-106 · ㄹ: r or l</a></li><li><a href="#ako-107">AKO-107 · Sounds that change where words meet</a></li></ul>
+<h1 id="ko">Korean</h1>
+<p>Type Korean in Hangul; the spelling here follows how a word is said, which is not always how it is written. The hard part is telling apart three kinds of consonants where English has two. There are no capitals, because Korean words have no stressed syllable.</p>
+<h2 id="ako-001">AKO-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>h m n ng s sh w y</code> are close to English. ㅅ is <code>s</code>, but <code>sh</code> before <em>i</em> and y sounds: <em>시간</em> is <code>shee-gahn</code>.</p>
+<p>Use your English sounds for these. ㅇ is silent at the start of a syllable and is <code>ng</code> at the end, so <em>강</em> is <code>gahng</code>. Before <em>i</em> and the y sounds, ㅅ moves close to the sh of <em>she</em>: <em>시간</em> (time) is <code>shee-gahn</code>, while <em>사람</em> (person) is <code>sah-rahm</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading romanized <em>si</em> as English <em>see</em>, as in <em>sigan</em> for <em>시간</em>. <strong>Fix:</strong> Say <code>shee</code>, as in <em>she</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">나무</em> <small>/namu/</small> → Close <code>nah-moo</code> · Easy <code>nah-moo</code></li><li data-lang="ko"><em class="ex-word">사람</em> <small>/saɾam/</small> → Close <code>sah-rahm</code> · Easy <code>sah-rahm</code></li><li data-lang="ko"><em class="ex-word">시간</em> <small>/ɕiɡan/</small> → Close <code>shee-gahn</code> · Easy <code>shee-gahn</code></li><li data-lang="ko"><em class="ex-word">강</em> <small>/kaŋ/</small> → Close <code>gahng</code> · Easy <code>gahng</code></li></ul></div>
+<h2 id="ako-002">AKO-002 · Vowels English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ah eh ee oh oo</code> are short and steady. Most speakers say ㅐ and ㅔ alike, <code>eh</code>. A y or w sound can start any of them: <code>yah wah yoh</code>.</p>
+<p>Say each vowel cleanly and do not let it slide into <em>ee</em> or <em>oo</em> at the end. <em>네</em> (yes) is <code>neh</code> and <em>우유</em> (milk) is <code>oo-yoo</code>. A quick y or w in front makes <em>여기</em> (here) <code>yuh-ghee</code> and <em>사과</em> (apple) <code>sah-gwah</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading romanized <em>ae</em> as two vowels, or as the <em>ay</em> of <em>day</em>, as in <em>Daegu</em>. <strong>Fix:</strong> Say one short <code>eh</code>, as in <em>bet</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">나</em> <small>/na/</small> → Close <code>nah</code> · Easy <code>nah</code></li><li data-lang="ko"><em class="ex-word">네</em> <small>/ne/</small> → Close <code>neh</code> · Easy <code>neh</code></li><li data-lang="ko"><em class="ex-word">우유</em> <small>/uju/</small> → Close <code>oo-yoo</code> · Easy <code>oo-yoo</code></li><li data-lang="ko"><em class="ex-word">사과</em> <small>/saɡwa/</small> → Close <code>sah-gwah</code> · Easy <code>sah-gwah</code></li><li data-lang="ko"><em class="ex-word">여기</em> <small>/jʌɡi/</small> → Close <code>yuh-ghee</code> · Easy <code>yuh-ghee</code></li></ul></div>
+<h2 id="ako-101">AKO-101 · Plain ㄱ ㄷ ㅂ ㅈ <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Written <code>g d b j</code>. At the start of a word they have no buzz and a little air, so they sound halfway to <code>k t p ch</code>; between vowels they are a real g d b j.</p>
+<p><strong>How to say it:</strong> Start from the g, d, b or j of English, but do not buzz at the start of a word, and let a little breath out, less than for the k of <em>kit</em>. Between vowels, let your voice run through, as in <em>ago</em>. This is why <em>부산</em> is written both <em>Busan</em> and <em>Pusan</em>, and why <em>김치</em> is known as <em>kimchi</em> though Fono writes <code>gheem-chee</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Starting <em>가다</em> (to go) with the strong, puffed k of English <em>kit</em>, so it sounds like a different consonant, ㅋ. <strong>Fix:</strong> Say a soft g with only a little breath.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">가다</em> <small>/kada/</small> → Close <code>gah-dah</code> · Easy <code>gah-dah</code></li><li data-lang="ko"><em class="ex-word">바다</em> <small>/pada/</small> → Close <code>bah-dah</code> · Easy <code>bah-dah</code></li><li data-lang="ko"><em class="ex-word">자다</em> <small>/tɕada/</small> → Close <code>jah-dah</code> · Easy <code>jah-dah</code></li><li data-lang="ko"><em class="ex-word">김치</em> <small>/kimtɕʰi/</small> → Close <code>gheem-chʰee</code> · Easy <code>gheem-chee</code></li><li data-lang="ko"><em class="ex-word">부산</em> <small>/pusan/</small> → Close <code>boo-sahn</code> · Easy <code>boo-sahn</code></li></ul></div>
+<h2 id="ako-102">AKO-102 · Tense and airy consonants <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> ㅋㅌㅍㅊ have a strong puff of air: Close <code>kʰ tʰ pʰ chʰ</code>. ㄲㄸㅃㅉㅆ are tight, with no air: Close <code>kk tt pp tch ss</code>. Easy writes both as <code>k t p ch s</code>.</p>
+<p><strong>How to say it:</strong> For ㅋ ㅌ ㅍ ㅊ, say the k, t, p or ch of <em>kit</em>, <em>top</em>, <em>pin</em> and <em>chin</em> with even more breath. For ㄲ ㄸ ㅃ ㅉ, start from the k of <em>skin</em> or the t of <em>stop</em>, hold your mouth shut a moment with your throat tight, then release sharply with no breath. ㅆ is a tight, sharp s.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying <em>달</em> (moon), <em>탈</em> (mask) and <em>딸</em> (daughter) with only two different consonants. <strong>Fix:</strong> Hold your palm to your lips and practise soft, puffed and tight in turn.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">달</em> <small>/tal/</small> → Close <code>dahl</code> · Easy <code>dahl</code></li><li data-lang="ko"><em class="ex-word">탈</em> <small>/tʰal/</small> → Close <code>tʰahl</code> · Easy <code>tahl</code></li><li data-lang="ko"><em class="ex-word">딸</em> <small>/t͈al/</small> → Close <code>ttahl</code> · Easy <code>tahl</code></li><li data-lang="ko"><em class="ex-word">불</em> <small>/pul/</small> → Close <code>bool</code> · Easy <code>bool</code></li><li data-lang="ko"><em class="ex-word">풀</em> <small>/pʰul/</small> → Close <code>pʰool</code> · Easy <code>pool</code></li><li data-lang="ko"><em class="ex-word">뿔</em> <small>/p͈ul/</small> → Close <code>ppool</code> · Easy <code>pool</code></li></ul></div>
+<h2 id="ako-103">AKO-103 · The vowel ㅡ <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Say <code>oo</code>, then pull the lips flat as in a smile, without moving the tongue. Close writes <code>eu</code>, as in Korean road signs, Easy <code>oo</code>. 의 is ㅡ gliding to <code>ee</code>.</p>
+<p><strong>How to say it:</strong> Say the <em>oo</em> of <em>food</em> and hold your tongue there. Now pull your lips flat, as in a smile, and keep the tongue still. For <em>의</em>, start on this vowel and slide quickly to <em>ee</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading romanized <em>eu</em> as <em>you</em> or <em>ee-oo</em>, as in <em>eunhaeng</em> for <em>은행</em> (bank). <strong>Fix:</strong> Treat <em>eu</em> as one vowel, <code>oo</code> with flat lips.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">음식</em> <small>/ɯmɕik/</small> → Close <code>eum-sheek</code> · Easy <code>oom-sheek</code></li><li data-lang="ko"><em class="ex-word">은행</em> <small>/ɯnhɛŋ/</small> → Close <code>eun-heng</code> · Easy <code>oon-heng</code></li><li data-lang="ko"><em class="ex-word">의사</em> <small>/ɯjsa/</small> → Close <code>eu-ee-sah</code> · Easy <code>oo-ee-sah</code></li></ul></div>
+<h2 id="ako-104">AKO-104 · The vowel ㅓ <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Close to the vowel of <em>cut</em>, said farther back: <code>uh</code>, or <code>u</code> before a consonant. In Roman letters it is spelled <em>eo</em>, as in <em>Seoul</em>.</p>
+<p><strong>How to say it:</strong> Start from the vowel of <em>cut</em>. Drop your jaw a little more and pull your tongue slightly back, with your lips relaxed and not rounded. Keep it apart from ㅗ, which has round lips: <em>서</em> is <code>suh</code> and <em>소</em> is <code>soh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading romanized <em>eo</em> as <em>ee-oh</em>, so <em>Seoul</em> (<em>서울</em>) comes out as <code>see-ohl</code>. <strong>Fix:</strong> Read <em>eo</em> as one vowel: <code>suh-ool</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">어머니</em> <small>/ʌmʌni/</small> → Close <code>uh-muh-nee</code> · Easy <code>uh-muh-nee</code></li><li data-lang="ko"><em class="ex-word">서울</em> <small>/sʌul/</small> → Close <code>suh-ool</code> · Easy <code>suh-ool</code></li><li data-lang="ko"><em class="ex-word">여자</em> <small>/jʌdʑa/</small> → Close <code>yuh-jah</code> · Easy <code>yuh-jah</code></li><li data-lang="ko"><em class="ex-word">뭐</em> <small>/mwʌ/</small> → Close <code>mwuh</code> · Easy <code>mwuh</code></li></ul></div>
+<h2 id="ako-105">AKO-105 · Final stops <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> At the end of a syllable <code>p t k</code> are cut off: the mouth closes and nothing comes out, like the t of American <em>that</em> before a pause. Final ㅅ, ㅈ, ㅊ are a <code>t</code> too.</p>
+<p><strong>How to say it:</strong> Close your mouth for the p, t or k and stop there. Do not open again or let any air out, like the t of American <em>that</em> before a pause. A final ㅅ, ㅈ or ㅊ is said the same way as a t, so <em>맛</em> (taste) is <code>maht</code> and <em>꽃</em> (flower) is <code>koht</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Releasing the last consonant with a puff, so <em>밥</em> (cooked rice) sounds like <code>bah-puh</code>. <strong>Fix:</strong> Say <code>bahp</code> and keep your lips closed.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">밥</em> <small>/pap/</small> → Close <code>bahp</code> · Easy <code>bahp</code></li><li data-lang="ko"><em class="ex-word">맛</em> <small>/mat/</small> → Close <code>maht</code> · Easy <code>maht</code></li><li data-lang="ko"><em class="ex-word">국</em> <small>/kuk/</small> → Close <code>gook</code> · Easy <code>gook</code></li><li data-lang="ko"><em class="ex-word">꽃</em> <small>/k͈ot/</small> → Close <code>kkoht</code> · Easy <code>koht</code></li></ul></div>
+<h2 id="ako-106">AKO-106 · ㄹ: r or l <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Between vowels ㄹ is a tap, the tt of American <em>water</em>, written <code>r</code>. At the end of a syllable, or doubled, it is a clear <code>l</code>.</p>
+<p><strong>How to say it:</strong> Between vowels, as in <em>사람</em>, flick the tip of your tongue once behind your upper teeth, like the tt of American <em>water</em>. At the end of a syllable, as in <em>물</em> (water), press the tip to that ridge and hold it, keeping the back of your tongue low. When ㄹ is doubled, as in <em>빨리</em> (quickly), hold that clear l a little longer.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the dark l of English <em>pool</em> in <em>물</em>, or the American r in <em>라면</em> (ramen). <strong>Fix:</strong> Keep your tongue tip up front and your tongue flat.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">라면</em> <small>/ɾamjʌn/</small> → Close <code>rah-myun</code> · Easy <code>rah-myun</code></li><li data-lang="ko"><em class="ex-word">사람</em> <small>/saɾam/</small> → Close <code>sah-rahm</code> · Easy <code>sah-rahm</code></li><li data-lang="ko"><em class="ex-word">물</em> <small>/mul/</small> → Close <code>mool</code> · Easy <code>mool</code></li><li data-lang="ko"><em class="ex-word">빨리</em> <small>/p͈alli/</small> → Close <code>ppahl-lee</code> · Easy <code>pahl-lee</code></li></ul></div>
+<h2 id="ako-107">AKO-107 · Sounds that change where words meet <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A final consonant moves onto the next vowel, and changes before some consonants: <em>감사합니다</em> is written with a p but said with an m. Fono spells what is said.</p>
+<p>Korean is said in a smooth chain, and neighbors change each other. A final consonant moves onto a following vowel, so <em>한국어</em> (the Korean language) is <code>hahn-goo-guh</code>. In <em>감사합니다</em> (thank you), the part written <em>합니다</em> is said <code>hahm-nee-dah</code>, with an m. In the same way <em>같이</em> (together) is <code>gah-chee</code>, and <em>좋아요</em> (it is good) is <code>joh-ah-yoh</code> with no h.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading Hangul block by block, so <em>감사합니다</em> comes out with a p before the n. <strong>Fix:</strong> Follow the respelling, which shows what is said.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ko"><em class="ex-word">한국어</em> <small>/hanɡuɡʌ/</small> → Close <code>hahn-goo-guh</code> · Easy <code>hahn-goo-guh</code></li><li data-lang="ko"><em class="ex-word">감사합니다</em> <small>/kamsahamnida/</small> → Close <code>gahm-sah-hahm-nee-dah</code> · Easy <code>gahm-sah-hahm-nee-dah</code></li><li data-lang="ko"><em class="ex-word">같이</em> <small>/katɕʰi/</small> → Close <code>gah-chʰee</code> · Easy <code>gah-chee</code></li><li data-lang="ko"><em class="ex-word">좋아요</em> <small>/tɕoajo/</small> → Close <code>joh-ah-yoh</code> · Easy <code>joh-ah-yoh</code></li></ul></div>
+</main>
+</body>
+</html>

@@ -1,5 +1,6 @@
 // The sound tables of anglify: IPA -> American English letters. Base: Wikipedia's respelling key
 // (devDoc/anglify); foreign sounds: the records of userGuide/anglify/*.md, cited here by ID.
+// What one language writes otherwise is in layers.js.
 // An entry is one spelling, or a pair [close, native]: close keeps foreign distinctions,
 // native has only letters and sounds of plain English.
 
@@ -14,14 +15,15 @@ export const CONSONANTS = {
   β: ["bh", "b"], ɣ: ["gh", "g"], // AES-102
   ʁ: ["rh", "r"], // AFR-103
   ɥ: ["ü", "w"], // AFR-104
+  ts: "ts", dz: "dz",
+  ç: ["ç", "sh"], // ADE-102
+  tɕ: "ch", dʑ: "j", ɕ: "sh", ʑ: "zh", ʈʂ: "ch", ʂ: "sh", ʐ: "zh",
+  ʎ: "ly", ʝ: "y", ɫ: "l", ɭ: "l", ʋ: "v", ɸ: "f", q: "k", ɻ: "r", ʔ: "",
+  ʈ: ["ṭ", "t"], ɖ: ["ḍ", "d"], ɽ: ["ṛ", "r"], ɳ: "n", // AHI-102
 };
 
-/** What a language writes otherwise than CONSONANTS. */
-export const CONSONANT_OVERRIDES = {
-  en: { x: ["kh", "k"] }, // loch
-  es: { ð: ["dh", "d"] }, // AES-102
-  fr: {},
-};
+/** Signs after a consonant that only close writes: a soft consonant (ARU-103), a puff of air (AHI-101). */
+export const MODIFIERS = { ʲ: "ʸ", ʰ: "ʰ", ʱ: "ʰ" };
 
 // vowel -> [syllable ends in it, a consonant follows]; each may be a [close, native] pair
 export const VOWELS = {
@@ -33,23 +35,20 @@ export const VOWELS = {
   a: ["ah", "ah"], e: ["eh", "e"], o: ["oh", "oh"],
   y: [["ü", "ew"], ["ü", "ew"]], // AFR-104
   ø: [["ö", "uh"], ["ö", "u"]], œ: [["ö", "uh"], ["ö", "u"]], // AFR-105
+  ɨ: [["ɨ", "ih"], ["ɨ", "i"]], ɯ: [["eu", "oo"], ["eu", "oo"]], // ARU-102, AKO-103
   "ɑ\u0303": ["ah", "ah"], "ɔ\u0303": ["oh", "oh"], "ɛ\u0303": ["a", "a"], "œ\u0303": ["a", "a"], // AFR-101
-};
-
-export const VOWEL_OVERRIDES = {
-  en: {},
-  es: {},
-  fr: { e: ["ay", "ay"], ə: [["ə", "uh"], ["ə", "u"]] }, // AFR-106
+  "a\u0303": ["ah", "ah"], "e\u0303": ["ay", "ay"], "i\u0303": ["ee", "ee"], "o\u0303": ["oh", "oh"], "u\u0303": ["oo", "oo"], "ə\u0303": ["ah", "ah"],
+  "aʊ\u0303": ["ow", "ow"], "aɪ\u0303": ["y", "y"], "eɪ\u0303": ["ay", "ay"], "ɔɪ\u0303": ["oy", "oy"], // APT-101
 };
 
 // a vowel and the r after it are one spelling (ANG-104)
 export const WITH_R = {
   ɑ: "ar", a: "ar", æ: "arr", ɛ: "air", e: "air", ɪ: "eer", i: "eer", ɒ: "orr", ɔ: "or", o: "or", oʊ: "or",
-  ʊ: "oor", u: "oor", ʌ: "urr", ə: ["ər", "er"], y: ["ür", "ewr"], ø: ["ör", "ur"], œ: ["ör", "ur"], aɪ: "ire", aʊ: "our",
+  ʊ: "oor", u: "oor", ʌ: "urr", ə: ["ər", "er"], y: ["ür", "ewr"], ø: ["ör", "ur"], œ: ["ör", "ur"], ɨ: ["ɨr", "eer"], aɪ: "ire", aʊ: "our",
 };
 
 /** Vowels that do not end an English word: they pull the next consonant into their syllable (ANG-002). */
-export const CHECKED = new Set(["æ", "ɛ", "ɪ", "ɒ", "ʌ", "ʊ"]);
+export const CHECKED = new Set(["æ", "ɛ", "ɪ", "ɒ", "ʌ", "ʊ", "œ"]);
 
 export const RHOTICS = new Set(["ɹ", "r", "ɾ", "ʁ"]);
 
@@ -60,21 +59,6 @@ export const VOWEL_SYMBOLS = new Set([...Object.keys(VOWELS), "aɪ", "aɪɚ", "a
 
 /** The symbols of the parser, longest first. */
 export const SYMBOLS = [...VOWEL_SYMBOLS, ...Object.keys(CONSONANTS)].sort((a, b) => b.length - a.length);
-
-// ---- onsets: the consonants that can begin a syllable together ------------------------------
-const pairs = (first, second) => [...first].flatMap((a) => [...second].map((b) => `${a} ${b}`));
-
-const EN_ONSETS = [
-  ...pairs("pbkɡfs", "l"), ...pairs("pbtdkɡfθʃ", "ɹ"), ...pairs("s", "ptkmnwf"), ...pairs("tkɡθhv", "w"),
-  ...pairs("pbtdkɡfvmnlhszθ", "j"),
-  "s p l", "s p ɹ", "s t ɹ", "s k ɹ", "s k w", "s k j", "s p j", "s t j",
-];
-const withGlides = (onsets, glides) => [...onsets, ...onsets.flatMap((o) => glides.map((g) => `${o} ${g}`))];
-const single = "pbtdkɡfvszʃʒθðxβɣmnɲlɾrʁ";
-const ES_ONSETS = withGlides([...single, "tʃ", ...pairs("pbβkɡɣf", "l"), ...pairs("pbβtdðkɡɣf", "ɾ")], ["j", "w"]);
-const FR_ONSETS = withGlides([...single, "tʃ", "dʒ", ...pairs("pbkɡfv", "l"), ...pairs("pbtdkɡfv", "ʁ")], ["j", "w", "ɥ"]);
-
-export const ONSETS = { en: new Set(EN_ONSETS), es: new Set(ES_ONSETS), fr: new Set(FR_ONSETS) };
 
 // ---- syllables that read as another word (ANG-103) ------------------------------------------
 // ow as in "cow" would be read as in "low"

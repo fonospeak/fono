@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandarin · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html">German</a> <a href="it.html">Italian</a> <a href="pt.html">Portuguese</a> <a href="ru.html">Russian</a> <a href="hi.html">Hindi</a> <a href="zh.html" aria-current="page">Mandarin</a> <a href="ja.html">Japanese</a> <a href="ko.html">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#azh-108">AZH-108 · The four tones</a></li><li><a href="#azh-002">AZH-002 · Consonants English has</a></li><li><a href="#azh-003">AZH-003 · Vowels English has</a></li><li><a href="#azh-109">AZH-109 · Tones that change next to each other</a></li><li><a href="#azh-101">AZH-101 · b d g and p t k</a></li><li><a href="#azh-102">AZH-102 · j q x and zh ch sh r</a></li><li><a href="#azh-103">AZH-103 · z and c</a></li><li><a href="#azh-104">AZH-104 · The buzzing vowel of shi and si</a></li><li><a href="#azh-105">AZH-105 · er and the r at the end</a></li><li><a href="#azh-106">AZH-106 · ü</a></li><li><a href="#azh-107">AZH-107 · e and h</a></li></ul>
+<h1 id="zh">Mandarin Chinese</h1>
+<p>Type Mandarin in pinyin, with tone marks (<em>nǐ hǎo</em>) or tone numbers (<em>ni3 hao3</em>). Pinyin uses English letters, but many of them do not sound as they would in English, and that is the main trap. Read the respelling, not the pinyin.</p>
+<h2 id="azh-108">AZH-108 · The four tones <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A sign after each syllable gives its tone: <code>¯</code> high and flat, <code>ˊ</code> rising, <code>ˇ</code> low, <code>ˋ</code> falling. No sign: light and short.</p>
+<p><strong>How to say it:</strong> Every syllable has a pitch pattern, and changing it changes the word. Hold the first tone like a sung note, raise the second as in a surprised "What?", keep the third low and a little creaky, and drop the fourth like a firm "No".</p>
+<table><thead><tr><th>Tone</th><th>Sign</th><th>Sounds like</th><th>Example</th></tr></thead><tbody><tr><td>First</td><td><code>¯</code></td><td>a high sung note, held flat</td><td><em>mā</em> <code>mah¯</code> (mother)</td></tr><tr><td>Second</td><td><code>ˊ</code></td><td>asking "What?"</td><td><em>má</em> <code>mahˊ</code> (hemp)</td></tr><tr><td>Third</td><td><code>ˇ</code></td><td>a low, thoughtful "well..."</td><td><em>mǎ</em> <code>mahˇ</code> (horse)</td></tr><tr><td>Fourth</td><td><code>ˋ</code></td><td>a firm "No"</td><td><em>mà</em> <code>mahˋ</code> (to scold)</td></tr><tr><td>Neutral</td><td>none</td><td>light and short</td><td><em>ma</em> <code>mah</code> (makes a question)</td></tr></tbody></table>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Letting English feelings set the pitch, such as rising at the end of a question, which changes the tone of the last word. <strong>Fix:</strong> Keep each word's own tone, even in questions.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">mā</em> <small>/ma/</small> → Close <code>mah¯</code> · Easy <code>mah¯</code></li><li data-lang="ch"><em class="ex-word">má</em> <small>/ma/</small> → Close <code>mahˊ</code> · Easy <code>mahˊ</code></li><li data-lang="ch"><em class="ex-word">mǎ</em> <small>/ma/</small> → Close <code>mahˇ</code> · Easy <code>mahˇ</code></li><li data-lang="ch"><em class="ex-word">mà</em> <small>/ma/</small> → Close <code>mahˋ</code> · Easy <code>mahˋ</code></li><li data-lang="ch"><em class="ex-word">ma</em> <small>/ma/</small> → Close <code>mah</code> · Easy <code>mah</code></li></ul></div>
+<h2 id="azh-002">AZH-002 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>f h l m n ng s sh w y</code> are close to English. <em>ng</em> is the end of <em>sing</em>, with no g after it.</p>
+<p>Say these as you would in English. The <em>ng</em> in <em>néng</em> or <em>Shànghǎi</em> is made with the back of your tongue, and your voice carries on through your nose until the syllable ends.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Adding a hard g after <em>ng</em>, so <em>Shànghǎi</em> comes out as "shang-guy". <strong>Fix:</strong> End as in <em>sing</em>, not as in <em>finger</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">fàn</em> <small>/fan/</small> → Close <code>fahnˋ</code> · Easy <code>fahnˋ</code></li><li data-lang="ch"><em class="ex-word">mén</em> <small>/mən/</small> → Close <code>mənˊ</code> · Easy <code>munˊ</code></li><li data-lang="ch"><em class="ex-word">néng</em> <small>/nəŋ/</small> → Close <code>nəngˊ</code> · Easy <code>nungˊ</code></li><li data-lang="ch"><em class="ex-word">lán</em> <small>/lan/</small> → Close <code>lahnˊ</code> · Easy <code>lahnˊ</code></li></ul></div>
+<h2 id="azh-003">AZH-003 · Vowels English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ah eh ee oh oo ay oy y ow</code> keep one clear quality. Pinyin <em>ui</em> is <code>way</code>, <em>iu</em> is <code>yoh</code>, <em>ou</em> is <code>oh</code>, <em>ao</em> is <code>ow</code>, <em>ian</em> is <code>yen</code>.</p>
+<p>Read these from the respelling, because several pinyin spellings hide a sound. <em>Duì</em> is <code>dwayˋ</code>, <em>liù</em> is <code>lyohˋ</code>, <em>gǒu</em> is <code>gohˇ</code>, <em>hǎo</em> is <code>khowˇ</code> in Close and <code>howˇ</code> in Easy, and <em>tiān</em> is <code>tyen¯</code>. Keep each vowel clear, even in quick speech.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading the pinyin letters as English: <em>duì</em> as "doo-ee", <em>liù</em> as "lee-oo", or the <em>ian</em> of <em>tiān</em> as "ee-ahn". <strong>Fix:</strong> Say <code>way</code>, <code>yoh</code> and <code>yen</code>, each in one beat.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">duì</em> <small>/tweɪ/</small> → Close <code>dwayˋ</code> · Easy <code>dwayˋ</code></li><li data-lang="ch"><em class="ex-word">liù</em> <small>/ljoʊ/</small> → Close <code>lyohˋ</code> · Easy <code>lyohˋ</code></li><li data-lang="ch"><em class="ex-word">gǒu</em> <small>/koʊ/</small> → Close <code>gohˇ</code> · Easy <code>gohˇ</code></li><li data-lang="ch"><em class="ex-word">hǎo</em> <small>/xaʊ/</small> → Close <code>khowˇ</code> · Easy <code>howˇ</code></li><li data-lang="ch"><em class="ex-word">tiān</em> <small>/tʰjɛn/</small> → Close <code>tyen¯</code> · Easy <code>tyen¯</code></li></ul></div>
+<h2 id="azh-109">AZH-109 · Tones that change next to each other <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Two low tones in a row: the first one rises, so <em>nǐ hǎo</em> is said <em>ní hǎo</em>. <em>Bù</em> and <em>yī</em> change too. The spelling already shows the tone you should say.</p>
+<p>Some tones change because of the tone that follows. Pinyin usually keeps the original marks, but Fono writes the changed tone for these pairs, so you can follow the respelling.</p>
+<table><thead><tr><th>Written</th><th>Said</th><th>Why</th></tr></thead><tbody><tr><td><em>nǐ hǎo</em></td><td><code>neeˊ howˇ</code></td><td>two low tones: the first rises</td></tr><tr><td><em>hěn hǎo</em></td><td><code>hunˊ howˇ</code></td><td>two low tones: the first rises</td></tr><tr><td><em>bù duì</em></td><td><code>booˊ dwayˋ</code></td><td><em>bù</em> rises before a falling tone</td></tr><tr><td><em>yī tiān</em></td><td><code>yeeˋ tyen¯</code></td><td><em>yī</em> (one) falls before a first, second or third tone</td></tr></tbody></table>
+<p><em>Yī</em> also rises before a falling tone. When you count, it keeps its high flat tone.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">nǐ hǎo</em> <small>/ni xaʊ/</small> → Close <code>neeˊ khowˇ</code> · Easy <code>neeˊ howˇ</code></li><li data-lang="ch"><em class="ex-word">bú duì</em> <small>/pu tweɪ/</small> → Close <code>booˊ dwayˋ</code> · Easy <code>booˊ dwayˋ</code></li><li data-lang="ch"><em class="ex-word">hěn hǎo</em> <small>/xən xaʊ/</small> → Close <code>khənˊ khowˇ</code> · Easy <code>hunˊ howˇ</code></li></ul></div>
+<h2 id="azh-101">AZH-101 · b d g and p t k <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Pinyin <em>b d g</em> have no buzz, only no puff of air, like the p t k of <em>spin, stop, skin</em>. <em>p t k</em> have a strong puff. Fono writes both as pinyin does.</p>
+<p><strong>How to say it:</strong> For <em>b</em>, <em>d</em> and <em>g</em>, use the p, t and k of <em>spin</em>, <em>stop</em> and <em>skin</em>: say <em>spin</em>, then drop the s. For pinyin <em>p</em>, <em>t</em> and <em>k</em>, use the sounds of <em>pin</em>, <em>top</em> and <em>kit</em> with an even stronger burst of air. Your voice starts only with the vowel in both sets.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Buzzing <em>b d g</em> as in English, or giving <em>p t k</em> too little air, so <em>bà</em> (dad) and <em>pà</em> (to fear) sound alike. <strong>Fix:</strong> Hold your palm at your lips and feel a puff only for <em>pà</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">bà</em> <small>/pa/</small> → Close <code>bahˋ</code> · Easy <code>bahˋ</code></li><li data-lang="ch"><em class="ex-word">pà</em> <small>/pʰa/</small> → Close <code>pahˋ</code> · Easy <code>pahˋ</code></li><li data-lang="ch"><em class="ex-word">dà</em> <small>/ta/</small> → Close <code>dahˋ</code> · Easy <code>dahˋ</code></li><li data-lang="ch"><em class="ex-word">tà</em> <small>/tʰa/</small> → Close <code>tahˋ</code> · Easy <code>tahˋ</code></li><li data-lang="ch"><em class="ex-word">gē</em> <small>/kə/</small> → Close <code>gə¯</code> · Easy <code>guh¯</code></li><li data-lang="ch"><em class="ex-word">kē</em> <small>/kʰə/</small> → Close <code>kə¯</code> · Easy <code>kuh¯</code></li></ul></div>
+<h2 id="azh-102">AZH-102 · j q x and zh ch sh r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Two sets that both sound like j, ch, sh. For <em>j q x</em> smile, tongue tip down: <code>j ch sh</code>. For <em>zh ch sh r</em> curl the tongue back: Close <code>jr chr shr r</code>, Easy <code>j ch sh r</code>.</p>
+<p><strong>How to say it:</strong> For <em>j q x</em>, rest your tongue tip behind your bottom teeth, spread your lips as in a smile, and say <code>j</code>, <code>ch</code>, <code>sh</code> with the middle of your tongue raised. For <em>zh ch sh r</em>, lift the tip and curl it back toward the roof of your mouth. <em>q</em> and <em>ch</em> have a puff of air, <em>j</em> and <em>zh</em> have none, and <em>r</em> is a buzzing version of <em>sh</em>, between the English r and the s of <em>measure</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>q</em> as the kw of <em>queen</em>, or <em>x</em> as ks or z, as in <em>qī</em> and <em>xī</em>. <strong>Fix:</strong> Think <code>ch</code> for <em>q</em> and <code>sh</code> for <em>x</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">jī</em> <small>/tɕi/</small> → Close <code>jee¯</code> · Easy <code>jee¯</code></li><li data-lang="ch"><em class="ex-word">qī</em> <small>/tɕʰi/</small> → Close <code>chee¯</code> · Easy <code>chee¯</code></li><li data-lang="ch"><em class="ex-word">xī</em> <small>/ɕi/</small> → Close <code>shee¯</code> · Easy <code>shee¯</code></li><li data-lang="ch"><em class="ex-word">zhōng</em> <small>/ʈʂʊŋ/</small> → Close <code>jroong¯</code> · Easy <code>joong¯</code></li><li data-lang="ch"><em class="ex-word">chī</em> <small>/ʈʂʰɨ/</small> → Close <code>chrɨ¯</code> · Easy <code>chur¯</code></li><li data-lang="ch"><em class="ex-word">shū</em> <small>/ʂu/</small> → Close <code>shroo¯</code> · Easy <code>shoo¯</code></li><li data-lang="ch"><em class="ex-word">rén</em> <small>/ʐən/</small> → Close <code>rənˊ</code> · Easy <code>runˊ</code></li></ul></div>
+<h2 id="azh-103">AZH-103 · z and c <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>z</em> is <code>dz</code>, the end of <em>adds</em>; <em>c</em> is <code>ts</code>, the end of <em>cats</em>, with a puff of air. Never the c of <em>cat</em>.</p>
+<p><strong>How to say it:</strong> Touch your tongue tip behind your teeth, stop the air, then let it hiss out as s. For <em>z</em>, do this gently with no puff, like the end of <em>adds</em> without much buzz. For <em>c</em>, add a strong burst of air, like the end of <em>cats</em> at the start of a word.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>c</em> as k or s, so <em>cài</em> (food, vegetables) sounds like "kai" or "sigh". <strong>Fix:</strong> Say "cats eye" and start from the <em>ts</em>: <code>tsyˋ</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">zuò</em> <small>/tswo/</small> → Close <code>dzwohˋ</code> · Easy <code>dzwohˋ</code></li><li data-lang="ch"><em class="ex-word">zài</em> <small>/tsaɪ/</small> → Close <code>dzyˋ</code> · Easy <code>dzyˋ</code></li><li data-lang="ch"><em class="ex-word">cài</em> <small>/tsʰaɪ/</small> → Close <code>tsyˋ</code> · Easy <code>tsyˋ</code></li><li data-lang="ch"><em class="ex-word">cóng</em> <small>/tsʰʊŋ/</small> → Close <code>tsoongˊ</code> · Easy <code>tsoongˊ</code></li></ul></div>
+<h2 id="azh-104">AZH-104 · The buzzing vowel of shi and si <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> After <em>zh ch sh r z c s</em>, the letter <em>i</em> is not <code>ee</code>: hold the consonant and let it buzz. Close writes <code>ɨ</code>; Easy <code>ur</code> after zh ch sh, <code>uh</code> after z c s and r.</p>
+<p><strong>How to say it:</strong> Say the consonant, then turn on your voice without moving your tongue or jaw. In <em>shì</em>, <em>zhī</em>, <em>chī</em> and <em>rì</em> the tongue stays curled back, and the sound is close to an American r. In <em>sì</em>, <em>zì</em> and <em>cí</em> the tongue stays near your teeth, and you hear a buzz, a bit like <em>zzz</em> with a touch of <code>uh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>shì</em> as "shee" or <em>sì</em> as "see", which gives the sound of <em>xī</em> instead. <strong>Fix:</strong> Freeze your tongue after the consonant and just add your voice.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">shì</em> <small>/ʂɨ/</small> → Close <code>shrɨˋ</code> · Easy <code>shurˋ</code></li><li data-lang="ch"><em class="ex-word">chī</em> <small>/ʈʂʰɨ/</small> → Close <code>chrɨ¯</code> · Easy <code>chur¯</code></li><li data-lang="ch"><em class="ex-word">zhī</em> <small>/ʈʂɨ/</small> → Close <code>jrɨ¯</code> · Easy <code>jur¯</code></li><li data-lang="ch"><em class="ex-word">sì</em> <small>/sɨ/</small> → Close <code>sɨˋ</code> · Easy <code>suhˋ</code></li><li data-lang="ch"><em class="ex-word">zì</em> <small>/tsɨ/</small> → Close <code>dzɨˋ</code> · Easy <code>dzuhˋ</code></li><li data-lang="ch"><em class="ex-word">rì</em> <small>/ʐɨ/</small> → Close <code>rɨˋ</code> · Easy <code>ruhˋ</code></li></ul></div>
+<h2 id="azh-105">AZH-105 · er and the r at the end <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>er</em> is close to American <em>are</em> or <em>her</em>. In Beijing speech an r is added to other words too: Close adds <code>r</code> to the word, Easy drops the final n before it.</p>
+<p><strong>How to say it:</strong> Good news: you already have this r. For <em>èr</em> (two), open your mouth as for <code>ah</code> or <code>uh</code> and slide into an American r. When the r is added to another word, as in <em>huār</em> (flower), curl your tongue while you finish the vowel, and in <em>wánr</em> (to play) skip the n.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">èr</em> <small>/ə˞/</small> → Close <code>ərˋ</code> · Easy <code>erˋ</code></li><li data-lang="ch"><em class="ex-word">huār</em> <small>/xwa˞/</small> → Close <code>khwahr¯</code> · Easy <code>hwahr¯</code></li><li data-lang="ch"><em class="ex-word">wánr</em> <small>/wan˞/</small> → Close <code>wahnrˊ</code> · Easy <code>wahrˊ</code></li></ul></div>
+<h2 id="azh-106">AZH-106 · ü <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> The vowel of <em>nǚ</em> and <em>lǜ</em>, and of every <em>u</em> after <em>j q x y</em>: say <code>ee</code> with rounded lips. Close writes <code>ü</code>, Easy <code>ew</code>, or <code>w</code> before another vowel.</p>
+<p><strong>How to say it:</strong> Say a long <em>ee</em> and keep your tongue exactly there. Now round your lips tightly, as if to whistle. In <em>yuè</em> or <em>xué</em>, make this sound very quickly and slide into <code>eh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying <em>oo</em> in <em>yú</em> (fish) or <em>qù</em> (to go), where the tongue has slid back. <strong>Fix:</strong> Keep your tongue tip against your bottom teeth and only round your lips.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">nǚ</em> <small>/ny/</small> → Close <code>nüˇ</code> · Easy <code>newˇ</code></li><li data-lang="ch"><em class="ex-word">lǜ</em> <small>/ly/</small> → Close <code>lüˋ</code> · Easy <code>lewˋ</code></li><li data-lang="ch"><em class="ex-word">qù</em> <small>/tɕʰy/</small> → Close <code>chüˋ</code> · Easy <code>chewˋ</code></li><li data-lang="ch"><em class="ex-word">yuè</em> <small>/ɥɛ/</small> → Close <code>üehˋ</code> · Easy <code>ywehˋ</code></li><li data-lang="ch"><em class="ex-word">xué</em> <small>/ɕɥɛ/</small> → Close <code>shüehˊ</code> · Easy <code>shwehˊ</code></li></ul></div>
+<h2 id="azh-107">AZH-107 · e and h <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Pinyin <em>e</em> is a relaxed <code>uh</code>, as in <em>duh</em>, said farther back: Close <code>ə</code>, Easy <code>uh</code> or <code>u</code>. Pinyin <em>h</em> is rougher than in English: Close <code>kh</code>, Easy <code>h</code>.</p>
+<p><strong>How to say it:</strong> For <em>e</em>, say the <code>uh</code> of <em>duh</em> with your tongue pulled a little back and your lips relaxed. For <em>h</em>, raise the back of your tongue toward the spot where you make a k, leave a narrow gap, and breathe through it. It is lighter than the <em>ch</em> of Scottish <em>loch</em> and rougher than the h of <em>hat</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading the <em>e</em> of <em>gē</em> or <em>hē</em> as in <em>get</em> or <em>he</em>. <strong>Fix:</strong> Think <code>uh</code>: <em>hē</em> (to drink) is <code>huh¯</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ch"><em class="ex-word">gē</em> <small>/kə/</small> → Close <code>gə¯</code> · Easy <code>guh¯</code></li><li data-lang="ch"><em class="ex-word">hē</em> <small>/xə/</small> → Close <code>khə¯</code> · Easy <code>huh¯</code></li><li data-lang="ch"><em class="ex-word">hǎo</em> <small>/xaʊ/</small> → Close <code>khowˇ</code> · Easy <code>howˇ</code></li><li data-lang="ch"><em class="ex-word">hěn</em> <small>/xən/</small> → Close <code>khənˇ</code> · Easy <code>hunˇ</code></li></ul></div>
+</main>
+</body>
+</html>

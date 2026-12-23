@@ -6,7 +6,7 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { convertAll, textToVietifyTrace } from "../public/js/api.js";
-import { ANGLIFY_LANGUAGES } from "../public/js/anglify/index.js";
+import { LANGUAGE_CODES } from "../public/js/core/languages.js";
 import { guideOf, recordsFor, unitKeys } from "../public/js/ui/explain.js";
 import { STRINGS } from "../public/js/ui/i18n.js";
 import { ENGLISH_SPEAKER_STRINGS } from "../public/js/ui/i18n-english-speaker.js";
@@ -15,6 +15,7 @@ import { getEngine } from "./helpers.js";
 const engine = await getEngine();
 const read = (path) => JSON.parse(readFileSync(new URL(`../public/${path}`, import.meta.url), "utf8"));
 const target = { target: "en" };
+const LANGUAGES = LANGUAGE_CODES.filter((code) => code !== "ipa");
 
 // language -> rule -> { word: [close, native] }
 const EXAMPLES = {
@@ -46,6 +47,60 @@ const EXAMPLES = {
     "AES-103 rr": { perro: ["PEH-rroh", "PEH-roh"], pero: ["PEH-roh", "PEH-roh"] },
   },
   "es-419": { "AES-002 z": { gracias: ["GRAH-syahss", "GRAH-syahss"] } },
+  de: {
+    "ADE-101 ach": { Bach: ["bahkh", "bahk"] },
+    "ADE-102 ich": { ich: ["iç", "ish"] },
+    "ADE-103 r": { rot: ["rhoht", "roht"], Bier: ["beer", "beer"] },
+    "ADE-104 ü, ö": { Tür: ["tür", "tewr"], schön: ["shön", "shuhn"] },
+    "ADE-105 long e": { gehen: ["GAY-ən", "GAY-un"] },
+    "ADE-106 -er": { Mutter: ["MUUT-ər", "MOOT-er"] },
+    "ADE-107 ts": { zehn: ["tsayn", "tsayn"] },
+  },
+  it: {
+    "AIT-101 double consonants": { palla: ["PAHL-lah", "PAH-lah"], pala: ["PAH-lah", "PAH-lah"] },
+    "AIT-103 open o": { notte: ["NAWT-teh", "NOH-teh"] },
+    "AIT-104 gn, gli": { bagno: ["BAH-nyoh", "BAH-nyoh"], figlio: ["FEE-lyoh", "FEE-lyoh"] },
+    "AIT-105 z": { pranzo: ["PRAHN-dzoh", "PRAHN-dzoh"] },
+  },
+  "pt-br": {
+    "APT-101 nasal vowels": { não: ["nowⁿ", "nown"], bom: ["bohⁿ", "bohn"] },
+    "APT-102 r": { carro: ["KAH-khoo", "KAH-hoo"], caro: ["KAH-roo", "KAH-roo"] },
+    "APT-103 di, ti": { dia: ["JEE-ə", "JEE-uh"] },
+    "APT-104 ê, é": { você: ["voh-SAY", "voh-SAY"], café: ["kah-FEH", "kah-FEH"] },
+  },
+  "pt-pt": { "APT-102 r": { rua: ["RHOO-ə", "ROO-uh"] }, "APT-103 di": { dia: ["DEE-ə", "DEE-uh"] } },
+  ru: {
+    "ARU-101 weak o": { молоко: ["mə-lə-KOH", "muh-luh-KOH"] },
+    "ARU-102 ы": { ты: ["tɨ", "tih"] },
+    "ARU-103 soft consonants": { нет: ["nyet", "nyet"], царь: ["tsarʸ", "tsar"] },
+    "ARU-104 х": { хлеб: ["khlyep", "hlyep"] },
+  },
+  hi: {
+    "AHI-101 puff of air": { फल: ["pʰəl", "pul"], पानी: ["pah-nee", "pah-nee"] },
+    "AHI-102 curled tongue": { डाल: ["ḍahl", "dahl"], दाल: ["dahl", "dahl"] },
+    "AHI-105 nasal vowels": { हाँ: ["hahⁿ", "hahn"] },
+  },
+  ch: {
+    "AZH-108 tones": { mā: ["mah¯", "mah¯"], má: ["mahˊ", "mahˊ"], mǎ: ["mahˇ", "mahˇ"], mà: ["mahˋ", "mahˋ"], ma: ["mah", "mah"] },
+    "AZH-101 b, p": { bà: ["bahˋ", "bahˋ"], pà: ["pahˋ", "pahˋ"] },
+    "AZH-102 j, zh": { jī: ["jee¯", "jee¯"], zhōng: ["jroong¯", "joong¯"] },
+    "AZH-104 shi, si": { shì: ["shrɨˋ", "shurˋ"], sì: ["sɨˋ", "suhˋ"] },
+    "AZH-105 r at the end": { wánr: ["wahnrˊ", "wahrˊ"] },
+    "AZH-106 ü": { nǚ: ["nüˇ", "newˇ"], xué: ["shüehˊ", "shwehˊ"] },
+  },
+  ja: {
+    "AJA-101 double consonants": { kitte: ["keet-teh", "kee-teh"], kite: ["kee-teh", "kee-teh"] },
+    "AJA-102 long vowels": { tōkyō: ["toh:-kyoh:", "toh-kyoh"], sensei: ["sen-seh:", "sen-say"] },
+    "AJA-104 silent u": { desu: ["deh-soo", "dess"] },
+    "AJA-107 hi": { hito: ["çee-toh", "hee-toh"] },
+  },
+  ko: {
+    "AKO-101 plain": { 달: ["dahl", "dahl"] },
+    "AKO-102 airy and tense": { 탈: ["tʰahl", "tahl"], 딸: ["ttahl", "tahl"] },
+    "AKO-103 ㅡ": { 음식: ["eum-sheek", "oom-sheek"] },
+    "AKO-104 ㅓ": { 여자: ["yuh-jah", "yuh-jah"] },
+  },
+  ipa: { "ANG-001 any language": { "ʃøːn": ["shön", "shun"], "ʂɨ": ["shɨ", "shih"] } },
 };
 
 for (const [language, rules] of Object.entries(EXAMPLES)) {
@@ -66,12 +121,18 @@ test("anglify: without the target the spelling is the Vietnamese one", () => {
   assert.notEqual(convertAll("Bonjour", "fr", engine, target).native.vie, plain.native.vie);
 });
 
-const LISTS = { "en-us": "en", "en-gb": "en", fr: "fr", "es-es": "es", "es-419": "es" };
+// the phrase lists of the languages written as the converter reads them; else the texts of the golden test
+const LISTS = { "en-us": "en", "en-gb": "en", fr: "fr", "es-es": "es", "es-419": "es", de: "de", it: "it", "pt-br": "pt-br", "pt-pt": "pt-br", ru: "ru", ko: "ko" };
+const golden = JSON.parse(readFileSync(new URL("golden.json", import.meta.url), "utf8")).filter((c) => !c.error);
+const phrasesOf = (language) => (LISTS[language]
+  ? read(`practice/lists/${LISTS[language]}.json`).items.filter((_, i) => i % 5 === 0)
+  : golden.filter((c) => c.lang === language));
 const guide = read("guide/en/index.json");
 
-for (const language of ANGLIFY_LANGUAGES) {
-  test(`anglify ${language}: the phrase list has no unknown sound, every letter is traced and every sound explained`, () => {
-    const phrases = read(`practice/lists/${LISTS[language]}.json`).items.filter((_, i) => i % 5 === 0);
+for (const language of LANGUAGES) {
+  test(`anglify ${language}: phrases have no unknown sound, every letter is traced and every sound explained`, () => {
+    const phrases = phrasesOf(language);
+    assert.ok(phrases.length > 20, `${phrases.length} phrases`);
     const unexplained = new Set();
     for (const { text } of phrases) {
       const all = convertAll(text, language, engine, target);
@@ -90,12 +151,13 @@ test("anglify guide: the built pages match userGuide/anglify", () => {
   execFileSync("node", [fileURLToPath(new URL("../tools/build_guide_en.mjs", import.meta.url)), "--check"]);
 });
 
-for (const [id, language] of [["fr", "fr"], ["es", "es-419"]]) {
+for (const { id, language } of read("practice/lists/index.json")) {
   test(`English speakers' ${id}: lessons name a guide record, phrases have an English meaning`, () => {
-    for (const lesson of read(`practice/from-en/${id}.json`).lessons) {
+    for (const lesson of read(`practice/from-en/${id === "pt-br" ? "pt" : id}.json`).lessons) {
       assert.ok(guide[guideOf(language)].records[lesson.record], lesson.record);
-      for (const item of lesson.items) assert.deepEqual(item.warnings ?? [], [], item.text);
+      for (const item of lesson.items) assert.deepEqual(item.target.warnings, [], item.text);
     }
+    if (id === "en") return; // needs no meaning
     const meanings = read(`practice/meanings/en/${id}.json`);
     assert.deepEqual(read(`practice/lists/${id}.json`).items.filter(({ text }) => !meanings[text]).map(({ text }) => text), []);
   });

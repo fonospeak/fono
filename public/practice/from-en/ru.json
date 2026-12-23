@@ -1,0 +1,5377 @@
+{
+ "format": 1,
+ "pronunciada": "1.4.1",
+ "npm": "1.4.0",
+ "lang": "ru",
+ "scorer": "ru",
+ "lessons": [
+  {
+   "id": "ARU-003",
+   "record": "ARU-003",
+   "title": {
+    "vi": "Stress: спасибо, хорошо",
+    "en": "Stress: спасибо, хорошо"
+   },
+   "items": [
+    {
+     "text": "спасибо",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "спасибо",
+      "warnings": [],
+      "words": [
+       {
+        "text": "спасибо",
+        "char_span": [
+         0,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.892601950536675
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [
+             [
+              "sʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "хорошо",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "хорошо",
+      "warnings": [],
+      "words": [
+       {
+        "text": "хорошо",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "молоко",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "молоко",
+      "warnings": [],
+      "words": [
+       {
+        "text": "молоко",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɭ",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "собака",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "собака",
+      "warnings": [],
+      "words": [
+       {
+        "text": "собака",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Спасибо, всё хорошо.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Спасибо, всё хорошо.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Спасибо",
+        "char_span": [
+         0,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.892601950536675
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [
+             [
+              "sʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "всё",
+        "char_span": [
+         9,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "sʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "s",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.9345329644995172
+             ],
+             [
+              "u",
+              -1.0295058517957656
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "хорошо",
+        "char_span": [
+         13,
+         19
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʃ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-103",
+   "record": "ARU-103",
+   "title": {
+    "vi": "Soft consonants: нет, день",
+    "en": "Soft consonants: нет, день"
+   },
+   "items": [
+    {
+     "text": "нет",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "нет",
+      "warnings": [],
+      "words": [
+       {
+        "text": "нет",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "nʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "n",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "день",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "день",
+      "warnings": [],
+      "words": [
+       {
+        "text": "день",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dzʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dz",
+              -0.8675630413486749
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "nʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "тётя",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "тётя",
+      "warnings": [],
+      "words": [
+       {
+        "text": "тётя",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.107036938327361
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.9345329644995172
+             ],
+             [
+              "u",
+              -1.0295058517957656
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.107036938327361
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "конь",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "конь",
+      "warnings": [],
+      "words": [
+       {
+        "text": "конь",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "nʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Добрый день, тётя!",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Добрый день, тётя!",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Добрый",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "день",
+        "char_span": [
+         7,
+         11
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "dzʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dz",
+              -0.8675630413486749
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "nʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "тётя",
+        "char_span": [
+         13,
+         17
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.107036938327361
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "o",
+              -0.9345329644995172
+             ],
+             [
+              "u",
+              -1.0295058517957656
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.107036938327361
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-101",
+   "record": "ARU-101",
+   "title": {
+    "vi": "Weak o and a: вода, окно",
+    "en": "Weak o and a: вода, окно"
+   },
+   "items": [
+    {
+     "text": "вода",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "вода",
+      "warnings": [],
+      "words": [
+       {
+        "text": "вода",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "окно",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "окно",
+      "warnings": [],
+      "words": [
+       {
+        "text": "окно",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.1484200932444193
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Москва",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Москва",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Москва",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "город",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "город",
+      "warnings": [],
+      "words": [
+       {
+        "text": "город",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "У окна стоит собака.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "У окна стоит собака.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "У",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʊ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "окна",
+        "char_span": [
+         2,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.6255902448155662
+             ],
+             [
+              "ʌ",
+              -0.6704325159774134
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "стоит",
+        "char_span": [
+         7,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "собака",
+        "char_span": [
+         13,
+         19
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-102",
+   "record": "ARU-102",
+   "title": {
+    "vi": "The vowel ы: ты, мы",
+    "en": "The vowel ы: ты, мы"
+   },
+   "items": [
+    {
+     "text": "ты",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "ты",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ты",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t̪",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "мы",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "мы",
+      "warnings": [],
+      "words": [
+       {
+        "text": "мы",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "сыр",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "сыр",
+      "warnings": [],
+      "words": [
+       {
+        "text": "сыр",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "рыба",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "рыба",
+      "warnings": [],
+      "words": [
+       {
+        "text": "рыба",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Мы были дома.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Мы были дома.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Мы",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "были",
+        "char_span": [
+         3,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɭ",
+            "nucleus": false,
+            "alts": [
+             [
+              "lʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ɭʲ",
+              -0.6931471805599453
+             ],
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "дома",
+        "char_span": [
+         8,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-105",
+   "record": "ARU-105",
+   "title": {
+    "vi": "ш, ж and щ: школа, щи",
+    "en": "ш, ж and щ: школа, щи"
+   },
+   "items": [
+    {
+     "text": "школа",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "школа",
+      "warnings": [],
+      "words": [
+       {
+        "text": "школа",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɭ",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "жук",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "жук",
+      "warnings": [],
+      "words": [
+       {
+        "text": "жук",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʐ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "шапка",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "шапка",
+      "warnings": [],
+      "words": [
+       {
+        "text": "шапка",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.4247736960132659
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "щи",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "щи",
+      "warnings": [],
+      "words": [
+       {
+        "text": "щи",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʂ",
+              -0.6931471805599453
+             ],
+             [
+              "ɕ",
+              -0.6931471805599453
+             ],
+             [
+              "ɕː",
+              -0.6931471805599453
+             ],
+             [
+              "sʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ʃ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Женщина ищет шапку.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Женщина ищет шапку.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Женщина",
+        "char_span": [
+         0,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʐ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "nʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʂ",
+              -0.6931471805599453
+             ],
+             [
+              "ɕ",
+              -0.6931471805599453
+             ],
+             [
+              "ɕː",
+              -0.6931471805599453
+             ],
+             [
+              "sʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ʃ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -0.6490170544783271
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "ищет",
+        "char_span": [
+         8,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -1.6419492668316218
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ʂ",
+              -0.6931471805599453
+             ],
+             [
+              "ɕ",
+              -0.6931471805599453
+             ],
+             [
+              "ɕː",
+              -0.6931471805599453
+             ],
+             [
+              "sʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ʃ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -0.2231952162156704
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "шапку",
+        "char_span": [
+         13,
+         18
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.4247736960132659
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-104",
+   "record": "ARU-104",
+   "title": {
+    "vi": "The rough h: хлеб, ухо",
+    "en": "The rough h: хлеб, ухо"
+   },
+   "items": [
+    {
+     "text": "хлеб",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "хлеб",
+      "warnings": [],
+      "words": [
+       {
+        "text": "хлеб",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɭʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "lʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ɭ",
+              -0.6931471805599453
+             ],
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "холодно",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "холодно",
+      "warnings": [],
+      "words": [
+       {
+        "text": "холодно",
+        "char_span": [
+         0,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɭ",
+            "nucleus": false,
+            "alts": [
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.42756648130189534
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "ухо",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "ухо",
+      "warnings": [],
+      "words": [
+       {
+        "text": "ухо",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "воздух",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "воздух",
+      "warnings": [],
+      "words": [
+       {
+        "text": "воздух",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Где хлеб?",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Где хлеб?",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Где",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "dzʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "dz",
+              -0.8675630413486749
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "хлеб",
+        "char_span": [
+         4,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɭʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "lʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ɭ",
+              -0.6931471805599453
+             ],
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-107",
+   "record": "ARU-107",
+   "title": {
+    "vi": "The rolled r: рука, брат",
+    "en": "The rolled r: рука, брат"
+   },
+   "items": [
+    {
+     "text": "рука",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "рука",
+      "warnings": [],
+      "words": [
+       {
+        "text": "рука",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "брат",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "брат",
+      "warnings": [],
+      "words": [
+       {
+        "text": "брат",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Россия",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Россия",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Россия",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [
+             [
+              "sʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -1.1298648321722142
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "трава",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "трава",
+      "warnings": [],
+      "words": [
+       {
+        "text": "трава",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.892601950536675
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Мой брат любит рыбу.",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Мой брат любит рыбу.",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Мой",
+        "char_span": [
+         0,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "o",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʌ",
+              -0.733182930186497
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "брат",
+        "char_span": [
+         4,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "любит",
+        "char_span": [
+         9,
+         14
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɭʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "lʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ɭ",
+              -0.6931471805599453
+             ],
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [
+             [
+              "bʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "рыбу",
+        "char_span": [
+         15,
+         19
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "b",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-108",
+   "record": "ARU-108",
+   "title": {
+    "vi": "Consonant groups: здравствуйте, встреча",
+    "en": "Consonant groups: здравствуйте, встреча"
+   },
+   "items": [
+    {
+     "text": "здравствуйте",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "здравствуйте",
+      "warnings": [],
+      "words": [
+       {
+        "text": "здравствуйте",
+        "char_span": [
+         0,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.107036938327361
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -0.2231952162156704
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "встреча",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "встреча",
+      "warnings": [],
+      "words": [
+       {
+        "text": "встреча",
+        "char_span": [
+         0,
+         7
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "tʲ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "rʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "r",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʈʂ",
+            "nucleus": false,
+            "alts": [
+             [
+              "tʂ",
+              -0.6931471805599453
+             ],
+             [
+              "tɕ",
+              -0.6931471805599453
+             ],
+             [
+              "tʃ",
+              -0.6931471805599453
+             ],
+             [
+              "tsʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "взгляд",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "взгляд",
+      "warnings": [],
+      "words": [
+       {
+        "text": "взгляд",
+        "char_span": [
+         0,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɭʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "lʲ",
+              -0.6931471805599453
+             ],
+             [
+              "ɭ",
+              -0.6931471805599453
+             ],
+             [
+              "l",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɪ",
+              -0.04717427945317272
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "в Москве",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "в Москве",
+      "warnings": [],
+      "words": [
+       {
+        "text": "в",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "v",
+            "nucleus": true,
+            "alts": [
+             [
+              "f",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "Москве",
+        "char_span": [
+         2,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.797762959136146
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "vʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "v",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Здравствуйте, рад встрече!",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Здравствуйте, рад встрече!",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Здравствуйте",
+        "char_span": [
+         0,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "z",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "d",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "v",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.107036938327361
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -0.2231952162156704
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "рад",
+        "char_span": [
+         14,
+         17
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.055984202203
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "встрече",
+        "char_span": [
+         18,
+         25
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [
+             [
+              "tʲ",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "rʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "r",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʈʂ",
+            "nucleus": false,
+            "alts": [
+             [
+              "tʂ",
+              -0.6931471805599453
+             ],
+             [
+              "tɕ",
+              -0.6931471805599453
+             ],
+             [
+              "tʃ",
+              -0.6931471805599453
+             ],
+             [
+              "tsʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [
+             [
+              "i",
+              -0.2231952162156704
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ARU-106",
+   "record": "ARU-106",
+   "title": {
+    "vi": "ts at the start of a word: царь, цена",
+    "en": "ts at the start of a word: царь, цена"
+   },
+   "items": [
+    {
+     "text": "царь",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "царь",
+      "warnings": [],
+      "words": [
+       {
+        "text": "царь",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.4247736960132659
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [
+             [
+              "rʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "цена",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "цена",
+      "warnings": [],
+      "words": [
+       {
+        "text": "цена",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɪ",
+              -0.6931471805599453
+             ],
+             [
+              "a",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "цирк",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "цирк",
+      "warnings": [],
+      "words": [
+       {
+        "text": "цирк",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "r",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "отец",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "отец",
+      "warnings": [],
+      "words": [
+       {
+        "text": "отец",
+        "char_span": [
+         0,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.1484200932444193
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʲ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ts",
+              -1.107036938327361
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "Какая цена у этой книги?",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "ru",
+      "text": "Какая цена у этой книги?",
+      "warnings": [],
+      "words": [
+       {
+        "text": "Какая",
+        "char_span": [
+         0,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -0.892601950536675
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -1.3862943611198906
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɛ",
+              -1.1298648321722142
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "цена",
+        "char_span": [
+         6,
+         10
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɪ",
+              -0.6931471805599453
+             ],
+             [
+              "a",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑ",
+            "nucleus": true,
+            "alts": [
+             [
+              "a",
+              -0.21293140129236895
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "у",
+        "char_span": [
+         11,
+         12
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [
+             [
+              "ʊ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "этой",
+        "char_span": [
+         13,
+         17
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɛ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "книги",
+        "char_span": [
+         18,
+         23
+        ],
+        "syllables": [
+         {
+          "text": "",
+          "stress": 1,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "nʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "",
+          "stress": 0,
+          "tone": null,
+          "tone_lexical": null,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "g",
+            "nucleus": false,
+            "alts": [
+             [
+              "gʲ",
+              -0.6931471805599453
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

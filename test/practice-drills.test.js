@@ -7,7 +7,12 @@ import { DRILLS, drillHint, drillsFor } from "../public/js/practice/drills.js";
 const index = JSON.parse(readFileSync(new URL("../public/guide/index.json", import.meta.url), "utf8"));
 
 test("every drill sound pair is named by a pitfall pair tag of its record", () => {
-  for (const drill of DRILLS) assert.ok(drillsFor(index, "en-us", drill.record).includes(drill), drill.words.join("/"));
+  const english = JSON.parse(readFileSync(new URL("../public/guide/en/index.json", import.meta.url), "utf8")); // records A..-xxx, for English speakers
+  const LANGUAGE = { AEN: "en-us", AFR: "fr", AES: "es-es", ADE: "de", AIT: "it", APT: "pt-br", ARU: "ru", AZH: "ch", AJA: "ja", AKO: "ko", EN: "en-us" };
+  for (const drill of DRILLS) {
+    const prefix = drill.record.split("-")[0];
+    assert.ok(drillsFor(prefix.length === 3 ? english : index, LANGUAGE[prefix], drill.record).includes(drill), drill.words.join("/"));
+  }
 });
 
 test("drills of a record; none for an untagged record, a language without a guide, or no guide", () => {

@@ -1,0 +1,3245 @@
+{
+ "format": 1,
+ "pronunciada": "1.4.1",
+ "npm": "1.4.0",
+ "lang": "ch",
+ "scorer": "zh",
+ "lessons": [
+  {
+   "id": "AZH-108",
+   "record": "AZH-108",
+   "title": {
+    "vi": "The four tones: mā, má, mǎ, mà",
+    "en": "The four tones: mā, má, mǎ, mà"
+   },
+   "items": [
+    {
+     "text": "妈",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "妈",
+      "warnings": [],
+      "words": [
+       {
+        "text": "妈",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "妈",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "麻",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "麻",
+      "warnings": [],
+      "words": [
+       {
+        "text": "麻",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "麻",
+          "stress": null,
+          "tone": 2,
+          "tone_lexical": 2,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "马",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "马",
+      "warnings": [],
+      "words": [
+       {
+        "text": "马",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "马",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "骂",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "骂",
+      "warnings": [],
+      "words": [
+       {
+        "text": "骂",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "骂",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "妈妈骂马。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "妈妈骂马。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "妈妈",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "妈",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "妈",
+          "stress": null,
+          "tone": 5,
+          "tone_lexical": 1,
+          "tone_alts": [
+           1
+          ],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "骂",
+        "char_span": [
+         2,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "骂",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "马",
+        "char_span": [
+         3,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "马",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AZH-102",
+   "record": "AZH-102",
+   "title": {
+    "vi": "j q x and zh ch sh r: qī, shū",
+    "en": "j q x and zh ch sh r: qī, shū"
+   },
+   "items": [
+    {
+     "text": "七",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "七",
+      "warnings": [],
+      "words": [
+       {
+        "text": "七",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "七",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tɕʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "西",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "西",
+      "warnings": [],
+      "words": [
+       {
+        "text": "西",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "西",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɕ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "书",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "书",
+      "warnings": [],
+      "words": [
+       {
+        "text": "书",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "书",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "热",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "热",
+      "warnings": [],
+      "words": [
+       {
+        "text": "热",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "热",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʐ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɻ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "请喝热水。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "请喝热水。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "请",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "请",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tɕʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ŋ",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "喝",
+        "char_span": [
+         1,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "喝",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "热水",
+        "char_span": [
+         2,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "热",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʐ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɻ",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "水",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AZH-104",
+   "record": "AZH-104",
+   "title": {
+    "vi": "The vowel of shi and si: shì, sì",
+    "en": "The vowel of shi and si: shì, sì"
+   },
+   "items": [
+    {
+     "text": "是",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "是",
+      "warnings": [],
+      "words": [
+       {
+        "text": "是",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "是",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -1.5
+             ],
+             [
+              "ɯ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "吃",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "吃",
+      "warnings": [],
+      "words": [
+       {
+        "text": "吃",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "吃",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʈʂʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -1.5
+             ],
+             [
+              "ɯ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "四",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "四",
+      "warnings": [],
+      "words": [
+       {
+        "text": "四",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "四",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "s",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɯ",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -1.5
+             ],
+             [
+              "ɨ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "字",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "字",
+      "warnings": [],
+      "words": [
+       {
+        "text": "字",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "字",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɯ",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -1.5
+             ],
+             [
+              "ɨ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "我喜欢吃米饭。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "我喜欢吃米饭。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "我",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "我",
+          "stress": null,
+          "tone": 2,
+          "tone_lexical": 3,
+          "tone_alts": [
+           3
+          ],
+          "phones": [
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "喜欢",
+        "char_span": [
+         1,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "喜",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɕ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "欢",
+          "stress": null,
+          "tone": 5,
+          "tone_lexical": 1,
+          "tone_alts": [
+           1
+          ],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "吃",
+        "char_span": [
+         3,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "吃",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʈʂʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -1.5
+             ],
+             [
+              "ɯ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "米饭",
+        "char_span": [
+         4,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "米",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "i",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "饭",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "f",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AZH-106",
+   "record": "AZH-106",
+   "title": {
+    "vi": "The ü sound: nǚ, qù",
+    "en": "The ü sound: nǚ, qù"
+   },
+   "items": [
+    {
+     "text": "女",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "女",
+      "warnings": [],
+      "words": [
+       {
+        "text": "女",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "女",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "y",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "绿",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "绿",
+      "warnings": [],
+      "words": [
+       {
+        "text": "绿",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "绿",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "l",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "y",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "鱼",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "鱼",
+      "warnings": [],
+      "words": [
+       {
+        "text": "鱼",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "鱼",
+          "stress": null,
+          "tone": 2,
+          "tone_lexical": 2,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "y",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "去",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "去",
+      "warnings": [],
+      "words": [
+       {
+        "text": "去",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "去",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tɕʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "y",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "我们去学校。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "我们去学校。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "我们",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "我",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "们",
+          "stress": null,
+          "tone": 5,
+          "tone_lexical": 5,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "去",
+        "char_span": [
+         2,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "去",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tɕʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "y",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "学校",
+        "char_span": [
+         3,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "学",
+          "stress": null,
+          "tone": 2,
+          "tone_lexical": 2,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɕ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɥ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "œ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "校",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɕ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "j",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AZH-101",
+   "record": "AZH-101",
+   "title": {
+    "vi": "b d g and p t k: bà, pà",
+    "en": "b d g and p t k: bà, pà"
+   },
+   "items": [
+    {
+     "text": "爸",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "爸",
+      "warnings": [],
+      "words": [
+       {
+        "text": "爸",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "爸",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "怕",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "怕",
+      "warnings": [],
+      "words": [
+       {
+        "text": "怕",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "怕",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "pʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "大",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "大",
+      "warnings": [],
+      "words": [
+       {
+        "text": "大",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "大",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "t",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "他",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "他",
+      "warnings": [],
+      "words": [
+       {
+        "text": "他",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "他",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "爸爸跑步。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "爸爸跑步。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "爸爸",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "爸",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "爸",
+          "stress": null,
+          "tone": 5,
+          "tone_lexical": 4,
+          "tone_alts": [
+           4
+          ],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "跑步",
+        "char_span": [
+         2,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "跑",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "pʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "步",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "p",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "u",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AZH-103",
+   "record": "AZH-103",
+   "title": {
+    "vi": "z and c: zuò, cài",
+    "en": "z and c: zuò, cài"
+   },
+   "items": [
+    {
+     "text": "坐",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "坐",
+      "warnings": [],
+      "words": [
+       {
+        "text": "坐",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "坐",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "在",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "在",
+      "warnings": [],
+      "words": [
+       {
+        "text": "在",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "在",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "菜",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "菜",
+      "warnings": [],
+      "words": [
+       {
+        "text": "菜",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "菜",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "从",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "从",
+      "warnings": [],
+      "words": [
+       {
+        "text": "从",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "从",
+          "stress": null,
+          "tone": 2,
+          "tone_lexical": 2,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ŋ",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "我们在这儿吃早餐。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "我们在这儿吃早餐。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "我们",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "我",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɔ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "们",
+          "stress": null,
+          "tone": 5,
+          "tone_lexical": 5,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "m",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "在",
+        "char_span": [
+         2,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "在",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "aɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "这儿",
+        "char_span": [
+         3,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "这儿",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʈʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɻ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɑɻ",
+              -0.7
+             ],
+             [
+              "ə˞",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "吃",
+        "char_span": [
+         5,
+         6
+        ],
+        "syllables": [
+         {
+          "text": "吃",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʈʂʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɨ",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -1.5
+             ],
+             [
+              "ɯ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "早餐",
+        "char_span": [
+         6,
+         8
+        ],
+        "syllables": [
+         {
+          "text": "早",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "餐",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "tsʰ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AZH-107",
+   "record": "AZH-107",
+   "title": {
+    "vi": "e and h: gē, hē",
+    "en": "e and h: gē, hē"
+   },
+   "items": [
+    {
+     "text": "哥",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "哥",
+      "warnings": [],
+      "words": [
+       {
+        "text": "哥",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "哥",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "喝",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "喝",
+      "warnings": [],
+      "words": [
+       {
+        "text": "喝",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "喝",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "好",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "好",
+      "warnings": [],
+      "words": [
+       {
+        "text": "好",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "好",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɑʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "很",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "很",
+      "warnings": [],
+      "words": [
+       {
+        "text": "很",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "很",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ə",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [
+             [
+              "",
+              -2.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "哥哥喝水。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "哥哥喝水。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "哥哥",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "哥",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "哥",
+          "stress": null,
+          "tone": 5,
+          "tone_lexical": 1,
+          "tone_alts": [
+           1
+          ],
+          "phones": [
+           {
+            "ipa": "k",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ə",
+              -0.7
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "喝水",
+        "char_span": [
+         2,
+         4
+        ],
+        "syllables": [
+         {
+          "text": "喝",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "水",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "eɪ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AZH-105",
+   "record": "AZH-105",
+   "title": {
+    "vi": "er and the r ending: èr, huār",
+    "en": "er and the r ending: èr, huār"
+   },
+   "items": [
+    {
+     "text": "二",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "二",
+      "warnings": [],
+      "words": [
+       {
+        "text": "二",
+        "char_span": [
+         0,
+         1
+        ],
+        "syllables": [
+         {
+          "text": "二",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɑɻ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.0
+             ],
+             [
+              "ə˞",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "儿子",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "儿子",
+      "warnings": [],
+      "words": [
+       {
+        "text": "儿子",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "儿",
+          "stress": null,
+          "tone": 2,
+          "tone_lexical": 2,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ɑɻ",
+            "nucleus": true,
+            "alts": [
+             [
+              "ɑ",
+              -1.0
+             ],
+             [
+              "ə˞",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         },
+         {
+          "text": "子",
+          "stress": null,
+          "tone": 5,
+          "tone_lexical": 5,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ts",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɯ",
+            "nucleus": true,
+            "alts": [
+             [
+              "",
+              -1.5
+             ],
+             [
+              "ɨ",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "哪儿",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "哪儿",
+      "warnings": [],
+      "words": [
+       {
+        "text": "哪儿",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "哪儿",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "n",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɻ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɑɻ",
+              -0.7
+             ],
+             [
+              "ə˞",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "花儿",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "花儿",
+      "warnings": [],
+      "words": [
+       {
+        "text": "花儿",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "花儿",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɻ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɑɻ",
+              -0.7
+             ],
+             [
+              "ə˞",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    },
+    {
+     "text": "这儿有花儿。",
+     "target": {
+      "format": "pronunciada-target",
+      "version": 1,
+      "lang": "zh",
+      "text": "这儿有花儿。",
+      "warnings": [],
+      "words": [
+       {
+        "text": "这儿",
+        "char_span": [
+         0,
+         2
+        ],
+        "syllables": [
+         {
+          "text": "这儿",
+          "stress": null,
+          "tone": 4,
+          "tone_lexical": 4,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "ʈʂ",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɤ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɻ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɑɻ",
+              -0.7
+             ],
+             [
+              "ə˞",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "有",
+        "char_span": [
+         2,
+         3
+        ],
+        "syllables": [
+         {
+          "text": "有",
+          "stress": null,
+          "tone": 3,
+          "tone_lexical": 3,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "y",
+            "nucleus": false,
+            "alts": [
+             [
+              "j",
+              -0.5
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "oʊ",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       },
+       {
+        "text": "花儿",
+        "char_span": [
+         3,
+         5
+        ],
+        "syllables": [
+         {
+          "text": "花儿",
+          "stress": null,
+          "tone": 1,
+          "tone_lexical": 1,
+          "tone_alts": [],
+          "phones": [
+           {
+            "ipa": "x",
+            "nucleus": false,
+            "alts": [
+             [
+              "h",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "w",
+            "nucleus": false,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "a",
+            "nucleus": true,
+            "alts": [],
+            "tense": null,
+            "length": null
+           },
+           {
+            "ipa": "ɻ",
+            "nucleus": false,
+            "alts": [
+             [
+              "ɑɻ",
+              -0.7
+             ],
+             [
+              "ə˞",
+              -1.0
+             ]
+            ],
+            "tense": null,
+            "length": null
+           }
+          ]
+         }
+        ],
+        "alternatives": [],
+        "uncertain": false,
+        "oov": false
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

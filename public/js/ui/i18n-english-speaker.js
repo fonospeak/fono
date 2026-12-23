@@ -14,7 +14,7 @@ export const ENGLISH_SPEAKER_STRINGS = {
   ladder_hint: "① read it like English; ② ③ 🔊 practice the sounds English lacks",
   intro_text: "Fono is a pronunciation coach. It respells foreign words with English letters (“GRAH-syahss” for gracias), you say them, and the scorer tells you which sound to fix.",
   intro_preempt: "Easy uses plain English letters, as newspapers do. Close marks the sounds English lacks. Start with Easy, move to Close, then to IPA and the voice. The goal is to be understood, not to sound “perfect”.",
-  intro_kinds: "Spanish, French and English for now. More languages are coming.",
+  intro_kinds: "Newspaper-style spelling takes away the misreading. The sounds English lacks are marked, explained and practiced one by one.",
   // American spelling
   scorer_fail_memory: "The speech model did not fit in this device's memory. Close other tabs and try again, or practice on a computer.",
   rec_inapp: "You are inside the {app} app, which often blocks the microphone. Open this page in Chrome or Safari to practice.",

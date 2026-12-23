@@ -1,0 +1,13 @@
+{
+  "lang": "ja",
+  "lessons": [
+    {"id": "AJA-102", "record": "AJA-102", "title": {"vi": "Long vowels: obāsan, tōkyō", "en": "Long vowels: obāsan, tōkyō"}, "items": ["おばさん", "おばあさん", "とうきょう", "せんせい", "きのうは大きい犬を見ました。"]},
+    {"id": "AJA-101", "record": "AJA-101", "title": {"vi": "Double consonants: kitte, gakkō", "en": "Double consonants: kitte, gakkō"}, "items": ["きって", "がっこう", "きっぷ", "ざっし", "ちょっとまって。"]},
+    {"id": "AJA-106", "record": "AJA-106", "title": {"vi": "The Japanese r: rāmen, sakura", "en": "The Japanese r: rāmen, sakura"}, "items": ["ラーメン", "さくら", "りんご", "くるま", "これをください。"]},
+    {"id": "AJA-105", "record": "AJA-105", "title": {"vi": "The n that is a beat: hon, kanpai", "en": "The n that is a beat: hon, kanpai"}, "items": ["ほん", "しんぶん", "かんぱい", "こんにちは", "日本の本を読みます。"]},
+    {"id": "AJA-104", "record": "AJA-104", "title": {"vi": "The silent u and i: desu, suki", "en": "The silent u and i: desu, suki"}, "items": ["です", "すき", "した", "ます", "ありがとうございます。"]},
+    {"id": "AJA-002", "record": "AJA-002", "title": {"vi": "y after a consonant: kyō, ryokō", "en": "y after a consonant: kyō, ryokō"}, "items": ["きょう", "りょこう", "きょうと", "ひゃく", "きょうは旅行に行きます。"]},
+    {"id": "AJA-107", "record": "AJA-107", "title": {"vi": "fu and hi: fuji, hito", "en": "fu and hi: fuji, hito"}, "items": ["ふじ", "ふね", "ひと", "ひゃくえん", "あの人は船で来ました。"]},
+    {"id": "AJA-103", "record": "AJA-103", "title": {"vi": "Five steady vowels: sake, karaoke", "en": "Five steady vowels: sake, karaoke"}, "items": ["さけ", "カラオケ", "ふゆ", "こえ", "お酒を飲みます。"]}
+  ]
+}

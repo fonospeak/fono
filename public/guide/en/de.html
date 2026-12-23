@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>German · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html" aria-current="page">German</a> <a href="it.html">Italian</a> <a href="pt.html">Portuguese</a> <a href="ru.html">Russian</a> <a href="hi.html">Hindi</a> <a href="zh.html">Mandarin</a> <a href="ja.html">Japanese</a> <a href="ko.html">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#ade-001">ADE-001 · Consonants English has</a></li><li><a href="#ade-002">ADE-002 · Vowels English has</a></li><li><a href="#ade-003">ADE-003 · Stress</a></li><li><a href="#ade-101">ADE-101 · The ach sound</a></li><li><a href="#ade-102">ADE-102 · The ich sound</a></li><li><a href="#ade-103">ADE-103 · The German r</a></li><li><a href="#ade-104">ADE-104 · ü and ö</a></li><li><a href="#ade-105">ADE-105 · Long e is ay, without the slide</a></li><li><a href="#ade-106">ADE-106 · The weak endings -e and -er</a></li><li><a href="#ade-107">ADE-107 · ts and pf</a></li><li><a href="#ade-108">ADE-108 · Nasal vowels in French words</a></li></ul>
+<h1 id="de">German</h1>
+<p>German spelling is very regular, and most German consonants are close to English ones. What gives American speakers away is a few sounds English does not have, such as <em>ü</em> and the <em>ch</em> of <em>ich</em>, and reading German letters the English way.</p>
+<h2 id="ade-001">ADE-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>b d f g h k l m n ng p s sh t v y z ch</code> are close to English. The spelling is what changes: German <em>w</em> is <code>v</code>, <em>z</em> is <code>ts</code>, <em>j</em> is <code>y</code>, <em>sch</em> is <code>sh</code>.</p>
+<p>The work here is mostly in reading the letters. German <em>w</em> is an English v: <em>Wasser</em> is <code>VAH-ser</code>. German <em>v</em> is usually an f, as in <em>Vater</em> (<code>FAH-ter</code>), though many borrowed words keep v. <em>z</em> is the ts of <em>cats</em>, and <em>j</em> is the y of <em>yes</em>, so <em>jung</em> is <code>yoong</code>. <em>s</em> before a vowel buzzes like z (<em>Sonne</em> is <code>ZAW-nuh</code>), and <em>sch</em> is sh, as in <em>Schule</em> (<code>SHOO-luh</code>). At the start of a word, <em>sp</em> and <em>st</em> are <code>shp</code> and <code>sht</code>: <em>Spiel</em> is <code>shpeel</code>. At the end of a word, <em>b</em>, <em>d</em> and <em>g</em> are said p, t and k, so <em>Tag</em> is <code>tahk</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>w</em> as in English <em>water</em>, or <em>z</em> as in <em>zoo</em>. German <em>Wasser</em> starts with v, and German <em>z</em> is ts. <strong>Fix:</strong> See <em>w</em>, say v; see <em>z</em>, say ts.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">Wasser</em> <small>/vˈasɜ/</small> → Close <code>VAH-sər</code> · Easy <code>VAH-ser</code></li><li data-lang="de"><em class="ex-word">jung</em> <small>/jˈʊŋ/</small> → Close <code>yuung</code> · Easy <code>yoong</code></li><li data-lang="de"><em class="ex-word">Tag</em> <small>/tˈɑːk/</small> → Close <code>tahk</code> · Easy <code>tahk</code></li><li data-lang="de"><em class="ex-word">Spiel</em> <small>/ʃpˈiːl/</small> → Close <code>shpeel</code> · Easy <code>shpeel</code></li><li data-lang="de"><em class="ex-word">Schule</em> <small>/ʃˈuːlə/</small> → Close <code>SHOO-lə</code> · Easy <code>SHOO-luh</code></li></ul></div>
+<h2 id="ade-002">ADE-002 · Vowels English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ah eh ee aw oh oo ih uu y ow oy</code>: short and steady. <code>y</code> is the vowel of <em>my</em> (German <em>ei</em>), <code>oy</code> the vowel of <em>boy</em> (<em>eu, äu</em>), <code>ow</code> the vowel of <em>cow</em> (<em>au</em>).</p>
+<p>Keep each vowel short and steady. Even a long German vowel stays in one position from start to end, without sliding toward another sound. The spellings <em>ei</em> and <em>ie</em> are easy to mix up: <em>ei</em> is the <code>y</code> of <em>my</em>, and <em>ie</em> is usually <code>ee</code>. So <em>Wein</em> (wine) is <code>vyne</code>, while <em>Wien</em> (Vienna) is <code>veen</code>. In the same way, <em>au</em> is the <code>ow</code> of <em>cow</em> (<em>Haus</em> is <code>howss</code>), and <em>eu</em> is the <code>oy</code> of <em>boy</em> (<em>heute</em> is <code>HOY-tuh</code>). A long and a short <em>a</em> are both <code>ah</code>: hold the one in <em>Staat</em> (state) about twice as long as the one in <em>Stadt</em> (city).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Swapping <em>ei</em> and <em>ie</em>, so <em>Wein</em> comes out as <code>veen</code> and <em>Wien</em> as <code>vyne</code>. <strong>Fix:</strong> Say the English name of the second letter: <em>ei</em> is "eye", <em>ie</em> is "ee".</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">Wein</em> <small>/vˈaɪn/</small> → Close <code>vyne</code> · Easy <code>vyne</code></li><li data-lang="de"><em class="ex-word">Wien</em> <small>/vˈiːn/</small> → Close <code>veen</code> · Easy <code>veen</code></li><li data-lang="de"><em class="ex-word">Haus</em> <small>/hˈaʊs/</small> → Close <code>howss</code> · Easy <code>howss</code></li><li data-lang="de"><em class="ex-word">heute</em> <small>/hˈɔøtə/</small> → Close <code>HOY-tə</code> · Easy <code>HOY-tuh</code></li><li data-lang="de"><em class="ex-word">Staat</em> <small>/ʃtˈɑːt/</small> → Close <code>shtaht</code> · Easy <code>shtaht</code></li><li data-lang="de"><em class="ex-word">Stadt</em> <small>/ʃtˈat/</small> → Close <code>shtaht</code> · Easy <code>shtaht</code></li></ul></div>
+<h2 id="ade-003">ADE-003 · Stress <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> The syllable in capitals is the strong one. It is usually the first, but not after beginnings such as <em>be-</em>, <em>ge-</em>, <em>ver-</em>.</p>
+<p>Make the syllable in capitals louder and a little longer. In most German words this is the first one: <em>Arbeit</em> is <code>AR-byte</code>. Some short beginnings are never strong, such as <em>be-</em>, <em>ge-</em> and <em>ver-</em>, so the stress moves to what follows: <em>bekommen</em> is <code>buh-KAW-mun</code> and <em>verstehen</em> is <code>fair-SHTAY-un</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Putting the stress on the beginning of <em>verstehen</em>, as if it were <code>FAIR-shtay-un</code>. <strong>Fix:</strong> Pass lightly over <em>ver-</em> and lean on <code>SHTAY</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">Arbeit</em> <small>/ˈaɾbaɪt/</small> → Close <code>AR-byte</code> · Easy <code>AR-byte</code></li><li data-lang="de"><em class="ex-word">verstehen</em> <small>/fɛɾʃtˈeːən/</small> → Close <code>fair-SHTAY-ən</code> · Easy <code>fair-SHTAY-un</code></li><li data-lang="de"><em class="ex-word">bekommen</em> <small>/bəkˈɔmən/</small> → Close <code>bə-KAW-mən</code> · Easy <code>buh-KAW-mun</code></li></ul></div>
+<h2 id="ade-101">ADE-101 · The ach sound <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> After a, o, u and au, <em>ch</em> is a rough h made at the back of the tongue, as in Scottish <em>loch</em>. Close writes <code>kh</code>, Easy <code>k</code>, the way Americans say <em>Bach</em>.</p>
+<p><strong>How to say it:</strong> Raise the back of your tongue as if to say k, but do not let it touch. Blow through the narrow gap so you hear a rough, scraping h. Try it after <em>ah</em> in <em>Bach</em>, then after <em>oo</em> in <em>Buch</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Closing the gap and saying a full k, so <em>Bach</em> sounds like "bock". <strong>Fix:</strong> Let the air keep flowing, as in a long, rough h.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">Bach</em> <small>/bˈax/</small> → Close <code>bahkh</code> · Easy <code>bahk</code></li><li data-lang="de"><em class="ex-word">Buch</em> <small>/bˈuːx/</small> → Close <code>bookh</code> · Easy <code>boohk</code></li><li data-lang="de"><em class="ex-word">lachen</em> <small>/lˈaxən/</small> → Close <code>LAH-khən</code> · Easy <code>LAH-kun</code></li></ul></div>
+<h2 id="ade-102">ADE-102 · The ich sound <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> After other vowels and in <em>-ig</em>, <em>ch</em> is a light hiss: the start of <em>huge</em>. Close writes <code>ç</code>, Easy <code>sh</code>.</p>
+<p><strong>How to say it:</strong> Start the word <em>huge</em> and hold its very first sound before the <em>oo</em> begins. You can also whisper the y of <em>yes</em> and push more air through it. The tongue is high and near the front of the mouth, and the lips are relaxed.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying k, so <em>ich</em> sounds like "ick" and <em>nicht</em> like "nikt". <strong>Fix:</strong> Hold the first sound of <em>huge</em> and do not let the tongue close.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">ich</em> <small>/ɪç/</small> → Close <code>iç</code> · Easy <code>ish</code></li><li data-lang="de"><em class="ex-word">nicht</em> <small>/nˈɪçt/</small> → Close <code>niçt</code> · Easy <code>nisht</code></li><li data-lang="de"><em class="ex-word">Milch</em> <small>/mˈɪlç/</small> → Close <code>milç</code> · Easy <code>milsh</code></li><li data-lang="de"><em class="ex-word">China</em> <small>/çˈiːnɑː/</small> → Close <code>ÇEE-nah</code> · Easy <code>SHEE-nah</code></li></ul></div>
+<h2 id="ade-103">ADE-103 · The German r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Before a vowel, r is a soft scrape at the back of the mouth: Close <code>rh</code>, Easy <code>r</code>. After a vowel it almost disappears into it: <em>Bier</em> is <code>beer</code>, <em>Uhr</em> is <code>oor</code>.</p>
+<p><strong>How to say it:</strong> Keep the tip of your tongue down, resting behind your lower teeth. Raise the back of the tongue toward the soft back of the roof of your mouth and gargle very lightly. After a vowel, as in <em>Bier</em> or <em>Uhr</em>, skip the gargle and let the r fade into a soft <em>uh</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the American r, with the tongue curled or bunched and the lips rounded, in <em>rot</em> or <em>Straße</em>. <strong>Fix:</strong> Keep your tongue tip down and gargle gently.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">rot</em> <small>/rˈoːt/</small> → Close <code>rhoht</code> · Easy <code>roht</code></li><li data-lang="de"><em class="ex-word">Straße</em> <small>/ʃtɾˈɑːsə/</small> → Close <code>SHTRHAH-sə</code> · Easy <code>SHTRAH-suh</code></li><li data-lang="de"><em class="ex-word">Bier</em> <small>/bˈiːɾ/</small> → Close <code>beer</code> · Easy <code>beer</code></li><li data-lang="de"><em class="ex-word">Uhr</em> <small>/ˈuːɾ/</small> → Close <code>oor</code> · Easy <code>oor</code></li></ul></div>
+<h2 id="ade-104">ADE-104 · ü and ö <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Two vowels English lacks, with rounded lips. Close writes <code>ü</code> and <code>ö</code>. Easy writes <code>ew</code> for ü, and <code>uh</code> or <code>u</code> for ö.</p>
+<p><strong>How to say it:</strong> For <em>ü</em>, say <em>ee</em> and hold your tongue still while you round your lips tightly, as for <em>oo</em>. For <em>ö</em>, say the <em>ay</em> of <em>say</em>, without its ending slide, and round your lips the same way. <em>Tür</em> (door) is <code>tewr</code> in Easy and <code>tür</code> in Close, and <em>schön</em> (beautiful) is <code>shuhn</code> or <code>shön</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying <em>Tür</em> like English <em>tour</em>, or <em>schön</em> (beautiful) like <em>schon</em> (already). <strong>Fix:</strong> Keep your tongue forward, as for <em>ee</em> or <em>ay</em>, and only round your lips.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">Tür</em> <small>/tˈyːɾ/</small> → Close <code>tür</code> · Easy <code>tewr</code></li><li data-lang="de"><em class="ex-word">müssen</em> <small>/mˈysən/</small> → Close <code>MÜ-sən</code> · Easy <code>MEW-sun</code></li><li data-lang="de"><em class="ex-word">schön</em> <small>/ʃˈøːn/</small> → Close <code>shön</code> · Easy <code>shuhn</code></li><li data-lang="de"><em class="ex-word">können</em> <small>/kˈœnən/</small> → Close <code>KÖN-ən</code> · Easy <code>KUN-un</code></li></ul></div>
+<h2 id="ade-105">ADE-105 · Long e is ay, without the slide <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> The long <em>e</em> and <em>ee</em> of <em>gehen</em> and <em>Tee</em> is written <code>ay</code>, but it stops before the little <code>ee</code> that ends English <em>say</em>.</p>
+<p><strong>How to say it:</strong> Start the <em>ay</em> of <em>say</em> with your lips spread and your mouth nearly closed. Then freeze: do not let your tongue rise toward <em>ee</em>. <em>Tee</em> (tea) is one steady sound, and <em>zehn</em> (ten) is <code>tsayn</code> with the same steady vowel.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Sliding at the end of the vowel, so <em>Tee</em> sounds like "tay-ee". <strong>Fix:</strong> Hold your jaw and tongue still until the vowel is over.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">gehen</em> <small>/ɡˈeːən/</small> → Close <code>GAY-ən</code> · Easy <code>GAY-un</code></li><li data-lang="de"><em class="ex-word">Tee</em> <small>/tˈeː/</small> → Close <code>tay</code> · Easy <code>tay</code></li><li data-lang="de"><em class="ex-word">zehn</em> <small>/tsˈeːn/</small> → Close <code>tsayn</code> · Easy <code>tsayn</code></li></ul></div>
+<h2 id="ade-106">ADE-106 · The weak endings -e and -er <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Final <em>-e</em> is the weak vowel of <em>sofa</em> (Close <code>ə</code>, Easy <code>uh</code>), never silent. Final <em>-er</em> is that vowel with a hint of a (Close <code>ər</code>, Easy <code>er</code>).</p>
+<p><strong>How to say it:</strong> For <em>-e</em>, say the last sound of <em>sofa</em>, short and relaxed: <em>danke</em> is <code>DAHN-kuh</code>. For <em>-er</em>, open your mouth a little more, toward <em>ah</em>, and leave your tongue flat with no r. <em>Mutter</em> (mother) ends more openly than <em>bitte</em> (please) does.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Treating the final <em>e</em> as silent, as in English, so <em>danke</em> sounds like "dank". <strong>Fix:</strong> Always give a final <em>e</em> its own short <code>uh</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">danke</em> <small>/dˈaŋkə/</small> → Close <code>DAHN-kə</code> · Easy <code>DAHN-kuh</code></li><li data-lang="de"><em class="ex-word">bitte</em> <small>/bˈɪtə/</small> → Close <code>BIT-ə</code> · Easy <code>BIT-uh</code></li><li data-lang="de"><em class="ex-word">Mutter</em> <small>/mˈʊtɜ/</small> → Close <code>MUUT-ər</code> · Easy <code>MOOT-er</code></li><li data-lang="de"><em class="ex-word">Wasser</em> <small>/vˈasɜ/</small> → Close <code>VAH-sər</code> · Easy <code>VAH-ser</code></li></ul></div>
+<h2 id="ade-107">ADE-107 · ts and pf <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>z</em> and <em>tz</em> are <code>ts</code>, as at the end of <em>cats</em>, also at the start of a word. <em>pf</em> is p and f said together.</p>
+<p><strong>How to say it:</strong> For <code>ts</code>, say <em>cats</em> and keep the end of it, then start a word with that sound: <em>Zug</em> (train) is <code>tsook</code>. For <code>pf</code>, close your lips for p and release them straight into an f, with the lower lip moving to your top teeth. Both sounds are one quick move, as in <em>Apfel</em> (apple).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>z</em> as in English <em>zoo</em>, in words like <em>Zug</em> or <em>zehn</em>. <strong>Fix:</strong> Say the end of <em>cats</em> and go straight into <code>ook</code>: <code>tsook</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">Zug</em> <small>/tsˈuːk/</small> → Close <code>tsook</code> · Easy <code>tsook</code></li><li data-lang="de"><em class="ex-word">zehn</em> <small>/tsˈeːn/</small> → Close <code>tsayn</code> · Easy <code>tsayn</code></li><li data-lang="de"><em class="ex-word">Katze</em> <small>/kˈatsə/</small> → Close <code>KAH-tsə</code> · Easy <code>KAH-tsuh</code></li><li data-lang="de"><em class="ex-word">Apfel</em> <small>/ˈapfəl/</small> → Close <code>AHP-fəl</code> · Easy <code>AHP-ful</code></li></ul></div>
+<h2 id="ade-108">ADE-108 · Nasal vowels in French words <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> In words taken from French, such as <em>Restaurant</em>, the last vowel can go through the nose. Close adds a raised <code>ⁿ</code>, Easy an <code>n</code>.</p>
+<p>Let the air go out through your nose as well as your mouth on the last vowel of <em>Restaurant</em>, and do not close it with a full n. Many Germans say a vowel followed by the ng of <em>sing</em> or an n in such words, so the Easy <code>n</code> is fine.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="de"><em class="ex-word">Restaurant</em> <small>/rˌɛstoːrˈɑ̃/</small> → Close <code>rhes-toh-RHAHⁿ</code> · Easy <code>res-toh-RAHN</code></li></ul></div>
+</main>
+</body>
+</html>

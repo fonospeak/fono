@@ -17,6 +17,7 @@
 import { getRules } from "../rules/index.js";
 import { spell } from "../rules/lookup.js";
 import { repair } from "./repair.js";
+import { convertSlots as anglify } from "../anglify/index.js";
 import * as spelling from "./spelling.js";
 import { ConversionError } from "./errors.js";
 import { EPENTHETIC, Tagged, emit } from "./trace.js";
@@ -101,6 +102,7 @@ export const hasFollowingConsonant = (slots, index) =>
  * syllable. Returns { vie, slots (after repair), violations, source, unknown }.
  */
 export function spellWord(slots, ctx, { decorate = null, source = "", unknown = [] } = {}) {
+  if (ctx.target === "en") return anglify(slots, ctx, { source, unknown });
   const rules = getRules(ctx.mode, ctx.language);
   const policy = { ...rules.REPAIR_POLICY, ...ctx.repair };
   const { syllables, violations } = repair(slots, policy, rules.SPLIT_CODAS, rules.SILENT_CODAS, rules.GEMINATES);

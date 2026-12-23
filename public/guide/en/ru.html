@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Russian · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html">German</a> <a href="it.html">Italian</a> <a href="pt.html">Portuguese</a> <a href="ru.html" aria-current="page">Russian</a> <a href="hi.html">Hindi</a> <a href="zh.html">Mandarin</a> <a href="ja.html">Japanese</a> <a href="ko.html">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#aru-001">ARU-001 · Consonants English has</a></li><li><a href="#aru-002">ARU-002 · Vowels English has</a></li><li><a href="#aru-003">ARU-003 · Stress</a></li><li><a href="#aru-101">ARU-101 · Weak o and a</a></li><li><a href="#aru-102">ARU-102 · The vowel ы</a></li><li><a href="#aru-103">ARU-103 · Soft consonants</a></li><li><a href="#aru-104">ARU-104 · The rough h, х</a></li><li><a href="#aru-105">ARU-105 · ш, ж and щ</a></li><li><a href="#aru-106">ARU-106 · ts at the start of a word</a></li><li><a href="#aru-107">ARU-107 · The rolled r</a></li><li><a href="#aru-108">ARU-108 · Groups of consonants</a></li></ul>
+<h1 id="ru">Russian</h1>
+<p>Russian is written in Cyrillic, so type it that way. Some letters look like Latin ones but stand for other sounds. Two things matter most: the stress and the soft consonants.</p>
+<h2 id="aru-001">ARU-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>b d f g k l m n p s t v y z ch</code> are close to English. Watch the letters that only look familiar: В is <code>v</code>, Н is <code>n</code>, Р is <code>r</code>, С is <code>s</code>, Х is a rough h.</p>
+<p>Say <em>p</em>, <em>t</em> and <em>k</em> without the burst of breath of English <em>pin</em> or <em>top</em>, as you do in <em>spin</em> and <em>stop</em>. At the end of a word, a voiced consonant turns voiceless, so <em>друг</em> (friend) is <code>drook</code>. Learn the look-alike letters early: <em>вода</em> (water) starts with v and <em>нос</em> (nose) with n, while <em>чай</em> (tea) starts with the ch of <em>church</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading the Cyrillic letters В, Н, Р and С as Latin ones. <strong>Fix:</strong> Say В as v, Н as n, Р as r and С as s.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">вода</em> <small>/vʌdˈɑ/</small> → Close <code>və-DAH</code> · Easy <code>vuh-DAH</code></li><li data-lang="ru"><em class="ex-word">нос</em> <small>/nˈos/</small> → Close <code>nohss</code> · Easy <code>nohss</code></li><li data-lang="ru"><em class="ex-word">рот</em> <small>/rˈot/</small> → Close <code>roht</code> · Easy <code>roht</code></li><li data-lang="ru"><em class="ex-word">друг</em> <small>/drˈuk/</small> → Close <code>drook</code> · Easy <code>drook</code></li><li data-lang="ru"><em class="ex-word">чай</em> <small>/tʃʲˈɑj/</small> → Close <code>chy</code> · Easy <code>chy</code></li></ul></div>
+<h2 id="aru-002">ARU-002 · Vowels English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> Under stress, vowels are clear and steady: <code>ah eh ee oh oo</code>. The letters я, е, ё, ю start with a y sound: <code>yah yeh yoh yoo</code>.</p>
+<p>Stressed vowels are close to the ones in <em>father</em>, <em>bet</em>, <em>see</em>, <em>law</em> and <em>too</em>, held steady. The letters я, е, ё and ю add a y in front at the start of a word, as in <em>яблоко</em> (<code>YAH-bluh-kuh</code>) and <em>ёлка</em> (<code>YOHL-kah</code>). After a consonant they mostly make that consonant soft.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Gliding the <em>o</em> toward <code>oo</code>, as in English <em>go</em>. <strong>Fix:</strong> Round your lips and hold them still to the end of the vowel.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">да</em> <small>/dˈɑ/</small> → Close <code>dah</code> · Easy <code>dah</code></li><li data-lang="ru"><em class="ex-word">это</em> <small>/ˈɛtʌ/</small> → Close <code>EH-tə</code> · Easy <code>EH-tuh</code></li><li data-lang="ru"><em class="ex-word">яблоко</em> <small>/ˈjabɭʌkʌ/</small> → Close <code>YAH-blə-kə</code> · Easy <code>YAH-bluh-kuh</code></li><li data-lang="ru"><em class="ex-word">ёлка</em> <small>/jˈɵɭka/</small> → Close <code>YOHL-kah</code> · Easy <code>YOHL-kah</code></li></ul></div>
+<h2 id="aru-003">ARU-003 · Stress <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> The syllable in capitals is much stronger and longer than the others. It can fall anywhere, and Russian spelling does not show it.</p>
+<p>Find the syllable in capitals and make it clearly longer and louder, then hurry through the rest. <em>Спасибо</em> (thank you) is <code>spah-SEE-buh</code>, <em>хорошо</em> (good) is <code>huh-ruh-SHOH</code> and <em>молоко</em> (milk) is <code>muh-luh-KOH</code>. Learn the stress together with each new word.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Giving every syllable the same weight, with every vowel said in full. <strong>Fix:</strong> Stretch the stressed vowel and shrink the others.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">спасибо</em> <small>/spasʲˈibʌ/</small> → Close <code>spah-SEE-bə</code> · Easy <code>spah-SEE-buh</code></li><li data-lang="ru"><em class="ex-word">хорошо</em> <small>/xʌrʌʃˈo/</small> → Close <code>khə-rə-SHOH</code> · Easy <code>huh-ruh-SHOH</code></li><li data-lang="ru"><em class="ex-word">молоко</em> <small>/mʌɭʌkˈo/</small> → Close <code>mə-lə-KOH</code> · Easy <code>muh-luh-KOH</code></li></ul></div>
+<h2 id="aru-101">ARU-101 · Weak o and a <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Without stress, <em>o</em> and <em>a</em> fall together into a weak vowel, as in <em>sofa</em>: Close <code>ə</code>, Easy <code>uh</code>. <em>Молоко</em> is <code>muh-luh-KOH</code>.</p>
+<p><strong>How to say it:</strong> Relax your mouth and say a quick, dull vowel, like the end of <em>sofa</em>: <em>молоко</em> is <code>muh-luh-KOH</code>. Right before the stressed syllable it is more open, a short ah, though Fono writes <code>uh</code> there too, as in <code>vuh-DAH</code> (<em>вода</em>). Only the stressed syllable gets a full, long vowel.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Saying each written <em>о</em> as <code>oh</code>, so <em>хорошо</em> gets three full oh sounds. <strong>Fix:</strong> Keep <code>oh</code> for the stressed syllable only.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">молоко</em> <small>/mʌɭʌkˈo/</small> → Close <code>mə-lə-KOH</code> · Easy <code>muh-luh-KOH</code></li><li data-lang="ru"><em class="ex-word">хорошо</em> <small>/xʌrʌʃˈo/</small> → Close <code>khə-rə-SHOH</code> · Easy <code>huh-ruh-SHOH</code></li><li data-lang="ru"><em class="ex-word">вода</em> <small>/vʌdˈɑ/</small> → Close <code>və-DAH</code> · Easy <code>vuh-DAH</code></li></ul></div>
+<h2 id="aru-102">ARU-102 · The vowel ы <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A vowel between <code>ih</code> and <code>oo</code>, made with the tongue pulled back and the lips relaxed. Close writes <code>ɨ</code>, Easy <code>ih</code> or <code>i</code>.</p>
+<p><strong>How to say it:</strong> Say <code>oo</code>, keep your tongue pulled back where it is, and then spread your lips. You can also start from the second vowel in <em>roses</em> and say it farther back in your mouth. Try it in <em>ты</em> (you) and <em>мы</em> (we).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying <code>ee</code>, so that <em>мы</em> (we) sounds like <em>ми</em>, the musical note. <strong>Fix:</strong> Pull your tongue back before you start the vowel.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">ты</em> <small>/tˈy/</small> → Close <code>tɨ</code> · Easy <code>tih</code></li><li data-lang="ru"><em class="ex-word">мы</em> <small>/mˈy/</small> → Close <code>mɨ</code> · Easy <code>mih</code></li><li data-lang="ru"><em class="ex-word">сыр</em> <small>/sˈyr/</small> → Close <code>sɨr</code> · Easy <code>seer</code></li><li data-lang="ru"><em class="ex-word">вы</em> <small>/vˈy/</small> → Close <code>vɨ</code> · Easy <code>vih</code></li></ul></div>
+<h2 id="aru-103">ARU-103 · Soft consonants <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Before <em>ь, и, е, ё, ю, я</em> a consonant is soft: the tongue is raised as for y while you say it. Close writes a raised <code>ʸ</code>, or <code>y</code> before a vowel; Easy leaves out the raised one.</p>
+<p><strong>How to say it:</strong> Raise the middle of your tongue toward the roof of your mouth, as for the y of <em>yes</em>, at the same time as you say the consonant. It is like the ny in <em>canyon</em>, made in one move: <em>нет</em> (no) is <code>nyet</code>. The letters ж, ш and ц are the exception and stay hard.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Dropping the softness, or adding a full <code>ee</code>, so <em>нет</em> (no) sounds like "nee-yet". <strong>Fix:</strong> Say the consonant and the y at once, as one sound.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">нет</em> <small>/nʲˈet/</small> → Close <code>nyet</code> · Easy <code>nyet</code></li><li data-lang="ru"><em class="ex-word">день</em> <small>/dʲˈen/</small> → Close <code>dyen</code> · Easy <code>dyen</code></li><li data-lang="ru"><em class="ex-word">тётя</em> <small>/tʲˈɵtʲʌ/</small> → Close <code>TYOH-tyə</code> · Easy <code>TYOH-tyuh</code></li><li data-lang="ru"><em class="ex-word">жить</em> <small>/ʒˈytʲ/</small> → Close <code>zhɨtʸ</code> · Easy <code>zhit</code></li><li data-lang="ru"><em class="ex-word">царь</em> <small>/tsˈɑrɪ^/</small> → Close <code>tsarʸ</code> · Easy <code>tsar</code></li></ul></div>
+<h2 id="aru-104">ARU-104 · The rough h, х <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Х is the rough h of Scottish <em>loch</em>. Close writes <code>kh</code>; Easy <code>h</code>, or <code>k</code> at the end of a syllable, where English has no h.</p>
+<p><strong>How to say it:</strong> Raise the back of your tongue close to the soft roof of your mouth, where you make a k, but leave a narrow gap. Push air through it so you hear friction, as in Scottish <em>loch</em>. You hear it in <em>хорошо</em> (good) and <em>хлеб</em> (bread).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>х</em> like the English letter x, with a ks sound. <strong>Fix:</strong> Say a rough, breathy h.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">хорошо</em> <small>/xʌrʌʃˈo/</small> → Close <code>khə-rə-SHOH</code> · Easy <code>huh-ruh-SHOH</code></li><li data-lang="ru"><em class="ex-word">хлеб</em> <small>/xɭʲˈep/</small> → Close <code>khlyep</code> · Easy <code>hlyep</code></li><li data-lang="ru"><em class="ex-word">воздух</em> <small>/vˈozdux/</small> → Close <code>VOH-zdookh</code> · Easy <code>VOH-zdook</code></li></ul></div>
+<h2 id="aru-105">ARU-105 · ш, ж and щ <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Ш is <code>sh</code>, Ж is <code>zh</code>, the middle of <em>vision</em>, both with the tongue pulled back. Щ is a longer, lighter <code>sh</code>. Easy and Close write ш and щ the same.</p>
+<p><strong>How to say it:</strong> For <em>ш</em>, say the sh of <em>shoe</em> with your tongue tip raised and pulled back a little, and for <em>ж</em> add your voice, as in the middle of <em>vision</em>. For <em>щ</em>, bring the middle of your tongue high and forward, smile slightly and hold the sh longer, as in <em>щи</em> (cabbage soup). Easy and Close write <em>ш</em> and <em>щ</em> alike, so look at the Cyrillic letter.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying <em>ж</em> like the j of <em>jam</em>, with a d at the start. <strong>Fix:</strong> Start the sound without letting your tongue touch the roof of your mouth.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">школа</em> <small>/ʃkˈoɭa/</small> → Close <code>SHKOH-lah</code> · Easy <code>SHKOH-lah</code></li><li data-lang="ru"><em class="ex-word">жить</em> <small>/ʒˈytʲ/</small> → Close <code>zhɨtʸ</code> · Easy <code>zhit</code></li><li data-lang="ru"><em class="ex-word">щи</em> <small>/ɕˈɪ/</small> → Close <code>shee</code> · Easy <code>shee</code></li><li data-lang="ru"><em class="ex-word">борщ</em> <small>/bˈorɕ/</small> → Close <code>borsh</code> · Easy <code>borsh</code></li></ul></div>
+<h2 id="aru-106">ARU-106 · ts at the start of a word <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Ц is <code>ts</code>, as at the end of <em>cats</em>, also at the start of a word: <em>царь</em> is <code>tsar</code>.</p>
+<p><strong>How to say it:</strong> Say the end of <em>cats</em>, then keep that <code>ts</code> and put a vowel right after it. Make it one quick sound at the start of the word: <em>царь</em> (tsar) is <code>tsar</code>, and <em>цена</em> (price) starts the same way.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Dropping the t, so <em>царь</em> sounds like it starts with a plain s. <strong>Fix:</strong> Say <em>cats are</em> and then drop the "ca".</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">царь</em> <small>/tsˈɑrɪ^/</small> → Close <code>tsarʸ</code> · Easy <code>tsar</code></li><li data-lang="ru"><em class="ex-word">цена</em> <small>/tsynˈɑ/</small> → Close <code>tsɨ-NAH</code> · Easy <code>tsih-NAH</code></li><li data-lang="ru"><em class="ex-word">отец</em> <small>/ʌtʲˈets/</small> → Close <code>ə-TYETS</code> · Easy <code>uh-TYETS</code></li></ul></div>
+<h2 id="aru-107">ARU-107 · The rolled r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Russian r is a short roll of the tongue tip. Both spellings write <code>r</code>.</p>
+<p><strong>How to say it:</strong> Start from the quick middle sound of American <em>water</em>, made with one flick of the tongue tip. Now hold the tip loosely at the same spot and blow, so it flutters two or three times. Use it in <em>рыба</em> (fish) and <em>брат</em> (brother).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the American r, with the tongue pulled back or curled and the lips rounded. <strong>Fix:</strong> Practice "pot of" fast, then use that tap and build it into a roll.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">рыба</em> <small>/rˈyba/</small> → Close <code>RƗ-bah</code> · Easy <code>RIH-bah</code></li><li data-lang="ru"><em class="ex-word">Россия</em> <small>/rʌsʲsʲˈija/</small> → Close <code>rə-SEE-yah</code> · Easy <code>ruh-SEE-yah</code></li><li data-lang="ru"><em class="ex-word">брат</em> <small>/brˈɑt/</small> → Close <code>braht</code> · Easy <code>braht</code></li></ul></div>
+<h2 id="aru-108">ARU-108 · Groups of consonants <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Russian begins words with groups English never does: <code>zdr</code>, <code>khl</code>, <code>fst</code>. Say them with no vowel in between; one-letter words such as <em>в</em> lean on the next word.</p>
+<p><strong>How to say it:</strong> Get your mouth ready for the second consonant while you say the first, and go straight on. In <em>здравствуйте</em> (hello) the first <em>в</em> is silent, and in <em>в Москве</em> (in Moscow) the <em>в</em> joins the next word. Start slowly with <em>хлеб</em> (bread) and <em>встреча</em> (meeting), then speed up.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Adding a little <code>uh</code> between the consonants, as in <em>здравствуйте</em> (hello). <strong>Fix:</strong> Stretch the first consonant and slide into the next with no break.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ru"><em class="ex-word">здравствуйте</em> <small>/zdrˈɑvstvujtʲi/</small> → Close <code>ZDRAHST-vooy-tee</code> · Easy <code>ZDRAHST-vooy-tee</code></li><li data-lang="ru"><em class="ex-word">хлеб</em> <small>/xɭʲˈep/</small> → Close <code>khlyep</code> · Easy <code>hlyep</code></li><li data-lang="ru"><em class="ex-word">встреча</em> <small>/fstrʲˈetʃʲʌ/</small> → Close <code>FSTRYEH-chə</code> · Easy <code>FSTRYEH-chuh</code></li><li data-lang="ru"><em class="ex-word">в Москве</em> <small>/v mʌskvʲˈe/</small> → Close <code>vməsk-VYEH</code> · Easy <code>vmusk-VYEH</code></li></ul></div>
+</main>
+</body>
+</html>

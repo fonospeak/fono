@@ -46,6 +46,8 @@ Examples: about | station | letter
 
 In Easy, `oo` can mean either vowel, so words you know will guide you. Before l, sh and ch the *book* vowel is `u`, as English itself writes it: `full`, `push`, `BUTCH-er`. For a new name, check Close: `uu` is the short vowel of *book*, and `oo` is the long one of *boot*. *Worcestershire* starts with the *book* vowel.
 
+**Common mistake:** {spelling} {pair: ʊ>u} Reading every `oo` of Easy as in *boot*, so *full* and *pull* come out like *fool* and *pool*. **Fix:** Look at Close: `uu` is short and relaxed.
+
 Covers: nucleus ʊ
 Examples: book | boot | full | Worcestershire
 

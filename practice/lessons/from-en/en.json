@@ -1,0 +1,11 @@
+{
+  "lang": "en-us",
+  "lessons": [
+    {"id": "AEN-101", "record": "AEN-101", "title": {"vi": "The two th sounds: thin, this", "en": "The two th sounds: thin, this"}, "items": ["think", "this", "breathe", "mother", "I think this is their mother."]},
+    {"id": "AEN-102", "record": "AEN-102", "title": {"vi": "The weak vowel: about, letter", "en": "The weak vowel: about, letter"}, "items": ["about", "station", "letter", "banana", "The teacher sent a letter about the station."]},
+    {"id": "AEN-003", "record": "AEN-003", "title": {"vi": "Stress: hotel, pronunciation", "en": "Stress: hotel, pronunciation"}, "items": ["hotel", "pronunciation", "tomorrow", "computer", "We can stay at the hotel tomorrow."]},
+    {"id": "AEN-103", "record": "AEN-103", "title": {"vi": "book and boot: full, pool", "en": "book and boot: full, pool"}, "items": ["book", "boot", "full", "pool", "He took a good book to the pool."]},
+    {"id": "AEN-105", "record": "AEN-105", "title": {"vi": "ah in hot and father: stop, doctor", "en": "ah in hot and father: stop, doctor"}, "items": ["hot", "father", "stop", "doctor", "My father got a hot coffee pot."]},
+    {"id": "AEN-104", "record": "AEN-104", "title": {"vi": "y plus oo: few, music", "en": "y plus oo: few, music"}, "items": ["few", "music", "huge", "cute", "A few students study music."]}
+  ]
+}

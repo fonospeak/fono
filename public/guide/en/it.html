@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Italian · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html">German</a> <a href="it.html" aria-current="page">Italian</a> <a href="pt.html">Portuguese</a> <a href="ru.html">Russian</a> <a href="hi.html">Hindi</a> <a href="zh.html">Mandarin</a> <a href="ja.html">Japanese</a> <a href="ko.html">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#ait-001">AIT-001 · Consonants English has</a></li><li><a href="#ait-002">AIT-002 · Five steady vowels</a></li><li><a href="#ait-003">AIT-003 · Stress</a></li><li><a href="#ait-101">AIT-101 · Double consonants</a></li><li><a href="#ait-102">AIT-102 · The rolled r</a></li><li><a href="#ait-103">AIT-103 · Open o</a></li><li><a href="#ait-104">AIT-104 · gn and gli</a></li><li><a href="#ait-105">AIT-105 · z is ts or dz</a></li></ul>
+<h1 id="it">Italian</h1>
+<p>Italian spelling is very regular, and most of its sounds are close to English. Every written vowel is said, and a doubled consonant is not the same as a single one.</p>
+<h2 id="ait-001">AIT-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>b d f g k l m n p s sh t v w y z ch j</code> are close to English; <code>p t k</code> come without the puff of air of <em>pin</em>, <em>top</em>, <em>cat</em>.</p>
+<p>Italian <em>p</em>, <em>t</em> and <em>k</em> come out without the puff of air you use in <em>pin</em>, <em>top</em> and <em>cat</em>; say <em>stop</em>, drop the s, and keep that t. For <em>t</em> and <em>d</em>, touch your tongue tip to the back of your upper teeth. The letters <em>c</em> and <em>g</em> change with what follows. <em>ci</em> and <em>ce</em> use the ch of <em>church</em>, but <em>chi</em> and <em>che</em> have a k. <em>gi</em> and <em>ge</em> use the j of <em>jam</em>, but <em>ghi</em> and <em>ghe</em> have the g of <em>get</em>. <em>sci</em> and <em>sce</em> are sh: <em>pesce</em> (fish) is <code>PEH-sheh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>ch</em> as in English <em>church</em>, in words like <em>bruschetta</em> or <em>chiesa</em>. Italian <em>ch</em> is always a k. <strong>Fix:</strong> Say <code>broo-SKEH-tah</code> and <code>KYEH-zah</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">chiesa</em> <small>/kjˈɛza/</small> → Close <code>KYEH-zah</code> · Easy <code>KYEH-zah</code></li><li data-lang="it"><em class="ex-word">ciao</em> <small>/tʃˈao/</small> → Close <code>chow</code> · Easy <code>chow</code></li><li data-lang="it"><em class="ex-word">gelato</em> <small>/dʒelˈato/</small> → Close <code>jeh-LAH-toh</code> · Easy <code>jeh-LAH-toh</code></li><li data-lang="it"><em class="ex-word">spaghetti</em> <small>/spaɡˈetːɪ/</small> → Close <code>spah-GHET-tee</code> · Easy <code>spah-GHEH-tee</code></li><li data-lang="it"><em class="ex-word">pesce</em> <small>/pˈeʃe/</small> → Close <code>PESH-sheh</code> · Easy <code>PEH-sheh</code></li></ul></div>
+<h2 id="ait-002">AIT-002 · Five steady vowels <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ah eh ee oh oo</code>, short and clear even without stress, with no glide at the end. A final <em>e</em> is always said: <em>grazie</em> is <code>GRAH-tsyeh</code>.</p>
+<p><strong>How to say it:</strong> Set your mouth for the vowel and hold it still until the next sound. Say <code>ah eh ee oh oo</code> with no slide toward <em>ee</em> or <em>oo</em> at the end. Vowels outside the stressed syllable keep the same clear shape: <em>amico</em> is <code>ah-MEE-koh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Turning unstressed vowels into a weak <code>uh</code>, or letting <em>o</em> slide into the English "oh-oo". <strong>Fix:</strong> Cut each vowel short and keep your lips still.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">bene</em> <small>/bˈɛne/</small> → Close <code>BEH-neh</code> · Easy <code>BEH-neh</code></li><li data-lang="it"><em class="ex-word">tutto</em> <small>/tˈutːo/</small> → Close <code>TOOT-toh</code> · Easy <code>TOO-toh</code></li><li data-lang="it"><em class="ex-word">grazie</em> <small>/ɡrˈatsje/</small> → Close <code>GRAH-tsyeh</code> · Easy <code>GRAH-tsyeh</code></li><li data-lang="it"><em class="ex-word">notte</em> <small>/nˈɔtːe/</small> → Close <code>NAWT-teh</code> · Easy <code>NOH-teh</code></li></ul></div>
+<h2 id="ait-003">AIT-003 · Stress <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> The syllable in capitals is the strong one: most often the next to last. A written accent marks a stressed last vowel, as in <em>città</em>.</p>
+<p>Make the syllable in capitals louder, and hold its vowel a little longer when no consonant closes it. Most Italian words are strong on the next to last syllable, as in <em>amico</em> (<code>ah-MEE-koh</code>). Some are strong earlier, and the spelling does not warn you: <em>tavolo</em> (table) is <code>TAH-voh-loh</code> and <em>telefono</em> is <code>teh-LEH-foh-noh</code>. A written accent always marks a strong last vowel, as in <em>città</em> (<code>chee-TAH</code>) and <em>perché</em> (<code>pair-KEH</code>).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Moving the stress to the next to last syllable in every word, as in "tah-VOH-loh" for <em>tavolo</em>. <strong>Fix:</strong> Learn the stress with each word and follow the capitals.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">amico</em> <small>/amˈiko/</small> → Close <code>ah-MEE-koh</code> · Easy <code>ah-MEE-koh</code></li><li data-lang="it"><em class="ex-word">tavolo</em> <small>/tˈavolo/</small> → Close <code>TAH-voh-loh</code> · Easy <code>TAH-voh-loh</code></li><li data-lang="it"><em class="ex-word">città</em> <small>/tʃitːˈa/</small> → Close <code>cheet-TAH</code> · Easy <code>chee-TAH</code></li><li data-lang="it"><em class="ex-word">perché</em> <small>/perkˈe/</small> → Close <code>pair-KEH</code> · Easy <code>pair-KEH</code></li></ul></div>
+<h2 id="ait-101">AIT-101 · Double consonants <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A double consonant is held about twice as long. Close writes it twice, across two syllables; Easy writes it once.</p>
+<p><strong>How to say it:</strong> Get into position for the consonant, wait a moment, then release it. English does this where two words meet, as in the t of "hot tea", the k of "book case" or the n of "ten nights". The vowel before a double consonant is shorter. Close writes <code>PAHL-lah</code> for <em>palla</em> (ball) and <code>PAH-lah</code> for <em>pala</em> (shovel), while Easy writes both <code>PAH-lah</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying single and double consonants the same, so <em>palla</em> (ball) and <em>pala</em> (shovel) sound alike. <strong>Fix:</strong> Stop and hold the consonant before you let it go.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">fatto</em> <small>/fˈatːo/</small> → Close <code>FAHT-toh</code> · Easy <code>FAH-toh</code></li><li data-lang="it"><em class="ex-word">fato</em> <small>/fˈato/</small> → Close <code>FAH-toh</code> · Easy <code>FAH-toh</code></li><li data-lang="it"><em class="ex-word">palla</em> <small>/pˈalla/</small> → Close <code>PAHL-lah</code> · Easy <code>PAH-lah</code></li><li data-lang="it"><em class="ex-word">pala</em> <small>/pˈala/</small> → Close <code>PAH-lah</code> · Easy <code>PAH-lah</code></li><li data-lang="it"><em class="ex-word">anno</em> <small>/ˈanno/</small> → Close <code>AHN-noh</code> · Easy <code>AH-noh</code></li></ul></div>
+<h2 id="ait-102">AIT-102 · The rolled r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Italian r is a flick of the tongue tip, the tt of American <em>water</em>. Doubled, it is a roll. Easy and Close write <code>r</code>; Close writes the double one twice.</p>
+<p><strong>How to say it:</strong> Flick the tip of your tongue once against the ridge behind your upper teeth, like the quick middle sound in American <em>water</em>. For a double <em>rr</em>, hold the tongue tip loosely at that spot and blow so that it flutters several times. So <em>caro</em> (dear) has one tap, and <em>carro</em> (cart) has a roll.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the American r, with the tongue pulled back and lips rounded, in <em>caro</em> or <em>Roma</em>. <strong>Fix:</strong> Say "pot of" fast, like "potta", and use that tap.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">caro</em> <small>/kˈaro/</small> → Close <code>KAH-roh</code> · Easy <code>KAH-roh</code></li><li data-lang="it"><em class="ex-word">carro</em> <small>/kˈarɾo/</small> → Close <code>KAR-roh</code> · Easy <code>KAH-roh</code></li><li data-lang="it"><em class="ex-word">Roma</em> <small>/rˈoma/</small> → Close <code>ROH-mah</code> · Easy <code>ROH-mah</code></li><li data-lang="it"><em class="ex-word">parlare</em> <small>/parlˈare/</small> → Close <code>par-LAH-reh</code> · Easy <code>par-LAH-reh</code></li></ul></div>
+<h2 id="ait-103">AIT-103 · Open o <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> In some stressed syllables o is more open, close to the vowel of <em>law</em>. Close writes <code>aw</code>, Easy keeps <code>oh</code>.</p>
+<p><strong>How to say it:</strong> Drop your jaw lower than for <code>oh</code> and keep your lips round, as at the start of <em>law</em>, without any slide. Which words have this sound differs across Italy, and many Italians mix the two, so you will be understood either way.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the American "oh-oo" in <em>notte</em> or <em>oggi</em>. <strong>Fix:</strong> Open your mouth more and hold the vowel still.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">notte</em> <small>/nˈɔtːe/</small> → Close <code>NAWT-teh</code> · Easy <code>NOH-teh</code></li><li data-lang="it"><em class="ex-word">oggi</em> <small>/ˈɔdʒːɪ/</small> → Close <code>AWD-jee</code> · Easy <code>OH-jee</code></li><li data-lang="it"><em class="ex-word">cosa</em> <small>/kˈɔza/</small> → Close <code>KAW-zah</code> · Easy <code>KOH-zah</code></li></ul></div>
+<h2 id="ait-104">AIT-104 · gn and gli <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>gn</em> is <code>ny</code>, the middle of <em>canyon</em>. <em>gli</em> is <code>ly</code>, the middle of <em>million</em>. The g is never said.</p>
+<p><strong>How to say it:</strong> Press the broad middle of your tongue flat against the roof of your mouth, with the tip down behind your lower teeth. For <em>gn</em>, send the sound through your nose, like the middle of <em>canyon</em>. For <em>gli</em>, let the air pass along the sides of your tongue, like the middle of <em>million</em>, but as one sound.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Saying a hard g in <em>gnocchi</em> or <em>famiglia</em>, as the letters suggest to an English reader. <strong>Fix:</strong> Skip the g and say <code>NYOH-kee</code> and <code>fah-MEE-lyah</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">gnocchi</em> <small>/ɲˈokːɪ/</small> → Close <code>NYOHK-kee</code> · Easy <code>NYOH-kee</code></li><li data-lang="it"><em class="ex-word">bagno</em> <small>/bˈaɲɲo/</small> → Close <code>BAH-nyoh</code> · Easy <code>BAH-nyoh</code></li><li data-lang="it"><em class="ex-word">famiglia</em> <small>/famˈiʎa/</small> → Close <code>fah-MEE-lyah</code> · Easy <code>fah-MEE-lyah</code></li><li data-lang="it"><em class="ex-word">figlio</em> <small>/fˈiʎo/</small> → Close <code>FEE-lyoh</code> · Easy <code>FEE-lyoh</code></li></ul></div>
+<h2 id="ait-105">AIT-105 · z is ts or dz <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Italian z is <code>ts</code>, as in <em>cats</em>, or <code>dz</code>, as in <em>adds</em>; never the plain z of <em>zoo</em>. The spelling does not show which.</p>
+<p><strong>How to say it:</strong> For <code>ts</code>, say the end of <em>cats</em> and go straight into the vowel: <em>pizza</em> is <code>PEE-tsah</code>. For <code>dz</code>, do the same with the end of <em>adds</em>, with your voice on: <em>zero</em> is <code>DZEH-roh</code>. Start with the tongue tip touching behind your upper teeth, then release it into the buzz or hiss.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>z</em> as in English <em>zoo</em>, in words like <em>grazie</em> or <em>zero</em>. <strong>Fix:</strong> Start every <em>z</em> with your tongue touching, as for t or d.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="it"><em class="ex-word">pizza</em> <small>/pˈitsːa/</small> → Close <code>PEET-tsah</code> · Easy <code>PEE-tsah</code></li><li data-lang="it"><em class="ex-word">grazie</em> <small>/ɡrˈatsje/</small> → Close <code>GRAH-tsyeh</code> · Easy <code>GRAH-tsyeh</code></li><li data-lang="it"><em class="ex-word">zero</em> <small>/dzˈɛro/</small> → Close <code>DZEH-roh</code> · Easy <code>DZEH-roh</code></li><li data-lang="it"><em class="ex-word">pranzo</em> <small>/prˈaŋdzo/</small> → Close <code>PRAHN-dzoh</code> · Easy <code>PRAHN-dzoh</code></li></ul></div>
+</main>
+</body>
+</html>

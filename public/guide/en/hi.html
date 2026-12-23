@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hindi · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html">German</a> <a href="it.html">Italian</a> <a href="pt.html">Portuguese</a> <a href="ru.html">Russian</a> <a href="hi.html" aria-current="page">Hindi</a> <a href="zh.html">Mandarin</a> <a href="ja.html">Japanese</a> <a href="ko.html">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#ahi-001">AHI-001 · Consonants English has</a></li><li><a href="#ahi-002">AHI-002 · Vowels English has</a></li><li><a href="#ahi-101">AHI-101 · Puffs of air: kh, th, ph, bh …</a></li><li><a href="#ahi-102">AHI-102 · Curled t, d and r</a></li><li><a href="#ahi-103">AHI-103 · The tapped r</a></li><li><a href="#ahi-104">AHI-104 · The short a, and long e</a></li><li><a href="#ahi-105">AHI-105 · Nasal vowels</a></li></ul>
+<h1 id="hi">Hindi</h1>
+<p>Type Hindi in its own script, Devanagari. Hindi uses two contrasts that English does not: with or without a puff of air, and with the tongue tip on the teeth or curled back. Easy drops both, and Close shows both.</p>
+<h2 id="ahi-001">AHI-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>b ch d f g h j k l m n p s sh t v y z</code> are close to English. For <code>t</code> and <code>d</code>, the tongue touches the back of the upper teeth. <em>व</em> is between v and w.</p>
+<p>Use your English sounds for most of these. For <code>t</code> and <code>d</code>, move the tip of your tongue forward to touch the back of your upper teeth. For <em>व</em>, let your lower lip come near your upper teeth without pressing, a sound between v and w, as in <em>वह</em> (that).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Making <em>t</em> and <em>d</em> on the ridge behind the teeth, as in English, which Hindi speakers hear as the curled ट and ड. <strong>Fix:</strong> Touch your teeth with your tongue tip for <em>दाल</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="hi"><em class="ex-word">नमस्ते</em> <small>/nəmʌsteː/</small> → Close <code>nə-məs-tay</code> · Easy <code>nuh-mus-tay</code></li><li data-lang="hi"><em class="ex-word">दाल</em> <small>/daːl/</small> → Close <code>dahl</code> · Easy <code>dahl</code></li><li data-lang="hi"><em class="ex-word">बोलो</em> <small>/boːloː/</small> → Close <code>boh-loh</code> · Easy <code>boh-loh</code></li><li data-lang="hi"><em class="ex-word">वह</em> <small>/ʋəh/</small> → Close <code>və</code> · Easy <code>vuh</code></li></ul></div>
+<h2 id="ahi-002">AHI-002 · Vowels English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ah ee oo oh</code> are long and steady; <code>i uu</code> are the short vowels of <em>sit</em> and <em>book</em> (Easy writes <code>oo</code> for the second).</p>
+<p>Keep each long vowel steady from start to end. Length can change the word: <em>मिल</em> (<code>mil</code>) is "meet", while <em>मील</em> (<code>meel</code>) is "mile". The short <code>i</code> and <code>uu</code> are relaxed, as in <em>sit</em> and <em>book</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Ending a long vowel with a glide, so <em>दो</em> (two) sounds like English <em>dough</em>. <strong>Fix:</strong> Freeze your lips and tongue until the vowel ends.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="hi"><em class="ex-word">पानी</em> <small>/paːni/</small> → Close <code>pah-nee</code> · Easy <code>pah-nee</code></li><li data-lang="hi"><em class="ex-word">दिन</em> <small>/dɪn/</small> → Close <code>din</code> · Easy <code>din</code></li><li data-lang="hi"><em class="ex-word">तुम</em> <small>/tʊm/</small> → Close <code>tuum</code> · Easy <code>toom</code></li><li data-lang="hi"><em class="ex-word">दो</em> <small>/doː/</small> → Close <code>doh</code> · Easy <code>doh</code></li></ul></div>
+<h2 id="ahi-101">AHI-101 · Puffs of air: kh, th, ph, bh … <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Hindi has each stop with and without a puff of air, and they make different words. Close writes the puff as a raised <code>ʰ</code>; Easy leaves it out.</p>
+<p><strong>How to say it:</strong> English <em>pin</em> has a puff of air and <em>spin</em> does not; use the first for the puffed sounds, such as <em>खाना</em> (food), and the second for the plain ones. For the buzzing kind, as in <em>भाई</em> (brother) or <em>घर</em> (house), buzz and let out a breath at once, as in <em>club house</em>, <em>mad house</em> or <em>log house</em> said fast.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading Hindi <em>ph</em> as f, or <em>th</em> as in <em>thin</em>, in words like <em>phal</em> (fruit) or <em>thali</em> (plate). <strong>Fix:</strong> Say a p or a t followed by a puff of air.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="hi"><em class="ex-word">खाना</em> <small>/kʰaːnaː/</small> → Close <code>kʰah-nah</code> · Easy <code>kah-nah</code></li><li data-lang="hi"><em class="ex-word">भाई</em> <small>/bʰaːi/</small> → Close <code>bʰah-ee</code> · Easy <code>bah-ee</code></li><li data-lang="hi"><em class="ex-word">घर</em> <small>/ɡʰʌɾ/</small> → Close <code>gʰər</code> · Easy <code>gur</code></li><li data-lang="hi"><em class="ex-word">फल</em> <small>/pʰʌl/</small> → Close <code>pʰəl</code> · Easy <code>pul</code></li><li data-lang="hi"><em class="ex-word">थाली</em> <small>/tʰaːli/</small> → Close <code>tʰah-lee</code> · Easy <code>tah-lee</code></li></ul></div>
+<h2 id="ahi-102">AHI-102 · Curled t, d and r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> For ट, ड and ड़ the tongue tip curls back and touches behind the ridge. Close puts a dot below: <code>ṭ ḍ ṛ</code>; Easy writes plain <code>t d r</code>.</p>
+<p><strong>How to say it:</strong> Curl the tip of your tongue up and back, and touch the roof of your mouth just behind the ridge. Release it for ट or ड. For ड़, start curled back and flick the tip forward and down, brushing the roof once, as in <em>बड़ा</em> (big).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying ट like त or ड like द, so <em>डाल</em> (branch) sounds the same as <em>दाल</em> (lentils). <strong>Fix:</strong> Curl your tongue back for one and touch your teeth for the other.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="hi"><em class="ex-word">टमाटर</em> <small>/ʈəmaːʈəɾ/</small> → Close <code>ṭə-mah-ṭər</code> · Easy <code>tuh-mah-tur</code></li><li data-lang="hi"><em class="ex-word">डाल</em> <small>/ɖaːl/</small> → Close <code>ḍahl</code> · Easy <code>dahl</code></li><li data-lang="hi"><em class="ex-word">बड़ा</em> <small>/bʌr.aː/</small> → Close <code>bə-ṛah</code> · Easy <code>buh-rah</code></li></ul></div>
+<h2 id="ahi-103">AHI-103 · The tapped r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Hindi र is one tap of the tongue tip, the tt of American <em>water</em>, also at the end of a word.</p>
+<p><strong>How to say it:</strong> Flick the tip of your tongue once against the ridge behind your upper teeth, like the tt of American <em>water</em>. Do the same at the end of a word, as in <em>घर</em>, <em>और</em> (and) or <em>शहर</em> (city).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the American r, which colors the vowel before it, so <em>घर</em> sounds like <em>gur</em> in <em>gurgle</em>. <strong>Fix:</strong> Finish the vowel first, then tap once.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="hi"><em class="ex-word">मेरा</em> <small>/meːɾaː/</small> → Close <code>may-rah</code> · Easy <code>may-rah</code></li><li data-lang="hi"><em class="ex-word">घर</em> <small>/ɡʰʌɾ/</small> → Close <code>gʰər</code> · Easy <code>gur</code></li><li data-lang="hi"><em class="ex-word">और</em> <small>/ɔːɾ/</small> → Close <code>or</code> · Easy <code>or</code></li></ul></div>
+<h2 id="ahi-104">AHI-104 · The short a, and long e <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> The short <em>a</em> is the <code>u</code> of <em>cut</em>, not the a of <em>cat</em>: Close <code>ə</code>, Easy <code>uh</code> or <code>u</code>. The long <em>e</em> is <code>ay</code> without its glide; <em>ऐ</em> is the <code>e</code> of <em>get</em>.</p>
+<p><strong>How to say it:</strong> For the short <em>a</em>, say the relaxed vowel of <em>cut</em>, as in <em>फल</em>. For the long <em>e</em> of <em>मेरा</em> (my), say the <em>ay</em> of <em>day</em> and stop before it slides to <em>ee</em>; for <em>ऐ</em>, as in <em>है</em> (is), open your mouth as for <em>get</em>. The short <em>a</em> that a final letter would carry is usually silent: <em>घर</em> ends on the r.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading romanized <em>a</em> as the a of <em>father</em> or <em>cat</em>, though <em>namaste</em> is <code>nuh-mus-tay</code>. <strong>Fix:</strong> Say the <em>u</em> of <em>cut</em> for a short <em>a</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="hi"><em class="ex-word">नमस्ते</em> <small>/nəmʌsteː/</small> → Close <code>nə-məs-tay</code> · Easy <code>nuh-mus-tay</code></li><li data-lang="hi"><em class="ex-word">फल</em> <small>/pʰʌl/</small> → Close <code>pʰəl</code> · Easy <code>pul</code></li><li data-lang="hi"><em class="ex-word">मेरा</em> <small>/meːɾaː/</small> → Close <code>may-rah</code> · Easy <code>may-rah</code></li><li data-lang="hi"><em class="ex-word">है</em> <small>/hɛː/</small> → Close <code>heh</code> · Easy <code>heh</code></li></ul></div>
+<h2 id="ahi-105">AHI-105 · Nasal vowels <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> The dot or moon-dot over a letter sends the vowel through the nose. Close adds a raised <code>ⁿ</code>, Easy an <code>n</code>.</p>
+<p><strong>How to say it:</strong> Lower the soft part at the back of the roof of your mouth, so air goes through your nose and mouth together while you hold the vowel. Stop before your tongue touches anything, as in <em>हाँ</em> (yes) and <em>नहीं</em> (no).</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Closing <em>हाँ</em> or <em>नहीं</em> with a full n, the tongue pressed to the roof of the mouth. <strong>Fix:</strong> Keep your tongue tip low until the word is over.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="hi"><em class="ex-word">हाँ</em> <small>/hã/</small> → Close <code>hahⁿ</code> · Easy <code>hahn</code></li><li data-lang="hi"><em class="ex-word">नहीं</em> <small>/nʌhĩ/</small> → Close <code>nə-heeⁿ</code> · Easy <code>nuh-heen</code></li><li data-lang="hi"><em class="ex-word">मैं</em> <small>/mɛ̃/</small> → Close <code>mehⁿ</code> · Easy <code>men</code></li><li data-lang="hi"><em class="ex-word">गाँव</em> <small>/ɡãnʋ/</small> → Close <code>gahnv</code> · Easy <code>gahnv</code></li></ul></div>
+</main>
+</body>
+</html>

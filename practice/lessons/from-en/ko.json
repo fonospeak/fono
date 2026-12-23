@@ -1,0 +1,12 @@
+{
+  "lang": "ko",
+  "lessons": [
+    {"id": "AKO-102", "record": "AKO-102", "title": {"vi": "Soft, puffed and tight: 달, 탈", "en": "Soft, puffed and tight: 달, 탈"}, "items": ["달", "탈", "딸", "뿔", "딸이 달을 봐요."]},
+    {"id": "AKO-101", "record": "AKO-101", "title": {"vi": "Plain ㄱ ㄷ ㅂ ㅈ: 가다, 바다", "en": "Plain ㄱ ㄷ ㅂ ㅈ: 가다, 바다"}, "items": ["가다", "바다", "자다", "부산", "아버지가 부산에 가요."]},
+    {"id": "AKO-104", "record": "AKO-104", "title": {"vi": "The vowel ㅓ: 서울, 어머니", "en": "The vowel ㅓ: 서울, 어머니"}, "items": ["서울", "어머니", "여자", "뭐", "어머니는 어디에 계세요?"]},
+    {"id": "AKO-103", "record": "AKO-103", "title": {"vi": "The vowel ㅡ: 음식, 은행", "en": "The vowel ㅡ: 음식, 은행"}, "items": ["음식", "은행", "의사", "그릇", "은행은 오늘 쉬어요."]},
+    {"id": "AKO-105", "record": "AKO-105", "title": {"vi": "Final stops: 밥, 꽃", "en": "Final stops: 밥, 꽃"}, "items": ["밥", "맛", "국", "꽃", "밥 먹었어요?"]},
+    {"id": "AKO-106", "record": "AKO-106", "title": {"vi": "ㄹ as r or l: 사람, 물", "en": "ㄹ as r or l: 사람, 물"}, "items": ["라면", "사람", "물", "빨리", "물 빨리 주세요."]},
+    {"id": "AKO-107", "record": "AKO-107", "title": {"vi": "Sounds change at joins: 한국어, 같이", "en": "Sounds change at joins: 한국어, 같이"}, "items": ["한국어", "감사합니다", "같이", "좋아요", "같이 밥 먹어요."]}
+  ]
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portuguese · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html">German</a> <a href="it.html">Italian</a> <a href="pt.html" aria-current="page">Portuguese</a> <a href="ru.html">Russian</a> <a href="hi.html">Hindi</a> <a href="zh.html">Mandarin</a> <a href="ja.html">Japanese</a> <a href="ko.html">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#apt-001">APT-001 · Consonants English has</a></li><li><a href="#apt-002">APT-002 · Vowels English has</a></li><li><a href="#apt-003">APT-003 · Stress</a></li><li><a href="#apt-101">APT-101 · Nasal vowels</a></li><li><a href="#apt-102">APT-102 · The two r sounds</a></li><li><a href="#apt-103">APT-103 · di and ti in Brazil</a></li><li><a href="#apt-104">APT-104 · Closed ê, ô and open é, ó</a></li><li><a href="#apt-105">APT-105 · Weak vowels</a></li><li><a href="#apt-106">APT-106 · lh and nh</a></li><li><a href="#apt-107">APT-107 · Final l and final s</a></li></ul>
+<h1 id="pt">Portuguese</h1>
+<p>Brazil and Portugal sound quite different. Brazil keeps its vowels open and clear, while Portugal swallows the weak ones. Choose the country in the language list; the examples below show Brazil first, then Portugal.</p>
+<h2 id="apt-001">APT-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>b d f g k l m n p s sh t v w y z zh ch j</code> are close to English; <code>p t k</code> come without a puff of air. <em>ch</em> and often <em>x</em> are <code>sh</code>, <em>j</em> and soft <em>g</em> are <code>zh</code>, the middle of <em>vision</em>.</p>
+<p>Say <em>p</em>, <em>t</em> and <em>k</em> without the burst of breath of English <em>pin</em> or <em>top</em>, the way you do after s in <em>spin</em> and <em>stop</em>. The letters can surprise you: <em>chave</em> is <code>SHAH-vee</code> in Brazil and <code>SHAH-vuh</code> in Portugal, and <em>jogo</em> is <code>ZHOH-goo</code> in both. The <em>x</em> of <em>peixe</em> is also <code>sh</code>, and the <em>qu</em> of <em>queijo</em> is a plain k.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading <em>ch</em> as in <em>church</em> and <em>j</em> as in <em>jam</em>, in words like <em>chave</em> or <em>jogo</em>. <strong>Fix:</strong> Say the sh of <em>shoe</em> for <em>ch</em>, and the middle of <em>vision</em> for <em>j</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">chave</em> <small>/ʃˈavy/</small> → Close <code>SHAH-vee</code> · Easy <code>SHAH-vee</code></li><li data-lang="pt-br"><em class="ex-word">jogo</em> <small>/ʒˈoɡʊ/</small> → Close <code>ZHOH-goo</code> · Easy <code>ZHOH-goo</code></li><li data-lang="pt-br"><em class="ex-word">peixe</em> <small>/pˈeɪʃy/</small> → Close <code>PAY-shee</code> · Easy <code>PAY-shee</code></li><li data-lang="pt-br"><em class="ex-word">queijo</em> <small>/kˈeɪʒʊ/</small> → Close <code>KAY-zhoo</code> · Easy <code>KAY-zhoo</code></li></ul></div>
+<h2 id="apt-002">APT-002 · Vowels English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ah ee oh oo</code> and the pairs <code>ay oy y ow</code> are close to English, but steady. A final <em>o</em> is said <code>oo</code>: <em>carro</em> ends in <code>oo</code>.</p>
+<p>Most of these vowels are ones you already have. Keep them short and steady, and give the pairs in <em>pai</em> (<code>py</code>) and <em>noite</em> a quick, clean slide. A final <em>o</em> with no stress sounds like a short <code>oo</code>, so <em>livro</em> is <code>LEE-vroo</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Saying the final <em>o</em> as <code>oh</code>, so <em>obrigado</em> ends like English <em>go</em>. <strong>Fix:</strong> Round your lips for a light <code>oo</code>: <code>oh-bree-GAH-doo</code> in Brazil.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">obrigado</em> <small>/ˌobriɡˈadʊ/</small> → Close <code>oh-bree-GAH-doo</code> · Easy <code>oh-bree-GAH-doo</code></li><li data-lang="pt-br"><em class="ex-word">livro</em> <small>/lˈivrʊ/</small> → Close <code>LEE-vroo</code> · Easy <code>LEE-vroo</code></li><li data-lang="pt-br"><em class="ex-word">pai</em> <small>/pˈaɪ/</small> → Close <code>py</code> · Easy <code>py</code></li><li data-lang="pt-br"><em class="ex-word">noite</em> <small>/nˈoɪtʃy/</small> → Close <code>NOY-chee</code> · Easy <code>NOY-chee</code></li></ul></div>
+<h2 id="apt-003">APT-003 · Stress <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> The syllable in capitals is the strong one: most often the next to last, or the last when the word ends in <em>r, l, z, i, u</em> or a written accent says so.</p>
+<p>Make the syllable in capitals longer and a little louder. A written accent shows where it is, as in <em>café</em> (<code>kah-FEH</code> in Brazil), and words like <em>falar</em> (<code>fah-LAR</code> in Brazil) stress the end. The accent also shows the vowel: <em>avó</em> is <code>ah-VAW</code> and <em>avô</em> is <code>ah-VOH</code> in Brazil, while Portugal starts both with <code>uh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Stressing the first syllable out of English habit, so <em>café</em> or <em>falar</em> starts strong and ends weak. <strong>Fix:</strong> Tap the table on the syllable in capitals as you say it.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">obrigado</em> <small>/ˌobriɡˈadʊ/</small> → Close <code>oh-bree-GAH-doo</code> · Easy <code>oh-bree-GAH-doo</code></li><li data-lang="pt-br"><em class="ex-word">café</em> <small>/kafˈɛ/</small> → Close <code>kah-FEH</code> · Easy <code>kah-FEH</code></li><li data-lang="pt-br"><em class="ex-word">falar</em> <small>/falˈar/</small> → Close <code>fah-LAR</code> · Easy <code>fah-LAR</code></li><li data-lang="pt-br"><em class="ex-word">português</em> <small>/pˌoɾətuɡˈes/</small> → Close <code>por-too-GAYSS</code> · Easy <code>por-too-GAYSS</code></li></ul></div>
+<h2 id="apt-101">APT-101 · Nasal vowels <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A vowel with a tilde, or before m or n in the same syllable, goes through the nose. Close adds a raised <code>ⁿ</code>, Easy an <code>n</code>: <em>não</em> is <code>nowⁿ</code> or <code>nown</code>.</p>
+<p><strong>How to say it:</strong> Say the vowel and let air flow out through your nose while you say it, as you might in the vowel of English <em>song</em>. Do not lift your tongue to make a full <em>n</em>, and do not close your lips for an <em>m</em>. In <em>não</em> and <em>pão</em>, keep the air in your nose through the whole slide.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Closing the lips on the <em>m</em> of <em>bom</em> or <em>sim</em>, so they sound like English <em>bome</em> and <em>seem</em>. <strong>Fix:</strong> Stop with your lips still open and the sound in your nose.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">não</em> <small>/nˈɐ̃ʊ̃/</small> → Close <code>nowⁿ</code> · Easy <code>nown</code></li><li data-lang="pt-br"><em class="ex-word">pão</em> <small>/pˈɐ̃ʊ̃/</small> → Close <code>powⁿ</code> · Easy <code>pown</code></li><li data-lang="pt-br"><em class="ex-word">mãe</em> <small>/mˈɐ̃y/</small> → Close <code>myⁿ</code> · Easy <code>myn</code></li><li data-lang="pt-br"><em class="ex-word">bom</em> <small>/bˈoŋ/</small> → Close <code>bohⁿ</code> · Easy <code>bohn</code></li><li data-lang="pt-br"><em class="ex-word">sim</em> <small>/sˈiŋ/</small> → Close <code>seeⁿ</code> · Easy <code>seen</code></li><li data-lang="pt-br"><em class="ex-word">campo</em> <small>/kˈɐ̃mpʊ/</small> → Close <code>KAHⁿM-poo</code> · Easy <code>KAHNM-poo</code></li></ul></div>
+<h2 id="apt-102">APT-102 · The two r sounds <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Between vowels a single r is one tap, the tt of <em>water</em>. At the start of a word, and written <em>rr</em>, it is an h in Brazil (Close <code>kh</code>) and a scraped r in Portugal (Close <code>rh</code>).</p>
+<p><strong>How to say it:</strong> For the single <em>r</em>, as in <em>caro</em>, flick your tongue tip once behind your upper teeth, like the middle of American <em>water</em>. For the other one in Brazil, breathe out an h: <em>rua</em> is <code>HOO-uh</code> and <em>carro</em> is <code>KAH-hoo</code>. In Portugal, raise the back of your tongue toward the back of the roof of your mouth and let it scrape or flutter: <code>ROO-uh</code>, <code>KAH-roo</code>, with <code>rh</code> in Close.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the American r, with the tongue pulled back and lips rounded, in <em>rua</em> or <em>carro</em>. <strong>Fix:</strong> Start <em>rua</em> with an h for Brazil, or a light throat scrape for Portugal.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">caro</em> <small>/kˈaɾʊ/</small> → Close <code>KAH-roo</code> · Easy <code>KAH-roo</code></li><li data-lang="pt-br"><em class="ex-word">carro</em> <small>/kˈaxʊ/</small> → Close <code>KAH-khoo</code> · Easy <code>KAH-hoo</code></li><li data-lang="pt-br"><em class="ex-word">rua</em> <small>/xˈuæ/</small> → Close <code>KHOO-ə</code> · Easy <code>HOO-uh</code></li></ul></div>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-pt"><em class="ex-word">caro</em> <small>/kˈaɾʊ/</small> → Close <code>KAH-roo</code> · Easy <code>KAH-roo</code></li><li data-lang="pt-pt"><em class="ex-word">carro</em> <small>/kˈaʁʊ/</small> → Close <code>KAH-rhoo</code> · Easy <code>KAH-roo</code></li><li data-lang="pt-pt"><em class="ex-word">rua</em> <small>/ʁˈuɐ/</small> → Close <code>RHOO-ə</code> · Easy <code>ROO-uh</code></li></ul></div>
+<h2 id="apt-103">APT-103 · di and ti in Brazil <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> In most of Brazil, d and t before an <code>ee</code> sound become <code>j</code> and <code>ch</code>: <em>dia</em> is <code>JEE-uh</code>, <em>leite</em> <code>LAY-chee</code>. In Portugal they stay d and t.</p>
+<p><strong>How to say it:</strong> In Brazil, when <em>d</em> or <em>t</em> comes before an <code>ee</code> sound, say the j of <em>jeep</em> or the ch of <em>cheese</em>. This also happens with a final <em>e</em> that sounds like <code>ee</code>: <em>leite</em> is <code>LAY-chee</code>, and <em>dia</em> is <code>JEE-uh</code>. In Portugal, keep a d or t with your tongue tip at your upper teeth: <em>dia</em> is <code>DEE-uh</code> and <em>leite</em> is <code>LAY-tuh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Using a plain English t or d in Brazil, in words like <em>noite</em> or <em>tarde</em>. <strong>Fix:</strong> Aim for <code>NOY-chee</code> and <code>TAR-jee</code> when you speak Brazilian Portuguese.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">dia</em> <small>/dʒˈiæ/</small> → Close <code>JEE-ə</code> · Easy <code>JEE-uh</code></li><li data-lang="pt-br"><em class="ex-word">tarde</em> <small>/tˈaɾədʒy/</small> → Close <code>TAR-jee</code> · Easy <code>TAR-jee</code></li><li data-lang="pt-br"><em class="ex-word">leite</em> <small>/lˈeɪtʃy/</small> → Close <code>LAY-chee</code> · Easy <code>LAY-chee</code></li></ul></div>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-pt"><em class="ex-word">dia</em> <small>/dˈiɐ/</small> → Close <code>DEE-ə</code> · Easy <code>DEE-uh</code></li><li data-lang="pt-pt"><em class="ex-word">tarde</em> <small>/tˈaɾədɨ/</small> → Close <code>TAR-də</code> · Easy <code>TAR-duh</code></li><li data-lang="pt-pt"><em class="ex-word">leite</em> <small>/lˈeɪtɨ/</small> → Close <code>LAY-tə</code> · Easy <code>LAY-tuh</code></li></ul></div>
+<h2 id="apt-104">APT-104 · Closed ê, ô and open é, ó <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>ê</em> is <code>ay</code> without its glide, <em>é</em> is the <code>eh</code> of <em>get</em>. <em>ô</em> is <code>oh</code>, <em>ó</em> is the <code>aw</code> of <em>law</em>. The difference can change the word: <em>avô</em> is grandfather, <em>avó</em> grandmother.</p>
+<p><strong>How to say it:</strong> For <em>ê</em>, say <code>ay</code> but stop before your tongue slides up toward <em>ee</em>, and for <em>é</em> open your jaw as in <em>get</em>. For <em>ô</em>, round your lips and hold them there; for <em>ó</em>, drop your jaw as for the vowel of <em>law</em>. In Brazil, <em>você</em> is <code>voh-SAY</code>, <em>café</em> is <code>kah-FEH</code>, <em>avô</em> is <code>ah-VOH</code> and <em>avó</em> is <code>ah-VAW</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Gliding at the end of <em>ê</em> and <em>ô</em>, so <em>você</em> ends like <em>say</em> and <em>avô</em> like <em>go</em>. <strong>Fix:</strong> Freeze your jaw, tongue and lips until the vowel ends.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">você</em> <small>/vosˈe/</small> → Close <code>voh-SAY</code> · Easy <code>voh-SAY</code></li><li data-lang="pt-br"><em class="ex-word">café</em> <small>/kafˈɛ/</small> → Close <code>kah-FEH</code> · Easy <code>kah-FEH</code></li><li data-lang="pt-br"><em class="ex-word">avô</em> <small>/avˈo/</small> → Close <code>ah-VOH</code> · Easy <code>ah-VOH</code></li><li data-lang="pt-br"><em class="ex-word">avó</em> <small>/avˈɔ/</small> → Close <code>ah-VAW</code> · Easy <code>ah-VAW</code></li></ul></div>
+<h2 id="apt-105">APT-105 · Weak vowels <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Final <em>a</em> is the weak vowel of <em>sofa</em> (Close <code>ə</code>, Easy <code>uh</code>). Portugal also weakens most unstressed e, almost to nothing.</p>
+<p><strong>How to say it:</strong> Relax your mouth and say the last <em>a</em> of <em>casa</em> lightly, like the end of <em>sofa</em>: <code>KAH-zuh</code>. <em>Mesa</em> ends the same way. In Portugal, many unstressed <em>e</em> sounds are so short that they almost vanish, as in the last <em>e</em> of <em>leite</em> or <em>cidade</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying a full <code>ah</code> at the end of <em>casa</em>, or, for Portugal, saying every <em>e</em> in full. <strong>Fix:</strong> Put all your effort on the stressed syllable and let the weak one fall.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">casa</em> <small>/kˈazæ/</small> → Close <code>KAH-zə</code> · Easy <code>KAH-zuh</code></li><li data-lang="pt-br"><em class="ex-word">mesa</em> <small>/mˈezæ/</small> → Close <code>MAY-zə</code> · Easy <code>MAY-zuh</code></li></ul></div>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-pt"><em class="ex-word">casa</em> <small>/kˈazɐ/</small> → Close <code>KAH-zə</code> · Easy <code>KAH-zuh</code></li><li data-lang="pt-pt"><em class="ex-word">cidade</em> <small>/sˌidˈadɨ/</small> → Close <code>see-DAH-də</code> · Easy <code>see-DAH-duh</code></li><li data-lang="pt-pt"><em class="ex-word">leite</em> <small>/lˈeɪtɨ/</small> → Close <code>LAY-tə</code> · Easy <code>LAY-tuh</code></li></ul></div>
+<h2 id="apt-106">APT-106 · lh and nh <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>lh</em> is <code>ly</code>, the middle of <em>million</em>. <em>nh</em> is <code>ny</code>, the middle of <em>canyon</em>.</p>
+<p><strong>How to say it:</strong> For <em>lh</em>, press the middle of your tongue to the roof of your mouth, with the tip low, and say l and y as one sound. For <em>nh</em>, do the same and let the air go through your nose. So <em>filho</em> is <code>FEE-lyoo</code> and <em>vinho</em> is <code>VEE-nyoo</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading the <em>h</em> as a separate sound or ignoring it, so <em>filho</em> comes out as "fil-ho" or "filo". <strong>Fix:</strong> Think <em>million</em> for <em>lh</em> and <em>canyon</em> for <em>nh</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">filho</em> <small>/fˈiljʊ/</small> → Close <code>FEE-lyoo</code> · Easy <code>FEE-lyoo</code></li><li data-lang="pt-br"><em class="ex-word">trabalho</em> <small>/trˌabˈaljʊ/</small> → Close <code>trah-BAH-lyoo</code> · Easy <code>trah-BAH-lyoo</code></li><li data-lang="pt-br"><em class="ex-word">vinho</em> <small>/vˈiɲʊ/</small> → Close <code>VEE-nyoo</code> · Easy <code>VEE-nyoo</code></li><li data-lang="pt-br"><em class="ex-word">amanhã</em> <small>/ˌæmɐ̃ɲˈɐ̃/</small> → Close <code>ə-mə-NYAHⁿ</code> · Easy <code>uh-muh-NYAHN</code></li></ul></div>
+<h2 id="apt-107">APT-107 · Final l and final s <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> At the end of a syllable, Brazilian l is often a w sound: <em>Brasil</em> ends in <code>ee-oo</code>. Final s is <code>ss</code> in most of Brazil and <code>sh</code> in Portugal.</p>
+<p><strong>How to say it:</strong> In Brazil, finish a syllable-ending <em>l</em> by rounding your lips as for <code>oo</code>, without touching your tongue tip to the roof: <em>Brasil</em> is <code>brah-ZEE-oo</code>. In Portugal, keep a dark l with the back of your tongue raised: <code>bruh-ZEEL</code>. For a final <em>s</em>, say <code>ss</code> in most of Brazil and <code>sh</code> in Portugal, so <em>dois</em> is <code>doyss</code> or <code>doysh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Ending <em>Brasil</em> with a full English l in Brazil, with the tongue tip pressed up. <strong>Fix:</strong> Keep your tongue tip down and round your lips.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-br"><em class="ex-word">Brasil</em> <small>/brazˈiʊ/</small> → Close <code>brah-ZEE-oo</code> · Easy <code>brah-ZEE-oo</code></li><li data-lang="pt-br"><em class="ex-word">português</em> <small>/pˌoɾətuɡˈes/</small> → Close <code>por-too-GAYSS</code> · Easy <code>por-too-GAYSS</code></li><li data-lang="pt-br"><em class="ex-word">dois</em> <small>/dˈoɪs/</small> → Close <code>doyss</code> · Easy <code>doyss</code></li></ul></div>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="pt-pt"><em class="ex-word">Brasil</em> <small>/bɹɐzˈil/</small> → Close <code>brə-ZEEL</code> · Easy <code>bruh-ZEEL</code></li><li data-lang="pt-pt"><em class="ex-word">português</em> <small>/pˌuɾətuɡˈeʃ/</small> → Close <code>poor-too-GAYSH</code> · Easy <code>poor-too-GAYSH</code></li><li data-lang="pt-pt"><em class="ex-word">dois</em> <small>/dˈoɪʃ/</small> → Close <code>doysh</code> · Easy <code>doysh</code></li></ul></div>
+</main>
+</body>
+</html>

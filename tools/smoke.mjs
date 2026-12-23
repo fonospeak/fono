@@ -1381,7 +1381,7 @@ await scenario("native language: English loads the page for English speakers", a
   await page.waitForFunction(() => document.getElementById("status")?.textContent);
   assert.equal(await text(page, "#guide-open"), en("guide"));
   assert.equal(await page.$eval("#language", (el) => el.value), "es-419");
-  assert.equal(await count(page, "#language option"), 5);
+  assert.equal(await count(page, "#language option"), 15);
   await page.waitForSelector(".pr-hero h2");
   assert.equal(await text(page, ".pr-hero h2"), "Spanish phrases");
 }, base, { firstVisit: true });
@@ -1405,6 +1405,31 @@ await scenario("English speaker: phrase meanings are English", async (page) => {
   await page.waitForFunction(() => /Bonjour\.Hello\./u.test(document.body.textContent));
   assert.doesNotMatch(await page.evaluate(() => { document.querySelector("footer").remove(); return document.body.innerText; }), /[ạảấầẩậắằặẹẻẽếềểệỉịọỏốồổộớờởợụủứừửựỳỵỷỹ]/u);
 }, `${base}#luyen=fr/@fr`, { before: asEnglishSpeaker });
+
+await scenario("English speaker: Korean is respelled and its sounds have a card", async (page) => {
+  await setLanguage(page, "ko");
+  await typeText(page, "음식");
+  await rows(page);
+  assert.equal(await text(page, "#results .line.native output"), "oom-sheek");
+  assert.equal(await text(page, "#results .line.close output"), "eum-sheek");
+  await page.hover("#results .line.close .u");
+  await page.waitForFunction(() => /AKO-103/u.test(document.querySelector(".tip")?.textContent ?? ""));
+}, base, { before: asEnglishSpeaker });
+
+await scenario("English speaker: a Korean word-pair drill opens from its lesson", async (page) => {
+  await page.waitForSelector('.pr-lesson[data-lesson="AKO-102"]');
+  await page.click('.pr-lesson[data-lesson="AKO-102"]');
+  await page.waitForSelector("[data-drill]");
+  assert.deepEqual(await tags(page, "[data-drill]"), ["탈 ↔ 달", "딸 ↔ 탈"]);
+}, `${base}#luyen=ko`, { before: asEnglishSpeaker });
+
+for (const [language, id] of [["ja", "ja"], ["ch", "zh"], ["ru", "ru"], ["pt-br", "pt-br"]]) {
+  await scenario(`English speaker: ${id} phrases have English titles and meanings`, async (page) => {
+    await page.waitForSelector(".pr-phrases, .pr-stage, .pr-game");
+    const shown = await page.evaluate(() => { document.querySelector("footer").remove(); return document.body.innerText; });
+    assert.doesNotMatch(shown, /[ạảấầẩậắằặẹẻẽếềểệỉịọỏốồổộớờởợụủứừửựỳỵỷỹđ]/u);
+  }, `${base}#luyen=${language}/@${id}`, { before: asEnglishSpeaker });
+}
 
 await browser.close();
 server.close();

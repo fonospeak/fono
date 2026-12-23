@@ -58,7 +58,7 @@ Examples: rouge | trois | père
 
 **How to say it:** Say a long *ee* and keep your tongue exactly there, high and forward. Now round your lips tightly, as if to whistle. In *huit*, make that sound very quickly and slide straight into *ee*.
 
-**Common mistake:** {sound} Saying *tu* (`tew`) like English *too*, which makes it sound like French *tout*, meaning "all". **Fix:** Say *ee*, round your lips, and do not let your tongue slide back.
+**Common mistake:** {sound} {pair: y>u} Saying *tu* (`tew`) like English *too*, which makes it sound like French *tout*, meaning "all". **Fix:** Say *ee*, round your lips, and do not let your tongue slide back.
 
 Covers: nucleus y; onset ɥ
 Examples: tu | rue | huit
@@ -68,7 +68,7 @@ Examples: tu | rue | huit
 
 **How to say it:** Say *ay* without the glide, then round your lips while your tongue stays put: that is *deux*. For *sœur* and *neuf*, start from *eh* instead, with the mouth a little more open and the lips rounded.
 
-**Common mistake:** {sound} Saying *deux* like English *do*, with the tongue pulled back, so it sounds close to French *doux*. **Fix:** Keep the tongue tip against your bottom teeth and only round your lips.
+**Common mistake:** {sound} {pair: ø>u} Saying *deux* like English *do*, with the tongue pulled back, so it sounds close to French *doux*. **Fix:** Keep the tongue tip against your bottom teeth and only round your lips.
 
 Covers: nucleus ø œ
 Examples: deux | neuf | sœur

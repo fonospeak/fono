@@ -88,7 +88,8 @@ export function convert(hepburn, ctx) {
     const result = spellWord(slots, ctx, { source: word });
     words.push(result);
     let vie = result.vie;
-    if (isUpper(word)) vie = vie.toUpperCase();
+    if (ctx.target === "en") { /* capitals would read as stress (ANG-003) */ }
+    else if (isUpper(word)) vie = vie.toUpperCase();
     else if (isUpper(word[0])) vie = vie.slice(0, 1).toUpperCase() + vie.slice(1);
     out += vie;
     cursor = match.index + word.length;

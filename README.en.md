@@ -35,7 +35,7 @@
 >
 > Works on phone and desktop, and can be added to the home screen. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
 >
-> **English speakers** can choose "English (US)" when the page asks for their native language (or later, at the bottom of the page). Words are then respelled with English letters: *gracias* becomes `GRAH-syahss`. This covers Spanish, French and English so far.
+> **English speakers** can choose "English (US)" when the page asks for their native language (or later, at the bottom of the page). Words are then respelled with English letters: *gracias* becomes `GRAH-syahss`. It works for every language in the table below, with its own guide, sound lessons and English meanings for the phrase lists.
 
 | Language | 🗺️ Sound map | 🎙️ Scoring |
 | --- | :---: | :---: |
@@ -181,7 +181,7 @@ Everything is plain static files: no server, no build step, no framework. The so
 | `public/js/engines/` | One engine per way of getting from text to spelling: `base` (IPA, eSpeak text), `french`, `russian`, `written` (pinyin, Hepburn, Hangul). |
 | `public/js/inputs/` | `ipa/`, `pinyin/`, `hepburn/`, `hangul/`: parser, slots and front end of each input. |
 | `public/js/rules/` | Rule tables per mode and language, the IPA clean-up and its hooks; `generated.js` holds the Python tables (generated). |
-| `public/js/anglify/` | The respelling for English speakers (IPA → `HOR-muzz`): clean-up, sound tables, syllables. It exists in JavaScript only; its rules are in `userGuide/anglify/`. |
+| `public/js/anglify/` | The respelling for English speakers (IPA → `HOR-muzz`): clean-up, sound tables, one layer per language, syllables. It exists in JavaScript only; its rules are in `userGuide/anglify/`. |
 | `public/js/espeak/` | The eSpeak WASM wrapper (loads the data of one language at a time) and the `phonemizer` replacement. |
 | `public/js/script/` | The pre-step for original scripts: Chinese characters → pinyin (`opencc-js` for Traditional, `jieba-wasm` for the words, `pinyin-pro` for the readings), Japanese kanji and kana → Hepburn (`kuromoji` in a Web Worker + our own kana table). Libraries load when first needed. |
 | `public/js/practice/` | The Phrases and Sounds tabs: recorder, scorer, results, lessons, drills, review, phrase lists and backup. `text/` turns a typed text into the sounds to expect (a port of Pronunciada's Python text front ends). |

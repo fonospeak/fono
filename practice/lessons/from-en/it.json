@@ -1,0 +1,11 @@
+{
+  "lang": "it",
+  "lessons": [
+    {"id": "AIT-101", "record": "AIT-101", "title": {"vi": "Double consonants: palla, fatto", "en": "Double consonants: palla, fatto"}, "items": ["palla", "fatto", "nonno", "sette", "Il gatto beve il latte."]},
+    {"id": "AIT-102", "record": "AIT-102", "title": {"vi": "The rolled r: caro, carro", "en": "The rolled r: caro, carro"}, "items": ["caro", "carro", "Roma", "parlare", "Roma è una bella città."]},
+    {"id": "AIT-104", "record": "AIT-104", "title": {"vi": "gn and gli: bagno, figlio", "en": "gn and gli: bagno, figlio"}, "items": ["gnocchi", "bagno", "aglio", "figlio", "Mio figlio mangia gli gnocchi."]},
+    {"id": "AIT-105", "record": "AIT-105", "title": {"vi": "z as ts or dz: pizza, zero", "en": "z as ts or dz: pizza, zero"}, "items": ["pizza", "grazie", "zero", "pranzo", "Grazie per il pranzo."]},
+    {"id": "AIT-003", "record": "AIT-003", "title": {"vi": "Stress: tavolo, città", "en": "Stress: tavolo, città"}, "items": ["amico", "tavolo", "città", "perché", "Il telefono è sul tavolo."]},
+    {"id": "AIT-103", "record": "AIT-103", "title": {"vi": "Open o: notte, oggi", "en": "Open o: notte, oggi"}, "items": ["notte", "oggi", "cosa", "nove", "Oggi fa molto freddo."]}
+  ]
+}

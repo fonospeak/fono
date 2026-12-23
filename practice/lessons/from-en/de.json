@@ -1,0 +1,14 @@
+{
+  "lang": "de",
+  "lessons": [
+    {"id": "ADE-104", "record": "ADE-104", "title": {"vi": "ü and ö: Tür, schön", "en": "ü and ö: Tür, schön"}, "items": ["Tür", "müde", "schön", "können", "Die Tür ist schön."]},
+    {"id": "ADE-102", "record": "ADE-102", "title": {"vi": "The ich sound: ich, Milch", "en": "The ich sound: ich, Milch"}, "items": ["ich", "nicht", "Milch", "Licht", "Ich möchte nicht."]},
+    {"id": "ADE-101", "record": "ADE-101", "title": {"vi": "The ach sound: Bach, Buch", "en": "The ach sound: Bach, Buch"}, "items": ["Bach", "Buch", "machen", "Nacht", "Wir kochen auch am Abend."]},
+    {"id": "ADE-103", "record": "ADE-103", "title": {"vi": "The German r: rot, Uhr", "en": "The German r: rot, Uhr"}, "items": ["rot", "Straße", "Bier", "Uhr", "Wir fahren mit dem Rad."]},
+    {"id": "ADE-107", "record": "ADE-107", "title": {"vi": "ts and pf: Zug, Apfel", "en": "ts and pf: Zug, Apfel"}, "items": ["Zug", "Katze", "Apfel", "Pferd", "Der Zug kommt um zehn."]},
+    {"id": "ADE-106", "record": "ADE-106", "title": {"vi": "The weak endings -e and -er: danke, Mutter", "en": "The weak endings -e and -er: danke, Mutter"}, "items": ["danke", "bitte", "Mutter", "Wasser", "Meine Schwester trinkt gerne Kaffee."]},
+    {"id": "ADE-105", "record": "ADE-105", "title": {"vi": "Long e without the slide: Tee, zehn", "en": "Long e without the slide: Tee, zehn"}, "items": ["Tee", "zehn", "gehen", "See", "Wir gehen um zehn."]},
+    {"id": "ADE-003", "record": "ADE-003", "title": {"vi": "Stress: verstehen, bekommen", "en": "Stress: verstehen, bekommen"}, "items": ["Arbeit", "verstehen", "bekommen", "Besuch", "Ich verstehe das nicht."]},
+    {"id": "ADE-108", "record": "ADE-108", "title": {"vi": "Nasal vowels in French words: Restaurant, Chance", "en": "Nasal vowels in French words: Restaurant, Chance"}, "items": ["Restaurant", "Chance", "Saison", "Teint", "Das ist eine gute Chance."]}
+  ]
+}

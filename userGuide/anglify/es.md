@@ -9,7 +9,7 @@ Spanish *p*, *t* and *k* come out without the burst of breath you use in English
 
 **Common mistake:** {sound} Adding a puff of air to *p*, *t* and *k*, so *papá* and *tapa* sound heavy and English. **Fix:** Hold a slip of paper at your lips and say *papá* so it barely moves.
 
-Covers: onset p b t d k ɡ f s z m n l tʃ dʒ j w ʃ ʒ v h; coda p b t d k ɡ f s z m n ŋ l tʃ j w
+Covers: onset p b t d k ɡ f s z m n l tʃ dʒ j ʝ ʎ w ʃ ʒ v h; coda p b t d k ɡ f s z m n ŋ l tʃ j w
 
 ## AES-002 · th in Spain, s in Latin America {#aes-002}
 **Summary:** In most of Spain z, ce and ci are the th of *thin*; in Latin America they are s.
@@ -56,7 +56,7 @@ Examples: uva | nada | lago
 
 **How to say it:** For the single *r*, flick the tip of your tongue once against the ridge behind your upper teeth, like the quick middle sound in American *water*. For *rr*, hold the tongue tip loosely at that spot and blow hard enough that it flutters several times. The long roll is used for *rr* (*perro*) and for *r* at the start of a word (*rojo*). Easy writes *pero* and *perro* the same way, so check Close: `PEH-roh` and `PEH-rroh`.
 
-**Common mistake:** {sound} Using the English r, with the tongue pulled back and lips rounded, in *pero*, *perro* or *rojo*. **Fix:** Say "pot of" fast, like "potta", and use that tap in *para*.
+**Common mistake:** {sound} {pair: r>ɾ} Using the English r, with the tongue pulled back and lips rounded, in *pero*, *perro* or *rojo*. **Fix:** Say "pot of" fast, like "potta", and use that tap in *para*.
 
 Covers: onset ɾ r; coda ɾ r
 Examples: pero | perro | rojo
@@ -68,5 +68,5 @@ Examples: pero | perro | rojo
 
 **Common mistake:** {sound} Gliding at the end of a vowel, so *no* sounds like English *no* and *sé* like *say*. **Fix:** Cut the vowel short and keep your jaw and lips frozen.
 
-Covers: nucleus a e i o u aɪ eɪ ɔɪ aʊ oʊ
+Covers: nucleus a e i o u aɪ eɪ ɔɪ aʊ oʊ ia ie io ai ei oi au eu ou iu
 Examples: mesa | noche | Europa

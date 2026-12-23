@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japanese · Fono</title>
+<style>:root {
+  --bg: #faf7f2; --surface: #ffffff; --text: #1f1b16; --muted: #6b645a; --line: #ddd5c8;
+  --accent: #b8332a; --soft: #f3eee6; --matched: #0f766e; --adapted: #c2410c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17140f; --surface: #221e17; --text: #f1ece3; --muted: #a69d8f; --line: #3b352b;
+    --accent: #e0584d; --soft: #2c271f; --matched: #2dd4bf; --adapted: #fb923c;
+  }
+}
+@font-face { font-family: "Vietify IPA"; font-style: normal; src: local("Noto Sans"), local("Noto Sans Regular"), local("DejaVu Sans"), url(../fonts/ipa.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+@font-face { font-family: "Vietify IPA"; font-style: italic; src: local("Noto Sans Italic"), local("DejaVu Sans Oblique"), url(../fonts/ipa-italic.woff2) format("woff2"); unicode-range: U+00E6,U+00E7,U+00F0,U+00F8,U+014B,U+0153,U+01A5,U+0250-02FF,U+0303,U+031F,U+0348,U+0361,U+03B2,U+03B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Vietify IPA", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+nav.pages { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 0.9rem; position: sticky; top: 0; }
+nav.pages a { color: var(--muted); text-decoration: none; }
+nav.pages a[aria-current] { color: var(--accent); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
+h1 { font-size: 1.7rem; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 0.3rem; padding-top: 0.6rem; border-top: 1px solid var(--line); scroll-margin-top: 3.2rem; }
+h3 { font-size: 1.02rem; margin: 1.4rem 0 0.2rem; scroll-margin-top: 3.2rem; }
+h2:target, h3:target { background: var(--soft); }
+p { margin: 0.5em 0; }
+code { font-family: "Vietify IPA", ui-monospace, monospace; background: var(--soft); padding: 0.05em 0.35em; border-radius: 4px; font-size: 0.95em; }
+a { color: var(--accent); }
+.toc { columns: 2; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.9rem; }
+.toc li { break-inside: avoid; padding: 1px 0; }
+.badge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; border: 1px solid currentColor; margin-left: 6px; }
+.badge.matched { color: var(--matched); }
+.badge.adapted { color: var(--adapted); }
+.pit-kind { font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pit-kind.letter { color: var(--matched); }
+.pit-kind.sound { color: var(--adapted); }
+.note { color: var(--muted); font-size: 0.9rem; margin: 0.1em 0 0.4em; font-style: italic; }
+.examples { margin: 0.6em 0; font-size: 0.92rem; }
+.examples ul { margin: 0.2em 0; padding-left: 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8em 0; }
+th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.embed nav.pages, .embed .toc { display: none; }
+.embed main { padding-top: 0; }
+@media (max-width: 560px) { .toc { columns: 1; } }
+
+.ex-play { display: inline-flex; align-items: center; vertical-align: middle; margin: 0 2px; padding: 2px 5px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); cursor: pointer; }
+.ex-play:hover, .ex-play.on { color: var(--text); border-color: currentColor; }
+@media print { .ex-play { display: none; } }
+</style>
+<script type="module" src="../../js/guide/speak.js"></script>
+<script>if (location.search.includes("embed")) document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<nav class="pages"><a href="general.html">How the spelling works</a> <a href="fr.html">French</a> <a href="es.html">Spanish</a> <a href="de.html">German</a> <a href="it.html">Italian</a> <a href="pt.html">Portuguese</a> <a href="ru.html">Russian</a> <a href="hi.html">Hindi</a> <a href="zh.html">Mandarin</a> <a href="ja.html" aria-current="page">Japanese</a> <a href="ko.html">Korean</a> <a href="en.html">English</a></nav>
+<main>
+<ul class="toc"><li><a href="#aja-001">AJA-001 · Consonants English has</a></li><li><a href="#aja-002">AJA-002 · y after a consonant</a></li><li><a href="#aja-101">AJA-101 · Double consonants</a></li><li><a href="#aja-102">AJA-102 · Long vowels</a></li><li><a href="#aja-103">AJA-103 · Five steady vowels</a></li><li><a href="#aja-104">AJA-104 · The silent u and i</a></li><li><a href="#aja-105">AJA-105 · The n that is a beat</a></li><li><a href="#aja-106">AJA-106 · The Japanese r</a></li><li><a href="#aja-107">AJA-107 · fu and hi</a></li></ul>
+<h1 id="ja">Japanese</h1>
+<p>Type Japanese in romaji, such as <em>konnichiwa</em> or <em>tōkyō</em>. Most sounds are easy for English speakers, but the rhythm is harder: give every beat the same length. No syllable is in capitals because Japanese uses higher and lower pitch instead of English stress, and Fono does not show the pitch.</p>
+<h2 id="aja-001">AJA-001 · Consonants English has <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>b ch d g h j k m n p s sh t ts w y z</code> are close to English. <code>ts</code> also starts words: <em>tsunami</em> keeps its t.</p>
+<p>Say these as you would in English, and keep every beat clear and even. The <em>ts</em> of <em>tsunami</em> is the sound at the end of <em>cats</em>, moved to the start of a word.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Dropping the t of <em>tsunami</em>, so it starts like <em>sue</em>. <strong>Fix:</strong> Say "cats", then keep the <em>ts</em> and add <code>oo</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">sushi</em> <small>/sɯɕi/</small> → Close <code>soo-shee</code> · Easy <code>soo-shee</code></li><li data-lang="ja"><em class="ex-word">tsunami</em> <small>/tsɯnami/</small> → Close <code>tsoo-nah-mee</code> · Easy <code>tsoo-nah-mee</code></li><li data-lang="ja"><em class="ex-word">chotto</em> <small>/tɕotto/</small> → Close <code>choht-toh</code> · Easy <code>choh-toh</code></li><li data-lang="ja"><em class="ex-word">jikan</em> <small>/dʑikaŋ/</small> → Close <code>jee-kahn</code> · Easy <code>jee-kahn</code></li></ul></div>
+<h2 id="aja-002">AJA-002 · y after a consonant <span class="badge matched">Matches</span></h2>
+<p><strong>Summary:</strong> <code>ky</code>, <code>ry</code>, <code>hy</code> and the like are one move, as in <em>cute</em>. <em>Kyō</em> is one syllable, not <em>kee-oh</em>: <em>Tōkyō</em> is <code>toh-kyoh</code>.</p>
+<p><strong>How to say it:</strong> Make the consonant and the y at the same time, as in the start of <em>cute</em>. For <em>kyō</em>, shape your tongue for the y before you let go of the k. The whole syllable is one beat, or two when the vowel is long.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Adding an <em>ee</em> inside the syllable, so <em>Tōkyō</em> becomes "toh-kee-oh" and <em>Kyōto</em> "kee-oh-toh". <strong>Fix:</strong> Start from <em>cue</em> and change only the vowel to <code>oh</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">kyō</em> <small>/kjoː/</small> → Close <code>kyoh:</code> · Easy <code>kyoh</code></li><li data-lang="ja"><em class="ex-word">tōkyō</em> <small>/toːkjoː/</small> → Close <code>toh:-kyoh:</code> · Easy <code>toh-kyoh</code></li><li data-lang="ja"><em class="ex-word">kyōto</em> <small>/kjoːto/</small> → Close <code>kyoh:-toh</code> · Easy <code>kyoh-toh</code></li><li data-lang="ja"><em class="ex-word">ryokō</em> <small>/ɾjokoː/</small> → Close <code>ryoh-koh:</code> · Easy <code>ryoh-koh</code></li><li data-lang="ja"><em class="ex-word">hyaku</em> <small>/çjakɯ/</small> → Close <code>çyah-koo</code> · Easy <code>hyah-koo</code></li></ul></div>
+<h2 id="aja-101">AJA-101 · Double consonants <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> A doubled consonant means a silent beat before it: <em>kitte</em> (stamp) is not <em>kite</em> (come). Close writes both letters, across two syllables; Easy writes one.</p>
+<p><strong>How to say it:</strong> Get your mouth ready for the consonant and hold it for one silent beat before you let go, as between the two k sounds of <em>bookcase</em>. With <em>ss</em> and <em>ssh</em>, stretch the hiss for that extra beat. Easy writes <em>kitte</em> and <em>kite</em> the same way, so check Close: <code>keet-teh</code> and <code>kee-teh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Skipping the hold, so <em>kitte</em> (stamp) sounds like <em>kite</em> (come). <strong>Fix:</strong> Clap once for each beat, <em>ki-t-te</em>, and stay silent on the second clap.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">kitte</em> <small>/kitte/</small> → Close <code>keet-teh</code> · Easy <code>kee-teh</code></li><li data-lang="ja"><em class="ex-word">kite</em> <small>/kite/</small> → Close <code>kee-teh</code> · Easy <code>kee-teh</code></li><li data-lang="ja"><em class="ex-word">gakkō</em> <small>/ɡakkoː/</small> → Close <code>gahk-koh:</code> · Easy <code>gah-koh</code></li><li data-lang="ja"><em class="ex-word">kippu</em> <small>/kippɯ/</small> → Close <code>keep-poo</code> · Easy <code>kee-poo</code></li><li data-lang="ja"><em class="ex-word">zasshi</em> <small>/zasɕi/</small> → Close <code>zahs-shee</code> · Easy <code>zah-shee</code></li></ul></div>
+<h2 id="aja-102">AJA-102 · Long vowels <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <em>ā ī ū ē ō</em> are held for two beats: <em>obāsan</em> is a grandmother, <em>obasan</em> an aunt. Close adds a colon, <code>bah:</code>; Easy does not show it. Easy writes a long e as <code>ay</code>.</p>
+<p><strong>How to say it:</strong> Hold the same vowel for two beats instead of one, without changing its shape, loudness or pitch just to mark the length. A long e, often typed <em>ei</em> as in <em>sensei</em>, can be a steady long <code>eh</code>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Making long and short vowels the same, or stressing instead of lengthening, so <em>obāsan</em> (grandmother) sounds like <em>obasan</em> (aunt). <strong>Fix:</strong> Count two beats for <em>bā</em>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">obāsan</em> <small>/obaːsaŋ/</small> → Close <code>oh-bah:-sahn</code> · Easy <code>oh-bah-sahn</code></li><li data-lang="ja"><em class="ex-word">obasan</em> <small>/obasaŋ/</small> → Close <code>oh-bah-sahn</code> · Easy <code>oh-bah-sahn</code></li><li data-lang="ja"><em class="ex-word">tōkyō</em> <small>/toːkjoː/</small> → Close <code>toh:-kyoh:</code> · Easy <code>toh-kyoh</code></li><li data-lang="ja"><em class="ex-word">sensei</em> <small>/senseː/</small> → Close <code>sen-seh:</code> · Easy <code>sen-say</code></li></ul></div>
+<h2 id="aja-103">AJA-103 · Five steady vowels <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> <code>ah ee oo eh oh</code>: short, clear and never weakened. For <em>u</em>, <code>oo</code>, keep the lips relaxed, not rounded.</p>
+<p><strong>How to say it:</strong> Set your mouth for the vowel and hold it still, with no slide at the end of <code>oh</code> or <code>eh</code>. For <em>u</em>, say <code>oo</code> with your lips relaxed and flat, not pushed forward. Every vowel keeps its full sound, wherever it is in the word.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind letter">Spelling trap · handled</span> Reading a final <em>e</em> as silent or as <em>ee</em>, as in English "karaokee" or "sakee". <strong>Fix:</strong> End <em>karaoke</em> and <em>sake</em> with <code>eh</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">karaoke</em> <small>/kaɾaoke/</small> → Close <code>kah-rah-oh-keh</code> · Easy <code>kah-rah-oh-keh</code></li><li data-lang="ja"><em class="ex-word">sake</em> <small>/sake/</small> → Close <code>sah-keh</code> · Easy <code>sah-keh</code></li><li data-lang="ja"><em class="ex-word">sakura</em> <small>/sakɯɾa/</small> → Close <code>sah-koo-rah</code> · Easy <code>sah-koo-rah</code></li><li data-lang="ja"><em class="ex-word">fuyu</em> <small>/ɸɯjɯ/</small> → Close <code>foo-yoo</code> · Easy <code>foo-yoo</code></li></ul></div>
+<h2 id="aja-104">AJA-104 · The silent u and i <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> Between or after voiceless consonants, u and i are only whispered: <em>desu</em> sounds like <code>dess</code>. Easy drops the u of <em>desu</em> and <em>-masu</em>; Close keeps every vowel.</p>
+<p><strong>How to say it:</strong> Shape your mouth for the vowel but do not use your voice, so it is only a breath. <em>Desu</em> sounds like <code>dess</code>, <em>suki</em> is close to "ski" with a whisper after the s, and <em>shita</em> is close to "shta". The whisper still takes a little time, and Fono may still write the vowel.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Saying a strong "DEH-SOO" at the end of a sentence. <strong>Fix:</strong> Stop on the hiss of the s: <code>dess</code>.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">desu</em> <small>/desɯ/</small> → Close <code>deh-soo</code> · Easy <code>dess</code></li><li data-lang="ja"><em class="ex-word">arigatō gozaimasu</em> <small>/aɾiɡatoː ɡozajmasɯ/</small> → Close <code>ah-ree-gah-toh: goh-zy-mah-soo</code> · Easy <code>ah-ree-gah-toh goh-zy-mahss</code></li><li data-lang="ja"><em class="ex-word">suki</em> <small>/sɯki/</small> → Close <code>soo-kee</code> · Easy <code>soo-kee</code></li></ul></div>
+<h2 id="aja-105">AJA-105 · The n that is a beat <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> An <em>n</em> at the end of a syllable lasts a full beat. It is an <code>m</code> before p, b and m; elsewhere Fono writes <code>n</code>.</p>
+<p><strong>How to say it:</strong> Hold the <em>n</em> for a whole beat before you go on. Close your lips for it before p, b and m, as in <em>shinbun</em> (newspaper). At the end of a phrase, as in <em>hon</em> (book), let your tongue stay short of the roof of your mouth, giving a sound between n and ng.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Rushing the <em>n</em>, so <em>konnichiwa</em> loses a beat. <strong>Fix:</strong> Count <em>ko-n-ni-chi-wa</em> as five even beats.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">hon</em> <small>/hoŋ/</small> → Close <code>hohn</code> · Easy <code>hohn</code></li><li data-lang="ja"><em class="ex-word">shinbun</em> <small>/ɕimbɯŋ/</small> → Close <code>sheem-boon</code> · Easy <code>sheem-boon</code></li><li data-lang="ja"><em class="ex-word">kanpai</em> <small>/kampaj/</small> → Close <code>kahm-py</code> · Easy <code>kahm-py</code></li><li data-lang="ja"><em class="ex-word">konnichiwa</em> <small>/konnitɕiwa/</small> → Close <code>kohn-nee-chee-wah</code> · Easy <code>kohn-nee-chee-wah</code></li></ul></div>
+<h2 id="aja-106">AJA-106 · The Japanese r <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> One light tap of the tongue tip, the tt of American <em>water</em>: between r, l and d. Both spellings write <code>r</code>.</p>
+<p><strong>How to say it:</strong> Flick the tip of your tongue once against the ridge behind your upper teeth, like the quick middle sound in American <em>water</em>. Keep your lips relaxed. At the start of a word, as in <em>rāmen</em>, it can sound close to a light d or l.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Using the American r, with the tongue pulled back and lips rounded, in <em>rāmen</em> or <em>arigatō</em>. <strong>Fix:</strong> Say "pot of" fast, like "potta", and use that tap.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">rāmen</em> <small>/ɾaːmeŋ/</small> → Close <code>rah:-men</code> · Easy <code>rah-men</code></li><li data-lang="ja"><em class="ex-word">arigatō</em> <small>/aɾiɡatoː/</small> → Close <code>ah-ree-gah-toh:</code> · Easy <code>ah-ree-gah-toh</code></li><li data-lang="ja"><em class="ex-word">sakura</em> <small>/sakɯɾa/</small> → Close <code>sah-koo-rah</code> · Easy <code>sah-koo-rah</code></li></ul></div>
+<h2 id="aja-107">AJA-107 · fu and hi <span class="badge adapted">Adapted</span></h2>
+<p><strong>Summary:</strong> The f of <em>fu</em> is made with both lips, as if blowing out a candle; Fono writes <code>f</code>. The h of <em>hi</em> and <em>hy</em> is a light hiss, the start of <em>huge</em>: Close <code>ç</code>, Easy <code>h</code>.</p>
+<p><strong>How to say it:</strong> For <em>fu</em>, bring your lips close together without touching your teeth and blow gently, as if at a candle. For <em>hi</em> and <em>hya</em>, raise the middle of your tongue and let air hiss over it, as at the start of <em>huge</em>.</p>
+<p><strong>Common mistake:</strong> <span class="pit-kind sound">Sound English lacks · practice</span> Biting your lower lip for the f of <em>Fuji</em>, as in English. <strong>Fix:</strong> Keep your teeth away and blow through both lips.</p>
+<div class="examples"><strong>Examples</strong><ul><li data-lang="ja"><em class="ex-word">fuji</em> <small>/ɸɯdʑi/</small> → Close <code>foo-jee</code> · Easy <code>foo-jee</code></li><li data-lang="ja"><em class="ex-word">hito</em> <small>/çito/</small> → Close <code>çee-toh</code> · Easy <code>hee-toh</code></li><li data-lang="ja"><em class="ex-word">hyaku</em> <small>/çjakɯ/</small> → Close <code>çyah-koo</code> · Easy <code>hyah-koo</code></li></ul></div>
+</main>
+</body>
+</html>
