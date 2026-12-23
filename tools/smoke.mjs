@@ -1,6 +1,9 @@
 // Browser smoke test: drives the page in headless Chrome through the main flows.
 //   npm run test:browser          (needs Chrome; set CHROME_PATH if it is not in the usual place)
 // The unit tests (npm test) do not touch the page code in public/js/ui/app.js; this does.
+//   SMOKE_SHARD="i/n" runs every n-th scenario, starting at the i-th (1-based), so n processes can share the suite.
+//   SMOKE_ONLY="regex" runs the scenarios whose name matches.
+// Interface words come from i18n.js, so changing them does not break a scenario.
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { createServer } from "node:http";
@@ -8,6 +11,14 @@ import { readFile } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 import puppeteer from "puppeteer-core";
+import { LANGUAGE_NAMES, MODE_EMOJI, translate } from "../public/js/ui/i18n.js";
+
+const vi = (key, values) => translate("vi", key, values);
+const en = (key, values) => translate("en", key, values);
+const modeTag = (mode) => `${MODE_EMOJI[mode]} ${vi(`tag_${mode}`)}`;
+const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** A message of the interface as a pattern, each {placeholder} standing for any text. */
+const viPattern = (key) => new RegExp(vi(key, new Proxy({}, { get: () => "\0" })).split("\0").map(escapeRegExp).join(".+?"), "u");
 
 const ROOT = fileURLToPath(new URL("../public/", import.meta.url));
 const TYPES = { ".gz": "application/gzip", ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".wasm": "application/wasm", ".txt": "text/plain" };
@@ -37,13 +48,20 @@ const browser = await puppeteer.launch({
 });
 let failed = 0;
 const results = [];
+const [shard, shards] = (process.env.SMOKE_SHARD ?? "1/1").split("/").map(Number);
+const only = new RegExp(process.env.SMOKE_ONLY ?? "");
+let matched = 0;
 
-async function scenario(name, run, url = base, { before = null } = {}) {
+async function scenario(name, run, url = base, { before = null, firstVisit = false } = {}) {
+  if (!only.test(name) || matched++ % shards !== shard - 1) return;
   const context = await browser.createBrowserContext(); // fresh storage: a scenario does not see the settings of another
   const page = await context.newPage();
   const errors = [];
   page.requests = []; // what the page downloads, to see what is loaded lazily
   page.on("request", (request) => page.requests.push(new URL(request.url()).pathname));
+  if (!url.includes("#") && !url.includes("/guide/") && !firstVisit) { // most scenarios are about Tra âm; a first visit opens Luyện câu
+    await page.evaluateOnNewDocument(() => { if (!localStorage.getItem("vietify.tab")) localStorage.setItem("vietify.tab", "map"); });
+  }
   if (before) await before(page);
   page.setDefaultTimeout(10000);
   page.on("pageerror", (error) => errors.push(error.message));
@@ -85,11 +103,11 @@ await scenario("result card: three coloured rows, chips hide and move a line", a
   await setLanguage(page, "fr");
   await typeText(page, "Tu veux du pain ou du riz ?");
   await rows(page);
-  assert.deepEqual(await tags(page, "#results .result > .line:not(.print-only) > .tag"), ["💯 IPA", "🤪 Thuần Việt", "🤓 Sát âm"]);
-  await page.evaluate(() => [...document.querySelectorAll("#modes .tag")].find((n) => n.textContent.includes("Sát")).click());
-  assert.deepEqual(await tags(page, "#results .result > .line:not(.print-only) > .tag"), ["💯 IPA", "🤪 Thuần Việt"]);
+  assert.deepEqual(await tags(page, "#results .result > .line:not(.print-only) > .tag"), [modeTag("ipa"), modeTag("native"), modeTag("close")]);
+  await page.evaluate((tag) => [...document.querySelectorAll("#modes .tag")].find((n) => n.textContent.includes(tag)).click(), vi("tag_close"));
+  assert.deepEqual(await tags(page, "#results .result > .line:not(.print-only) > .tag"), [modeTag("ipa"), modeTag("native")]);
   await page.evaluate(() => document.querySelectorAll("#modes .il-chip")[0].querySelectorAll(".btn")[1].click());
-  assert.deepEqual(await tags(page, "#results .result > .line:not(.print-only) > .tag"), ["🤪 Thuần Việt", "💯 IPA"]);
+  assert.deepEqual(await tags(page, "#results .result > .line:not(.print-only) > .tag"), [modeTag("native"), modeTag("ipa")]);
   assert.equal(await page.evaluate(() => localStorage.getItem("vietify.shown")), '["ipa","native"]');
 });
 
@@ -111,9 +129,9 @@ await scenario("hover card in the interface language; hint goes after the first 
   await page.hover("#results .line.ipa .u");
   await page.waitForFunction(() => document.querySelector(".tip") && !document.querySelector(".tip").hidden);
   const card = await text(page, ".tip");
-  assert.ok(card.includes("Close") && card.includes("Native"), card);
+  assert.ok(card.includes(en("tag_close")) && card.includes(en("tag_native")), card);
   assert.equal(await page.$eval("#hover-hint", (el) => el.hidden), true);
-  assert.equal(await text(page, "#guide-open"), "Guide");
+  assert.equal(await text(page, "#guide-open"), en("guide"));
 });
 
 await scenario("intro: shown on a first visit, its button converts, × hides it for good", async (page) => {
@@ -133,11 +151,11 @@ await scenario("ladder: the steps of the shown lines, a step lights its row, a h
   await setLanguage(page, "en-us");
   await typeText(page, "think");
   await rows(page);
-  assert.deepEqual(await tags(page, '#results .ladder button:not([data-step="practice"])'), ["① Thuần Việt", "② Sát âm", "③ IPA", "🔊 nghe"]);
+  assert.deepEqual(await tags(page, '#results .ladder button:not([data-step="practice"])'), [`① ${vi("tag_native")}`, `② ${vi("tag_close")}`, `③ ${vi("tag_ipa")}`, `🔊 ${vi("ladder_listen")}`]);
   await page.click('#results .ladder button[data-step="close"]');
   assert.equal(await page.$eval("#results .line.close", (el) => el.classList.contains("flash")), true);
-  await page.evaluate(() => [...document.querySelectorAll("#modes .tag")].find((n) => n.textContent.includes("Sát")).click());
-  assert.deepEqual(await tags(page, '#results .ladder button:not([data-step="practice"])'), ["① Thuần Việt", "③ IPA", "🔊 nghe"]);
+  await page.evaluate((tag) => [...document.querySelectorAll("#modes .tag")].find((n) => n.textContent.includes(tag)).click(), vi("tag_close"));
+  assert.deepEqual(await tags(page, '#results .ladder button:not([data-step="practice"])'), [`① ${vi("tag_native")}`, `③ ${vi("tag_ipa")}`, `🔊 ${vi("ladder_listen")}`]);
 });
 
 await scenario("hover card: the mistake Vietnamese speakers make, with its kind; r gets the northern-accent note", async (page) => {
@@ -145,7 +163,7 @@ await scenario("hover card: the mistake Vietnamese speakers make, with its kind;
   await typeText(page, "think very job");
   await rows(page);
   const hint = await text(page, "#hover-hint");
-  assert.ok(hint.includes("soi lỗi"), hint);
+  assert.ok(hint.includes(vi("hover_hint")), hint);
   const cardOf = async (symbol) => {
     await page.evaluate((s) => [...document.querySelectorAll("#results .line.ipa .u")].find((n) => n.textContent === s)
       .dispatchEvent(new MouseEvent("mouseover", { bubbles: true })), symbol);
@@ -153,11 +171,11 @@ await scenario("hover card: the mistake Vietnamese speakers make, with its kind;
     return text(page, ".tip");
   };
   const theta = await cardOf("θ");
-  assert.ok(theta.includes("thinh") && theta.includes("Âm tiếng Việt không có"), theta);
+  assert.ok(theta.includes("thinh") && theta.includes(vi("u_kind_sound")), theta);
   const r = await cardOf("ɹ");
-  assert.ok(r.includes("Giọng Bắc") && r.includes("chữ r"), r);
+  assert.ok(r.includes(vi("u_dialect_r")), r);
   const j = await cardOf("dʒ");
-  assert.ok(j.includes("đọc gi thành z"), j);
+  assert.ok(j.includes(vi("u_dialect_gi")), j);
 });
 
 await scenario("stress: capitals get a hint and a card that open the language's stress section; French has none", async (page) => {
@@ -169,7 +187,7 @@ await scenario("stress: capitals get a hint and a card that open the language's 
     .dispatchEvent(new MouseEvent("mouseover", { bubbles: true })));
   await page.waitForFunction(() => document.querySelector(".tip") && !document.querySelector(".tip").hidden);
   const card = await text(page, ".tip");
-  assert.ok(card.includes("tiếng được nhấn") && card.includes("EN-122"), card);
+  assert.ok(card.includes(vi("u_stress")) && card.includes("EN-122"), card);
   await page.click("#stress-how");
   await page.waitForFunction(() => !document.getElementById("guide-drawer").hidden);
   const src = await page.$eval("#guide-frame", (el) => el.getAttribute("src"));
@@ -198,7 +216,7 @@ await scenario("install: hidden until the browser offers it, then one click open
     window.dispatchEvent(event);
   });
   assert.equal(await page.$eval("#install", (el) => el.hidden), false);
-  assert.equal(await text(page, "#install"), "Cài app"); // headless Chrome has a mouse: the desktop label
+  assert.equal(await text(page, "#install"), vi("install_desktop")); // headless Chrome has a mouse: the desktop label
   await page.click("#install");
   await page.waitForFunction(() => window.prompted && document.getElementById("install").hidden);
 });
@@ -207,9 +225,9 @@ await scenario("share card and app manifest are in the page head", async (page) 
   const meta = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll("meta[property^='og:'], meta[name^='twitter:']")]
     .map((m) => [m.getAttribute("property") ?? m.getAttribute("name"), m.content])));
   assert.equal(meta["og:image"], "https://fonospeak.github.io/fono/og.png");
-  assert.equal(meta["og:title"], "Fono · Luyện phát âm ngoại ngữ cho người Việt");
+  assert.match(meta["og:title"], /Fono/);
   assert.equal(meta["og:site_name"], "Fono");
-  assert.equal(await page.title(), "Fono · Luyện phát âm ngoại ngữ cho người Việt");
+  assert.equal(await page.title(), meta["og:title"]);
   assert.equal(await text(page, "h1"), "Fono");
   assert.equal(meta["twitter:card"], "summary_large_image");
   const manifest = await page.evaluate(async () => (await fetch(document.querySelector("link[rel=manifest]").href)).json());
@@ -237,9 +255,9 @@ await scenario("sentence view: pairs, order chips, speak selection, back to the 
   await page.click('#view-switch [data-view="sentences"]');
   await page.waitForFunction(() => document.querySelectorAll("#results .pair").length === 2);
   assert.equal(await count(page, "#results .play"), 2);
-  assert.deepEqual(await tags(page, "#results .pair:first-child .tag"), ["Gốc", "💯 IPA", "🤓 Sát âm", "🤪 Thuần Việt"]);
+  assert.deepEqual(await tags(page, "#results .pair:first-child .tag"), [vi("tag_src"), modeTag("ipa"), modeTag("close"), modeTag("native")]);
   await page.evaluate(() => document.querySelectorAll("#modes .il-chip")[2].querySelectorAll(".btn")[0].click());
-  assert.deepEqual(await tags(page, "#results .pair:first-child .tag"), ["Gốc", "💯 IPA", "🤪 Thuần Việt", "🤓 Sát âm"]);
+  assert.deepEqual(await tags(page, "#results .pair:first-child .tag"), [vi("tag_src"), modeTag("ipa"), modeTag("native"), modeTag("close")]);
   await page.evaluate(() => {
     const source = document.querySelectorAll("#results .pair")[1].querySelector(".line.src .text");
     const range = document.createRange();
@@ -248,7 +266,7 @@ await scenario("sentence view: pairs, order chips, speak selection, back to the 
     getSelection().removeAllRanges();
     getSelection().addRange(range);
   });
-  await page.waitForFunction(() => document.getElementById("speak-label").textContent === "Đọc phần chọn");
+  await page.waitForFunction((label) => document.getElementById("speak-label").textContent === label, {}, vi("speak_selection"));
   await page.click('#view-switch [data-view="all"]');
   await rows(page);
 });
@@ -280,8 +298,8 @@ await scenario("sentence view: the icon of a sentence reads the selected part of
   await page.click('#view-switch [data-view="sentences"]');
   await page.waitForFunction(() => document.querySelectorAll("#results .pair").length === 2);
   await selectIn(page, "#results .pair:first-child .line.src .w", 1, 2);
-  await page.waitForFunction(() => document.querySelector("#results .pair:first-child .play").title === "Đọc phần chọn của câu");
-  assert.equal(await page.$eval("#results .pair:nth-child(2) .play", (el) => el.title), "Đọc câu này");
+  await page.waitForFunction((title) => document.querySelector("#results .pair:first-child .play").title === title, {}, vi("speak_sentence_part"));
+  assert.equal(await page.$eval("#results .pair:nth-child(2) .play", (el) => el.title), vi("speak_sentence"));
   await page.click("#results .pair:first-child .play");
   await page.waitForFunction(() => window.spoken.length === 1);
   assert.equal(await page.evaluate(() => window.spoken[0]), "tout le");
@@ -297,7 +315,7 @@ await scenario("sentence view: a word selected in a converted row is read from i
   await page.click('#view-switch [data-view="sentences"]');
   await page.waitForFunction(() => document.querySelectorAll("#results .pair").length === 2);
   await selectIn(page, "#results .pair:first-child .line.ipa .w", 0, 0);
-  await page.waitForFunction(() => document.querySelector("#results .pair:first-child .play").title === "Đọc phần chọn của câu");
+  await page.waitForFunction((title) => document.querySelector("#results .pair:first-child .play").title === title, {}, vi("speak_sentence_part"));
   await page.click("#results .pair:first-child .play");
   await page.waitForFunction(() => window.spoken.length === 1);
   assert.equal(await page.evaluate(() => window.spoken[0]), "Bonjour");
@@ -369,7 +387,7 @@ await scenario("Chinese sentence view: the icon reads the characters of the word
   await page.waitForFunction(() => document.querySelectorAll("#results .result > .line:not(.print-only)").length === 4);
   await toSentences(page, 2);
   await selectIn(page, "#results .pair:first-child .line.rom .w", 0, 0);
-  await page.waitForFunction(() => document.querySelector("#results .pair:first-child .play").title === "Đọc phần chọn của câu");
+  await page.waitForFunction((title) => document.querySelector("#results .pair:first-child .play").title === title, {}, vi("speak_sentence_part"));
   const word = await page.$eval("#results .pair:first-child .line.src .w", (el) => el.textContent);
   await page.click("#results .pair:first-child .play");
   await page.waitForFunction(() => window.spoken.length === 1);
@@ -439,7 +457,7 @@ await scenario("flags: one per language, the clicked one picks the language and 
   const pressed = () => page.$$eval("#flags .flag[aria-pressed=true]", (nodes) => nodes.map((node) => node.textContent));
   assert.equal(await count(page, "#flags .flag"), 14);
   assert.deepEqual(await pressed(), ["🇺🇸"]);
-  await page.click("#flags .flag[title*='Nhật']");
+  await page.click(`#flags .flag[title="${LANGUAGE_NAMES.vi.ja}"]`);
   assert.equal(await page.$eval("#language", (el) => el.value), "ja");
   assert.deepEqual(await pressed(), ["🇯🇵"]);
 });
@@ -451,9 +469,9 @@ await scenario("a shared link marks the flag of its language", async (page) => {
 await scenario("wrong script and invalid input: a short message, the detail folded", async (page) => {
   await setLanguage(page, "ch");
   await typeText(page, "こんにちは");
-  await page.waitForFunction(() => document.getElementById("status").textContent.includes("kana"));
+  await page.waitForFunction((message) => document.getElementById("status").textContent.includes(message), {}, vi("script_ch"));
   await page.click("#convert");
-  assert.ok((await text(page, "#hint")).includes("pinyin"));
+  assert.ok((await text(page, "#hint")).includes(vi("hint_ch")));
   await setLanguage(page, "ja");
   await typeText(page, "xyzq");
   await page.click("#convert");
@@ -492,7 +510,7 @@ await scenario("Chinese characters: pinyin row, three converted rows, edit puts 
   assert.ok(!page.requests.some((path) => path.includes("pinyin-pro")), "pinyin-pro is not loaded before it is needed");
   await typeText(page, "我喜欢北京的花儿。2026年");
   await page.waitForFunction(() => document.querySelectorAll("#results .result > .line:not(.print-only)").length === 4);
-  assert.deepEqual(await pinyinTags(page), ["Pinyin", "💯 IPA", "🤪 Thuần Việt", "🤓 Sát âm"]);
+  assert.deepEqual(await pinyinTags(page), [vi("tag_rom"), modeTag("ipa"), modeTag("native"), modeTag("close")]);
   assert.equal(await text(page, "#results .line.rom output"), "wǒ xǐhuan běijīng de huār. nián");
   assert.ok(page.requests.some((path) => path.includes("pinyin-pro@")), "pinyin-pro is loaded by the first conversion");
   assert.ok((await text(page, "#notes")).includes("2026"), "the numbers that are not read are in the notes");
@@ -509,7 +527,7 @@ await scenario("Chinese sentence view: characters, pinyin, then the converted li
   await page.waitForFunction(() => document.querySelectorAll("#results .result > .line:not(.print-only)").length === 4);
   await page.click('#view-switch [data-view="sentences"]');
   await page.waitForFunction(() => document.querySelectorAll("#results .pair").length === 2);
-  assert.deepEqual(await tags(page, "#results .pair:first-child .tag"), ["Gốc", "Pinyin", "💯 IPA", "🤓 Sát âm", "🤪 Thuần Việt"]);
+  assert.deepEqual(await tags(page, "#results .pair:first-child .tag"), [vi("tag_src"), vi("tag_rom"), modeTag("ipa"), modeTag("close"), modeTag("native")]);
   assert.equal(await text(page, "#results .pair:first-child .line.src .text"), "你好。");
   assert.equal(await text(page, "#results .pair:first-child .line.rom .text"), "nǐhǎo.");
   await page.evaluate(() => { // select the characters: the pinyin and the converted words light up
@@ -533,7 +551,7 @@ await scenario("a file of Chinese characters: each line shows the characters and
   await page.waitForFunction(() => document.getElementById("file-label").textContent.includes("hanzi.txt"));
   await page.click("#convert");
   await page.waitForFunction(() => document.querySelectorAll("#results .batch-line").length === 2);
-  assert.deepEqual(await tags(page, "#results .batch-line .src"), ["Dòng 1: 你好 (nǐhǎo)", "Dòng 3: 谢谢你 (xièxie nǐ)"]);
+  assert.deepEqual(await tags(page, "#results .batch-line .src"), [`${vi("line", { n: 1 })}: 你好 (nǐhǎo)`, `${vi("line", { n: 3 })}: 谢谢你 (xièxie nǐ)`]);
 });
 
 await scenario("Japanese kanji: the page asks before it downloads the dictionary, then converts; kana need no dictionary", async (page) => {
@@ -548,12 +566,12 @@ await scenario("Japanese kanji: the page asks before it downloads the dictionary
   await page.click("#results .dict-ask .btn.primary");
   await page.waitForFunction(() => document.querySelectorAll("#results .result > .line:not(.print-only)").length === 4, { timeout: 60000 });
   assert.equal(await text(page, "#results .line.rom output"), "watashi wa gakusei desu.");
-  assert.deepEqual(await pinyinTags(page), ["Rōmaji", "💯 IPA", "🤪 Thuần Việt", "🤓 Sát âm"]);
+  assert.deepEqual(await pinyinTags(page), [vi("tag_rom_ja"), modeTag("ipa"), modeTag("native"), modeTag("close")]);
   assert.equal(await page.evaluate(() => localStorage.getItem("vietify.jaDict")), "1");
   assert.ok(page.requests.filter((path) => path.includes("/dict/") && path.endsWith(".dat.gz")).length >= 12);
   await page.click('#view-switch [data-view="sentences"]');
   await page.waitForFunction(() => document.querySelectorAll("#results .pair").length === 1);
-  assert.deepEqual(await tags(page, "#results .pair .tag"), ["Gốc", "Rōmaji", "💯 IPA", "🤓 Sát âm", "🤪 Thuần Việt"]);
+  assert.deepEqual(await tags(page, "#results .pair .tag"), [vi("tag_src"), vi("tag_rom_ja"), modeTag("ipa"), modeTag("close"), modeTag("native")]);
   assert.equal(await text(page, "#results .pair .line.src .text"), "私は学生です。");
 });
 
@@ -661,7 +679,7 @@ await scenario("practice tab: lessons, an item with its map and mic; the convert
   await page.click('[data-tab="map"]');
   await page.$eval('.ladder [data-step="practice"]', (node) => { node.dataset.old = "1"; });
   await typeText(page, "thin glorpy");
-  await page.waitForFunction(() => { const b = document.querySelector('.ladder [data-step="practice"]'); return b && !b.dataset.old && b.textContent.includes("Nói thử"); });
+  await page.waitForFunction((label) => { const b = document.querySelector('.ladder [data-step="practice"]'); return b && !b.dataset.old && b.textContent.includes(label); }, {}, vi("practice_try"));
   await page.click('.ladder [data-step="practice"]');
   await page.waitForFunction(() => document.querySelector(".pr-prompt")?.textContent === "thin glorpy");
   assert.equal(await page.evaluate(() => location.hash), "#luyen=en-us/~thin%20glorpy/0");
@@ -674,7 +692,7 @@ await scenario("practice tab: lessons, an item with its map and mic; the convert
 
 await scenario("practice: a typed text of two sentences is practised one sentence at a time", async (page) => {
   await page.waitForSelector('.pr-item-row [data-item="1"]');
-  assert.equal(await text(page, ".pr-items h3"), "Câu bạn nhập");
+  assert.equal(await text(page, ".pr-items h3"), vi("practice_text_title"));
   await page.click('.pr-item-row [data-item="1"]');
   await page.waitForFunction(() => document.querySelector(".pr-prompt")?.textContent === "How are you?");
   await page.click(".pr-panel > .linkish");
@@ -683,9 +701,10 @@ await scenario("practice: a typed text of two sentences is practised one sentenc
 
 await scenario("practice: the strictness control is remembered across a reload", async (page) => {
   await page.waitForSelector(".pr-strict .seg");
-  assert.deepEqual(await tags(page, ".pr-strict .seg button"), ["Dễ", "Vừa", "Khó"]);
+  assert.deepEqual(await tags(page, ".pr-strict .seg button"), [vi("strict_understood"), vi("strict_careful"), vi("strict_native")]);
   const pressed = () => page.$$eval(".pr-strict .seg button", (b) => b.map((x) => x.getAttribute("aria-pressed")));
   assert.deepEqual(await pressed(), ["false", "true", "false"]);
+  await page.click('[data-fold="strict"] > summary');
   await page.click('.pr-strict [data-strict="1"]');
   assert.deepEqual(await pressed(), ["false", "false", "true"]);
   await page.reload();
@@ -703,7 +722,7 @@ await scenario("practice: a minimal-pair drill opens from its lesson, with a mic
   assert.equal(await page.evaluate(() => location.hash), "#luyen=en-us/EN-101:p0");
   assert.deepEqual(await tags(page, ".pr-drill .pr-drill-word .pr-prompt"), ["thin", "tin"]);
   assert.equal(await count(page, ".pr-drill .pr-rec"), 2);
-  assert.match(await text(page, ".pr-drill .pr-credit"), /tham khảo/);
+  assert.match(await text(page, ".pr-drill .pr-credit"), viPattern("drill_note"));
   await page.reload();
   await page.waitForSelector(".pr-drill");
 }, `${base}#luyen`);
@@ -711,7 +730,7 @@ await scenario("practice: a minimal-pair drill opens from its lesson, with a mic
 await scenario("practice: a French typed text opens with the record button and a way back to the French lessons (S18)", async (page) => {
   await page.waitForSelector(".pr-prompt");
   assert.equal(await text(page, ".pr-prompt"), "Bonjour");
-  assert.equal(await page.$eval("#practice-language", (node) => node.value), "fr");
+  assert.equal(await page.$eval("#language", (node) => node.value), "fr");
   assert.ok(await page.$(".pr-rec"), "the record button");
   await page.click(".pr-panel > .linkish");
   await page.waitForSelector('.pr-lesson[data-lesson="FR-103"]');
@@ -750,7 +769,7 @@ await scenario("practice: a typed Chinese text is cut in sentences and read with
   assert.ok(await count(page, ".pr-prompt .w") >= 9, "a mark for each character");
   await page.click(".pr-rec");
   await page.waitForFunction(() => document.querySelector(".pr-guess")?.textContent.includes("BTS"), { timeout: 20000 });
-  assert.match(await text(page, ".pr-guess"), /chữ Hán/u);
+  assert.match(await text(page, ".pr-guess"), new RegExp(escapeRegExp(vi("practice_script_zh")), "u"));
   assert.ok(page.requests.some((path) => path.includes("/vendor/jieba-wasm")));
 }, `${base}#luyen=ch/~${encodeURIComponent("你好。這個音樂會很好，BTS也去。")}/1`);
 
@@ -800,15 +819,15 @@ await scenario("the header fits a phone: no sideways scroll", async (page) => {
 
 await scenario("practice: the daily review goes through the items of the due sounds and ends with a summary", async (page) => {
   await page.waitForSelector(".pr-review .btn");
-  assert.match(await text(page, ".pr-review"), /2 câu/);
+  assert.ok((await text(page, ".pr-review")).includes(vi("review_left", { n: 2 })));
   await page.click(".pr-review .btn");
   for (const n of [1, 2]) {
-    await page.waitForFunction((k) => document.querySelector(".pr-review")?.textContent.includes(`Câu ${k}/2`), {}, n);
+    await page.waitForFunction((at) => document.querySelector(".pr-review")?.textContent.includes(at), {}, vi("review_at", { n, total: 2, sound: "θ" }));
     assert.ok(await page.$(".pr-rec"), "the record button");
     await page.click(".pr-review .linkish");
   }
   await page.waitForSelector(".pr-panel .pr-marks");
-  assert.match(await text(page, ".pr-panel .pr-marks"), /θ.*chưa nói/);
+  assert.match(await text(page, ".pr-panel .pr-marks"), new RegExp(`θ.*${escapeRegExp(vi("review_sound_unsure"))}`, "u"));
 }, `${base}#luyen`, {
   before: (page) => page.evaluateOnNewDocument(() => {
     localStorage.setItem("vietify.progress", JSON.stringify({ "en-us": { θ: { ipa: "θ", slot: "onset", stress: 1, miss: 2, hit: 0, last: 1 } } }));
@@ -827,37 +846,38 @@ await scenario("phrase game: paste a list, play, skip, the end screen, and the c
     area.value = "Good morning.\tChào buổi sáng\nThank you.\tCảm ơn\nSee you.\nSee you.";
     area.dispatchEvent(new Event("input"));
   });
-  assert.match(await text(page, ".pr-preview"), /Có 3 câu\. Bỏ 1 câu bị lặp\./);
+  assert.match(await text(page, ".pr-preview"), new RegExp(escapeRegExp(`${vi("game_found", { n: 3 })} ${vi("game_dropped_repeated", { n: 1 })}`), "u"));
   await page.type('.pr-editor input[type="text"]', "Du lịch");
   await page.click('[data-game="save"]');
   await page.waitForSelector('[data-game="start"]');
   assert.equal(await count(page, ".pr-phrases li"), 3);
   await page.click('[data-game="start"]');
   for (const n of [1, 2, 3]) {
-    await page.waitForFunction((k) => document.querySelector(".pr-play")?.textContent.includes(`Câu ${k}/3`), {}, n);
+    await page.waitForFunction((at) => document.querySelector(".pr-play")?.textContent.includes(at), {}, vi("game_at", { n, total: 3 }));
     assert.ok(await page.$(".pr-rec"), "the record button");
     assert.equal(await page.$('[data-replay="next"]'), null, "no way on before the phrase is said");
     await page.click('[data-game="skip"]');
   }
-  await page.waitForSelector('.pr-game-end [data-sum="skipped"]');
-  assert.match(await text(page, '[data-sum="skipped"]'), /^3/);
-  await page.goto(`${base}#luyen=en-us`);
+  await page.waitForSelector('.pr-game-end [data-game="retry"].primary');
+  assert.equal(await page.$eval(".pr-tally", (node) => `${node.dataset.passed}/${node.dataset.total}`), "0/3");
+  await page.goto(`${base}#luyen=en-us/@`);
   await page.reload();
   await page.waitForSelector(".pr-game [data-list^='my-']");
   await page.click(".pr-game [data-list^='my-']");
   await page.waitForSelector(".pr-phrases li");
-  assert.ok((await tags(page, ".pr-phrases small")).every((s) => s === "bỏ qua 1 lần"));
-}, `${base}#luyen=en-us`);
+  assert.ok((await tags(page, ".pr-phrases small")).every((s) => s === vi("game_skipped", { n: 1 })));
+}, `${base}#luyen=en-us/@`);
 
-await scenario("phrase game: the meaning is shown and can be hidden for good; a link into a round that is gone opens the list", async (page) => {
+await scenario("phrase game: the meaning is hidden until asked for, then stays shown; a link into a round that is gone opens the list", async (page) => {
   await page.waitForSelector('[data-game="start"]');
   await page.click('[data-game="start"]');
   await page.waitForSelector(".pr-meaning");
+  assert.equal(await page.$eval(".pr-meaning span", (s) => s.hidden), true);
   await page.click(".pr-meaning .linkish");
-  assert.equal(await page.$eval(".pr-meaning span", (s) => s.hidden), true);
+  assert.equal(await page.$eval(".pr-meaning span", (s) => s.hidden), false);
   await page.click('[data-game="skip"]');
-  await page.waitForFunction(() => document.querySelector(".pr-play")?.textContent.includes("Câu 2/2"));
-  assert.equal(await page.$eval(".pr-meaning span", (s) => s.hidden), true);
+  await page.waitForFunction((at) => document.querySelector(".pr-play")?.textContent.includes(at), {}, vi("game_at", { n: 2, total: 2 }));
+  assert.equal(await page.$eval(".pr-meaning span", (s) => s.hidden), false);
   await page.reload();
   await page.waitForSelector('[data-game="start"]');
 }, `${base}#luyen=en-gb/@my-test/0`, { before: withPhraseList }); // en-gb is judged as en-us: one set of lists
@@ -890,7 +910,8 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     await page.click(".pr-rec");
     await page.waitForFunction(() => [...document.querySelectorAll(".pr-out .pr-scores, .pr-status")].some((node) => node.textContent), { timeout: 20000 });
     const out = await page.$eval(".pr-panel", (node) => node.textContent);
-    assert.doesNotMatch(out, /Could not|chưa chấm được|Không tải/, out);
+    const failures = ["practice_score_failed", "practice_text_failed", "scorer_fail_memory", "scorer_fail_network", "scorer_fail_hash", "scorer_fail_unsupported"];
+    assert.ok(failures.every((key) => !out.includes(vi(key))), out);
     // replay buttons, then another strictness redraws the stored result without recording again
     await page.waitForSelector(".pr-replay [data-replay='own']");
     assert.ok(await page.$(".pr-replay [data-replay='voice']"), "browser voice button");
@@ -898,6 +919,7 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     const before = await grades();
     assert.ok(before.length > 0 && before.every((n) => /^(\d{1,3}|–)$/u.test(n)), before.join());
     await page.$eval(".pr-scores", (node) => { node.dataset.old = "1"; });
+    await page.click('[data-fold="strict"] > summary');
     await page.click('.pr-strict [data-strict="1"]');
     await page.waitForFunction(() => document.querySelector(".pr-scores") && !document.querySelector(".pr-scores").dataset.old);
     assert.equal(await page.$eval('.pr-strict [data-strict="1"]', (b) => b.getAttribute("aria-pressed")), "true");
@@ -935,7 +957,8 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
       await page.waitForFunction((i) => document.querySelectorAll(".pr-drill-mark")[i]?.textContent || document.querySelectorAll(".pr-drill .pr-out")[i]?.textContent, { timeout: 20000 }, k);
     }
     await page.waitForFunction(() => document.querySelector(".pr-drill-hint")?.textContent, { timeout: 20000 });
-    assert.match(await text(page, ".pr-drill-hint"), /từ/);
+    const hint = await text(page, ".pr-drill-hint");
+    assert.ok(["ok", "fix", "swap", "both"].some((key) => viPattern(`drill_hint_${key}`).test(hint)), hint);
   }, `${base}#luyen=en-us/EN-101:p0`, { before: servePracticeFiles });
 }
 
@@ -1001,7 +1024,7 @@ await scenario("translation: on fills one row, then one per sentence with no new
   await page.waitForFunction(() => document.querySelector("#results .line.meaning .text")?.textContent.startsWith("nghĩa"));
   assert.deepEqual(await meanings(page), ["nghĩa: Bonjour à tous.\n\nnghĩa: Merci beaucoup."]);
   assert.deepEqual(page.translations, [{ service: "google", texts: ["Bonjour à tous.", "Merci beaucoup."] }]);
-  assert.equal(await text(page, "#results .line.meaning .tag"), "Nghĩa");
+  assert.equal(await text(page, "#results .line.meaning .tag"), vi("tag_meaning"));
   assert.equal(await page.$eval("#results .line.meaning .text", (el) => el.lang), "vi");
   assert.equal(await count(page, "#results .line.meaning .w, #results .line.meaning [data-g]"), 0);
   assert.equal(await page.$eval("#translate-note", (el) => el.hidden), false);
@@ -1022,7 +1045,7 @@ await scenario("translation: both services down gives one message, the results s
   await page.waitForSelector("#results .line.close"); // rows() counts the meaning row too
   await page.click("#convert");
   await page.waitForSelector("#results .line.meaning.failed");
-  assert.deepEqual(await meanings(page), ["Chưa dịch được. Bạn thử lại sau nhé."]);
+  assert.deepEqual(await meanings(page), [vi("translate_failed")]);
   assert.ok((await text(page, "#results .line.close output")).length > 0);
   assert.deepEqual(page.translations.map((request) => request.service), ["google", "microsoft"]);
 }, base, { before: (page) => fakeTranslators(page, { fail: true }) });
@@ -1088,6 +1111,7 @@ await scenario("phrase game: a backup downloaded on one device restores the list
     URL.revokeObjectURL = () => {}; // the test reads the blob after the click
     HTMLAnchorElement.prototype.click = function () { window.downloaded = [this.download, this.href]; };
   });
+  await page.click('[data-fold="backup"] > summary');
   await page.click('[data-game="backup"]');
   const [name, json] = await page.evaluate(async () => [window.downloaded[0], await (await fetch(window.downloaded[1])).text()]);
   assert.equal(name, "fono-phrases.json");
@@ -1106,9 +1130,9 @@ await scenario("phrase game: a backup downloaded on one device restores the list
   await page.evaluate(() => localStorage.removeItem("vietify.lists"));
   await give(json);
   await page.waitForSelector(".pr-game [data-list='my-test']");
-  assert.match(await text(page, '.pr-game [role="status"]'), /Đã khôi phục/);
+  assert.match(await text(page, '.pr-game > [role="status"]'), viPattern("game_restore_ok"));
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem("vietify.phrases")).en["Good morning."].fail), 2);
-}, `${base}#luyen=en-us`, { before: (page) => page.evaluateOnNewDocument((l) => { if (!sessionStorage.getItem("seeded")) { sessionStorage.setItem("seeded", "1"); localStorage.setItem("vietify.lists", JSON.stringify([l])); } }, phraseList) });
+}, `${base}#luyen=en-us/@`, { before: (page) => page.evaluateOnNewDocument((l) => { if (!sessionStorage.getItem("seeded")) { sessionStorage.setItem("seeded", "1"); localStorage.setItem("vietify.lists", JSON.stringify([l])); } }, phraseList) });
 
 await scenario("phrase game: missing meanings are filled once and saved; playing asks no service", async (page) => {
   await page.waitForSelector('.pr-game [data-list="new"]');
@@ -1118,8 +1142,8 @@ await scenario("phrase game: missing meanings are filled once and saved; playing
     area.value = "#title:Chào hỏi\nGood morning.\tChào\nThank you.\nSee you.";
     area.dispatchEvent(new Event("input"));
   });
-  assert.match(await text(page, '[data-game="translate"]'), /Dịch 2 câu/);
-  assert.match(await text(page, ".pr-translate"), /Google/);
+  assert.match(await text(page, '[data-game="translate"]'), new RegExp(escapeRegExp(vi("game_translate", { n: 2 })), "u"));
+  assert.match(await text(page, ".pr-translate"), viPattern("translate_note"));
   assert.deepEqual(page.translations, []);
   await page.click('[data-game="translate"]');
   await page.waitForFunction(() => !document.querySelector('[data-game="translate"]'));
@@ -1133,7 +1157,7 @@ await scenario("phrase game: missing meanings are filled once and saved; playing
   await page.click('[data-game="skip"]');
   await pause(1000);
   assert.equal(page.translations.length, 1);
-}, `${base}#luyen=en-us`, { before: fakeTranslators });
+}, `${base}#luyen=en-us/@`, { before: fakeTranslators });
 
 await scenario("phrase game: a failed translation says so and leaves the text", async (page) => {
   await page.waitForSelector(".pr-editor textarea");
@@ -1146,22 +1170,28 @@ await scenario("phrase game: a failed translation says so and leaves the text", 
 
 for (const [language, name] of [["en-us", "en"], ["ja", "ja"], ["ch", "zh"], ["ko", "ko"], ["ru", "ru"], ["fr", "fr"], ["de", "de"], ["es-es", "es"], ["it", "it"], ["pt-br", "pt-br"]]) {
   await scenario(`phrase game: the shipped ${language} list opens and plays with no dictionary download`, async (page) => {
-    await page.waitForSelector(`.pr-game [data-list="${name}"]`);
+    await page.waitForSelector('.pr-hero [data-fold="customize"]');
     const fetched = () => page.requests.filter((path) => path.includes("/practice/lists/")).map((path) => path.split("/").pop());
     assert.deepEqual(await fetched(), ["index.json"], "no list is downloaded before it is opened");
-    await page.click(`.pr-game [data-list="${name}"]`);
+    await page.click('.pr-hero [data-fold="customize"] > summary');
+    await page.waitForSelector(`.pr-hero [data-list="${name}"]`);
+    await page.click(`.pr-hero [data-list="${name}"]`);
     await page.waitForSelector('[data-game="start"]');
     assert.deepEqual(await fetched(), ["index.json", `${name}.json`], "only the list that was opened");
     assert.ok(await count(page, ".pr-phrases li") >= 10);
-    assert.match(await text(page, ".pr-game-list"), /Nguồn: /);
+    if (language === "ja") await page.click('[data-game="clear-tags"]').catch(() => {}); // the beginner filter leaves out the first kanji phrase
+    assert.match(await text(page, ".pr-game-list"), viPattern("game_source"));
     assert.equal(await page.$('[data-game="edit"]'), null, "a shipped list cannot be edited");
     await page.click('[data-game="start"]');
     await page.waitForSelector(".pr-rec");
     // Japanese with kanji: a button in place of the map lines, and only the size list is fetched
     await page.waitForSelector(language === "ja" ? ".pr-map .pr-reading" : ".pr-map .line.native");
-    if (language === "ja") assert.match(await text(page, ".pr-reading"), /^Xem cách đọc \(tải \d+ MB\)$/);
+    if (language === "ja") assert.match(await text(page, ".pr-reading"), new RegExp(`^${escapeRegExp(vi("practice_show_reading", { mb: "#" })).replace("#", "\\d+")}$`, "u"));
     assert.ok(!page.requests.some((path) => path.includes("/practice/lex/") || path.endsWith(".dat.gz") || path.endsWith("kuromoji.js")));
-  }, `${base}#luyen=${language}`);
+  }, `${base}#luyen=${language}/@`, {
+    // the round is drawn at random and some Japanese phrases have no kanji: always take the first phrases
+    before: (page) => page.evaluateOnNewDocument(() => { Math.random = () => 0; }),
+  });
 }
 
 await scenario("phrase game: tags narrow the list and the round, are remembered, and can be cleared", async (page) => {
@@ -1181,9 +1211,10 @@ await scenario("phrase game: tags narrow the list and the round, are remembered,
   assert.deepEqual([(await chip("beginner")).on, (await chip("useful")).on, await shown()], [true, true, both]);
   await page.click(".pr-game-start .seg button:last-child");
   await page.click('[data-game="start"]');
-  await page.waitForSelector(".pr-review");
-  assert.match(await text(page, ".pr-review p"), new RegExp(`/${both}$`));
-  await page.$$eval(".pr-panel .linkish", (links) => links.find((link) => link.textContent.startsWith("‹")).click());
+  await page.waitForSelector(".pr-round p");
+  assert.equal(await text(page, ".pr-round p"), vi("game_at", { n: 1, total: both }));
+  await page.goto(`${base}#luyen=en-us/@en`);
+  await page.reload();
   await page.waitForSelector('[data-game="clear-tags"]');
   await page.click('[data-game="clear-tags"]');
   assert.equal(await shown(), all);
@@ -1191,8 +1222,75 @@ await scenario("phrase game: tags narrow the list and the round, are remembered,
 
 await scenario("phrase game: a shipped list that cannot be loaded gives a message", async (page) => {
   await page.waitForSelector(".pr-game-list, .pr-panel .pr-warn");
-  assert.match(await text(page, ".pr-panel .pr-warn"), /Chưa tải được bộ câu này/);
+  assert.match(await text(page, ".pr-panel .pr-warn"), viPattern("game_load_failed"));
 }, `${base}#luyen=en-us/@no-such-list`);
+
+await scenario("a first visit opens the phrases; a flag changes the language of every tab; tabs and old links keep their place", async (page) => {
+  const hash = () => page.evaluate(() => location.hash);
+  const tab = () => page.$eval('[data-tab][aria-selected="true"]', (node) => node.dataset.tab);
+  await page.waitForSelector(".pr-hero");
+  assert.deepEqual([await tab(), await hash()], ["phrases", "#luyen=en-us/@"]);
+  await page.click(`.flag[aria-label="${LANGUAGE_NAMES.vi.fr}"]`);
+  await page.waitForFunction(() => location.hash === "#luyen=fr/@");
+  await page.click('[data-tab="practice"]');
+  await page.waitForSelector('.pr-lesson[data-lesson="FR-103"]');
+  await page.click(`.flag[aria-label="${LANGUAGE_NAMES.vi.de}"]`);
+  await page.waitForFunction(() => location.hash === "#luyen=de" && document.querySelector('.pr-lesson[data-lesson^="DE-"]'));
+  await page.click('[data-tab="map"]');
+  assert.equal(await page.$eval("#language", (node) => node.value), "de");
+  await page.click('[data-tab="phrases"]');
+  await page.waitForFunction(() => location.hash === "#luyen=de/@");
+  await page.reload();
+  await page.waitForSelector(".pr-hero");
+  assert.equal(await tab(), "phrases");
+  await page.goto(`${base}#luyen=en-us/@en`);
+  await page.reload();
+  await page.waitForSelector(".pr-game-list");
+  assert.deepEqual([await tab(), await page.$eval("#language", (node) => node.value)], ["phrases", "en-us"]);
+}, base, { firstVisit: true });
+
+await scenario("phrase game: one tap starts a round, the easy phrases first; on a phone all of it is in view and little to press", async (page) => {
+  await page.waitForSelector('[data-game="quick"]');
+  await page.setViewport({ width: 390, height: 844 });
+  assert.equal(await text(page, '[data-game="quick"]'), vi("game_quick", { n: 10 }));
+  await page.click('[data-game="quick"]');
+  await page.waitForSelector(".pr-stage .pr-map .line.native");
+  assert.equal(await text(page, ".pr-round p"), vi("game_at", { n: 1, total: 10 }));
+  assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem("vietify.phraseTags"))), { en: ["beginner"] });
+  await page.$eval(".pr-prompt", (node) => { node.textContent = "Would you like another glass of beer before we go home tonight?"; });
+  assert.ok(await page.evaluate(() => [".pr-rec", '[data-game="skip"]'].every((s) => document.querySelector(s).getBoundingClientRect().bottom <= innerHeight)), "record and skip in view");
+  const pressable = () => page.$$eval("button, summary, a, select, input", (nodes) => nodes.filter((node) => node.checkVisibility()).length);
+  assert.ok(await pressable() <= 10, `${await pressable()} things to press`);
+  assert.deepEqual(await page.$$eval(".pr-stage .pr-map .line", (nodes) => nodes.filter((node) => node.checkVisibility()).map((node) => node.dataset.mode)), ["ipa"]);
+  await page.click('[data-fold="readings"] > summary');
+  await page.click('[data-fold="readings"] .tag.native');
+  await page.click('[data-game="skip"]');
+  await page.waitForSelector(".pr-map > .line.native");
+  assert.equal(await page.$eval('[data-fold="readings"]', (node) => node.open), true, "the fold stays as it was left");
+  await page.click(".pr-leave");
+  await page.waitForSelector(".pr-hero");
+  assert.equal(await page.$eval(".top", (node) => node.checkVisibility()), true, "the header is back");
+}, `${base}#luyen=en-us/@`);
+
+await scenario("phrase game: Enter skips; Space records, but not while a button has the focus", async (page) => {
+  const at = (n) => page.waitForFunction((label) => document.querySelector(".pr-round p")?.textContent === label, {}, vi("game_at", { n, total: 2 }));
+  await page.waitForSelector('[data-game="start"]');
+  await page.click('[data-game="start"]');
+  await at(1);
+  await page.keyboard.press("Space");
+  await page.waitForSelector(".pr-out .dict-ask"); // recording begins with the question about the download
+  await page.click(".pr-leave");
+  await page.goto(`${base}#luyen=en-us/@my-test`);
+  await page.reload();
+  await page.waitForSelector('[data-game="start"]');
+  await page.click('[data-game="start"]');
+  await at(1);
+  await page.keyboard.press("Enter");
+  await at(2);
+  await page.focus('[data-game="skip"]');
+  await page.keyboard.press("Space");
+  await page.waitForSelector(".pr-game-end");
+}, `${base}#luyen=en-us/@my-test`, { before: async (page) => { await blockScorer(page); await withPhraseList(page); } });
 
 /** The microphone hears PRACTICE_WAV once, from its start: Chrome's fake one loops it from anywhere, which cuts words. */
 async function wavMicrophone(page) {
@@ -1227,7 +1325,7 @@ if (PRACTICE_FILES && PRACTICE_WAV) { // PRACTICE_WAV: someone saying "Thank you
       assert.deepEqual([counts.pass, counts.fail], passes ? [1, 0] : [0, 1]);
       if (!passes) return;
       await page.keyboard.press("Enter"); // the button has the focus
-      await page.waitForSelector('.pr-game-end [data-sum="first"]');
+      await page.waitForSelector('.pr-game-end [data-game="more"].primary');
     }, `${base}#luyen=en-us/@my-test`, { before: async (page) => { await servePracticeFiles(page); await wavMicrophone(page); await withPhraseList(page, { ...phraseList, items: [{ text: phrase, vi: "" }] }); } });
   }
 }
@@ -1242,7 +1340,7 @@ if (PRACTICE_FILES && PRACTICE_WAV) {
     await page.click(".pr-out .dict-ask .btn.primary");
     await page.waitForFunction(() => document.querySelector(".pr-rec")?.classList.contains("on"), { timeout: 60000 });
     await page.click('[data-game="skip"]');
-    await page.waitForFunction(() => document.querySelector(".pr-play")?.textContent.includes("Câu 2/2"));
+    await page.waitForFunction((at) => document.querySelector(".pr-play")?.textContent.includes(at), {}, vi("game_at", { n: 2, total: 2 }));
     assert.ok(await page.evaluate(() => window.micTracks.length === 1 && window.micTracks.every((track) => track.readyState === "ended")), "the mic is off");
     await new Promise((resolve) => setTimeout(resolve, 9000)); // past the end of the take
     const counts = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("vietify.phrases")).en));
@@ -1264,5 +1362,6 @@ await scenario("the service worker registers", async (page) => {
 
 await browser.close();
 server.close();
-console.log(failed ? `\n${failed} scenario(s) failed` : `\nall ${results.length} scenarios passed`);
-process.exit(failed ? 1 : 0);
+if (!results.length) console.log(`\nno scenario matches SMOKE_SHARD=${process.env.SMOKE_SHARD ?? ""} SMOKE_ONLY=${process.env.SMOKE_ONLY ?? ""}`);
+else console.log(failed ? `\n${failed} scenario(s) failed` : `\nall ${results.length} scenarios passed`);
+process.exit(failed || !results.length ? 1 : 0);

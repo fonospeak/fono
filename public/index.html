@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fono · Luyện phát âm ngoại ngữ cho người Việt</title>
-  <meta name="description" content="Luyện nói ngoại ngữ ngay trên trình duyệt. Bạn nói thử, máy chỉ ra âm nào cần sửa, gần với âm Việt nào và người Việt hay đọc sai ở đâu. Anh, Pháp, Đức, Nhật, Hàn, Trung… Miễn phí, giọng bạn không rời khỏi máy.">
+  <meta name="description" content="Luyện phát âm ngay trên trình duyệt. Bạn đọc thử, máy chấm điểm và chỉ ra âm tương ứng trong tiếng Việt, âm cần sửa, và âm người Việt hay đọc sai. Anh, Pháp, Đức, Nhật, Hàn, Trung… Hoàn toàn miễn phí.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="vi_VN">
   <meta property="og:url" content="https://fonospeak.github.io/fono/">
   <meta property="og:title" content="Fono · Luyện phát âm ngoại ngữ cho người Việt">
-  <meta property="og:description" content="Luyện nói ngoại ngữ ngay trên trình duyệt. Bạn nói thử, máy chỉ ra âm nào cần sửa, gần với âm Việt nào và người Việt hay đọc sai ở đâu. Anh, Pháp, Đức, Nhật, Hàn, Trung… Miễn phí, giọng bạn không rời khỏi máy.">
+  <meta property="og:description" content="Luyện phát âm ngay trên trình duyệt. Bạn đọc thử, máy chấm điểm và chỉ ra âm tương ứng trong tiếng Việt, âm cần sửa, và âm người Việt hay đọc sai. Anh, Pháp, Đức, Nhật, Hàn, Trung… Hoàn toàn miễn phí.">
   <meta property="og:image" content="https://fonospeak.github.io/fono/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -29,7 +29,8 @@
         <p class="tagline" data-i18n="tagline"></p>
         <p id="flags" class="flags"></p>
         <nav id="tabs" class="tabs" role="tablist">
-          <button type="button" role="tab" data-tab="practice" aria-selected="false"><span data-i18n="tab_practice"></span> <span class="badge-exp" data-i18n="practice_beta"></span></button>
+          <button type="button" role="tab" data-tab="phrases" aria-selected="false" data-i18n="tab_phrases"></button>
+          <button type="button" role="tab" data-tab="practice" aria-selected="false" data-i18n="tab_sounds"></button>
           <button type="button" role="tab" data-tab="map" aria-selected="true" data-i18n="tab_map"></button>
         </nav>
       </div>
@@ -50,8 +51,11 @@
     <div id="tab-map" role="tabpanel">
     <section id="intro" class="intro" hidden>
       <p data-i18n="intro_text"></p>
-      <p class="muted" data-i18n="intro_preempt"></p>
-      <p class="muted" data-i18n="intro_kinds"></p>
+      <details class="more">
+        <summary data-i18n="more"></summary>
+        <p class="muted" data-i18n="intro_preempt"></p>
+        <p class="muted" data-i18n="intro_kinds"></p>
+      </details>
       <button id="intro-try" type="button" class="btn primary" data-i18n="intro_try"></button>
       <button id="intro-close" type="button" class="intro-close" aria-label="×">×</button>
     </section>
@@ -66,42 +70,19 @@
 
       <div id="drop" class="drop">
         <div class="text-wrap">
-          <textarea id="text" rows="6" spellcheck="false" autocomplete="off" aria-labelledby="text-heading"></textarea>
+          <textarea id="text" rows="3" spellcheck="false" autocomplete="off" aria-labelledby="text-heading"></textarea>
           <button id="text-clear" type="button" class="icon-x" hidden>×</button>
-        </div>
-        <div class="file-row">
-          <span id="file-label" class="muted" data-i18n="drop_hint"></span>
-          <span class="grow"></span>
-          <input id="file" type="file" accept=".txt,text/plain" hidden>
-          <button id="browse" type="button" class="btn" data-i18n="browse"></button>
         </div>
         <p id="hint" class="hint muted" hidden></p>
         <div id="examples" class="examples" hidden></div>
       </div>
 
-      <div class="options">
-        <div class="field">
-          <label for="language" data-i18n="language"></label>
-          <select id="language"></select>
-        </div>
-        <fieldset class="field">
-          <legend data-i18n="output_mode"></legend>
-          <div id="modes" class="il-order"></div>
-          <div class="translate-row">
-            <label class="check"><input id="translate" type="checkbox"> <span data-i18n="translate_toggle"></span></label>
-            <span id="translate-note" class="muted note" hidden data-i18n="translate_note"></span>
-          </div>
-          <p id="translate-hint" class="hint muted" hidden data-i18n="translate_needs_script"></p>
-        </fieldset>
-      </div>
-
-      <details id="lang-options-box" class="more" hidden>
-        <summary id="lang-options-summary"></summary>
-        <div id="lang-options" class="options"></div>
-      </details>
-
       <div class="actions">
         <button id="convert" type="button" class="btn primary"><span data-i18n="convert"></span> <kbd id="convert-hint"></kbd></button>
+        <div class="translate-row">
+          <label class="check"><input id="translate" type="checkbox"> <span data-i18n="translate_toggle"></span></label>
+          <span id="translate-note" class="muted note" hidden data-i18n="translate_note"></span>
+        </div>
         <div id="view-switch" class="seg" role="group" hidden>
           <button type="button" data-view="all" data-i18n="view_all"></button>
           <button type="button" data-view="sentences" data-i18n="view_sentences"></button>
@@ -110,6 +91,30 @@
         <span id="link-note" class="muted note" hidden data-i18n="link_note"></span>
         <p id="status" class="status" role="status" aria-live="polite"></p>
       </div>
+      <p id="translate-hint" class="hint muted" hidden data-i18n="translate_needs_script"></p>
+      <details id="map-setup" class="more">
+        <summary data-i18n="game_customize"></summary>
+        <div class="options">
+          <div class="field" hidden>
+            <label for="language" data-i18n="language"></label>
+            <select id="language"></select>
+          </div>
+          <fieldset class="field">
+            <legend data-i18n="output_mode"></legend>
+            <div id="modes" class="il-order"></div>
+          </fieldset>
+        </div>
+        <details id="lang-options-box" class="more" hidden>
+          <summary id="lang-options-summary"></summary>
+          <div id="lang-options" class="options"></div>
+        </details>
+        <div class="file-row">
+          <span id="file-label" class="muted" data-i18n="drop_hint"></span>
+          <span class="grow"></span>
+          <input id="file" type="file" accept=".txt,text/plain" hidden>
+          <button id="browse" type="button" class="btn" data-i18n="browse"></button>
+        </div>
+      </details>
     </section>
 
     <section id="results" class="results"></section>
@@ -123,7 +128,7 @@
   <footer class="wrap foot">
     <p data-i18n="about"></p>
     <p><a id="feedback-foot" href="#" target="_blank" rel="noopener" data-i18n="feedback_foot"></a></p>
-    <p><span data-i18n="credits"></span> <a href="NOTICE.txt" data-i18n="source"></a></p>
+    <p><a href="NOTICE.txt" data-i18n="source"></a></p>
   </footer>
 
   <aside id="guide-drawer" class="drawer" aria-labelledby="guide-title" hidden>

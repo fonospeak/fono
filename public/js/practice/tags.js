@@ -32,4 +32,7 @@ export function readChosen(store, list) {
   return Array.isArray(saved) ? offered.filter((tag) => saved.includes(tag)) : [];
 }
 
+/** Whether tags were ever chosen for the list; choosing none counts. */
+export const hasChosen = (store, list) => Object.hasOwn(readAll(store), list.id);
+
 export const saveChosen = (store, list, chosen) => store.set(TAGS_KEY, JSON.stringify({ ...readAll(store), [list.id]: chosen }));

@@ -17,11 +17,12 @@
 
 ---
 
-**Fono** có hai tab phối hợp với nhau:
+**Fono** có ba tab phối hợp với nhau:
 
 | Tab | Chức năng |
 | --- | --- |
-| 🎙️ **Luyện nói** *(thử nghiệm)* | Bạn đọc một từ hoặc một câu, Fono chấm điểm từng từ và từng âm, rồi chỉ ra một âm cần sửa trước tiên. |
+| 🃏 **Luyện câu** *(thử nghiệm)* | Fono hiện từng câu trong một bộ câu có sẵn hoặc của bạn. Bạn đọc, Fono chấm từng từ và từng âm, rồi chỉ ra một âm cần sửa trước tiên. |
+| 🎯 **Luyện âm** *(thử nghiệm)* | Các bài học theo từng âm người Việt hay đọc sai, chấm điểm theo cùng một cách. |
 | 🗺️ **Tra âm** | Viết lại văn bản ngoại ngữ theo cách đọc kiểu tiếng Việt và giải thích từng âm ngoại ngữ tương ứng với âm nào trong tiếng Việt. |
 
 > Trước đây Fono có tên là **Vietify-web**. [Vietify](https://github.com/fonospeak/vietify) vẫn là tên của bộ xử lý Python đứng sau tab Tra âm, nên bạn sẽ gặp tên này trong mã nguồn.
@@ -68,19 +69,17 @@ Sau đó bạn đọc thử, và bộ chấm điểm sẽ chỉ ra âm nào cầ
 
 ## 🚀 Cách sử dụng
 
-### 🎙️ Luyện nói
+### 🎙️ Luyện câu và Luyện âm
 
-![Tab Luyện nói: bộ câu và bài học theo âm](example_practice.png)
+Chọn ngôn ngữ bằng lá cờ ở đầu trang, rồi chọn cách luyện:
 
-Chọn một ngôn ngữ, rồi chọn cách luyện:
-
-| Chế độ | Bạn làm gì |
+| Cách luyện | Bạn làm gì |
 | --- | --- |
-| 🎯 **Bài học** | Mỗi bài tương ứng với một âm người Việt hay đọc sai, một số bài có phần luyện cặp từ dễ nhầm. |
-| 🃏 **Bộ câu** | Khoảng 13.400 câu kèm nghĩa tiếng Việt trên mười ngôn ngữ. Lọc theo trình độ, chọn 5, 10, 20 hoặc tất cả, đọc từng câu cho đến khi đạt hoặc bỏ qua. |
-| ➕ **Danh sách riêng** | Dán câu hoặc mở file văn bản xuất từ Anki. Có thể sao lưu thành file và khôi phục trên thiết bị khác. |
+| 🎯 **Bài học** (tab Luyện âm) | Mỗi bài tương ứng với một âm người Việt hay đọc sai, một số bài có phần luyện cặp từ dễ nhầm. |
+| 🃏 **Bộ câu** (tab Luyện câu) | Khoảng 13.400 câu kèm nghĩa tiếng Việt trên mười ngôn ngữ. Bấm một nút là bắt đầu, đọc từng câu cho đến khi đạt hoặc bỏ qua. Mở **Tùy chỉnh** để lọc theo trình độ và chọn 5, 10, 20 hoặc tất cả. |
+| ➕ **Tự thêm bộ câu** (tab Luyện câu) | Dán câu hoặc mở file văn bản xuất từ Anki. Có thể sao lưu thành file và khôi phục trên thiết bị khác. |
 | ✍️ **Văn bản của bạn** | Nhập đoạn văn trong tab Tra âm và nhấn 🎙 để luyện từng câu một. |
-| 📅 **Ôn mỗi ngày** | Âm bạn hay sai sẽ sớm quay lại, âm bạn đọc tốt sẽ giãn dần thời gian ôn. |
+| 📅 **Ôn mỗi ngày** (tab Luyện âm) | Âm bạn hay sai sẽ sớm quay lại, âm bạn đọc tốt sẽ giãn dần thời gian ôn. |
 
 Sau mỗi lần đọc, bạn nhận được:
 
@@ -93,8 +92,6 @@ Bạn có thể chọn mức độ chấm: *Dễ*, *Vừa* hoặc *Khó* (dễ h
 > 📦 Lần luyện đầu tiên sẽ hỏi trước khi tải bộ chấm điểm và mô hình giọng nói (khoảng 60 đến 70 MB, tùy ngôn ngữ). Trình duyệt lưu lại nên chỉ phải tải một lần. Nếu luyện văn bản tự nhập, có thể cần thêm từ điển cho ngôn ngữ đó (tối đa khoảng 5,5 MB đối với tiếng Đức).
 
 ### 🗺️ Tra âm
-
-![Tab Tra âm: một câu tiếng Pháp với IPA, Sát âm và Thuần Việt](example_webpage.png)
 
 #### 1. Nhập văn bản
 
@@ -113,7 +110,7 @@ Gõ hoặc dán văn bản, hoặc kéo thả / chọn một file `.txt` mã hó
 | 🤪 **Thuần Việt** | Việt hóa mạnh hơn: thay thế các âm tiếng Việt không có, chèn nguyên âm khi cần. |
 | 🌏 **Dịch nghĩa** | Bản dịch nghĩa, mặc định tắt. |
 
-Dùng các thẻ chip để ẩn hoặc đổi thứ tự từng dòng. Một số ngôn ngữ có **tùy chọn** (ngay dưới mục chọn ngôn ngữ): nối âm và âm `r` trong tiếng Pháp, từ tiếng Anh xen trong câu tiếng Pháp, biến điệu thanh tiếng Trung, trường âm và cách viết tiếng Nhật, quy tắc biến âm qua dấu cách trong tiếng Hàn. Đây chính là các tham số `-o name=value` của Vietify CLI.
+Chọn ngôn ngữ bằng lá cờ ở đầu trang. Mở **Tùy chỉnh** để ẩn hoặc đổi thứ tự từng dòng. Một số ngôn ngữ còn có **tùy chọn** riêng trong mục này: nối âm và âm `r` trong tiếng Pháp, từ tiếng Anh xen trong câu tiếng Pháp, biến điệu thanh tiếng Trung, trường âm và cách viết tiếng Nhật, quy tắc biến âm qua dấu cách trong tiếng Hàn. Đây chính là các tham số `-o name=value` của Vietify CLI.
 
 Với tiếng Anh, Đức, Tây Ban Nha, Nga, Ý và Bồ Đào Nha, **âm tiết mang trọng âm được IN HOA** (*computer* → `câm-PIU-đơ`, *término* → `TÊR-mi-nô`), và dòng IPA cũng hiển thị dấu trọng âm.
 
@@ -157,7 +154,7 @@ Việc chuyển âm và chấm điểm chạy hoàn toàn trên trình duyệt c
              │ (WASM, IPA)│   │ ngoại lệ IPA │   │ theo âm tiết   │
              └────────────┘   └──────────────┘   └────────────────┘
 
- 🎙️ Luyện nói
+ 🎙️ Luyện câu, Luyện âm
              ┌────────────┐   ┌──────────────┐   ┌────────────────┐
  giọng nói ─▶│ ghi âm     │──▶│ Pronunciada  │──▶│ điểm + thẻ     │──▶ âm cần sửa
              │ (16 kHz)   │   │ (WASM, ZIPA) │   │ hướng dẫn      │
@@ -184,7 +181,7 @@ Toàn bộ là các file tĩnh thuần túy: không cần server, không bước
 | `public/js/rules/` | Bảng luật theo từng chế độ và ngôn ngữ, phần dọn dẹp IPA và các hook; `generated.js` chứa các bảng sinh từ Python. |
 | `public/js/espeak/` | Wrapper cho eSpeak WASM (chỉ tải dữ liệu từng ngôn ngữ khi cần) và lớp thay thế `phonemizer`. |
 | `public/js/script/` | Bước tiền xử lý cho chữ viết gốc: chữ Hán → bính âm (`opencc-js` cho Phồn thể, `jieba-wasm` để tách từ, `pinyin-pro` để lấy âm đọc), kanji và kana → Hepburn (`kuromoji` chạy trong Web Worker + bảng kana riêng). Thư viện chỉ tải khi dùng lần đầu. |
-| `public/js/practice/` | Tab Luyện nói: ghi âm, chấm điểm, kết quả, bài học, luyện tập, ôn lại, bộ câu và sao lưu. `text/` chuyển văn bản tự nhập thành chuỗi âm kỳ vọng (chuyển thể từ các text front end Python của Pronunciada). |
+| `public/js/practice/` | Tab Luyện câu và Luyện âm: ghi âm, chấm điểm, kết quả, bài học, luyện tập, ôn lại, bộ câu và sao lưu. `text/` chuyển văn bản tự nhập thành chuỗi âm kỳ vọng (chuyển thể từ các text front end Python của Pronunciada). |
 | `public/js/speech/`, `public/js/translate.js` | Đọc bằng giọng trình duyệt; tính năng dịch nghĩa tùy chọn. |
 | `public/js/ui/` | Giao diện: `app.js`, thẻ giải thích khi di chuột (`explain.js`, `explain-ui.js`), chế độ xem từng câu (`align`, `interleave`, `sentences`), `i18n.js`. |
 | `public/practice/` | Bài học và bộ câu kèm dữ liệu đích để chấm điểm (sinh từ `practice/`), và `lex/`, các từ điển cho văn bản tự nhập. |

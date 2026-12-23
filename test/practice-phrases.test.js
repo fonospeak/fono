@@ -69,7 +69,7 @@ test("pickItems prefers phrases that fail or are skipped", () => {
 test("summary counts outcomes and names the hardest phrases", () => {
   const entries = [["a", 0, "pass"], ["b", 1, "pass"], ["c", 3, "skip"], ["d", 0, "skip"], ["e", 2, null], ["f", 0, null]]
     .map(([item, fails, outcome]) => ({ item, fails, outcome }));
-  assert.deepEqual(summary(entries), { total: 6, first: 1, later: 1, skipped: 2, left: 2, unpassed: ["c", "d", "e", "f"], hardest: ["c", "e", "b"] });
+  assert.deepEqual(summary(entries), { total: 6, first: 1, later: 1, unpassed: ["c", "d", "e", "f"], hardest: ["c", "e", "b"] });
 });
 
 test("a phrase named like a property every object has is counted as any other", () => {

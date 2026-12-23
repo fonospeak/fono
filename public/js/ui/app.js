@@ -4,6 +4,7 @@ import { LANGUAGES, PHONEMIZED_LANGUAGES, formatBatch, processLines, textToVieti
 import { columnContent, columnSlice, createExplainer, ipaContent, ipaSlice } from "./explain-ui.js";
 import { loadGuide, recordsFor, stressRecord, wordSpans } from "./explain.js";
 import { createPractice, parseRoute, practiceFor } from "../practice/view.js";
+import { isGameRoute } from "../practice/game.js";
 import { EXAMPLES, HINTED } from "./examples.js";
 import { scriptProblem } from "./scripts.js";
 import { dictionarySize, hasOriginalScript, stripMarks, isLoaded as scriptLoaded, needsDictionary, needsRomanization, romanize } from "../script/index.js";
@@ -32,7 +33,7 @@ const els = {
   drop: $("drop"), flags: $("flags"), intro: $("intro"), introTry: $("intro-try"), introClose: $("intro-close"),
   install: $("install"), installHint: $("install-hint"), feedbackFoot: $("feedback-foot"), uiLanguage: $("ui-language"), selSpeak: $("sel-speak"),
   translate: $("translate"), translateNote: $("translate-note"), translateHint: $("translate-hint"),
-  tabs: $("tabs"), tabPractice: $("tab-practice"), tabMap: $("tab-map"),
+  tabs: $("tabs"), tabPractice: $("tab-practice"), tabMap: $("tab-map"), mapSetup: $("map-setup"),
 };
 
 function readJson(key) {
@@ -69,7 +70,7 @@ const state = {
   noteData: { warnings: [], errors: [] }, // what the last conversion found
   errorDetail: null, // the technical detail of the status error, shown in the notes box
   ilPlaying: null, // position of the sentence being read with its own button
-  tab: "map", // "practice" or "map"
+  tab: "map", // "phrases", "practice" (sounds) or "map"
   translate: store.get("vietify.translate") === "1", // show the meaning under the results
   meaning: null, // the translation request of the conversion, shared by both views
   meaningDelay: 0, // how long a new request waits
@@ -279,10 +280,11 @@ function renderStaticText() {
   if (state.statusKey) setStatus(state.statusKey, state.statusValues, state.statusIsError);
   renderInputHelp();
   rerenderResults();
-  if (state.tab === "practice") practice.rerender();
+  if (state.tab !== "map") practice.rerender();
 }
 
-// ---- tabs: Luyện nói | Tra âm (D2-B) ----------------------------------------------
+// ---- tabs: Luyện câu | Luyện âm | Tra âm; the first two share the practice page ----
+const lastRoute = {}; // practice tab → the route it showed last
 const practice = createPractice(els.tabPractice, {
   t, store,
   ui: () => state.ui,
@@ -304,22 +306,44 @@ const practice = createPractice(els.tabPractice, {
   stopSpeech: () => stopSpeech(),
   openGuide: (file, anchor) => openGuide(file, anchor),
   setHash(hash) { try { history.replaceState(null, "", hash); } catch { /* not allowed here */ } },
+  routed(route) {
+    if (state.tab === "map") return; // a late save on the hidden practice page
+    const tab = isGameRoute(route.lesson) ? "phrases" : "practice";
+    lastRoute[tab] = route; // before the change event, which else would send this tab home
+    selectTab(tab);
+    if (route.language !== currentLanguage()) {
+      els.language.value = route.language;
+      els.language.dispatchEvent(new Event("change"));
+    }
+  },
 });
 
-function setTab(tab, route = null) {
+function selectTab(tab) {
   state.tab = tab;
   store.set("vietify.tab", tab);
-  els.tabPractice.hidden = tab !== "practice";
+  els.tabPractice.hidden = tab === "map";
   els.tabMap.hidden = tab !== "map";
   for (const button of els.tabs.querySelectorAll("[data-tab]")) button.setAttribute("aria-selected", String(button.dataset.tab === tab));
-  stopSpeech();
-  if (tab !== "practice") practice.leave();
-  if (tab === "practice") practice.show(route);
-  else syncHash();
 }
+
+function setTab(tab, route = null) {
+  selectTab(tab);
+  stopSpeech();
+  if (tab === "map") {
+    practice.leave();
+    syncHash();
+    return;
+  }
+  const language = currentLanguage();
+  if (route) practice.show({ ...route, language: route.language in LANGUAGE_FLAGS ? route.language : language });
+  else practice.show(lastRoute[tab]?.language === language ? lastRoute[tab] : { language, lesson: tab === "phrases" ? "@" : null });
+}
+
+const phoneFlags = matchMedia("(max-width: 640px)"); // only the chosen flag shows there, and opens the others
 
 function renderFlags() {
   const language = currentLanguage();
+  const focused = els.flags.contains(document.activeElement);
   els.flags.replaceChildren(...Object.entries(LANGUAGE_FLAGS).map(([code, flag]) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -328,12 +352,19 @@ function renderFlags() {
     button.title = LANGUAGE_NAMES[state.ui][code];
     button.setAttribute("aria-label", button.title);
     button.setAttribute("aria-pressed", String(code === language));
+    if (code === language && phoneFlags.matches) button.setAttribute("aria-expanded", String(els.flags.classList.contains("open")));
     button.addEventListener("click", () => {
+      if (phoneFlags.matches && code === currentLanguage()) {
+        button.setAttribute("aria-expanded", String(els.flags.classList.toggle("open")));
+        return;
+      }
+      els.flags.classList.remove("open");
       els.language.value = code;
       els.language.dispatchEvent(new Event("change"));
     });
     return button;
   }));
+  if (focused) els.flags.querySelector("[aria-pressed=true]")?.focus();
 }
 
 /** "Ctrl+Enter", "⌘+Enter" on a Mac, nothing on a touch screen. */
@@ -345,6 +376,7 @@ function convertShortcut() {
 function applyFileModeUi() {
   els.fileLabel.textContent = state.file ? t("file_label", { name: state.file.name }) : t("drop_hint");
   els.text.readOnly = Boolean(state.file);
+  if (state.file) els.mapSetup.open = true; // the name of the file is in there
 }
 
 // ---- results -------------------------------------------------------------
@@ -862,7 +894,7 @@ function refreshResults() {
 
 // ---- the link ----------------------------------------------------------------
 function syncHash() {
-  if (state.tab === "practice") return; // the practice tab keeps its own link
+  if (state.tab !== "map") return; // the practice tabs keep their own link
   const source = state.lastSource;
   const hash = source && !source.file ? encodeHash({ language: source.language, text: source.original ?? source.text, options: source.options }) : "";
   try { history.replaceState(null, "", hash || `${location.pathname}${location.search}`); } catch { /* not allowed here */ }
@@ -1260,7 +1292,8 @@ els.tabs.addEventListener("click", (event) => {
   if (tab && tab !== state.tab) setTab(tab);
 });
 els.text.addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); convert(); } });
-els.language.addEventListener("change", () => { renderFlags(); stopSpeech(); updateSpeakButton(); renderOptions(); renderInputHelp(); store.set("vietify.lang", currentLanguage()); preloadEngine(); refreshResults(); });
+els.language.addEventListener("change", () => { renderFlags(); stopSpeech(); updateSpeakButton(); renderOptions(); renderInputHelp(); store.set("vietify.lang", currentLanguage()); preloadEngine(); refreshResults(); if (state.tab !== "map" && lastRoute[state.tab]?.language !== currentLanguage()) setTab(state.tab); });
+phoneFlags.addEventListener("change", () => { els.flags.classList.remove("open"); renderFlags(); });
 els.speak.addEventListener("click", toggleSpeech);
 for (const type of ["select", "keyup", "mouseup", "focus"]) {
   els.text.addEventListener(type, () => { state.pickFrom = "input"; updateSpeakButton(); });
@@ -1371,10 +1404,10 @@ setStatus("ready");
 // connection, not for a language eSpeak does not read), or when a conversion needs them
 preloadEngine();
 if (shared) convert();
-// a practice link opens the practice tab; a shared conversion the map; else the tab of the last visit (the map at first:
-// practice stays the second tab while it is "Thử nghiệm", P1-B)
+// a practice link opens its tab; a shared conversion the map; else the tab of the last visit, phrases on a first one
 const practiceRoute = parseRoute(location.hash);
-setTab(practiceRoute ? "practice" : !shared && store.get("vietify.tab") === "practice" ? "practice" : "map", practiceRoute);
+const savedTab = ["phrases", "practice", "map"].find((tab) => tab === store.get("vietify.tab")) ?? "phrases";
+setTab(practiceRoute ? (isGameRoute(practiceRoute.lesson) ? "phrases" : "practice") : shared ? "map" : savedTab, practiceRoute);
 
 // keep the engine and the page for the next visit, and offline
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});

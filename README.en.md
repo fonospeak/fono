@@ -17,11 +17,12 @@
 
 ---
 
-**Fono** has two tabs that work together:
+**Fono** has three tabs that work together:
 
 | Tab | What it does |
 | --- | --- |
-| 🎙️ **Luyện nói** (*Practise speaking*, experimental) | You say a word or a sentence, and Fono scores each word and sound, then points at the one sound to fix first. |
+| 🃏 **Luyện câu** (*Phrases*, experimental) | Fono shows one phrase at a time, from a ready-made list or your own. You say it, and Fono scores each word and sound, then points at the one sound to fix first. |
+| 🎯 **Luyện âm** (*Sounds*, experimental) | Lessons on the sounds Vietnamese speakers often get wrong, scored the same way. |
 | 🗺️ **Tra âm** (*Sound map*) | Rewrites foreign text in Vietnamese-style spelling and explains which Vietnamese sound each foreign sound corresponds to. |
 
 > Fono was called **Vietify-web** before. [Vietify](https://github.com/fonospeak/vietify) is still the name of the Python engine behind the sound map, so you will meet it in the code.
@@ -68,19 +69,17 @@ Then you say it, and the scorer tells you which sound to work on. The goal is to
 
 ## 🚀 Usage
 
-### 🎙️ Practise speaking (*Luyện nói*)
+### 🎙️ Phrases and sounds (*Luyện câu*, *Luyện âm*)
 
-![The practice tab: phrase lists and lessons by sound](example_practice.png)
+Pick a language with the flags at the top, then a way to practise:
 
-Pick a language, then a way to practise:
-
-| Mode | What you do |
+| Way to practise | What you do |
 | --- | --- |
-| 🎯 **Lessons** | One lesson for each sound Vietnamese speakers often get wrong, some with drills on word pairs that are easy to mix up. |
-| 🃏 **Phrase lists** (*Bộ câu*) | About 13,400 phrases with Vietnamese meanings, in ten languages. Filter by level, choose 5, 10, 20 or all, and say each phrase until it passes, or skip it. |
-| ➕ **Your own list** | Paste phrases or open a text file exported from Anki. Lists can be backed up to a file and restored on another device. |
+| 🎯 **Lessons** (Sounds tab) | One lesson for each sound Vietnamese speakers often get wrong, some with drills on word pairs that are easy to mix up. |
+| 🃏 **Phrase lists** (Phrases tab) | About 13,400 phrases with Vietnamese meanings, in ten languages. One button starts a round; say each phrase until it passes, or skip it. Open **Tùy chỉnh** (*Customise*) to filter by level and choose 5, 10, 20 or all. |
+| ➕ **Your own list** (Phrases tab) | Paste phrases or open a text file exported from Anki. Lists can be backed up to a file and restored on another device. |
 | ✍️ **Your own text** | Type a text in the sound map and press 🎙 to practise it one sentence at a time. |
-| 📅 **Daily review** (*Ôn mỗi ngày*) | Sounds you miss come back soon, sounds you get right come back later. |
+| 📅 **Daily review** (*Ôn mỗi ngày*, Sounds tab) | Sounds you miss come back soon, sounds you get right come back later. |
 
 After each take you get:
 
@@ -93,8 +92,6 @@ You choose how strict the scoring is: *Dễ*, *Vừa* or *Khó* (understandable,
 > 📦 The first practice asks before it downloads the scorer and its speech model (about 60 to 70 MB, depending on the language). Your browser keeps them, so this happens once. Your own text may also need a dictionary for its language (up to about 5.5 MB, for German).
 
 ### 🗺️ Look up sounds (*Tra âm*)
-
-![The sound map: a French sentence in IPA, close and native spelling](example_webpage.png)
 
 #### 1. Enter your text
 
@@ -113,7 +110,7 @@ Type or paste text, or drop / browse a UTF-8 `.txt` file. Three languages have t
 | 🤪 **Native** (*Thuần Việt*) | Adapts harder to Vietnamese: sounds it lacks are replaced, vowels are inserted where needed. |
 | 🌏 **Meaning** (*Dịch nghĩa*) | A translation, off by default. |
 
-Hide a line or change the order with the chips. Some languages have **options** (under the language): French liaison and `r`, English words inside French text, Mandarin tone sandhi, Japanese long vowels and spelling, Korean sound rules across a space. They are the Vietify CLI's `-o name=value`.
+Pick the language with the flags at the top. Open **Tùy chỉnh** (*Customise*) to hide lines or change their order. Some languages also have their own **options** there: French liaison and `r`, English words inside French text, Mandarin tone sandhi, Japanese long vowels and spelling, Korean sound rules across a space. They are the Vietify CLI's `-o name=value`.
 
 For English, German, Spanish, Russian, Italian and Portuguese the **stressed syllable is in capitals** (*computer* → `câm-PIU-đơ`, *término* → `TÊR-mi-nô`), and the IPA line shows the stress marks.
 
@@ -157,7 +154,7 @@ Conversion and scoring run in your browser. **Your recordings never leave your d
           │ (WASM, IPA)│   │ IPA quirks   │   │ per syllable   │
           └────────────┘   └──────────────┘   └────────────────┘
 
- 🎙️ Practise speaking
+ 🎙️ Phrases, Sounds
           ┌────────────┐   ┌──────────────┐   ┌────────────────┐
  voice ──▶│ recorder   │──▶│ Pronunciada  │──▶│ marks + guide  │──▶ the sound to fix
           │ (16 kHz)   │   │ (WASM, ZIPA) │   │ card           │
@@ -184,7 +181,7 @@ Everything is plain static files: no server, no build step, no framework. The so
 | `public/js/rules/` | Rule tables per mode and language, the IPA clean-up and its hooks; `generated.js` holds the Python tables (generated). |
 | `public/js/espeak/` | The eSpeak WASM wrapper (loads the data of one language at a time) and the `phonemizer` replacement. |
 | `public/js/script/` | The pre-step for original scripts: Chinese characters → pinyin (`opencc-js` for Traditional, `jieba-wasm` for the words, `pinyin-pro` for the readings), Japanese kanji and kana → Hepburn (`kuromoji` in a Web Worker + our own kana table). Libraries load when first needed. |
-| `public/js/practice/` | The practice tab: recorder, scorer, results, lessons, drills, review, phrase lists and backup. `text/` turns a typed text into the sounds to expect (a port of Pronunciada's Python text front ends). |
+| `public/js/practice/` | The Phrases and Sounds tabs: recorder, scorer, results, lessons, drills, review, phrase lists and backup. `text/` turns a typed text into the sounds to expect (a port of Pronunciada's Python text front ends). |
 | `public/js/speech/`, `public/js/translate.js` | Reading aloud with browser voices; the optional translation. |
 | `public/js/ui/` | The page: `app.js`, the hover card (`explain.js`, `explain-ui.js`), the sentence view (`align`, `interleave`, `sentences`), `i18n.js`. |
 | `public/practice/` | Lessons and phrase lists with their scoring targets (generated from `practice/`), and `lex/`, the dictionaries for typed text. |

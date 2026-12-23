@@ -1,7 +1,7 @@
 {
   "name": "Fono · Luyện phát âm",
   "short_name": "Fono",
-  "description": "Luyện phát âm ngoại ngữ cho người Việt. Bạn nói thử để biết âm nào cần sửa, hoặc tra âm tiếng Việt tương ứng.",
+  "description": "Luyện phát âm cho người Việt. Bạn đọc thử, máy chấm điểm và chỉ ra âm cần sửa, hoặc tra âm tiếng Việt tương ứng.",
   "lang": "vi",
   "start_url": "./",
   "scope": "./",

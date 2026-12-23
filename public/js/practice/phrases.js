@@ -63,8 +63,6 @@ export function summary(entries) {
     total: entries.length,
     first: count((e) => e.outcome === "pass" && !e.fails),
     later: count((e) => e.outcome === "pass" && e.fails > 0),
-    skipped: count((e) => e.outcome === "skip"),
-    left: count((e) => e.outcome === null),
     unpassed: entries.filter((e) => e.outcome !== "pass").map((e) => e.item),
     hardest: entries.filter((e) => e.fails > 0 || e.outcome === "skip").sort((a, b) => b.fails - a.fails).slice(0, 3).map((e) => e.item),
   };
