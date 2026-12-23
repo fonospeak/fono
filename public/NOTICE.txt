@@ -1,7 +1,7 @@
-Vietify (web) — licenses and sources
-====================================
+Fono — licenses and sources
+===========================
 
-Vietify web is free software under the GNU General Public License, version 3
+Fono (formerly Vietify-web) is free software under the GNU General Public License, version 3
 or (at your option) any later version. See LICENSE in the source repository.
 
 Corresponding source: the repository containing this site. The WebAssembly
@@ -9,15 +9,34 @@ engine in espeak/ is built from unmodified eSpeak NG 1.51
 (https://github.com/espeak-ng/espeak-ng, tag 1.51, GPL-3.0-or-later) with
 the script wasm/build.sh and the C glue wasm/vietify_espeak.c. The files in
 espeak/data/ are a subset of the eSpeak NG 1.51 data (phoneme tables, dictionaries
-and voices for English, French, German, Spanish and Russian), loaded one language
-at a time.
+and voices for English, French, German, Spanish, Russian, Italian, Portuguese and
+Hindi), loaded one language at a time.
 
-Vietify's conversion rules and parsers are a port of the Python "vietify"
-project, itself based on ipa-to-vie by Rezza Inc.
-(https://github.com/vuadu/ipa-to-vie, MIT License).
-The ipa-to-vie MIT copyright notice and permission text must accompany copies
-of substantial portions of that code; see THIRD_PARTY.md in the Python vietify
-repository (the notice is still a placeholder there and needs filling in).
+The conversion rules and parsers are a port of the Python project Vietify
+(https://github.com/fonospeak/vietify, GPL-3.0-or-later), itself based on ipa-to-vie by
+Rezza Inc. (https://github.com/vuadu/ipa-to-vie, MIT License). The notice of ipa-to-vie:
+
+  Copyright (c) 2024 Rezza Inc.
+
+  The MIT License (MIT)
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
 
 Emscripten (MIT/UIUC) generated the loader espeak/espeak.js.
 

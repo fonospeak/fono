@@ -1,7 +1,7 @@
 {
   "name": "fono",
   "version": "0.1.0",
-  "description": "Vietify as a static web app: give foreign pronunciation a Vietnamese-style spelling, fully in the browser.",
+  "description": "Pronunciation coach for Vietnamese speakers: a sound map in Vietnamese-style spelling and on-device speaking practice, fully in the browser.",
   "private": true,
   "type": "module",
   "license": "GPL-3.0-or-later",

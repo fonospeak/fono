@@ -1,75 +1,128 @@
 <div align="center">
 
-# 🇻🇳✨ Vietify-web
+# 🇻🇳🎙️ Fono
 
-**Give foreign pronunciation a Vietnamese-style spelling.**
+**Trợ lý luyện phát âm cho người Việt: nhìn âm, đọc thử, biết ngay chỗ cần sửa.**
 
-<h1>🇬🇧 🇺🇸 🇫🇷 🇩🇪 🇪🇸 🇲🇽 🇷🇺 🇨🇳 🇯🇵 🇰🇷</h1>
+<h1>🇬🇧 🇺🇸 🇫🇷 🇩🇪 🇪🇸 🇲🇽 🇷🇺 🇮🇹 🇵🇹 🇧🇷 🇮🇳 🇨🇳 🇯🇵 🇰🇷</h1>
 
-[![Try the web app](https://img.shields.io/badge/▶%20Try%20the%20web%20app-b8332a?style=for-the-badge)](https://fonospeak.github.io/fono/)
-[![Runs offline-ready](https://img.shields.io/badge/runs-in%20your%20browser-2d8a4e?style=flat-square)](https://fonospeak.github.io/fono/)
-[![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
+[![Dùng thử trên web](https://img.shields.io/badge/▶%20Dùng%20thử%20trên%20web-b8332a?style=for-the-badge)](https://fonospeak.github.io/fono/)
+[![Chạy ngay trên trình duyệt](https://img.shields.io/badge/chạy-trên%20trình%20duyệt-2d8a4e?style=flat-square)](https://fonospeak.github.io/fono/)
+[![Chấm điểm trên thiết bị](https://img.shields.io/badge/chấm%20điểm-trên%20thiết%20bị-7c3aed?style=flat-square)](#-quyền-riêng-tư)
+[![Giấy phép](https://img.shields.io/badge/giấy%20phép-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
+
+**Tiếng Việt** · [English](README.en.md)
 
 </div>
 
 ---
 
-**Fono** is the new name of the web app: a pronunciation coach for Vietnamese speakers. The *Luyện nói* (practise speaking) tab lets you record a word, scores it on your device with the [Pronunciada](https://github.com/moglearn/pronunciada) WASM scorer, gives each word and sound a score, checks tones, stress and long sounds where the language has them, and shows the one weakest sound with its guide card. You can also listen and repeat to compare your rhythm, and review the sounds you often get wrong each day. The *Tra âm* tab is the converter: it shows which Vietnamese sound each foreign sound corresponds to. Code, URLs and repository names keep "Vietify" for now.
+**Fono** có hai tab phối hợp với nhau:
+
+| Tab | Chức năng |
+| --- | --- |
+| 🎙️ **Luyện nói** *(thử nghiệm)* | Bạn đọc một từ hoặc một câu, Fono chấm điểm từng từ và từng âm, rồi chỉ ra một âm cần sửa trước tiên. |
+| 🗺️ **Tra âm** | Viết lại văn bản ngoại ngữ theo cách đọc kiểu tiếng Việt và giải thích từng âm ngoại ngữ tương ứng với âm nào trong tiếng Việt. |
+
+> Trước đây Fono có tên là **Vietify-web**. [Vietify](https://github.com/fonospeak/vietify) vẫn là tên của bộ xử lý Python đứng sau tab Tra âm, nên bạn sẽ gặp tên này trong mã nguồn.
 
 ---
 
-## 🌐 Web app — no install needed
+## 🌐 Ứng dụng web: không cần cài đặt
 
-> **👉 [Open the web app](https://fonospeak.github.io/fono/)**
+> **👉 [Mở ứng dụng web](https://fonospeak.github.io/fono/)**
 >
-> Type or paste text (or drop a `.txt` file), pick a language, and get the Vietnamese-style spelling. Works on phone and desktop. Conversion and scoring run locally in your browser. Your text is sent out only when a browser voice reads it aloud (the browser may send it to make the voice) and when you switch translation on, which is off by default: it then goes to Google, or to Microsoft when Google fails.
+> Dùng được trên cả điện thoại và máy tính, có thể thêm vào màn hình chính. Giao diện hỗ trợ 🇻🇳 **Tiếng Việt** và **English**.
 
-Supports 🇬🇧🇺🇸 **English (UK/US)**, 🇫🇷 **French**, 🇩🇪 **German**, 🇪🇸🇲🇽 **Spanish (Spain/Latin America)**, 🇷🇺 **Russian**, 🇮🇹 **Italian**, 🇵🇹🇧🇷 **Portuguese (Portugal/Brazil)**, 🇮🇳 **Hindi** (Devanagari), 🇨🇳 **Mandarin** (Chinese characters or pinyin), 🇯🇵 **Japanese** (kanji, kana or Hepburn), 🇰🇷 **Korean** (Hangul) and raw **IPA** input. The interface is in 🇻🇳 **Tiếng Việt** or **English**.
+| Ngôn ngữ | 🗺️ Tra âm | 🎙️ Chấm điểm |
+| --- | :---: | :---: |
+| 🇬🇧🇺🇸 Tiếng Anh (Anh/Mỹ) | ✅ | ✅ chấm theo giọng Mỹ |
+| 🇫🇷 Tiếng Pháp | ✅ | ✅ |
+| 🇩🇪 Tiếng Đức | ✅ | ✅ |
+| 🇪🇸🇲🇽 Tiếng Tây Ban Nha (Tây Ban Nha/Mỹ Latin) | ✅ | ✅ chấm theo giọng Mỹ Latin |
+| 🇷🇺 Tiếng Nga | ✅ | ✅ |
+| 🇮🇹 Tiếng Ý | ✅ | ✅ |
+| 🇧🇷 Tiếng Bồ Đào Nha (Brazil) | ✅ | ✅ |
+| 🇵🇹 Tiếng Bồ Đào Nha (Bồ Đào Nha) | ✅ | – |
+| 🇮🇳 Tiếng Hindi (Devanagari) | ✅ | – |
+| 🇨🇳 Tiếng Trung phổ thông (chữ Hán hoặc bính âm) | ✅ | ✅ chỉ chữ Hán |
+| 🇯🇵 Tiếng Nhật (kanji, kana hoặc Hepburn) | ✅ | ✅ chỉ bài học và bộ câu có sẵn |
+| 🇰🇷 Tiếng Hàn (Hangul) | ✅ | ✅ |
+| 💯 IPA thô | ✅ | – |
 
-Found a wrong spelling? [Open an issue](https://github.com/fonospeak/fono/issues/new) (the web app's "Báo cách đọc sai" link fills one in for you).
+Thấy cách đọc nào sai? [Mở một issue](https://github.com/fonospeak/fono/issues/new) (nút "Báo cách đọc sai" trong ứng dụng sẽ điền sẵn giúp bạn).
 
 ---
 
-## 💡 Why this exists
+## 💡 Vì sao có dự án này
 
-Vietnamese learners of a foreign language often struggle with unfamiliar sounds. Vietify doesn't translate meaning — it shows how a word *sounds*, spelled the way a Vietnamese speaker would read it:
+Ai học ngoại ngữ cũng tự quy chiếu âm mới về những âm mình đã biết. Fono hệ thống hóa việc đó cho người Việt: hiển thị một từ *nghe như thế nào*, viết theo cách người Việt sẽ đọc, và đánh dấu những chỗ tiếng Việt không có âm tương đương:
 
 ```text
 Bonjour tout le monde   ──▶   bông-ʒuʁ tul-môngd
 ```
 
-Under the hood, [eSpeak NG](https://github.com/espeak-ng/espeak-ng) (compiled to WebAssembly) turns text into IPA, then a rule table maps IPA to Vietnamese spelling.
-
-This is the browser version of the Python tool Vietify (itself based on [ipa-to-vie](https://github.com/vuadu/ipa-to-vie)), with the same output.
+Sau đó bạn đọc thử, và bộ chấm điểm sẽ chỉ ra âm nào cần luyện. Mục tiêu là để người nghe hiểu được, không phải phát âm "hoàn hảo".
 
 ---
 
-## 🚀 Usage
-![example_webpage](example_webpage.png)
+## 🚀 Cách sử dụng
 
-### 1. Enter your text
+### 🎙️ Luyện nói
 
-Type or paste text, or drop / browse a UTF-8 `.txt` file. Mandarin takes **Chinese characters** (`你好`, turned into pinyin first, shown above the result with a button to correct a reading) or **pinyin** (`ni3 hao3`), Japanese takes **kanji and kana** (`日本語を勉強しています`, turned into Hepburn rōmaji first; kanji need a Japanese dictionary of about 18 MB, downloaded once after you agree, kana do not) or **Hepburn romaji** (`konnichiwa`), Korean takes **Hangul** (`한국말`). **Speak** reads Chinese and Japanese characters with a browser voice (there is no voice for pinyin or romaji).
+![Tab Luyện nói: bộ câu và bài học theo âm](example_practice.png)
 
-### 2. Pick a language and mode
+Chọn một ngôn ngữ, rồi chọn cách luyện:
 
-| Mode | What it does |
+| Chế độ | Bạn làm gì |
 | --- | --- |
-| 😊 **Default** | Shows all three results below. |
-| 🤓 **Close** (*Sát âm*) | Keeps more of the original sounds, with letters Vietnamese does not have. |
-| 🤪 **Native** (*Thuần Việt*) | Adapts harder to Vietnamese: sounds it lacks are replaced, vowels are inserted where needed. |
-| 💯 **IPA** | The IPA pronunciation only. |
+| 🎯 **Bài học** | Mỗi bài tương ứng với một âm người Việt hay đọc sai, một số bài có phần luyện cặp từ dễ nhầm. |
+| 🃏 **Bộ câu** | Khoảng 13.400 câu kèm nghĩa tiếng Việt trên mười ngôn ngữ. Lọc theo trình độ, chọn 5, 10, 20 hoặc tất cả, đọc từng câu cho đến khi đạt hoặc bỏ qua. |
+| ➕ **Danh sách riêng** | Dán câu hoặc mở file văn bản xuất từ Anki. Có thể sao lưu thành file và khôi phục trên thiết bị khác. |
+| ✍️ **Văn bản của bạn** | Nhập đoạn văn trong tab Tra âm và nhấn 🎙 để luyện từng câu một. |
+| 📅 **Ôn mỗi ngày** | Âm bạn hay sai sẽ sớm quay lại, âm bạn đọc tốt sẽ giãn dần thời gian ôn. |
 
-Some languages have **options** (shown under the language): French liaison and `r`, English words inside French text, Mandarin tone sandhi, Japanese long vowels and spelling, Korean sound rules across a space. They are the CLI's `-o name=value`.
+Sau mỗi lần đọc, bạn nhận được:
 
-For English, German, Spanish, Russian, Italian and Portuguese the **stressed syllable is in capitals** (*computer* → `câm-PIU-đơ`, *término* → `TÊR-mi-nô`), and the IPA line shows the stress marks. The guide explains how each language's stress sounds (the link under the result, or hover a capital syllable).
+- **điểm trên 100 cho từng từ**; nhấn vào từ để xem từng âm, cùng thanh điệu, trọng âm và âm dài/ngắn nếu ngôn ngữ đó có;
+- **một âm cần sửa trước tiên**, kèm thẻ giải thích từ phần hướng dẫn;
+- bản ghi giọng bạn và giọng mẫu để nghe so sánh. **Nghe rồi nói theo** còn vẽ cả nhịp điệu của hai bản đọc.
 
-A loaded **file** is converted line by line (IPA, native and close for every line) and can be downloaded as a `.txt`.
+Bạn có thể chọn mức độ chấm: *Dễ*, *Vừa* hoặc *Khó* (dễ hiểu, cẩn thận, gần như người bản ngữ).
 
-### 3. Convert, listen, compare
+> 📦 Lần luyện đầu tiên sẽ hỏi trước khi tải bộ chấm điểm và mô hình giọng nói (khoảng 60 đến 70 MB, tùy ngôn ngữ). Trình duyệt lưu lại nên chỉ phải tải một lần. Nếu luyện văn bản tự nhập, có thể cần thêm từ điển cho ngôn ngữ đó (tối đa khoảng 5,5 MB đối với tiếng Đức).
 
-- **Convert** (or <kbd>Ctrl</kbd>+<kbd>Enter</kbd>) shows the result. 🔊 **Speak** reads the input aloud.
-- **So sánh từng câu** (*Compare sentence by sentence*) opens a full-screen view, one block per sentence:
+### 🗺️ Tra âm
+
+![Tab Tra âm: một câu tiếng Pháp với IPA, Sát âm và Thuần Việt](example_webpage.png)
+
+#### 1. Nhập văn bản
+
+Gõ hoặc dán văn bản, hoặc kéo thả / chọn một file `.txt` mã hóa UTF-8. Có ba ngôn ngữ có cách nhập riêng:
+
+- 🇨🇳 **Tiếng Trung phổ thông**: chữ Hán (`你好`, được chuyển sang bính âm trước, có nút sửa cách đọc) hoặc bính âm (`ni3 hao3`).
+- 🇯🇵 **Tiếng Nhật**: kanji và kana (`日本語を勉強しています`, được chuyển sang romaji Hepburn trước) hoặc romaji Hepburn (`konnichiwa`). Kanji cần từ điển tiếng Nhật khoảng 18 MB, tải một lần sau khi bạn đồng ý; kana thì không cần.
+- 🇰🇷 **Tiếng Hàn**: Hangul (`한국말`).
+
+#### 2. Chọn ngôn ngữ và các dòng hiển thị
+
+| Dòng | Nội dung |
+| --- | --- |
+| 💯 **IPA** | Phiên âm IPA. |
+| 🤓 **Sát âm** | Giữ lại nhiều âm gốc hơn, dùng cả các ký tự tiếng Việt không có. |
+| 🤪 **Thuần Việt** | Việt hóa mạnh hơn: thay thế các âm tiếng Việt không có, chèn nguyên âm khi cần. |
+| 🌏 **Dịch nghĩa** | Bản dịch nghĩa, mặc định tắt. |
+
+Dùng các thẻ chip để ẩn hoặc đổi thứ tự từng dòng. Một số ngôn ngữ có **tùy chọn** (ngay dưới mục chọn ngôn ngữ): nối âm và âm `r` trong tiếng Pháp, từ tiếng Anh xen trong câu tiếng Pháp, biến điệu thanh tiếng Trung, trường âm và cách viết tiếng Nhật, quy tắc biến âm qua dấu cách trong tiếng Hàn. Đây chính là các tham số `-o name=value` của Vietify CLI.
+
+Với tiếng Anh, Đức, Tây Ban Nha, Nga, Ý và Bồ Đào Nha, **âm tiết mang trọng âm được IN HOA** (*computer* → `câm-PIU-đơ`, *término* → `TÊR-mi-nô`), và dòng IPA cũng hiển thị dấu trọng âm.
+
+Khi mở một **file**, nội dung được chuyển đổi từng dòng (gồm IPA, thuần Việt và sát âm cho mỗi dòng) và có thể tải về dưới dạng `.txt`.
+
+#### 3. Chuyển đổi, nghe, so sánh
+
+- **Chuyển đổi** (hoặc <kbd>Ctrl</kbd>+<kbd>Enter</kbd>) hiển thị kết quả. 🔊 **Đọc** phát âm thanh của văn bản gốc. Tiếng Trung và tiếng Nhật cần chữ gốc để đọc: không có giọng đọc cho bính âm hoặc romaji.
+- **Từng câu** hiển thị mỗi câu thành một khối riêng:
 
 ```text
  GỐC        Bonjour tout le monde.
@@ -78,58 +131,98 @@ A loaded **file** is converted line by line (IPA, native and close for every lin
  THUẦN VIỆT bông-giuc tu-lơ-mông-đơ.
 ```
 
-  **Select words** in any line and the matching words light up in all four lines — even when eSpeak fuses several words into one. <kbd>Esc</kbd> or **Thoát** returns to the converter.
-- **Giải thích âm khi rê chuột** (*Explain sounds on hover*, on by default; mode *All*): hover (or tap) a sound in the IPA line, or its letters in a spelling line, and the matching parts light up in all three lines. A small card says in Vietnamese what the sound became in **Sát âm** and **Thuần Việt**, whether it is a *Khớp* (matched) or *Thích nghi* (adapted) sound, and how to pronounce it compared with Vietnamese sounds; **FR-103 ›** opens that section of the guide in a side drawer. The **Hướng dẫn** button opens the guide (one page per language, also `public/guide/*.html`).
+- **Chọn từ** ở bất kỳ dòng nào thì các từ tương ứng ở các dòng khác sẽ sáng lên, kể cả khi eSpeak gộp nhiều từ lại thành một.
+- **Di chuột (hoặc chạm) vào một âm** để xem âm đó biến thành gì ở mỗi cách viết, thuộc loại *Khớp* hay *Thích nghi*, và lỗi người Việt hay mắc. Thẻ giải thích có liên kết thẳng tới mục tương ứng trong hướng dẫn.
+- **Sao chép link** chia sẻ văn bản, ngôn ngữ và các tùy chọn dưới dạng đường dẫn.
+- **Hướng dẫn** mở tài liệu hướng dẫn, mỗi ngôn ngữ một trang.
 
 ---
 
-## 🧭 How it works
+## 🔒 Quyền riêng tư
+
+Việc chuyển âm và chấm điểm chạy hoàn toàn trên trình duyệt của bạn. **Bản ghi âm không bao giờ rời khỏi thiết bị**, còn danh sách và tiến độ học cũng chỉ lưu cục bộ. Văn bản bạn nhập chỉ được gửi ra ngoài trong ba trường hợp:
+
+- 🔊 bạn dùng giọng đọc của trình duyệt (trình duyệt có thể gửi văn bản ra ngoài để tạo giọng đọc);
+- 🌏 bạn bật dịch nghĩa (mặc định tắt): văn bản được gửi tới Google, hoặc Microsoft khi Google lỗi;
+- 🐞 bạn gửi báo lỗi trên GitHub, trong đó có chứa đoạn văn bản bạn đang báo cáo.
+
+---
+
+## 🧭 Cách hoạt động
 
 ```text
-          ┌────────────┐   ┌──────────────┐   ┌────────────────┐
- text ───▶│ eSpeak NG  │──▶│ normalise    │──▶│ parse + rules  │──▶ close / native
-          │ (WASM, IPA)│   │ IPA quirks   │   │ per syllable   │
-          └────────────┘   └──────────────┘   └────────────────┘
+ 🗺️ Tra âm
+             ┌────────────┐   ┌──────────────┐   ┌────────────────┐
+ văn bản ───▶│ eSpeak NG  │──▶│ chuẩn hóa    │──▶│ tách âm + luật │──▶ sát âm / thuần Việt
+             │ (WASM, IPA)│   │ ngoại lệ IPA │   │ theo âm tiết   │
+             └────────────┘   └──────────────┘   └────────────────┘
+
+ 🎙️ Luyện nói
+             ┌────────────┐   ┌──────────────┐   ┌────────────────┐
+ giọng nói ─▶│ ghi âm     │──▶│ Pronunciada  │──▶│ điểm + thẻ     │──▶ âm cần sửa
+             │ (16 kHz)   │   │ (WASM, ZIPA) │   │ hướng dẫn      │
+             └────────────┘   └──────────────┘   └────────────────┘
+                                     ▲
+ câu mẫu ───▶ âm kỳ vọng ────────────┘
 ```
 
-Everything is plain static files: no server, no build step, no framework. The Python pipeline was ported function by function, and a test suite replays **640+ results from the Python version** (every language, both modes, the options) and requires identical output.
+Tiếng Trung, tiếng Nhật và tiếng Hàn không đi qua eSpeak: bính âm, Hepburn và Hangul có bộ phân tích riêng.
+
+Toàn bộ là các file tĩnh thuần túy: không cần server, không bước build, không framework. Phần Tra âm được chuyển thể từng hàm từ phiên bản Python [Vietify](https://github.com/fonospeak/vietify), và bộ kiểm thử chạy lại **hơn 850 kết quả từ bản Python** (đủ mọi ngôn ngữ, cả hai kiểu viết và các tùy chọn) để đảm bảo đầu ra giống hệt nhau.
 
 ---
 
-## 🗂 Project layout
+## 🗂 Cấu trúc dự án
 
-| Path | Purpose |
+| Đường dẫn | Mục đích |
 | --- | --- |
-| `public/` | The deployable site (HTML, CSS, JS, WASM). |
-| `public/js/api.js` | The public API (`convert`, `convertAll`, the trace, the batch), like `vietify/api.py`. |
-| `public/js/core/` | What every input kind shares, like `vietify/core/`: language registry (generated from Python), options, context, the spelling pipeline, repair, spelling rules, errors, the trace. |
-| `public/js/engines/` | One engine per way of getting from text to spelling: `base` (IPA, eSpeak text), `french`, `russian`, `written` (pinyin, Hepburn, Hangul). |
-| `public/js/inputs/` | `ipa/`, `pinyin/`, `hepburn/`, `hangul/`: parser, slots and front end of each input. |
-| `public/js/rules/` | Rule tables per mode and language, the IPA clean-up and its hooks; `generated.js` holds the Python tables (generated). |
-| `public/js/espeak/` | The eSpeak WASM wrapper (loads the data of one language at a time) and the `phonemizer` replacement. |
-| `public/js/script/` | The pre-step for text in the original script of a language: Chinese characters → pinyin (`opencc-js` for Traditional, `jieba-wasm` for the words, `pinyin-pro` for the readings), Japanese kanji and kana → Hepburn (`kuromoji` in a Web Worker + our own kana table). Libraries load when first needed. Web only; `convert` stays synchronous and the same as Python. |
-| `public/vendor/` | Libraries copied from `node_modules` by `npm run vendor`, in folders named with their version (no bundler). |
-| `public/js/ui/` | The page: `app.js`, the hover card (`explain.js`, `explain-ui.js`), the comparison view (`align`, `interleave`, `sentences`), `i18n.js`. |
-| `userGuide/phoneme_mapping/` | The guide sources (Vietnamese Markdown, one page per language). |
-| `public/guide/` | The guide built from them (`*.html`, `index.json`; generated, see below). |
-| `public/espeak/` | eSpeak NG 1.51 as WebAssembly (≈ 370 KB) and, in `data/`, the base tables and the dictionaries of English, French, German, Spanish, Russian, Italian, Portuguese and Hindi, one group per language (`wasm/data-groups.json`); a visit loads the engine, the base tables, English and the language in use (≈ 0.6 MB gzipped, with Russian ≈ 1.8 MB), and nothing for Mandarin, Japanese or Korean. |
-| `wasm/` | Build script and C glue for the WebAssembly engine. |
-| `tools/` | Generate rule tables and the Python reference corpus. |
-| `test/` | Parity with the Python results, the language registry, conversions and errors, alignment, the guide and the trace. |
+| `public/` | Trang web có thể triển khai trực tiếp (HTML, CSS, JS, WASM). |
+| `public/js/api.js` | API công khai (`convert`, `convertAll`, trace, batch), tương ứng `vietify/api.py`. |
+| `public/js/core/` | Phần dùng chung giữa mọi kiểu đầu vào, tương ứng `vietify/core/`: danh sách ngôn ngữ (sinh từ Python), tùy chọn, ngữ cảnh, pipeline chuyển âm, sửa lỗi, quy tắc chính tả, lỗi, trace. |
+| `public/js/engines/` | Các engine đi từ văn bản đến cách đọc: `base` (IPA, văn bản qua eSpeak), `french`, `russian`, `written` (bính âm, Hepburn, Hangul). |
+| `public/js/inputs/` | `ipa/`, `pinyin/`, `hepburn/`, `hangul/`: bộ phân tích, slot và front end của từng loại đầu vào. |
+| `public/js/rules/` | Bảng luật theo từng chế độ và ngôn ngữ, phần dọn dẹp IPA và các hook; `generated.js` chứa các bảng sinh từ Python. |
+| `public/js/espeak/` | Wrapper cho eSpeak WASM (chỉ tải dữ liệu từng ngôn ngữ khi cần) và lớp thay thế `phonemizer`. |
+| `public/js/script/` | Bước tiền xử lý cho chữ viết gốc: chữ Hán → bính âm (`opencc-js` cho Phồn thể, `jieba-wasm` để tách từ, `pinyin-pro` để lấy âm đọc), kanji và kana → Hepburn (`kuromoji` chạy trong Web Worker + bảng kana riêng). Thư viện chỉ tải khi dùng lần đầu. |
+| `public/js/practice/` | Tab Luyện nói: ghi âm, chấm điểm, kết quả, bài học, luyện tập, ôn lại, bộ câu và sao lưu. `text/` chuyển văn bản tự nhập thành chuỗi âm kỳ vọng (chuyển thể từ các text front end Python của Pronunciada). |
+| `public/js/speech/`, `public/js/translate.js` | Đọc bằng giọng trình duyệt; tính năng dịch nghĩa tùy chọn. |
+| `public/js/ui/` | Giao diện: `app.js`, thẻ giải thích khi di chuột (`explain.js`, `explain-ui.js`), chế độ xem từng câu (`align`, `interleave`, `sentences`), `i18n.js`. |
+| `public/practice/` | Bài học và bộ câu kèm dữ liệu đích để chấm điểm (sinh từ `practice/`), và `lex/`, các từ điển cho văn bản tự nhập. |
+| `public/guide/` | Tài liệu hướng dẫn (`*.html`, `index.json`; sinh từ `userGuide/`). |
+| `public/espeak/` | eSpeak NG 1.51 dạng WebAssembly cùng dữ liệu theo từng nhóm ngôn ngữ (`wasm/data-groups.json`). Mỗi lần truy cập chỉ tải engine, bảng cơ sở, tiếng Anh và ngôn ngữ đang dùng; không tải gì cho tiếng Trung, Nhật hay Hàn. |
+| `public/vendor/` | Các thư viện chép từ `node_modules` qua `npm run vendor`, đặt trong thư mục kèm số phiên bản (không dùng bundler). |
+| `practice/` | Nguồn các bài học (`lessons/*.json`) và bộ câu (`lists/*.tsv`). |
+| `userGuide/phoneme_mapping/` | Nguồn hướng dẫn (Markdown tiếng Việt, mỗi ngôn ngữ một trang). |
+| `wasm/` | Script build và mã C kết nối cho eSpeak engine. |
+| `tools/` | Các công cụ sinh dữ liệu (bảng luật, tập tham chiếu, dữ liệu đích chấm điểm, hướng dẫn), vendoring, kiểm thử trình duyệt. |
+| `test/` | Kiểm thử độ khớp với bản Python, chuyển âm, hướng dẫn và logic luyện nói. |
 
-### Run locally
+### Chạy trên máy cá nhân
+
+Bạn cần **Node ≥ 22** và Python 3 (để chạy web server nhỏ).
 
 ```sh
-npm run serve        # http://localhost:8080  (needs http, not file://)
-npm test             # Node ≥ 22; run npm run vendor:assets once first (the typed-text tests read the lexicons)
-npm run build:wasm   # rebuild the eSpeak engine (emsdk, autotools, espeak-ng 1.51 data)
-npm run vendor       # copy pinyin-pro, jieba-wasm, opencc-js and kuromoji (script + dictionary) from node_modules to public/vendor/ (after npm install; commit all but the ignored files; the dictionary and the pronunciada wasm are git-ignored)
-npm run vendor:assets  # fetch the 18 MB Japanese dictionary, the 13 MB pronunciada wasm and its 10 MB lexicons from the GitHub releases (what the Pages workflow does); npm run pack:assets makes the release files
-npm run build:guide  # userGuide/phoneme_mapping/*.md + ../vietify decisions -> public/guide/
-npm run lint:guide   # sounds of the decision examples and the corpus that no record covers
+git clone https://github.com/fonospeak/fono.git
+cd fono
+npm install
+npm run vendor:assets  # tải các file lớn không lưu trong git: từ điển tiếng Nhật (18 MB), bộ chấm điểm (13 MB), từ điển cho văn bản tự nhập (10 MB)
+npm run serve          # http://localhost:8080  (cần chạy qua http, không mở trực tiếp file://)
 ```
 
-**Phrase lists that come with the site.** Add a file `practice/lists/<name>.tsv` (the site has one list per language: `en.tsv`, `ja.tsv`…) (name of `a-z`, `0-9` and `-`, not starting with `my-`, not `new`), UTF-8, with these lines on top and then one `phrase<TAB>meaning` per line:
+| Lệnh | Tác dụng |
+| --- | --- |
+| `npm test` | Chạy unit test và kiểm thử độ khớp với Python. |
+| `npm run test:browser` | Chạy thử giao diện trên headless Chrome (đặt `CHROME_PATH` nếu không tự tìm thấy). |
+| `npm run vendor` | Chép thư viện từ `node_modules` vào `public/vendor/`. |
+| `npm run build:targets` | Tạo lại dữ liệu đích chấm điểm cho bài học và bộ câu (cần gói Python `pronunciada`). |
+| `npm run build:guide` | `userGuide/phoneme_mapping/*.md` + các quyết định từ `../vietify` → `public/guide/`. |
+| `npm run lint:guide` | Liệt kê các âm trong ví dụ quyết định và tập tham chiếu chưa có mục hướng dẫn nào bao phủ. |
+| `npm run build:wasm` | Build lại eSpeak engine (emsdk, autotools, dữ liệu espeak-ng 1.51). |
+| `npm run pack:assets` | Đóng gói các file release để `vendor:assets` tải về. |
+
+Mỗi lần push lên nhánh `main`, `public/` sẽ tự động được triển khai lên GitHub Pages.
+
+**Bộ câu đi kèm trang web.** Thêm file `practice/lists/<name>.tsv` (trang web có một bộ cho mỗi ngôn ngữ: `en.tsv`, `ja.tsv`…) với tên chỉ gồm `a-z`, `0-9` và `-`, không bắt đầu bằng `my-`, không đặt là `new`, mã hóa UTF-8, phần đầu gồm các dòng sau rồi mỗi dòng là `câu<TAB>nghĩa`:
 
 ```
 #language:en-us
@@ -139,28 +232,82 @@ npm run lint:guide   # sounds of the decision examples and the corpus that no re
 How are you today?	Hôm nay bạn thế nào?	beginner useful
 ```
 
-`#language:` is a language that can be scored (`en-us`, `en-gb`, `fr`, `de`, `it`, `ru`, `ko`, `es-es`, `es-419`, `pt-br`, `ch`, `ja`); `#source:` is optional and shown on the list page. `#tags column:3` is optional too: the third column holds tags separated by spaces, which learners filter by before a round. The known tags are in `public/js/practice/tags.js` (one level, `beginner`, `intermediate` or `advanced`, and `useful` when it applies); their names are the `tag_…` texts in `public/js/ui/i18n.js`. From Anki: File > Export > Notes in Plain Text (.txt) with "Include HTML and media references" unchecked, add the `#language:` and `#title:` lines on top and save it under the `.tsv` name; the first two text columns are the phrase and the meaning (later ones, such as the Tatoeba sentence number and author, are not shown). Then run `PRONUNCIADA_PYTHON=~/.venvs/pronunciada/bin/python npm run build:targets -- --lists` and commit the `.tsv` together with `public/practice/lists/` (`-- --lists --check` tells whether they differ). The build stops with the file and line of a mistake. The repository and the site are public: add only text you may publish, not sentences copied from a textbook or from someone else's deck.
+`#language:` là ngôn ngữ hỗ trợ chấm điểm (`en-us`, `en-gb`, `fr`, `de`, `it`, `ru`, `ko`, `es-es`, `es-419`, `pt-br`, `ch`, `ja`); `#source:` không bắt buộc và sẽ hiển thị trên trang bộ câu. `#tags column:3` cũng không bắt buộc: cột thứ ba chứa các thẻ cách nhau bằng dấu cách để người học lọc trước khi luyện. Các thẻ hợp lệ nằm trong `public/js/practice/tags.js` (một cấp độ: `beginner`, `intermediate` hoặc `advanced`, và `useful` khi phù hợp); tên hiển thị là các chuỗi `tag_…` trong `public/js/ui/i18n.js`. Nếu xuất từ Anki: chọn File > Export > Notes in Plain Text (.txt), bỏ chọn "Include HTML and media references", thêm dòng `#language:` và `#title:` lên đầu rồi lưu dưới đuôi `.tsv`; hai cột văn bản đầu là câu và nghĩa (các cột sau như mã câu và tác giả Tatoeba sẽ không hiển thị). Sau đó chạy `PRONUNCIADA_PYTHON=~/.venvs/pronunciada/bin/python npm run build:targets -- --lists` và commit file `.tsv` cùng `public/practice/lists/` (dùng `-- --lists --check` để kiểm tra xem hai bên có khác nhau không). Quá trình build sẽ dừng lại và báo rõ file, dòng bị lỗi. Kho mã và trang web đều công khai: chỉ thêm nội dung bạn có quyền công bố, không chép từ giáo trình hay bộ thẻ của người khác.
 
-**The guide.** Each language page is written in Vietnamese in `userGuide/phoneme_mapping/<lang>.md`: one `## FR-103 · title {#fr-103}` section per decision record with a one-line `**Tóm tắt:**` (shown in the hover card). What the build adds from the Python repo: the examples under each section (from the record's `Examples`), the summary table (from the rule tables), and which sounds a record explains (its `Covers:` line, GEN-019). After a decision changes: edit the record (and its `Covers:` line) in `../vietify/decision/`, the section here, then `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
-
----
-
-## 🤝 Contributing
-
-Contributions, bug fixes and new ideas are welcome. Open an issue or a pull request.
+**Hướng dẫn.** Mỗi trang ngôn ngữ được viết bằng tiếng Việt trong `userGuide/phoneme_mapping/<lang>.md`: mỗi bản ghi quyết định là một mục `## FR-103 · tiêu đề {#fr-103}` có một dòng `**Tóm tắt:**` (hiển thị trong thẻ giải thích khi di chuột). Phần build tự động bổ sung từ repo Python: ví dụ dưới mỗi mục (lấy từ `Examples` của bản ghi), bảng tóm tắt (lấy từ bảng luật) và các âm mà bản ghi đó giải thích (từ dòng `Covers:`, GEN-019). Sau khi sửa một quyết định: cập nhật bản ghi (và dòng `Covers:`) trong `../vietify/decision/`, sửa mục tương ứng tại đây, rồi chạy `npm run export:rules && npm run export:golden && npm run build:guide && npm test`.
 
 ---
 
-## 📜 License
+## 🤝 Đóng góp
 
-**GPL-3.0-or-later** (the app bundles eSpeak NG and ports Vietify, both GPL). Based on [ipa-to-vie](https://github.com/vuadu/ipa-to-vie) by Rezza Inc. (MIT). See [`public/NOTICE.txt`](public/NOTICE.txt).
+Rất hoan nghênh mọi đóng góp, sửa lỗi và ý tưởng mới. Hãy mở một issue hoặc pull request. Nếu muốn thay đổi quy tắc chuyển âm, cần bắt đầu từ bản Python [Vietify](https://github.com/fonospeak/vietify) vì cả hai phiên bản phải cho cùng một kết quả.
 
-**Credits:** pronunciation scoring in the practice view runs on-device with [Pronunciada](https://github.com/moglearn/pronunciada) (Apache-2.0; speech model ZIPA, CC BY 4.0). Details in [`public/NOTICE.txt`](public/NOTICE.txt).
+---
+
+## 📜 Giấy phép
+
+Fono sử dụng giấy phép **GPL-3.0-or-later** (do tích hợp eSpeak NG và chuyển thể từ Vietify, cả hai đều dùng GPL). Xem [`LICENSE`](LICENSE). Các thành phần và dữ liệu bên dưới giữ nguyên giấy phép riêng; thông báo đầy đủ nằm trong [`public/NOTICE.txt`](public/NOTICE.txt).
+
+## 🙏 Ghi nhận
+
+Fono được xây dựng dựa trên công sức của nhiều dự án mã nguồn mở. Xin cảm ơn!
+
+**🗺️ Tra âm**
+
+| Dự án | Fono dùng cho việc gì | Giấy phép |
+| --- | --- | --- |
+| [Vietify](https://github.com/fonospeak/vietify) | Quy tắc chuyển âm và bộ phân tích, chuyển thể sang JavaScript | GPL-3.0-or-later |
+| [ipa-to-vie](https://github.com/vuadu/ipa-to-vie) của Rezza Inc. | Dự án gốc làm nền tảng cho Vietify | MIT |
+| [eSpeak NG](https://github.com/espeak-ng/espeak-ng) 1.51 | Chuyển văn bản sang IPA và làm giọng đọc dự phòng | GPL-3.0-or-later |
+| [Emscripten](https://github.com/emscripten-core/emscripten) | Biên dịch eSpeak NG sang WebAssembly | MIT / UIUC |
+
+**🈶 Văn bản tiếng Trung và tiếng Nhật**
+
+| Dự án | Fono dùng cho việc gì | Giấy phép |
+| --- | --- | --- |
+| [pinyin-pro](https://github.com/zh-lx/pinyin-pro) | Chuyển chữ Hán sang bính âm | MIT |
+| [jieba-wasm](https://github.com/fengkx/jieba-wasm), [jieba-rs](https://github.com/messense/jieba-rs), [jieba](https://github.com/fxsjy/jieba) | Tách từ trong văn bản tiếng Trung; tần suất từ | MIT |
+| [opencc-js](https://github.com/nk2028/opencc-js) | Chuyển chữ Phồn thể sang Giản thể | MIT |
+| [OpenCC](https://github.com/BYVoid/OpenCC) | Bộ từ điển trong opencc-js | Apache-2.0 |
+| [kuromoji.js](https://github.com/takuyaa/kuromoji.js) | Tra cách đọc kanji tiếng Nhật | Apache-2.0 |
+| mecab-ipadic 2.7.0 (Nara Institute of Science and Technology) | Từ điển trong kuromoji.js | [Điều khoản NAIST](public/vendor/kuromoji@0.1.2/NOTICE.md) |
+
+**🎙️ Chấm điểm**
+
+| Dự án | Fono dùng cho việc gì | Giấy phép |
+| --- | --- | --- |
+| [Pronunciada](https://github.com/moglearn/pronunciada) | Bộ chấm điểm trên thiết bị và các text front end chuyển thể sang JavaScript | Apache-2.0 |
+| [ZIPA](https://github.com/lingjzhu/zipa) (Zhu et al.) | Mô hình nhận dạng âm thanh (bản lượng tử hóa bởi Pronunciada) | CC BY 4.0 |
+| [ONNX Runtime](https://github.com/microsoft/onnxruntime) | Chạy mô hình bên trong bộ chấm điểm | MIT |
+| [kaldi-native-fbank](https://github.com/csukuangfj/kaldi-native-fbank) | Trích xuất đặc trưng âm thanh trong bộ chấm điểm | Apache-2.0 |
+| [KISS FFT](https://github.com/mborgerding/kissfft) | Một phần của kaldi-native-fbank | BSD-3-Clause |
+
+**📚 Từ điển và bộ câu**
+
+| Nguồn | Fono dùng cho việc gì | Giấy phép |
+| --- | --- | --- |
+| [CMUdict](https://github.com/cmusphinx/cmudict) (Carnegie Mellon University) | Phát âm tiếng Anh | Kiểu BSD-2-Clause |
+| [ipa-dict](https://github.com/open-dict-data/ipa-dict) | Phát âm tiếng Đức và Pháp, danh sách từ tiếng Tây Ban Nha | MIT |
+| [WikiPron](https://github.com/CUNY-CL/wikipron), từ cộng đồng [Wiktionary](https://en.wiktionary.org) | Phát âm tiếng Ý, Bồ Đào Nha và Nga | CC BY-SA 4.0 |
+| [silero-stress](https://github.com/snakers4/silero-stress) | Hiệu chỉnh trọng âm tiếng Nga | MIT (dữ liệu đã hiệu chỉnh: CC BY-SA 4.0) |
+| FLEURS, Common Voice | Dữ liệu đầu vào cho phần trọng âm tiếng Nga bổ sung của Pronunciada | CC BY 4.0, CC0 |
+| Cộng đồng [Tatoeba](https://tatoeba.org) | Các câu trong bộ câu | CC BY 2.0 FR |
+| Cộng đồng [Wikivoyage](https://www.wikivoyage.org) | Các câu sổ tay du lịch trong bộ câu | CC BY-SA 4.0 |
+
+Các câu trong bộ câu được AI chọn lọc và dịch sang tiếng Việt. Nguồn gốc từng câu nằm trong [`practice/lists/`](practice/lists/). Các câu từ Wikivoyage và bản dịch của chúng tiếp tục thuộc giấy phép CC BY-SA 4.0.
+
+**🎨 Giao diện**
+
+| Dự án | Fono dùng cho việc gì | Giấy phép |
+| --- | --- | --- |
+| [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic) | Ký tự IPA | SIL OFL 1.1 |
+| [country-flag-emoji-polyfill](https://github.com/talkjs/country-flag-emoji-polyfill) | Hiển thị cờ trên hệ thống không hỗ trợ | MIT |
+| [Twemoji](https://github.com/twitter/twemoji) | Hình ảnh cờ trong polyfill trên | CC BY 4.0 |
 
 ---
 
 <div align="center">
 
-*Made for people who learn languages by ear — and by eye.* 🎧
+*Làm ra cho những người học ngoại ngữ bằng cả tai — và mắt.* 🎧
 
 </div>
